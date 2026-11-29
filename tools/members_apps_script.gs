@@ -8,7 +8,7 @@
  * (its ID is kept in Script Properties). Only email people whose "Course and discount emails" says Yes,
  * and remove anyone who unsubscribes (set it to No, or delete the row).
  */
-const CLIENT_ID = 'PASTE-THE-SAME-CLIENT-ID-AS-IN-build_site.py';
+const CLIENT_ID = '85594225552-9ldvuqcasveuigiooemodksvftaqcsap.apps.googleusercontent.com';
 const SHEET = 'Members';
 const HEAD = ['Email', 'Name', 'Google ID', 'First sign-in', 'Last sign-in', 'Sign-ins', 'Course and discount emails', 'Consent changed', 'First page'];
 
@@ -62,4 +62,10 @@ function doPost(e) {
     sh.appendRow([email, clip_(c.name, 120), "'" + c.sub, now, now, 1, d.consent === true ? 'Yes' : 'No', d.consent === true ? now : '', clip_(d.page, 120)]);
     return out_({ ok: true });
   } finally { lock.releaseLock(); }
+}
+
+/* Run once from the editor: creates the sheet and asks for the permissions the web app needs. */
+function setup() {
+  book_();
+  UrlFetchApp.fetch('https://oauth2.googleapis.com/tokeninfo?id_token=test', { muteHttpExceptions: true });
 }
