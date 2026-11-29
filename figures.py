@@ -8,7 +8,7 @@ Every number in these pictures is invented for teaching; nothing is copied from 
 import math
 
 BLUE, TEAL, YEL, INK, SOFT, DIM, RULE, RED, BLUEB = "#58C4DD", "#5CD0B3", "#FFFF00", "#ECECEC", "#BDBDBD", "#8C8C8C", "#3a3a3a", "#FC6255", "#9CDCEB"
-FONT = 'font-family="Figtree, Segoe UI, Arial, sans-serif"'
+FONT = 'font-family="Public Sans, Segoe UI, Arial, sans-serif"'
 
 
 class S:

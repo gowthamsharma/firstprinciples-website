@@ -43,7 +43,7 @@ def upd(p):
 
 
 def show_date(iso):
-    return datetime.date.fromisoformat(iso).strftime("%d %b %Y").upper()
+    return datetime.date.fromisoformat(iso).strftime("%-d %B %Y")
 
 DISCLAIMER = ("CFA Institute does not endorse, promote, or warrant the accuracy or quality of the products or services offered by "
               "First Principles. CFA® and Chartered Financial Analyst® are registered trademarks owned by CFA Institute.")
@@ -475,15 +475,15 @@ def page(path, title, desc, main, active="", extra_head="", image="intro-poster.
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(desc)}">
-<meta name="theme-color" content="#112B4A">
+<meta name="theme-color" content="#12233B">
 <link rel="canonical" href="{canon}">
 <meta property="og:type" content="website"><meta property="og:url" content="{canon}">
 <meta property="og:title" content="{html.escape(title)}"><meta property="og:description" content="{html.escape(desc)}">
 <meta property="og:image" content="{SITE}/{image}">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&amp;display=swap">
-<link rel="stylesheet" href="style.css?v=16">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&amp;family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap">
+<link rel="stylesheet" href="style.css?v=17">
 {extra_head}
 {('<meta name="fp-clarity" content="' + CLARITY_ID + '">') if CLARITY_ID else ""}
 </head>
@@ -496,6 +496,7 @@ def page(path, title, desc, main, active="", extra_head="", image="intro-poster.
 </div></header>
 {main}
 <footer class="foot">
+<div class="wrap flogo"><img src="logo.svg?v=8" alt="First Principles" width="160" height="70"></div>
 <div class="wrap fcols">
   <div><p class="fh">Learn</p><a href="prerequisites.html">Prerequisite concepts</a><a href="cfa-level-1.html">CFA Level I</a><a href="cfa-level-2.html">CFA Level II</a><a href="cfa-level-3.html">CFA Level III</a><a href="cfa-level-1-practice-questions.html">Level I practice questions</a><a href="cfa-course.html">The CFA course</a></div>
   <div><p class="fh">Most searched</p><a href="blog-ba-ii-plus-calculator-guide.html">BA II Plus calculator guide</a><a href="blog-cfa-salary.html">CFA salary by country</a><a href="blog-cfa-jobs-salaries.html">CFA jobs and salaries</a><a href="blog-cfa-roi.html">Is the CFA worth the money?</a><a href="cfa-dates-fees.html">2027 exam dates and fees</a><a href="cfa-by-country.html">CFA by country</a></div>
@@ -505,10 +506,10 @@ def page(path, title, desc, main, active="", extra_head="", image="intro-poster.
 <div class="fbar"><div class="wrap">
   <p>{DISCLAIMER}</p>
   <p>Exam facts on this site were checked against CFA Institute's published pages on {CHECKED}. Dates, fees and policies change: always confirm on cfainstitute.org before you register. Explanations are original and are not taken from the CFA Program curriculum.</p>
-  <p class="legal"><span>© 2026 {NAME}. Set in Figtree (SIL Open Font License).</span><a href="privacy.html">Privacy</a><a href="#" data-consent-open>Cookie settings</a><a href="photo-credits.html">Photo credits</a><a href="sitemap.xml">Sitemap</a></p>
+  <p class="legal"><span>© 2026 {NAME}. Set in Newsreader and Public Sans (SIL Open Font License).</span><a href="privacy.html">Privacy</a><a href="#" data-consent-open>Cookie settings</a><a href="photo-credits.html">Photo credits</a><a href="sitemap.xml">Sitemap</a></p>
 </div></div>
 </footer>
-<script src="site.js?v=16" defer></script>{beacon}
+<script src="site.js?v=17" defer></script>{beacon}
 </body>
 </html>
 """
@@ -800,7 +801,7 @@ def build():
         pager += (f'<a class="next" href="{next_p["slug"]}.html"><span>Next lesson</span>{next_p["title"]}</a>' if next_p else "")
         pager += "</nav>"
         built.append(article(p, ("prerequisites.html", "Prerequisites course"), f'Lesson {p["n"]} of {len(pre)}', p["topic"], pager, kind="calc", suffix="CFA prerequisite explained",
-                             extra=quiz_html(p, len(pre)), head_extra='<script src="course.js" defer></script>',
+                             extra=quiz_html(p, len(pre)), head_extra='<script src="course.js?v=17" defer></script>',
                              keep=keep_reading(nxt(pre, i), lambda q: f'Concept {q["n"]:02d}', lambda q: q["topic"])))
 
     # ---- CFA by country
@@ -861,7 +862,7 @@ def build():
     main = f"""<main>
 <section class="pagehead"><div class="wrap solo"><div>
   <p class="crumbs"><a href="index.html">Home</a> › Prerequisites course</p>
-  <span class="eyebrow">Course · {len(pre)} lessons · {3 * len(pre)} quiz questions · final test</span>
+  <span class="eyebrow">Course: {len(pre)} lessons, {sum(len(quiz_bank.Q[q["slug"]]) for q in pre)} exam-style questions and a final test</span>
   <h1>Prerequisites course: financial statements and economics</h1>
   <p class="lead">Financial statement analysis and economics sit underneath every level of the CFA Program: Level I teaches them, Level II applies them to valuation, and Level III assumes you can use them without being reminded. This course rebuilds the ideas that come up again and again, one lesson at a time, each with a diagram, a worked example and a graded quiz.</p>
 </div></div></section>
@@ -904,7 +905,7 @@ def build():
 </main>"""
     built.append(page("prerequisites.html", "CFA prerequisites course: financial statements and economics, with graded quizzes | First Principles",
                       f"A {len(pre)}-lesson course in the financial statement analysis and economics behind CFA Levels I to III, with a graded quiz after every lesson, a final test and progress saved in your browser.",
-                      main, active="prerequisites.html", extra_head='<script src="course.js" defer></script>'))
+                      main, active="prerequisites.html", extra_head='<script src="course.js?v=17" defer></script>'))
 
     # ---- final course test
     bank = []
@@ -923,7 +924,7 @@ def build():
 </main>"""
     built.append(page("course-test.html", "Final test: CFA prerequisites course | First Principles",
                       f"A 25-question final test on financial statement analysis and economics for CFA candidates, drawn at random from {len(bank)} questions, with instant grading and review.",
-                      main, active="prerequisites.html", extra_head='<script src="course.js" defer></script>'))
+                      main, active="prerequisites.html", extra_head='<script src="course.js?v=17" defer></script>'))
 
     # ---- blog index
     order = ["Most searched: the guides candidates look for most", "Before you start: requirements, cost and careers", "The CFA compared", "How the exams work", "Strategy: how to tackle the exams", "Tools: formulas, calculator and self-study"]
@@ -1159,42 +1160,55 @@ def home(cfa, blog, pre):
         return (f'<div class="tile {cls}"><div class="chips"><span class="chip">{chip}</span><span class="chip fill">2027</span></div>'
                 f'<h3>{name}</h3><p>{text}</p><dl><dt>Latest pass rate</dt><dd class="big">{rate}</dd>{dl}</dl><a class="more" href="{href}">In detail</a></div>')
 
+    nq = sum(len(quiz_bank.Q[q["slug"]]) for q in pre)
+    hhi = ('<svg viewBox="0 0 600 270" role="img" aria-label="Four squares with sides 40, 30, 20 and 10. Their areas, 1,600, 900, 400 and 100, add up to an HHI of 3,000.">'
+           '<line x1="0" y1="240" x2="600" y2="240" stroke="#C9D2DE"/>'
+           '<rect class="sq" x="10" y="24" width="216" height="216" fill="#1F5FD6"/>'
+           '<rect class="sq s2" x="240" y="78" width="162" height="162" fill="#4F84E3"/>'
+           '<rect class="sq s3" x="416" y="132" width="108" height="108" fill="#8DB0EE"/>'
+           '<rect class="sq s4" x="538" y="186" width="54" height="54" fill="#BFD2F6"/>'
+           '<text x="118" y="138" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">40² = 1,600</text>'
+           '<text x="321" y="165" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">30² = 900</text>'
+           '<text x="470" y="191" text-anchor="middle" font-size="15" font-weight="700" fill="#12233B">20² = 400</text>'
+           '<text x="565" y="176" text-anchor="middle" font-size="13" font-weight="700" fill="#12233B">100</text>'
+           '<text x="118" y="262" text-anchor="middle" font-size="14" fill="#5B6878">firm A, 40%</text>'
+           '<text x="321" y="262" text-anchor="middle" font-size="14" fill="#5B6878">B, 30%</text>'
+           '<text x="470" y="262" text-anchor="middle" font-size="14" fill="#5B6878">C, 20%</text>'
+           '<text x="565" y="262" text-anchor="middle" font-size="14" fill="#5B6878">D, 10%</text></svg>')
     main = f"""<main>
-<section class="hero" aria-label="Introduction">
-  <video autoplay muted loop playsinline preload="metadata" poster="hero-poster.jpg" aria-hidden="true"><source src="hero.mp4" type="video/mp4"></video>
-  <div class="wrap">
-    <a class="eyebrow" href="cfa-course.html" style="text-decoration:none">A CFA course, opening in 2027</a>
-    <h1>Where formulas become intuition.</h1>
-    <p class="lead">Every CFA topic taught through diagrams, real market examples and the reasoning behind each formula, so the exam tests what you understand rather than what you managed to memorise.</p>
-    <div class="actions"><a class="btn" href="prerequisites.html">Start the prerequisites course</a><a class="btn line" href="cfa-program.html">Read the CFA guide</a></div>
+<section class="h5" aria-label="Introduction"><div class="wrap">
+  <div>
+    <h1>Understand the CFA. Then the formulas remember themselves.</h1>
+    <p class="lead">Every topic is taken back to a few ideas that cannot be broken down further, shown as a picture, then tested with exam-style questions.</p>
+    <div class="actions"><a class="btn" href="prerequisites.html">Start the prerequisites course</a><a class="btn line" href="blog-ready-for-cfa-level-1.html" data-track="discover_ready">Take the 5-minute self-check</a></div>
+    <p class="proof">{len(pre)} lessons · {nq} exam-style questions · 100 Level I practice questions · progress saved in your browser</p>
   </div>
-</section>
+  <figure class="hfig">
+    <p class="ht">Most people memorise this formula. Here is what it looks like.</p>
+    <p class="hs">Market concentration (HHI) = the sum of squared market shares</p>
+    {hhi}
+    <p class="hx tot"><b>HHI = 3,000.</b> Squared shares are areas, so the index is how much of the picture the big firms cover. <a href="prereq-market-structures.html">See the lesson</a></p>
+  </figure>
+</div></section>
 
-<section class="discover"><div class="wrap">
-  <h2>Discover the CFA, from first principles</h2>
-  <p class="sub">What the exams test, what the charter leads to, and the skills you need before you start.</p>
-  <div class="dgrid">
-    <div class="dcards">
-      <a class="dc wide" href="blog-ready-for-cfa-level-1.html" data-track="discover_ready"><h3>Are you ready for CFA Level I?</h3><p>A 5-minute self-check with visuals: normal distributions, present value, bond prices, inflation and more. Instant marking and a score for each area, so you know what to brush up on before you register.</p></a>
-      <a class="dc" href="prerequisites.html"><h3>Take the prerequisites course</h3><p>{len(pre)} lessons in financial statements and economics, each with an animated diagram, a worked example and a graded quiz.</p></a>
-      <a class="dc" href="blog-ba-ii-plus-calculator-guide.html"><h3>Practise on a BA II Plus in your browser</h3><p>Press every key yourself, or watch worked exam examples play out key by key, each with its formula.</p></a>
-      <a class="dc" href="blog-cfa-salary.html"><h3>See what a CFA earns, worldwide</h3><p>Base pay and bonuses in 19 countries, and the jobs charterholders actually do, from real salary data.</p></a>
-      <a class="dc" href="cfa-level-1-practice-questions.html"><h3>Try 100 Level I practice questions</h3><p>Ten original questions for every topic, in the exam's three-option format, each with a worked answer.</p></a>
-    </div>
-    <aside class="dlinks">
-      <p class="dh">Quick links</p>
-      <a href="cfa-dates-fees.html">2027 exam dates and fees</a><a href="cfa-by-country.html">The CFA in your country</a><a href="cfa-pass-rates.html">Pass rates</a><a href="blog-cfa-requirements.html">Requirements and eligibility</a><a href="blog-study-plan.html">Build a study plan</a><a href="blog-history-of-cfa.html">History of the CFA</a>
-      <p class="dh">Featured content</p>
-      <a href="cfa-course.html">The First Principles CFA course</a><a href="blog-failed-cfa-level-1.html">Failed Level I? What to do next</a><a href="cfa-tutor.html">1-to-1 retake session</a><a href="blog-cfa-roi.html">Is the CFA worth the money?</a><a href="blog-cfa-time-to-pass.html">How long it really takes to pass</a><a href="blog-hardest-cfa-topics.html">The hardest CFA topics</a>
-    </aside>
+<section class="s5 mist"><div class="wrap">
+  <h2>Where are you starting from?</h2>
+  <p class="sub">Pick the line that describes you. Each one leads to a single next step.</p>
+  <div class="paths">
+    <a href="prerequisites.html"><b>I'm new to finance</b><span>Accounting and economics from zero: {len(pre)} short lessons, each with a diagram and five exam-style questions.</span><em>Start lesson 1</em></a>
+    <a href="cfa-level-1-practice-questions.html"><b>I'm preparing for Level I</b><span>100 practice questions in the exam's three-option format, each with a worked answer.</span><em>Try the questions</em></a>
+    <a href="blog-is-cfa-worth-it.html"><b>I'm deciding whether to start</b><span>What it costs, how long it takes and what charterholders earn in 19 countries.</span><em>Read the guide</em></a>
   </div>
 </div></section>
 
-<section class="section"><div class="wrap">
-  <span class="eyebrow">The method</span>
-  <h2>What is a first-principles approach?</h2>
-  <p class="sub">A first principle is a statement that cannot be reduced any further: it is true by definition or by logic, not because a textbook says so. Reasoning from first principles means taking a problem apart until only those statements are left, then rebuilding the answer from them, one step at a time.</p>
-  <p class="sub">The CFA curriculum runs to thousands of pages, yet almost all of it rests on a handful of such statements. Learn them properly and most formulas stop being things to remember. They become things you can work out, check and explain, which is exactly what Level II and Level III ask you to do.</p>
+<section class="s5"><div class="wrap">
+  <h2>How every lesson works</h2>
+  <p class="sub">A first principle is a statement that cannot be reduced any further. The CFA curriculum runs to thousands of pages, yet almost all of it rests on a handful of them.</p>
+  <div class="steps5">
+    <div><span class="n">Step 1</span><h3>Take it apart</h3><p>Ask what has to be true for the result to hold, until only a statement like the ones below is left.</p></div>
+    <div><span class="n">Step 2</span><h3>Rebuild it with a picture</h3><p>Add one idea at a time, each with a diagram, and check that every step follows from the one before.</p></div>
+    <div><span class="n">Step 3</span><h3>Test it like the exam</h3><p>Five questions per lesson, mostly calculations, with the working and why each wrong answer is wrong.</p></div>
+  </div>
   <div class="bedrock">
     <p class="bh">The ideas almost everything rests on</p>
     <ul>
@@ -1206,11 +1220,6 @@ def home(cfa, blog, pre):
       <li><b>Prices move until supply meets demand</b><span>Elasticity, market structures, exchange rates, interest rates</span></li>
     </ul>
   </div>
-  <div class="steps">
-    <div><span class="n">1</span><h3>Take it apart</h3><p>Ask what has to be true for the result to hold, and keep asking until you reach a statement like the ones above.</p></div>
-    <div><span class="n">2</span><h3>Rebuild it, one step at a time</h3><p>Add one idea at a time, with a picture at every step, and check that each step follows from the one before.</p></div>
-    <div><span class="n">3</span><h3>Name the formula last, then test it</h3><p>The formula only writes down what you can already see. Then predict the answer before you calculate it, and find out why if you were wrong.</p></div>
-  </div>
   <div class="example">
     <div>
       <h3>An example: why bond prices fall when rates rise</h3>
@@ -1221,48 +1230,49 @@ def home(cfa, blog, pre):
   </div>
 </div></section>
 
-<section class="section dark"><div class="wrap">
-  <span class="eyebrow">The CFA Program</span>
-  <h2>Three exams, each built on the one before.</h2>
-  <p class="sub">The facts below are CFA Institute's, checked {CHECKED}.</p>
-  <div class="tiles">
-    {tile("l1", "LEVEL I", "The tools", "Breadth across ten topics, from ethics and quantitative methods to derivatives and portfolio management.", [("Format", "180 multiple choice"), ("Time", "2 × 2 h 15 min"), ("Windows", "Feb, May, Aug, Nov")], "43%", "cfa-level-1.html")}
-    {tile("l2", "LEVEL II", "Valuation", "Applying the tools: what an asset is worth and which assumptions drive the answer, through short case studies.", [("Format", "22 item sets, 88 Qs"), ("Time", "4 h 24 min"), ("Windows", "May, Aug, Nov")], "45%", "cfa-level-2.html")}
-    {tile("l3", "LEVEL III", "Portfolio management", "Synthesis for a real client: allocation, construction, risk and ethics, plus one specialised pathway.", [("Format", "11 item + 11 written sets"), ("Time", "4 h 24 min"), ("Windows", "Feb, Aug")], "47%", "cfa-level-3.html")}
-  </div>
-  <div class="panel">
-    <div><h3>Pass rates, session by session</h3><p>Fewer than half of candidates pass any level in a typical session. The chart shows the most recent results; the guide has every session and the five-year averages.</p><a class="more" href="cfa-pass-rates.html">All pass rates</a></div>
-    <figure class="figure" style="margin:0">{figures.pass_rates()}</figure>
+<section class="s5 mist"><div class="wrap">
+  <h2>The three exams</h2>
+  <p class="sub">Fewer than half of candidates pass any level in a typical session. Facts are CFA Institute's, checked {CHECKED}.</p>
+  <div class="lvwrap">
+    <div class="tablewrap"><table class="lv left"><thead><tr><th>Level</th><th>What it tests</th><th>Format</th><th class="r">Latest pass rate</th></tr></thead><tbody>
+      <tr><td><a href="cfa-level-1.html"><b>Level I</b></a></td><td>The tools</td><td>180 multiple choice</td><td class="r"><b>43%</b></td></tr>
+      <tr><td><a href="cfa-level-2.html"><b>Level II</b></a></td><td>Valuation</td><td>22 item sets</td><td class="r"><b>45%</b></td></tr>
+      <tr><td><a href="cfa-level-3.html"><b>Level III</b></a></td><td>Portfolio management</td><td>11 item sets + 11 written</td><td class="r"><b>47%</b></td></tr>
+    </tbody></table>
+    <p style="margin-top:1rem"><a class="more" href="cfa-dates-fees.html">2027 exam dates and fees</a> &nbsp; <a class="more" href="cfa-pass-rates.html">All pass rates</a></p></div>
+    <figure class="figure" style="margin:0"><div class="stage">{figures.pass_rates()}</div></figure>
   </div>
 </div></section>
 
-<section class="section mist"><div class="wrap">
-  <span class="eyebrow">Read now</span>
-  <h2>Good preparation starts with understanding.</h2>
-  <p class="sub">While the video course is in production, the written material is open: exam guides, strategy, research and the {len(pre)}-lesson prerequisites course.</p>
+<section class="s5"><div class="wrap">
+  <h2>Read now</h2>
+  <p class="sub">While the video course is in production, the written material is open: the {len(pre)}-lesson prerequisites course, exam guides and study strategy.</p>
   {pre_row}
   {blog_row}
-  {cfa_row}
 </div></section>
 
-<section class="section" id="about"><div class="wrap">
-  <span class="eyebrow">About</span>
-  <h2>Who builds First Principles</h2>
-  <div class="me"><div class="mono" aria-hidden="true">G</div>
-    <div><p class="name">{NAME}</p><p><a href="mailto:{email}">{email}</a></p></div></div>
-  <p class="sub" style="margin-top:1.4rem">I build First Principles: the lessons, the animations and this site. I work in fixed income index management in Frankfurt, hold an MSc in Quantitative Finance from the Frankfurt School of Finance &amp; Management, and am a CFA Level III candidate, so I know the exams from the candidate's side as well as the material from the practitioner's. Questions, corrections and ideas for topics are welcome by email.</p>
+<section class="s5 mist" id="about"><div class="wrap about5">
+  <div>
+    <h2>Who builds First Principles</h2>
+    <p style="font-size:1.1rem;margin:.6rem 0 0"><b style="color:var(--head)">{NAME}</b> writes the lessons, draws the diagrams and answers the questions.</p>
+    <ul>
+      <li>MSc Quantitative Finance, Frankfurt School of Finance &amp; Management</li>
+      <li>Works in fixed income index management in Frankfurt</li>
+      <li>CFA Level III candidate, so the exams are seen from the candidate's side too</li>
+    </ul>
+    <p style="margin-top:1rem">Questions and corrections: <a href="mailto:{email}">{email}</a></p>
+  </div>
+  <div class="checks">
+    <div><b>Sources on every page</b>Exam facts come from CFA Institute; salaries from named surveys with the date they were retrieved.</div>
+    <div><b>Dated updates</b>Exam facts were last checked on {CHECKED}. Every lesson shows when it was revised.</div>
+    <div><b>Original material</b>Every lesson, diagram and question is written here. No curriculum text is copied.</div>
+  </div>
 </div></section>
 
 <section class="rband" aria-label="1-to-1 retake session"><div class="wrap">
   <div><p class="rk">1-to-1 retake session</p><h2>Didn't pass Level I or Level II?</h2>
-  <p>Book 30 minutes with Gowtham. We read your score report together, find where the marks went and build a week-by-week plan for your retake. At a weekend time that suits you.</p></div>
+  <p>Book 30 minutes with Gowtham. We read your score report together, find where the marks went and build a week-by-week plan for your retake.</p></div>
   <a class="btn" href="cfa-tutor.html" data-track="home_retake">Choose a time</a>
-</div></section>
-
-<section class="section dark open"><div class="wrap">
-  <span class="eyebrow">A CFA course, opening in</span>
-  <h2 class="year">202<span>7</span></h2>
-  <p>Short video lessons, intuition first, with exam-style questions solved step by step.</p>
 </div></section>
 </main>"""
     org = {"@context": "https://schema.org", "@graph": [

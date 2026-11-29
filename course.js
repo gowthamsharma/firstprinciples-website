@@ -86,7 +86,7 @@
         else { li.classList.add("tried"); st.textContent = r.best + "/" + (r.of || 3) + " · retry"; }
       });
       var mp = mod.querySelector(".cmp"); mp.textContent = c + " / " + lis.length;
-      if (c === lis.length) mp.classList.add("full");
+      if (c === lis.length) { mp.classList.add("full"); mod.classList.add("full"); } else if (c) mod.classList.add("some");
     });
     q("done").textContent = S.done;
     q("bar").style.width = (S.done / S.total * 100).toFixed(1) + "%";
