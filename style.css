@@ -1223,3 +1223,11 @@ footer.foot .legal a { color: #9DBDF5; }
 .lv td:first-child { white-space: nowrap; }
 .ahead:not(.photo) { background: #fff; }
 .ahead { padding-top: 0; }
+.pq { border-top: 0; border-radius: 10px; background: var(--mist); }
+.pq-k, .rd-tag, .rd-scores span, .ct-m, .try-lbl { letter-spacing: 0; text-transform: none; font-size: .9rem; }
+.pq-t th, .pq th { background: #E6EBF2 !important; color: var(--head) !important; }
+.planner { border-top: 0; border-radius: 12px; }
+.pager span, .mega .mall .more, .ba2-tools button, .try-play, #ba2dock .dock-toggle, .loopable::after, .tile .more, .card .cf { letter-spacing: 0; text-transform: none; }
+.pager span { font-size: .88rem; }
+.ba2-tools button, .try-play { font-size: .85rem; font-weight: 600; border-radius: 6px; }
+.fs-tools { border-top: 0; border-radius: 10px; }
