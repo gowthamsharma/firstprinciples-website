@@ -74,13 +74,13 @@ def tool_html():
   <p class="ra-intro">Add the score report PDF from your CFA Institute account. It is read on your device and explained below, topic by topic.</p>
   <label class="ra-drop" id="ra-drop">
     <input type="file" id="ra-file" accept="application/pdf,.pdf">
-    <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M14 6h14l10 10v26H14z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M28 6v10h10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M26 36V22m-6 6 6-6 6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+    <svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true"><path d="M14 6h14l10 10v26H14z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M28 6v10h10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M26 36V22m-6 6 6-6 6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg>
     <b>Choose your score report</b>
     <span>or drop the PDF here</span>
   </label>
   <p class="ra-msg" id="ra-msg" role="status" hidden></p>
   <div class="ra-privacy">
-    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m8.5 12 2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m8.5 12 2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
     <p><b>We do not save your results.</b> The PDF never leaves your device: it is opened by a reader that runs in your browser, nothing is uploaded to us or anyone else, and nothing is stored. Your name and CFA Institute ID are not read. Close or reload the page and it is gone.</p>
   </div>
   <details class="ra-hand">
