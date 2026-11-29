@@ -66,7 +66,7 @@ For practice in the exam format, try our [100 Level I practice questions](cfa-le
 ## How Level I is scored
 
 - **Every question carries the same weight**, and there is no penalty for a wrong answer.
-- **The pass mark is not published.** CFA Institute sets the minimum passing score after each exam window, after reviewing the difficulty of the questions.
+- **The pass mark is a scale score, not a percentage.** The minimum passing score is 1600 on a scale of 1000 to 1900; the share of questions it corresponds to is not published. Equating keeps it comparable between exam versions.
 - Results arrive by email, usually **five to nine weeks** after your window closes. See [CFA exam results](blog-cfa-results.html).
 
 ## A 300-hour study plan
@@ -110,7 +110,7 @@ CFA Institute suggests about 300 hours. Candidates with a finance or accounting 
 
 ### What score do I need to pass Level 1?
 
-The minimum passing score is not published and changes from window to window. Consistently scoring above 70% in full mock exams is a sensible target before sitting the real exam.
+There is no published percentage. The minimum passing score is 1600 on the Level I scale, and CFA Institute suggests aiming for 70% or more on practice problems. [How to read your score report](cfa-result-analyser.html).
 
 ### When is CFA Level 1 in 2027?
 

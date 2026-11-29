@@ -66,7 +66,7 @@ BOOKING_FORM = """<section class="bk" id="book" data-endpoint="{endpoint}">
 <fieldset><legend>Level you are retaking</legend><label class="bk-r"><input type="radio" name="level" value="I" required> Level I</label><label class="bk-r"><input type="radio" name="level" value="II"> Level II</label></fieldset>
 <label>Country<input name="country" autocomplete="country-name" maxlength="80"></label>
 <label>Exam window you sat<select name="window" required><option value="">Choose…</option><option>November 2026</option><option>August 2026</option><option>May 2026</option><option>February 2026</option><option>Earlier</option></select></label>
-<label>Your result band<select name="result" required><option value="">Choose…</option><option>Band 10 (closest to passing)</option><option>Band 9</option><option>Band 8</option><option>Band 7</option><option>Band 6</option><option>Band 5</option><option>Band 4</option><option>Band 3</option><option>Band 2</option><option>Band 1</option><option>Not sure</option></select></label>
+<label>Your result on page 1 of the score report<select name="result" required><option value="">Choose…</option><option>Confidence interval touches or crosses the minimum passing score</option><option>Confidence interval entirely below the minimum passing score</option><option>Not sure, or no score report</option></select></label>
 </div>
 <label>How did you prepare? <small>Hours studied, materials used, how many mock exams</small><textarea name="prep" rows="4" required maxlength="2000"></textarea></label>
 <label>What would you like from the session? <small>Optional</small><textarea name="goals" rows="3" maxlength="2000"></textarea></label>
@@ -266,14 +266,14 @@ MENU = [
         ("Level I", [("Are you ready for Level I?", "blog-ready-for-cfa-level-1.html", ""), ("Level I: format and topics", "cfa-level-1.html", ""),
                      ("Level I strategy", "blog-level-1-strategy.html", ""), ("Level I exam-like questions", "cfa-level-1-practice-questions.html", ""),
                      ("Level I formula sheet", "blog-cfa-level-1-formula-sheet.html", ""), ("BA II Plus calculator guide", "blog-ba-ii-plus-calculator-guide.html", ""),
-                     ("Failed Level I? What next", "blog-failed-cfa-level-1.html", ""), ("Level I course", "cfa-level-1-course.html", "")]),
+                     ("Failed Level I? What next", "blog-failed-cfa-level-1.html", ""), ("Analyse your result", "cfa-result-analyser.html", ""), ("Level I course", "cfa-level-1-course.html", "")]),
         ("Level II", [("Level II: format and topics", "cfa-level-2.html", ""), ("Item sets (vignettes)", "blog-level-2-item-sets.html", ""),
                       ("Level II formula sheet", "blog-cfa-level-2-formula-sheet.html", "")]),
         ("Level III", [("Level III: format and topics", "cfa-level-3.html", ""), ("Written (constructed response) answers", "blog-level-3-constructed-response.html", ""),
                        ("Choosing your pathway", "blog-level-3-pathways.html", ""), ("The last month before the exam", "blog-level-3-last-month.html", ""),
                        ("Level III formula sheet", "blog-cfa-level-3-formula-sheet.html", "")]),
         ("All three levels", [("How the levels differ", "blog-cfa-level-differences.html", ""), ("Pass rates by level", "cfa-pass-rates.html", ""),
-                              ("Exam dates 2027 and fees", "cfa-dates-fees.html", ""), ("Results dates", "blog-cfa-results-dates.html", "")])]),
+                              ("Exam dates 2027 and fees", "cfa-dates-fees.html", ""), ("Results dates", "blog-cfa-results-dates.html", ""), ("Analyse your result", "cfa-result-analyser.html", "")])]),
     ("Prerequisites courses", "prerequisites.html", None),       # filled from the two prerequisite courses at build time
     ("Blog", "blog.html", [
         ("Start here", [("Are you ready? Self-check", "blog-ready-for-cfa-level-1.html", ""), ("Build your study plan", "blog-study-plan.html", ""),
@@ -472,7 +472,7 @@ def page(path, title, desc, main, active="", extra_head="", image="intro-poster.
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&amp;family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap">
-<link rel="stylesheet" href="style.css?v=24">
+<link rel="stylesheet" href="style.css?v=25">
 {extra_head}
 {('<meta name="fp-clarity" content="' + CLARITY_ID + '">') if CLARITY_ID else ""}
 </head>
@@ -497,7 +497,7 @@ def page(path, title, desc, main, active="", extra_head="", image="intro-poster.
   <p class="legal"><span>© 2026 {NAME}. Set in Newsreader and Public Sans (SIL Open Font License).</span><a href="privacy.html">Privacy</a><a href="#" data-consent-open>Cookie settings</a><a href="photo-credits.html">Photo credits</a><a href="sitemap.xml">Sitemap</a></p>
 </div></div>
 </footer>
-<script src="site.js?v=24" defer></script>{beacon}
+<script src="site.js?v=25" defer></script>{beacon}
 </body>
 </html>
 """
@@ -1023,6 +1023,7 @@ def build():
     built.append(how_to_prepare(cfa, blog))
     built.append(free_resources(blog, pre))
     (ROOT / "glossary.html").write_text('<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="https://firstprinciples.courses/blog.html"><meta http-equiv="refresh" content="0; url=blog.html"><title>Moved</title><a href="blog.html">This page has moved to the study blog.</a>', encoding="utf-8")
+    built.append(result_page())
     built.append(photo_credits())
     built.append(privacy())
     home(cfa, blog, pre)
@@ -1034,6 +1035,21 @@ def build():
     urls = "".join(f"  <url><loc>{SITE}/{'' if b == 'index.html' else b}</loc><lastmod>{LASTMOD.get(b, newest)}</lastmod></url>\n" for b in sorted(set(built)))
     (ROOT / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n', encoding="utf-8")
     print(f"built {len(set(built))} pages + 404 + sitemap + {len(cfa + blog + pre)} thumbnails")
+
+
+def result_page():
+    import results
+    path = "cfa-result-analyser.html"
+    faq = [("Is there a pass mark for each topic?", "No. CFA Institute states that you cannot pass or fail a topic area. The decision rests on your total score against the minimum passing score."),
+           ("What is the minimum passing score?", "On the scale used since February 2025 it is 1600 for Level I, 2600 for Level II and 3600 for Level III. CFA Institute does not publish the percentage of questions it corresponds to."),
+           ("Does the 90th percentile mean I passed?", "No. Older reports showed the 10th and 90th percentiles of candidates for comparison only, and they have been removed. Only the minimum passing score decides the result."),
+           ("Can my result be re-marked?", "No. CFA Institute does not offer retabulations.")]
+    ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}
+    page(path, "Analyse your CFA result: how to read the score report | First Principles",
+         "Read your CFA score report the way CFA Institute designed it: scale score, minimum passing score, confidence interval and topic scores, with a tool that ranks what to study for the retake.",
+         results.page_main(), active="cfa-program.html",
+         extra_head='<script type="application/ld+json">' + json.dumps(ld) + '</script><script src="results.js?v=1" defer></script>')
+    return path
 
 
 def privacy():
@@ -1053,7 +1069,7 @@ def privacy():
 <h2>Your course progress</h2>
 <p>Quiz scores and course progress are stored only in your own browser (local storage). They are never sent to us, and you can erase them from the course page.</p>
 <h2 id="sessions">1-to-1 session requests</h2>
-<p>If you request a <a href="cfa-tutor.html">1-to-1 session</a>, the details you enter (name, email, country, time zone, level, exam window, result band, how you prepared and what you want from the session) and the time you pick are sent to a Google Sheet and by email to Gowtham Kumar through Google (Google Apps Script and Gmail). They are used only to arrange and run your session, are never shared or used for marketing, and are deleted within 12 months of the session. Payment is handled by the card provider or PayPal you choose; we never see your card details. To see or delete your details, email us.</p>
+<p>If you request a <a href="cfa-tutor.html">1-to-1 session</a>, the details you enter (name, email, country, time zone, level, exam window, result, how you prepared and what you want from the session) and the time you pick are sent to a Google Sheet and by email to Gowtham Kumar through Google (Google Apps Script and Gmail). They are used only to arrange and run your session, are never shared or used for marketing, and are deleted within 12 months of the session. Payment is handled by the card provider or PayPal you choose; we never see your card details. To see or delete your details, email us.</p>
 <h2>Contact</h2>
 <p>Questions about privacy: <a href="mailto:{obfuscate(EMAIL)}">email us</a>.</p>
 </div></article></div>
@@ -1296,15 +1312,6 @@ def home(cfa, blog, pre):
   <figure class="figure" style="margin:0" data-par><div class="stage">{figures.forgetting()}</div><figcaption>What you still know over the months between exams. The red line is relearned before each level; the blue line is built on.</figcaption></figure>
 </div></section>
 
-<section class="s5 mist scrolly" data-steps="3" aria-label="What each level looks like"><div class="sy-pin"><div class="wrap sy-grid">
-  <div class="sy-text">
-    <h2>What each level looks like</h2>
-    <p class="sub">The same idea, present value, at three depths. Choose a level.</p>
-    <ol class="sy-steps">{look_steps}</ol>
-  </div>
-  <div class="sy-figs">{look_figs}</div>
-</div></div></section>
-
 <section class="s5"><div class="wrap">
   <h2>Start with the foundations</h2>
   <p class="sub">Two courses cover the accounting and economics that all three levels assume.</p>
@@ -1328,7 +1335,7 @@ def home(cfa, blog, pre):
         {"@type": "WebSite", "@id": f"{SITE}/#site", "url": f"{SITE}/", "name": "First Principles", "publisher": {"@id": f"{SITE}/#org"}, "inLanguage": "en"}]}
     page("index.html", "First Principles: the CFA Program taught from first principles",
          "CFA Level I, II and III taught from the few ideas each topic is built on: courses in financial statement analysis and economics, exam-like questions and guides to every level.",
-         main, active="index.html", image="hero-poster.jpg", extra_head='<script type="application/ld+json">' + json.dumps(org) + '</script><script src="course.js?v=19" defer></script><script src="library.js?v=2" defer></script>')
+         main, active="index.html", image="hero-poster.jpg", extra_head='<script type="application/ld+json">' + json.dumps(org) + '</script><script src="course.js?v=19" defer></script><script src="library.js?v=3" defer></script>')
 
 
 if __name__ == "__main__":

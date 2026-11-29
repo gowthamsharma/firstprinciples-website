@@ -2,7 +2,7 @@
 title: CFA exam results: when they arrive and how to read them
 slug: blog-cfa-results
 order: 15
-summary: Results come by email five to nine weeks after your exam window closes, as a simple pass or fail plus a score report. The pass mark is never published, so the report is about where you stand, not a number to hit.
+summary: Results come by email five to nine weeks after your exam window closes, as a simple pass or fail plus a score report. The minimum passing score is published on the scale (1600, 2600, 3600), but not as a percentage of questions.
 figure: results_timeline
 caption: The wait after the window closes, and the one thing that can delay your result.
 tags: CFA results, CFA results date, CFA level 1 results, CFA score report, CFA minimum passing score, CFA MPS, CFA result example, how CFA results are released
@@ -31,15 +31,17 @@ One thing can hold your result back: you must complete a **Practical Skills Modu
 You receive:
 
 - **Pass or fail**, the only thing that formally matters;
-- a **score report** for Levels I and II (and for Level III only if you did not pass), showing your performance by topic area and an overall scaled score compared with the minimum passing score.
+- a **score report** for Levels I and II (and for Level III only if you did not pass), showing your performance by topic area and an overall scale score with its confidence interval, compared with the minimum passing score and the average of all candidates.
 
 At Level III a pass comes on its own, with no score breakdown.
 
 ## The minimum passing score
 
-The minimum passing score, often written **MPS**, is the level of performance needed to pass. It is **not published as a percentage**. CFA Institute's Board of Governors sets it after the exam, using a standard-setting process that looks at how a just-qualified candidate should perform, especially when the curriculum or candidate group changes.
+The minimum passing score, often written **MPS**, is the level of performance needed to pass. Since February 2025 results are reported on a scale: **1600 for Level I** (scale 1000 to 1900), **2600 for Level II** and **3600 for Level III**. The percentage of questions it corresponds to is **not published**, and it may vary slightly between exam versions.
 
-That is why forum guesses such as "you need 70%" are only rules of thumb. Prep providers often suggest aiming for **70% or more on full mock exams** to give yourself a margin, not because 70% is the official line.
+The standard is recommended by a panel of charterholders using a standard-setting method (CFA Institute uses the modified Angoff method), approved by the Board of Governors, and carried to later exams by **equating**, which adjusts for small differences in difficulty. It is reset only after a significant change to the curriculum, the candidates or the exam format, not after every window.
+
+That is why forum guesses such as "you need 70%" are only rules of thumb. CFA Institute itself suggests aiming for **70% or more on practice problems**, as a study target rather than the official line. Our [result analyser](cfa-result-analyser.html) explains the report in full.
 
 ## Reading a failed score report
 
@@ -72,7 +74,7 @@ Within five to nine weeks after the Level I window closes. The exact date is ann
 
 ### What is the CFA minimum passing score?
 
-It is not published as a percentage. It is set by the Board of Governors after each exam; candidates see only whether they passed and how they did by topic.
+On the scale it is 1600 for Level I, 2600 for Level II and 3600 for Level III. The percentage of questions it corresponds to is not published. It is set by standard setting, approved by the Board of Governors and kept comparable between exams by equating.
 
 ### Why have I not received my result?
 
@@ -84,6 +86,7 @@ Roughly. A steady trend of 70% or more on fresh full mocks is a good sign, but r
 
 ## Sources
 
+- [CFA Institute: Understanding your CFA exam result](https://www.cfainstitute.org/programs/cfa/exam/understanding-your-result)
 - [CFA Institute: Exam results and pass rates](https://www.cfainstitute.org/programs/cfa-program/candidate-resources/exam-results)
 - [CFA Institute: Practical Skills Modules](https://www.cfainstitute.org/programs/cfa-program/candidate-resources/practical-skills-modules)
 - [CFA Institute: Level I results, November 2025 (published 13 January 2026)](https://cfainstitute.org/about/press-room/2026/cfa-program-results-level-i-november-2025)

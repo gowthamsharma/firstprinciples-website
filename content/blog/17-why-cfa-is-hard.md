@@ -24,7 +24,7 @@ Level I asks whether you know and can apply an idea. Level II puts several ideas
 
 ## 3. A high pass line
 
-The minimum passing score is set after each exam to reflect what a qualified candidate should know, and recent pass rates have been in the **low to high 40s percent**. There is no curve that rescues a weak session.
+The minimum passing score is a fixed standard of what a just-qualified candidate should know, kept comparable between exams by equating, and recent pass rates have been in the **low to high 40s percent**. There is no curve that rescues a weak session.
 
 ## 4. Life gets in the way
 

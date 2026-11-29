@@ -14,14 +14,14 @@ TOPICS = [
     ("l1", "Level I", ["blog-ready-for-cfa-level-1", "cfa-level-1", "blog-level-1-strategy", "cfa-level-1-practice-questions",
                         "blog-cfa-level-1-formula-sheet", "blog-ba-ii-plus-calculator-guide", "blog-cfa-calculator-settings", "blog-study-plan",
                         "blog-cfa-study-order", "blog-hardest-cfa-topics", "blog-ethics", "blog-mock-exams", "blog-exam-day", "cfa-dates-fees",
-                        "cfa-pass-rates", "blog-cfa-results-dates", "blog-failed-cfa-level-1", "blog-cfa-level-1-job", "prerequisites"]),
+                        "cfa-pass-rates", "blog-cfa-results-dates", "cfa-result-analyser", "blog-failed-cfa-level-1", "blog-cfa-level-1-job", "prerequisites"]),
     ("start", "Getting started", ["cfa-program", "blog-cfa-requirements", "blog-cfa-any-background", "blog-cfa-for-engineers",
                                   "blog-cfa-level-differences", "blog-cfa-total-cost", "prerequisites"]),
     ("l2", "Level II", ["cfa-level-2", "blog-level-2-item-sets", "blog-cfa-level-2-formula-sheet"]),
     ("l3", "Level III", ["cfa-level-3", "blog-level-3-constructed-response", "blog-level-3-pathways", "blog-level-3-last-month",
                           "blog-cfa-level-3-formula-sheet"]),
     ("cost", "Costs and fees", ["blog-cfa-total-cost", "cfa-dates-fees", "blog-cfa-roi"]),
-    ("dates", "Exam dates and results", ["cfa-dates-fees", "blog-cfa-results-dates", "blog-cfa-results", "blog-exam-day"]),
+    ("dates", "Exam dates and results", ["cfa-dates-fees", "blog-cfa-results-dates", "blog-cfa-results", "cfa-result-analyser", "blog-exam-day"]),
     ("pass", "Pass rates and difficulty", ["cfa-pass-rates", "blog-why-cfa-is-hard", "blog-hardest-cfa-topics", "blog-cfa-time-to-pass",
                                            "blog-how-long-cfa"]),
     ("career", "Salaries and careers", ["blog-cfa-salary", "blog-cfa-jobs-salaries", "blog-is-cfa-worth-it", "blog-cfa-roi",
@@ -30,7 +30,7 @@ TOPICS = [
                                         "blog-mock-exams", "blog-ethics", "blog-first-principles-method"]),
     ("tools", "Calculator and formulas", ["blog-ba-ii-plus-calculator-guide", "blog-cfa-calculator-settings", "blog-cfa-level-1-formula-sheet",
                                           "blog-cfa-level-2-formula-sheet", "blog-cfa-level-3-formula-sheet"]),
-    ("retake", "Failed an exam", ["blog-failed-cfa-level-1", "cfa-tutor", "blog-cfa-results", "blog-mock-exams"]),
+    ("retake", "Failed an exam", ["cfa-result-analyser", "blog-failed-cfa-level-1", "cfa-tutor", "blog-cfa-results", "blog-mock-exams"]),
     ("compare", "CFA or another qualification", ["blog-cfa-vs-frm", "blog-cfa-vs-mba", "blog-cfa-vs-cpa-cfp-acca", "blog-cipm-and-cfa-institute-programs"]),
     ("country", "The CFA in your country", ["cfa-by-country", "cfa-in-us", "cfa-in-uk", "cfa-in-india", "cfa-in-canada", "cfa-in-uae", "cfa-in-germany",
                                              "cfa-in-singapore", "cfa-in-hong-kong", "cfa-in-pakistan", "cfa-in-nigeria", "cfa-in-china", "cfa-in-australia"]),
@@ -46,9 +46,11 @@ KIND = {"cfa-level-1": "level", "cfa-level-2": "level", "cfa-level-3": "level", 
         "blog-is-cfa-worth-it": "money", "cfa-dates-fees": "exam", "cfa-pass-rates": "exam", "blog-cfa-results": "exam",
         "blog-cfa-results-dates": "exam", "blog-exam-day": "exam", "blog-mock-exams": "exam", "prerequisites": "course",
         "course-financial-statement-analysis": "course", "course-economics": "course", "cfa-level-1-practice-questions": "course",
-        "cfa-tutor": "course"}
+        "cfa-tutor": "course", "cfa-result-analyser": "exam"}
 
 EXTRA = [  # pages that are not markdown posts
+    {"slug": "cfa-result-analyser", "title": "Analyse your CFA result",
+     "summary": "Read the score report the way CFA Institute designed it, then see which topics to study first for the retake."},
     {"slug": "prerequisites", "title": "Prerequisites courses: financial statement analysis and economics",
      "summary": "Two short courses in the accounting and economics that all three levels assume, with a graded quiz after every lesson."},
     {"slug": "course-financial-statement-analysis", "title": "Financial Statement Analysis course",
@@ -107,7 +109,7 @@ def items():
             continue
         m = meta[s]
         alt = {"prerequisites": "prereq-three-statements", "course-financial-statement-analysis": "prereq-three-statements",
-               "course-economics": "prereq-price-elasticity", "cfa-level-1-practice-questions": "cfa-level-1"}.get(s, s)
+               "course-economics": "prereq-price-elasticity", "cfa-level-1-practice-questions": "cfa-level-1", "cfa-result-analyser": "blog-cfa-results"}.get(s, s)
         thumb = f"thumb-{alt}.svg" if (ROOT / f"thumb-{alt}.svg").exists() else ""
         kind = KIND.get(s) or ("country" if s.startswith("cfa-in-") or s == "cfa-by-country" else
                                "study" if s.startswith("blog-") and any(w in s for w in ("study", "strategy", "plan", "order", "self", "materials", "ethics", "method", "item-sets", "constructed", "pathways", "last-month", "formula", "calculator", "ready", "failed")) else "other")

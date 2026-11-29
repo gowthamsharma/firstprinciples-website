@@ -5,7 +5,7 @@ order: 38
 summary: More than half of Level I candidates fail each session, so you are in the majority, not an exception. How to read your score report, when you can sit again under the attempt rules, what to change in your method, and a 20-week plan for the retake.
 figure: review_loop
 caption: A retake is a loop, not a restart: diagnose, re-learn the gaps, practise mixed questions, test with mocks.
-tags: failed CFA level 1, failed CFA level 1 what next, CFA level 1 retake, CFA level 1 retake strategy, CFA level 1 failed band, CFA retake rules, when can I retake CFA level 1, CFA level 1 second attempt, CFA level 1 failed twice
+tags: failed CFA level 1, failed CFA level 1 what next, CFA level 1 retake, CFA level 1 retake strategy, CFA level 1 score report, CFA retake rules, when can I retake CFA level 1, CFA level 1 second attempt, CFA level 1 failed twice
 group: Strategy: how to tackle the exams
 updated: 2026-11-23
 ---
@@ -15,9 +15,9 @@ In November 2025, **57% of Level I candidates did not pass**. In every Level I s
 
 ## Step 1: take a week off, then read the score report properly
 
-Your score report shows two things: your overall position against the minimum passing score, and a bar for each topic. Do not try to read a percentage into it; CFA Institute does not publish the pass mark. Read it like this:
+Your score report shows two things: your scale score and its confidence interval against the minimum passing score (1600), and each topic as a share of available points. CFA Institute does not publish the percentage of questions needed to pass, and no topic has its own pass mark. Our [result analyser](cfa-result-analyser.html) reads the report with you. Then ask:
 
-- **How far from the line were you?** Close to the line means your method mostly worked and needs sharpening. Far below means the plan itself needs changing: usually not enough hours, or too little practice.
+- **Does the confidence interval cross the line?** If it does, CFA Institute's guidance is that you were close and may need a little more study. If it sits entirely below, it suggests substantial remediation: usually more hours, or far more practice.
 - **Which heavy topics were weak?** A weak bar in a topic worth 11–14% (ethics, quant, financial statements, equities, fixed income) costs far more than a weak bar in a 6–9% topic.
 - **Was ethics weak?** It often is for people who fail narrowly, because it is easy to under-practise.
 
@@ -64,7 +64,7 @@ If you'd like someone to read your score report with you and build the retake pl
 
 ## What failing does not mean
 
-It does not mean you are not suited to the work. Fewer than one candidate in ten passes all three levels at the first attempt, and at average pass rates a typical candidate needs six or seven exam attempts to clear the three levels ([our simulation](blog-cfa-time-to-pass.html)). The charter is valued precisely because almost everyone who holds it failed or struggled somewhere on the way.
+It does not mean you are not suited to the work. Many candidates take more than one attempt at a level, and at average pass rates a typical candidate needs six or seven exam attempts to clear the three levels ([our simulation](blog-cfa-time-to-pass.html)). The charter is valued precisely because almost everyone who holds it failed or struggled somewhere on the way.
 
 ## Questions people ask
 

@@ -69,8 +69,8 @@ Our [Level II formula sheet](blog-cfa-level-2-formula-sheet.html) lists the form
 
 - **Every question is worth the same.** A difficult valuation question counts no more than a short definition question in the same set.
 - **No negative marking:** answer every question.
-- **The pass mark is not published.** CFA Institute sets a minimum passing score after each exam. Most candidates aim for above 70% in mock exams before sitting.
-- Your score report shows your performance by topic against other candidates. It is useful if you need to sit again.
+- **The pass mark is a scale score, not a percentage.** The minimum passing score is 2600 on a scale of 2000 to 2900; the share of questions it corresponds to is not published. CFA Institute suggests aiming for 70% or more on practice problems.
+- Your score report shows each topic as a share of available points, next to the average of all candidates. It is useful if you need to sit again: [how to read it](cfa-result-analyser.html).
 
 ## A 300-hour study plan
 

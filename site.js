@@ -716,7 +716,7 @@
   var err = bk.querySelector(".bk-err");
   form.addEventListener("submit", function (e) {
     e.preventDefault(); err.textContent = "";
-    var f = form.elements, need = [["name", "your name"], ["email", "your email"], ["level", "the level you are retaking"], ["window", "the exam window"], ["result", "your result band"], ["prep", "how you prepared"]];
+    var f = form.elements, need = [["name", "your name"], ["email", "your email"], ["level", "the level you are retaking"], ["window", "the exam window"], ["result", "your result"], ["prep", "how you prepared"]];
     if (!chosen) { err.textContent = "Please pick a time first."; return; }
     for (var i = 0; i < need.length; i++) if (!String(f[need[i][0]].value || "").trim()) { err.textContent = "Please add " + need[i][1] + "."; return; }
     if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.email.value)) { err.textContent = "Please check your email address."; return; }

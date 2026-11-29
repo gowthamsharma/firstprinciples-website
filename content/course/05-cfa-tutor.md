@@ -21,7 +21,7 @@ Not passing a CFA exam is common: in most recent Level I windows more than half 
 
 - You sat **CFA Level I or Level II** and **did not pass**, in any window.
 - You plan to sit the same level again and want an outside view before you start.
-- You can share your score report, or at least your result band and the topic bars.
+- You can share your score report, or at least your scale score, where its confidence interval sits against the minimum passing score, and the topic scores. [How to read the report](cfa-result-analyser.html).
 
 Sessions are not offered for Level III at the moment.
 
@@ -31,7 +31,7 @@ If you haven't sat an exam yet, the [study guides](how-to-prepare.html) and the 
 
 | Time | What we do |
 |---|---|
-| Before | You pick a time and fill in a short form: your level, the window you sat, your result band and how you prepared. You'll be asked to send your score report when the time is confirmed. |
+| Before | You pick a time and fill in a short form: your level, the window you sat, your scale score and how you prepared. You'll be asked to send your score report when the time is confirmed. |
 | 0–10 min | **Read your score report together.** How far you were from the minimum passing score, and which weak topics cost the most marks given their exam weight. |
 | 10–22 min | **Diagnose the method, not just the effort.** Question practice, mock timing, how you handled the questions (or the item sets at Level II), and what to stop doing. |
 | 22–30 min | **Build the retake plan:** the window to aim for, weekly hours, topic order, and the dates for your mocks. Your questions. |

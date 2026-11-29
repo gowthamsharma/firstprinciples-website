@@ -111,7 +111,7 @@ Deferring is sometimes the right call, but the numbers say that candidates who s
 
 ## Is there a minimum passing score?
 
-CFA Institute does not publish one. Its board sets the passing standard after each exam, using judgment from experienced charterholders about what a minimally competent candidate should know. The practical lesson is to aim well above any rumoured line. A common target is to score 70% or more on full mock exams in the final weeks.
+Yes, and it is published on the scale used since February 2025: 1600 for Level I, 2600 for Level II and 3600 for Level III. What is not published is the percentage of questions it corresponds to. The standard comes from a panel of experienced charterholders judging what a just-qualified candidate should know, is approved by the Board of Governors, and is carried between exams by equating. It is a standard, not a quota: everyone who reaches it passes, so the pass rate is an outcome rather than a cut-off. CFA Institute suggests aiming for 70% or more on practice problems. [How to read your score report](cfa-result-analyser.html).
 
 ## The complete record, 1963 to 2026
 

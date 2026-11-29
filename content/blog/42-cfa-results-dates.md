@@ -59,7 +59,7 @@ Counting from the end of the window:
 | Level II | about 5–6 weeks | 35–45 days |
 | Level III | about 7–9 weeks | 50–65 days |
 
-If you sat early in a window, your wait is longer than this, because results are released for everyone at once after the window closes and the minimum passing score has been set.
+If you sat early in a window, your wait is longer than this, because results are released for everyone at once after the window closes and every exam has been scored and equated.
 
 ## Why the dates matter for your next registration
 
