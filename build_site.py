@@ -12,6 +12,7 @@ Run it: open this file in PyCharm and click Run (needs the 'markdown' package: p
 import datetime
 import html
 import json
+import subprocess
 import pathlib
 import re
 
@@ -467,6 +468,8 @@ def page(path, title, desc, main, active="", extra_head="", image="intro-poster.
     beacon = (f"\n<script type=\"module\" src=\"https://static.cloudflareinsights.com/beacon.min.js\" data-cf-beacon='{{\"token\": \"{CF_BEACON}\"}}'></script>") if CF_BEACON else ""
     nav = menu_html(active)
     OBF = obfuscate(EMAIL)
+    if image == "intro-poster.jpg" and og_image(path[:-5], title):
+        image = og_image(path[:-5], title)
     if og_photo(path[:-5]) and image == "intro-poster.jpg":
         image = f"img/{og_photo(path[:-5])}.jpg"
     pk = photo_key(path[:-5])
@@ -485,7 +488,7 @@ def page(path, title, desc, main, active="", extra_head="", image="intro-poster.
 <link rel="canonical" href="{canon}">
 <meta property="og:type" content="website"><meta property="og:url" content="{canon}">
 <meta property="og:title" content="{html.escape(title)}"><meta property="og:description" content="{html.escape(desc)}">
-<meta property="og:image" content="{SITE}/{image}">
+<meta property="og:image" content="{SITE}/{image}">{(chr(10) + '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">') if image.startswith("og/") else ""}
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&amp;family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap">
@@ -507,12 +510,12 @@ def page(path, title, desc, main, active="", extra_head="", image="intro-poster.
   <div><p class="fh">Courses</p><a href="prerequisites.html">All courses</a><a href="course-financial-statement-analysis.html">Financial statement analysis</a><a href="course-economics.html">Economics</a><a href="cfa-level-1-practice-questions.html">Level I exam-like questions</a></div>
   <div><p class="fh">CFA Program</p><a href="cfa-level-1.html">Level I</a><a href="cfa-level-2.html">Level II</a><a href="cfa-level-3.html">Level III</a><a href="cfa-dates-fees.html">Dates and fees for 2027</a><a href="cfa-pass-rates.html">Pass rates</a><a href="cfa-by-country.html">The CFA in your country</a></div>
   <div><p class="fh">Blog</p><a href="blog.html">All blog posts</a><a href="most-searched.html">Most asked questions</a><a href="blog-study-plan.html">A study plan</a><a href="blog-ba-ii-plus-calculator-guide.html">BA II Plus calculator guide</a><a href="free-resources.html#planner">Study planner (Excel)</a><a href="continued-learning.html">Continued learning</a><a href="cfa-tutor.html">1-to-1 sessions</a></div>
-  <div><p class="fh">First Principles</p><a href="index.html#about">About</a><a href="mailto:{OBF}">Contact by email</a><a href="privacy.html">Privacy</a><a href="photo-credits.html">Photo credits</a></div>
+  <div><p class="fh">First Principles</p><a href="index.html#about">About</a><a href="mailto:{OBF}">Contact by email</a><a href="privacy.html">Privacy</a></div>
 </div>
 <div class="fbar"><div class="wrap">
   <p>{DISCLAIMER}</p>
   <p>Exam facts on this site were checked against CFA Institute's published pages on {CHECKED}. Dates, fees and policies change: always confirm on cfainstitute.org before you register. Explanations are original and are not taken from the CFA Program curriculum.</p>
-  <p class="legal"><span>© 2026 {NAME}. Set in Newsreader and Public Sans (SIL Open Font License).</span><a href="privacy.html">Privacy</a><a href="#" data-consent-open>Cookie settings</a><a href="photo-credits.html">Photo credits</a><a href="sitemap.xml">Sitemap</a></p>
+  <p class="legal"><span>© 2026 {NAME}. Set in Newsreader and Public Sans (SIL Open Font License).</span><a href="privacy.html">Privacy</a><a href="#" data-consent-open>Cookie settings</a><a href="sitemap.xml">Sitemap</a></p>
 </div></div>
 </footer>
 <script src="site.js?v=28" defer></script>{beacon}
@@ -557,7 +560,7 @@ def slugify(t):
     return re.sub(r"[^a-z0-9]+", "-", t.lower()).strip("-")
 
 
-PHOTOS = json.loads((ROOT / "photos.json").read_text(encoding="utf-8")) if (ROOT / "photos.json").exists() else {}
+PHOTOS = {}   # 30 Nov 2026: no photographs anywhere; share previews use our own diagrams (og_image)
 PAGE_PHOTO = {}  # slug -> photo key, filled from photos.json "pages"
 for _k, _v in PHOTOS.items():
     for _slug in _v.get("pages", []):
@@ -575,6 +578,44 @@ def og_photo(slug, p=None):
 
 def photo_key(slug, p=None):
     return og_photo(slug, p) if SHOW_PHOTOS else None
+
+
+def og_image(slug, title=""):
+    """Share preview for a page (LinkedIn, WhatsApp, X): the page title beside its own diagram (thumb-<slug>.svg),
+    as a 1200x630 PNG in og/, made with rsvg-convert. Every picture on the site is our own."""
+    svg = ROOT / f"thumb-{slug}.svg"
+    if not svg.exists():
+        return None
+    t = re.sub(r"\s*\|.*$", "", html.unescape(title)).strip()
+    words, lines, cur = t.split(), [], ""
+    for w in words:
+        if len(cur) + len(w) + 1 > 22 and cur:
+            lines.append(cur); cur = w
+        else:
+            cur = (cur + " " + w).strip()
+    if cur:
+        lines.append(cur)
+    if len(lines) > 5:
+        lines = lines[:5]; lines[-1] = lines[-1].rstrip(",:;") + "…"
+    size = 52 if len(lines) <= 3 else 44
+    y0 = 315 - (len(lines) - 1) * size * 0.62
+    txt = "".join(f'<text x="70" y="{y0 + i * size * 1.24:.0f}" font-family="Caladea, DejaVu Serif, serif" font-size="{size}" fill="#F1F4F8">{html.escape(l)}</text>' for i, l in enumerate(lines))
+    inner = re.sub(r"^<svg[^>]*>|</svg>$", "", svg.read_text(encoding="utf-8"))
+    out = (f'<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630"><rect width="1200" height="630" fill="#0F1D30"/>'
+           f'<g transform="translate(600,160) scale(0.86)"><svg width="640" height="360" viewBox="0 0 640 360">{inner}</svg></g>'
+           f'<text x="70" y="92" font-family="Inter, DejaVu Sans, sans-serif" font-size="26" font-weight="600" fill="#7AAED6">First Principles</text>'
+           f'{txt}<text x="70" y="560" font-family="Inter, DejaVu Sans, sans-serif" font-size="22" fill="#95A3B4">firstprinciples.courses</text></svg>')
+    png = ROOT / "og" / f"{slug}.png"
+    key = ROOT / "og" / f"{slug}.svg.src"
+    png.parent.mkdir(exist_ok=True)
+    if png.exists() and key.exists() and key.read_text(encoding="utf-8") == out:
+        return f"og/{slug}.png"
+    try:
+        subprocess.run(["rsvg-convert", "-w", "1200", "-h", "630", "-o", str(png)], input=out.encode(), check=True, capture_output=True)
+        key.write_text(out, encoding="utf-8")
+    except Exception:
+        return None
+    return f"og/{slug}.png"
 
 
 def photo_style(key):
@@ -1065,7 +1106,7 @@ def build():
     built.append(free_resources(blog, pre))
     (ROOT / "glossary.html").write_text('<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="https://firstprinciples.courses/blog.html"><meta http-equiv="refresh" content="0; url=blog.html"><title>Moved</title><a href="blog.html">This page has moved to the study blog.</a>', encoding="utf-8")
     built.append(result_page())
-    built.append(photo_credits())
+    (ROOT / "photo-credits.html").write_text('<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="https://firstprinciples.courses/"><meta http-equiv="refresh" content="0; url=index.html"><title>Moved</title><a href="index.html">This page has been retired: every picture on First Principles is now our own.</a>', encoding="utf-8")
     built.append(privacy())
     home(cfa, blog, pre)
 

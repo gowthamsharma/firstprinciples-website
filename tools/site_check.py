@@ -8,7 +8,7 @@ Checks
 1. Internal links: every href/src in every built page points to a file that exists, and every #anchor exists on its page.
 2. External links: every http(s) link is requested (HEAD, then GET); 4xx/5xx, DNS and TLS failures are listed.
    Sites that block automated requests (401/403/429 and similar) are listed as "verify by hand", not "broken".
-3. Photo credits (photos.json): each Wikimedia Commons file still exists and its licence still matches.
+3. Share previews: every page's og:image file exists (all pictures are our own; there are no third-party photographs).
 Writes a Markdown report to stdout and exits 1 if anything is broken.
 """
 import concurrent.futures as cf
@@ -97,44 +97,13 @@ def external(ext):
     return broken, unverified, len(todo)
 
 
-def credits():
-    """One batched Commons API call for every photo (the API rate-limits one-by-one requests)."""
-    photos = json.loads((ROOT / "photos.json").read_text(encoding="utf-8"))
-    titles = {}
-    for key, ph in photos.items():
-        page = ph.get("page", "")
-        if "commons.wikimedia.org" in page:
-            titles[urllib.parse.unquote(page.rsplit("/wiki/", 1)[-1]).replace("_", " ")] = key
-    out, found = [], {}
-    names = list(titles)
-    for i in range(0, len(names), 40):
-        api = ("https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&iiprop=extmetadata&format=json&formatversion=2&titles="
-               + urllib.parse.quote("|".join(names[i:i + 40])))
-        data = None
-        for wait in (0, 20, 60):
-            time.sleep(wait)
-            try:
-                req = urllib.request.Request(api, headers={"User-Agent": BOT_UA, "Api-User-Agent": BOT_UA})
-                data = json.load(urllib.request.urlopen(req, timeout=30))
-                break
-            except Exception as e:
-                err = e
-        if data is None:
-            return [("all photos", f"could not check ({type(err).__name__}: {err}); check photo-credits.html by hand")]
-        norm_map = {n["to"]: n["from"] for n in data["query"].get("normalized", [])}
-        for pg in data["query"]["pages"]:
-            found[norm_map.get(pg["title"], pg["title"])] = pg
-    norm = lambda s: re.sub(r"[\s-]+", " ", s.lower()).strip()
-    for t, key in titles.items():
-        pg = found.get(t)
-        if pg is None:
-            out.append((key, "not returned by Commons; check by hand"))
-        elif pg.get("missing") or "imageinfo" not in pg:
-            out.append((key, "file no longer on Wikimedia Commons"))
-        else:
-            lic = re.sub(r"<[^>]+>", "", pg["imageinfo"][0]["extmetadata"].get("LicenseShortName", {}).get("value", "")).strip()
-            if lic and norm(lic) != norm(photos[key].get("lic", "")):
-                out.append((key, f"licence on Commons is now '{lic}', the site says '{photos[key].get('lic')}'"))
+def previews():
+    """Every page's share preview (og:image) must exist; all pictures on the site are our own."""
+    out = []
+    for p in pages():
+        m = re.search(r'property="og:image" content="https://firstprinciples.courses/([^"]+)"', p.read_text(encoding="utf-8"))
+        if m and not (ROOT / m.group(1)).exists():
+            out.append((p.name, f"share preview {m.group(1)} is missing"))
     return out
 
 
@@ -152,8 +121,8 @@ def main():
             print(f"- BROKEN {st}: {u} (on {', '.join(where)})")
         for u, st, where in unverified:
             print(f"- verify by hand ({st}): {u} (on {', '.join(where)})")
-    cr = credits()
-    print(f"\n## Photo credits: {len(cr)} problem(s)")
+    cr = previews()
+    print(f"\n## Share previews: {len(cr)} problem(s)")
     for k, msg in cr:
         print(f"- {k}: {msg}")
     sys.exit(1 if bad or broken or cr else 0)
