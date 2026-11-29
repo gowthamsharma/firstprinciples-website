@@ -10,12 +10,12 @@ INK, SOFT, DIM, RULE = "#E9EDF2", "#BAC4CF", "#8D98A5", "#3A4757"
 TEAL, BLUE, CORAL = "#78C2AE", "#7AAED6", "#E07F73"
 
 # progress marks
-BREAK0, BREAK1 = 0.20, 0.36          # formula breaks into the three facts (boxes sit high)
-GROW0, GROW1 = 0.44, 0.54            # boxes drop to the bottom; cash flows appear
-DISC0, DISC1 = 0.58, 0.66            # discounted to today
-BAL0, BAL1 = 0.69, 0.77              # fulcrum finds the balance point
-BACK0, BACK1 = 0.80, 0.88            # pieces return as the formula
-REUSE0, REUSE1 = 0.88, 0.95          # each fact shown being reused at later levels
+BREAK0, BREAK1 = 0.05, 0.20          # formula breaks into the three facts (boxes sit high)
+GROW0, GROW1 = 0.31, 0.41            # boxes drop to the bottom; cash flows appear
+DISC0, DISC1 = 0.45, 0.54            # discounted to today
+BAL0, BAL1 = 0.57, 0.67              # fulcrum finds the balance point
+BACK0, BACK1 = 0.71, 0.81            # pieces return as the formula
+REUSE0, REUSE1 = 0.81, 0.88          # each fact shown being reused at later levels
 REST = [0, BREAK1, GROW1, DISC1, BAL1, 1]
 
 CF = [5, 5, 5, 5, 105]
@@ -27,8 +27,8 @@ LAYOUTS = {
     "wide": dict(W=1200, H=610, fc=(560, 250), fs=0.95, tf=21, rf=18, up=265,
                  bins=[(40, 440, 360, 160), (420, 440, 360, 160), (800, 440, 360, 160)],
                  ax=(230, 118, 370, 2.6), mini=(1075, 215, 0.42), lab=(40, 150, 230)),
-    "narrow": dict(W=600, H=910, fc=(330, 210), fs=0.9, tf=27, rf=21, up=250,
-                   bins=[(14, 470, 572, 136), (14, 618, 572, 136), (14, 766, 572, 136)],
+    "narrow": dict(W=600, H=1000, fc=(330, 210), fs=0.9, tf=27, rf=21, up=250,
+                   bins=[(14, 470, 572, 166), (14, 648, 572, 166), (14, 826, 572, 166)],
                    ax=(50, 96, 360, 2.4), mini=(300, 56, 0.42), lab=(300, 416, 0)),
 }
 

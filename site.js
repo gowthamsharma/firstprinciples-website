@@ -824,46 +824,27 @@
   }
   if (still) { sec.classList.add("static"); draw(1); return; }
   sec.classList.add("auto");
-  /* The scene plays by itself while it is on screen: each movement eases to the next rest point, holds,
-     then moves on; after the last step it fades and starts again. A step chip jumps there and pauses. */
-  var REST = (sec.getAttribute("data-rest") || "0,0.36,0.54,0.66,0.77,1").split(",").map(Number);
-  var HOLD = [2600, 3400, 2200, 2400, 3000, 5200];
-  var cur = 0, idx = 0, raf2 = 0, tm = 0, onScreen = false, paused = false;
+  /* Plays like a short film while on screen: progress runs from 0 to 1 at a steady pace (the keyframes ease
+     each movement), holds briefly on the finished picture, fades and loops. A step chip jumps there. */
+  var DUR = 11000, END_HOLD = 2500, cur = 0, raf2 = 0, prev = 0, onScreen = false, holdUntil = 0, fading = false;
   var svgs = sec.querySelectorAll(".fps-svg");
-  function ease(x) { return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; }
-  function tween(to, done) {
-    cancelAnimationFrame(raf2);
-    var from = cur, t0 = performance.now(), dur = Math.min(2400, 900 + Math.abs(to - from) * 3500);
-    (function step(now) {
-      var x = Math.min(1, (now - t0) / dur); cur = from + (to - from) * ease(x); draw(cur);
-      if (x < 1) raf2 = requestAnimationFrame(step); else if (done) done();
-    })(t0);
+  function loop(now) {
+    raf2 = 0;
+    if (!onScreen) { prev = 0; return; }
+    var dt = prev ? Math.min(64, now - prev) : 0; prev = now;
+    if (cur < 1) { cur = Math.min(1, cur + dt / DUR); draw(cur); if (cur >= 1) holdUntil = now + END_HOLD; }
+    else if (!fading && now > holdUntil) {
+      fading = true; svgs.forEach(function (s) { s.style.opacity = 0; });
+      setTimeout(function () { cur = 0; draw(0); svgs.forEach(function (s) { s.style.opacity = 1; }); fading = false; }, 550);
+    }
+    raf2 = requestAnimationFrame(loop);
   }
-  function schedule() {
-    clearTimeout(tm);
-    if (!onScreen || paused) return;
-    tm = setTimeout(function () {
-      if (idx < REST.length - 1) { idx++; tween(REST[idx], schedule); }
-      else {   /* fade out, reset, fade in, start again */
-        svgs.forEach(function (s) { s.style.opacity = 0; });
-        tm = setTimeout(function () { idx = 0; cur = 0; draw(0); svgs.forEach(function (s) { s.style.opacity = 1; }); schedule(); }, 600);
-      }
-    }, HOLD[idx]);
-  }
+  function start() { if (!raf2) { prev = 0; raf2 = requestAnimationFrame(loop); } }
   if ("IntersectionObserver" in window) {
-    new IntersectionObserver(function (es) {
-      onScreen = es[0].isIntersecting;
-      if (onScreen) schedule(); else clearTimeout(tm);
-    }, { threshold: 0.45 }).observe(sec);
-  } else { onScreen = true; }
-  steps.forEach(function (s) { s.addEventListener("click", function () {
-    var u = +s.getAttribute("data-u"), k = 0;
-    for (var i = 0; i < REST.length; i++) if (REST[i] >= u) { k = i; break; }
-    if (u === 0) k = 0;
-    idx = k; tween(REST[k], function () { paused = false; HOLD[k] = Math.max(HOLD[k], 4000); schedule(); });
-    clearTimeout(tm);
-  }); });
-  draw(0); schedule();
+    new IntersectionObserver(function (es) { onScreen = es[0].isIntersecting; if (onScreen) start(); }, { threshold: 0.3 }).observe(sec);
+  } else { onScreen = true; start(); }
+  steps.forEach(function (s) { s.addEventListener("click", function () { cur = Math.max(0, +s.getAttribute("data-u")); draw(cur); start(); }); });
+  draw(0);
 })();
 
 /* ---- "what each level looks like": one level at a time, advancing on its own while in view ---- */

@@ -19,6 +19,7 @@ import markdown
 
 import figures
 import scene
+import library
 import calcviz
 
 ROOT = pathlib.Path(__file__).resolve().parent
@@ -477,7 +478,7 @@ def page(path, title, desc, main, active="", extra_head="", image="intro-poster.
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&amp;family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap">
-<link rel="stylesheet" href="style.css?v=22">
+<link rel="stylesheet" href="style.css?v=23">
 {extra_head}
 {('<meta name="fp-clarity" content="' + CLARITY_ID + '">') if CLARITY_ID else ""}
 </head>
@@ -502,7 +503,7 @@ def page(path, title, desc, main, active="", extra_head="", image="intro-poster.
   <p class="legal"><span>© 2026 {NAME}. Set in Newsreader and Public Sans (SIL Open Font License).</span><a href="privacy.html">Privacy</a><a href="#" data-consent-open>Cookie settings</a><a href="photo-credits.html">Photo credits</a><a href="sitemap.xml">Sitemap</a></p>
 </div></div>
 </footer>
-<script src="site.js?v=22" defer></script>{beacon}
+<script src="site.js?v=23" defer></script>{beacon}
 </body>
 </html>
 """
@@ -1270,6 +1271,8 @@ def home(cfa, blog, pre):
 
 {scene.scene_html()}
 
+{library.section()}
+
 <section class="s5 asked-s"><div class="wrap">
   <h2>Most asked questions</h2>
   <div class="asked">
@@ -1327,7 +1330,7 @@ def home(cfa, blog, pre):
         {"@type": "WebSite", "@id": f"{SITE}/#site", "url": f"{SITE}/", "name": "First Principles", "publisher": {"@id": f"{SITE}/#org"}, "inLanguage": "en"}]}
     page("index.html", "First Principles: the CFA Program taught from first principles",
          "CFA Level I, II and III taught from the few ideas each topic is built on: courses in financial statement analysis and economics, exam-like questions and guides to every level.",
-         main, active="index.html", image="hero-poster.jpg", extra_head='<script type="application/ld+json">' + json.dumps(org) + '</script><script src="course.js?v=19" defer></script>')
+         main, active="index.html", image="hero-poster.jpg", extra_head='<script type="application/ld+json">' + json.dumps(org) + '</script><script src="course.js?v=19" defer></script><script src="library.js?v=1" defer></script>')
 
 
 if __name__ == "__main__":
