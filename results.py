@@ -71,24 +71,38 @@ def tool_html():
     data = json.dumps({"scale": SCALE, "topics": TOPICS})
     return f"""<section class="ra" id="analyser" aria-labelledby="ra-h">
   <h2 id="ra-h">Analyse your result</h2>
-  <p class="ra-intro">Have your score report open. Nothing you enter leaves this page.</p>
-  <div class="ra-row">
-    <fieldset class="ra-f"><legend>Level</legend>
-      <label><input type="radio" name="lv" value="1" checked> Level I</label><label><input type="radio" name="lv" value="2"> Level II</label><label><input type="radio" name="lv" value="3"> Level III</label></fieldset>
-    <fieldset class="ra-f"><legend>Result</legend>
-      <label><input type="radio" name="res" value="fail" checked> Did not pass</label><label><input type="radio" name="res" value="pass"> Pass</label></fieldset>
+  <p class="ra-intro">Add the score report PDF from your CFA Institute account. It is read on your device and explained below, topic by topic.</p>
+  <label class="ra-drop" id="ra-drop">
+    <input type="file" id="ra-file" accept="application/pdf,.pdf">
+    <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M14 6h14l10 10v26H14z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M28 6v10h10" fill="none" stroke="currentColor" stroke-width="2"/><path d="M26 36V22m-6 6 6-6 6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+    <b>Choose your score report</b>
+    <span>or drop the PDF here</span>
+  </label>
+  <p class="ra-msg" id="ra-msg" role="status" hidden></p>
+  <div class="ra-privacy">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="m8.5 12 2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+    <p><b>We do not save your results.</b> The PDF never leaves your device: it is opened by a reader that runs in your browser, nothing is uploaded to us or anyone else, and nothing is stored. Your name and CFA Institute ID are not read. Close or reload the page and it is gone.</p>
   </div>
-  <div class="ra-row">
-    <label class="ra-l">Your scale score <span>(page 1, optional; reports from February 2025 onwards)</span>
-      <input type="number" id="ra-score" inputmode="numeric" placeholder="for example 1570"></label>
-    <fieldset class="ra-f"><legend>Where is the blue rectangle around your score, against the minimum passing score line?</legend>
-      <label><input type="radio" name="ci" value="above"> Entirely above it</label><label><input type="radio" name="ci" value="overlap"> Touching or crossing it</label><label><input type="radio" name="ci" value="below"> Entirely below it</label><label><input type="radio" name="ci" value="" checked> Not sure</label></fieldset>
-  </div>
-  <div class="ra-topics">
-    <p class="ra-th">Your topic scores <span>(page 2: read each dot as a percentage of available points; the rectangle limits are optional)</span></p>
-    <div class="ra-grid" id="ra-grid"></div>
-  </div>
-  <button type="button" class="btn" id="ra-go">Analyse my result</button>
+  <details class="ra-hand">
+    <summary>No PDF? Enter the numbers by hand</summary>
+    <div class="ra-row">
+      <fieldset class="ra-f"><legend>Level</legend>
+        <label><input type="radio" name="lv" value="1" checked> Level I</label><label><input type="radio" name="lv" value="2"> Level II</label><label><input type="radio" name="lv" value="3"> Level III</label></fieldset>
+      <fieldset class="ra-f"><legend>Result</legend>
+        <label><input type="radio" name="res" value="fail" checked> Did not pass</label><label><input type="radio" name="res" value="pass"> Pass</label></fieldset>
+    </div>
+    <div class="ra-row">
+      <label class="ra-l">Your scale score <span>(page 1, optional)</span>
+        <input type="number" id="ra-score" inputmode="numeric" placeholder="for example 1570"></label>
+      <fieldset class="ra-f"><legend>Where is the blue rectangle around your score, against the minimum passing score line?</legend>
+        <label><input type="radio" name="ci" value="above"> Entirely above it</label><label><input type="radio" name="ci" value="overlap"> Touching or crossing it</label><label><input type="radio" name="ci" value="below"> Entirely below it</label><label><input type="radio" name="ci" value="" checked> Not sure</label></fieldset>
+    </div>
+    <div class="ra-topics">
+      <p class="ra-th">Your topic scores <span>(page 2: read each score as a percentage of available points; the rectangle limits are optional)</span></p>
+      <div class="ra-grid" id="ra-grid"></div>
+    </div>
+    <button type="button" class="btn" id="ra-go">Analyse my result</button>
+  </details>
   <div class="ra-out" id="ra-out" aria-live="polite" hidden></div>
   <script type="application/json" id="ra-data">{data}</script>
 </section>"""

@@ -1048,7 +1048,7 @@ def result_page():
     page(path, "Analyse your CFA result: how to read the score report | First Principles",
          "Read your CFA score report the way CFA Institute designed it: scale score, minimum passing score, confidence interval and topic scores, with a tool that ranks what to study for the retake.",
          results.page_main(), active="cfa-program.html",
-         extra_head='<script type="application/ld+json">' + json.dumps(ld) + '</script><script src="results.js?v=1" defer></script>')
+         extra_head='<script type="application/ld+json">' + json.dumps(ld) + '</script><script src="results.js?v=3" defer></script>')
     return path
 
 
@@ -1069,6 +1069,7 @@ def privacy():
 <h2>Your course progress</h2>
 <p>Quiz scores and course progress are stored only in your own browser (local storage). They are never sent to us, and you can erase them from the course page.</p>
 <h2 id="sessions">1-to-1 session requests</h2>
+<p>If you add your CFA score report to <a href="cfa-result-analyser.html">Analyse your CFA result</a>, the PDF is read by a program that runs in your browser. It is not uploaded to us or to anyone else, nothing from it is stored, and your name and CFA Institute ID are not read. Closing or reloading the page clears it.</p>
 <p>If you request a <a href="cfa-tutor.html">1-to-1 session</a>, the details you enter (name, email, country, time zone, level, exam window, result, how you prepared and what you want from the session) and the time you pick are sent to a Google Sheet and by email to Gowtham Kumar through Google (Google Apps Script and Gmail). They are used only to arrange and run your session, are never shared or used for marketing, and are deleted within 12 months of the session. Payment is handled by the card provider or PayPal you choose; we never see your card details. To see or delete your details, email us.</p>
 <h2>Contact</h2>
 <p>Questions about privacy: <a href="mailto:{obfuscate(EMAIL)}">email us</a>.</p>
