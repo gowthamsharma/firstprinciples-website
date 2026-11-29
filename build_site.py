@@ -32,7 +32,7 @@ CHECKED = "16 November 2026"
 DEFAULT_UPDATED = "2026-11-17"   # pages without an `updated:` field were last changed on this date
 LASTMOD = {}                     # page -> ISO date, for the sitemap
 AUTHOR = {"@type": "Person", "name": NAME, "url": "https://firstprinciples.courses/index.html#about",
-          "jobTitle": "Fixed income index management professional, Frankfurt; CFA Level III candidate",
+          "jobTitle": "Fixed income index management professional, Frankfurt",
           "alumniOf": "Frankfurt School of Finance & Management"}
 PUBLISHER = {"@type": "Organization", "name": "First Principles", "url": "https://firstprinciples.courses/",
              "logo": {"@type": "ImageObject", "url": "https://firstprinciples.courses/logo-512.png", "width": 512, "height": 512}}
@@ -242,78 +242,33 @@ def minutes(p):
 
 # ---- header menu: (label, hub page, columns); each column is (heading, [(text, href, note)])
 MENU = [
-    ("Most searched", "most-searched.html", [
-        ("Flagship guides", [("BA II Plus calculator guide", "blog-ba-ii-plus-calculator-guide.html", "Every function, on a live calculator"),
-                             ("CFA salary by country", "blog-cfa-salary.html", "What charterholders earn in 19 countries"),
-                             ("CFA jobs and salaries", "blog-cfa-jobs-salaries.html", "10 career paths, with bonuses"),
-                             ("Is the CFA worth the money?", "blog-cfa-roi.html", "Cost against pay, by country"),
-                             ("How long it takes to pass", "blog-cfa-time-to-pass.html", "A model of 100,000 candidates")]),
-        ("Before you start", [("Are you ready for Level I?", "blog-ready-for-cfa-level-1.html", "A 2-minute self-check"),
-                              ("CFA for engineers", "blog-cfa-for-engineers.html", ""), ("CFA from any background", "blog-cfa-any-background.html", ""),
-                              ("How Level I helps your job", "blog-cfa-level-1-job.html", ""), ("CIPM and other CFA Institute programs", "blog-cipm-and-cfa-institute-programs.html", "")]),
-        ("CFA Program guide", [("The CFA Program explained", "cfa-program.html", ""), ("2027 exam dates and fees", "cfa-dates-fees.html", ""),
-                               ("Pass rates", "cfa-pass-rates.html", ""), ("Requirements and eligibility", "blog-cfa-requirements.html", ""),
-                               ("Total cost", "blog-cfa-total-cost.html", ""), ("Most challenging topics", "blog-hardest-cfa-topics.html", "")]),
-        ("CFA in your country", [("United States", "cfa-in-us.html", ""), ("United Kingdom", "cfa-in-uk.html", ""), ("India", "cfa-in-india.html", ""),
-                                 ("Canada", "cfa-in-canada.html", ""), ("UAE", "cfa-in-uae.html", ""), ("Germany", "cfa-in-germany.html", ""),
-                                 ("All 12 countries", "cfa-by-country.html", "")]),
-        ("Big questions", [("Is the CFA worth it?", "blog-is-cfa-worth-it.html", ""), ("Why the CFA is hard", "blog-why-cfa-is-hard.html", ""),
-                           ("Results: when and how", "blog-cfa-results.html", ""), ("Results dates by level", "blog-cfa-results-dates.html", ""), ("CFA vs FRM", "blog-cfa-vs-frm.html", ""),
-                           ("CFA vs MBA", "blog-cfa-vs-mba.html", ""), ("CFA vs CPA, CFP, ACCA, CA", "blog-cfa-vs-cpa-cfp-acca.html", "")])]),
-    ("Levels", "cfa-program.html", [
-        ("Level I", [("Level I: format and topics", "cfa-level-1.html", ""), ("Level I strategy", "blog-level-1-strategy.html", ""),
-                     ("Level I practice questions", "cfa-level-1-practice-questions.html", ""), ("Level I formula sheet", "blog-cfa-level-1-formula-sheet.html", ""),
-                     ("Level I course", "cfa-level-1-course.html", "")]),
-        ("Level II", [("Level II: format and topics", "cfa-level-2.html", ""), ("Item sets (vignettes)", "blog-level-2-item-sets.html", ""),
-                      ("Level II formula sheet", "blog-cfa-level-2-formula-sheet.html", "")]),
-        ("Level III", [("Level III: format and topics", "cfa-level-3.html", ""), ("Written (constructed response) answers", "blog-level-3-constructed-response.html", ""),
-                       ("Choosing your pathway", "blog-level-3-pathways.html", ""), ("The last month before the exam", "blog-level-3-last-month.html", ""),
-                       ("Level III formula sheet", "blog-cfa-level-3-formula-sheet.html", "")]),
-        ("All three levels", [("How the levels differ", "blog-cfa-level-differences.html", ""), ("Pass rates by level", "cfa-pass-rates.html", ""),
-                              ("Exam dates 2027 and fees", "cfa-dates-fees.html", ""), ("Results dates", "blog-cfa-results-dates.html", "")])]),
-    ("How to prepare", "how-to-prepare.html", [
-        ("Start here", [("Are you ready? Self-check", "blog-ready-for-cfa-level-1.html", ""), ("Build your study plan", "blog-study-plan.html", ""),
-                        ("Best order to study topics", "blog-cfa-study-order.html", ""), ("Free study planner (Excel)", "free-resources.html#planner", ""),
-                        ("Self-study without coaching", "blog-cfa-self-study.html", ""), ("Choosing prep materials", "blog-choosing-prep-materials.html", "")]),
-        ("Level I", [("How to pass Level I", "blog-level-1-strategy.html", ""), ("100 practice questions", "cfa-level-1-practice-questions.html", ""),
-                     ("Formula sheet", "blog-cfa-level-1-formula-sheet.html", ""), ("Calculator guide", "blog-ba-ii-plus-calculator-guide.html", ""),
-                     ("Failed Level I? What next", "blog-failed-cfa-level-1.html", ""),
-                     ("1-to-1 retake session", "cfa-tutor.html", "30 minutes on your score report and retake plan")]),
-        ("Level II", [("How to pass Level II", "blog-level-2-item-sets.html", ""), ("Formula sheet", "blog-cfa-level-2-formula-sheet.html", ""), ("Prerequisites for valuation", "prerequisites.html", "")]),
-        ("Level III", [("How to pass Level III", "blog-level-3-constructed-response.html", ""), ("Pick your pathway", "blog-level-3-pathways.html", ""),
-                       ("The last four weeks", "blog-level-3-last-month.html", ""), ("Formula sheet", "blog-cfa-level-3-formula-sheet.html", "")]),
-        ("Every level", [("Most challenging topics", "blog-hardest-cfa-topics.html", ""), ("Ethics", "blog-ethics.html", ""), ("Mock exams", "blog-mock-exams.html", ""), ("Exam day", "blog-exam-day.html", ""),
-                         ("The first-principles method", "blog-first-principles-method.html", "")])]),
-    ("Prerequisites", "prerequisites.html", None),       # filled from the concepts at build time
-    ("Free resources", "free-resources.html", [
-        ("Tools", [("Study planner (Excel)", "free-resources.html#planner", "Plan, track hours, keep your streak"),
-                   ("BA II Plus calculator online", "blog-ba-ii-plus-calculator-guide.html", "Press every key in your browser"),
-                   ("Formula sheets: Level I, II, III", "blog-cfa-level-1-formula-sheet.html", "Every formula by topic, for all three levels"),
-                   ("Level I readiness self-check", "blog-ready-for-cfa-level-1.html", "Ten questions, instant advice"),
-                   ("Level I practice questions", "cfa-level-1-practice-questions.html", "100 questions with worked answers")]),
-        ("Learn", [("Prerequisites course", "prerequisites.html", "50 graded lessons, with your progress saved"),
-                   ("The CFA course", "cfa-course.html", "Video lessons, opening 2027"), ("1-to-1 retake session", "cfa-tutor.html", "For Level I and II retakers · 30 minutes"), ("CFA in your country", "cfa-by-country.html", ""),
-                   ("Study blog", "blog.html", "")])]),
-    ("Blog", "blog.html", []),
+    ("Courses", "prerequisites.html", None),       # filled from the two prerequisite courses at build time
+    ("CFA levels", "cfa-program.html", [
+        ("Level I", [("Format and topics", "cfa-level-1.html", ""), ("How to prepare", "blog-level-1-strategy.html", ""),
+                     ("Formula sheet", "blog-cfa-level-1-formula-sheet.html", ""), ("Exam-like questions", "cfa-level-1-practice-questions.html", "")]),
+        ("Level II", [("Format and topics", "cfa-level-2.html", ""), ("Item sets", "blog-level-2-item-sets.html", ""),
+                      ("Formula sheet", "blog-cfa-level-2-formula-sheet.html", "")]),
+        ("Level III", [("Format and topics", "cfa-level-3.html", ""), ("Written answers", "blog-level-3-constructed-response.html", ""),
+                       ("Choosing a pathway", "blog-level-3-pathways.html", ""), ("Formula sheet", "blog-cfa-level-3-formula-sheet.html", "")]),
+        ("All levels", [("How the levels differ", "blog-cfa-level-differences.html", ""), ("Dates and fees for 2027", "cfa-dates-fees.html", ""),
+                        ("Pass rates", "cfa-pass-rates.html", ""), ("The CFA in your country", "cfa-by-country.html", "")])]),
+    ("Exam-like questions", "cfa-level-1-practice-questions.html", []),
+    ("Guides", "blog.html", [
+        ("Before you start", [("Requirements", "blog-cfa-requirements.html", ""), ("Total cost", "blog-cfa-total-cost.html", ""),
+                              ("How long it takes", "blog-cfa-time-to-pass.html", ""), ("Is it worth it?", "blog-is-cfa-worth-it.html", "")]),
+        ("Preparing", [("A study plan", "blog-study-plan.html", ""), ("The order to study topics", "blog-cfa-study-order.html", ""),
+                       ("Mock exams", "blog-mock-exams.html", ""), ("Exam day", "blog-exam-day.html", "")]),
+        ("Careers", [("Salaries by country", "blog-cfa-salary.html", ""), ("Jobs and salaries", "blog-cfa-jobs-salaries.html", ""),
+                     ("CFA or FRM", "blog-cfa-vs-frm.html", ""), ("CFA or MBA", "blog-cfa-vs-mba.html", "")]),
+        ("Tools", [("BA II Plus calculator guide", "blog-ba-ii-plus-calculator-guide.html", ""), ("Study planner", "free-resources.html#planner", ""),
+                   ("All guides", "blog.html", "")])]),
     ("1-to-1 sessions", "cfa-tutor.html", []),
 ]
 MENU_HTML = ""
 
 
 # feature tiles on the right of each menu panel: (title, text, link)
-PROMOS = {
-    "Most searched": [("A BA II Plus in your browser", "Press every key, or watch worked exam examples play out with the formula behind each one.", "blog-ba-ii-plus-calculator-guide.html"),
-                      ("What a CFA earns, worldwide", "Base pay and bonuses in 19 countries, and the ten jobs charterholders do.", "blog-cfa-salary.html"),
-                      ("1-to-1 retake session", "Didn't pass Level I or II? 30 minutes on your score report and a plan for the retake.", "cfa-tutor.html")],
-    "Levels": [("100 Level I practice questions", "Ten per topic, in the exam's format, each with a worked answer.", "cfa-level-1-practice-questions.html"),
-               ("Ready for Level I?", "Ten honest questions and a plan for the gaps, in two minutes.", "blog-ready-for-cfa-level-1.html")],
-    "How to prepare": [("Free study planner", "An Excel planner that builds your weekly plan and keeps your streak.", "free-resources.html#planner"),
-                       ("1-to-1 retake session", "Failed Level I or II? 30 minutes on your score report and a plan for the retake.", "cfa-tutor.html")],
-    "Prerequisites": [("50 concepts, all free", "Accounting and economics from the ground up, each with an animated diagram.", "prerequisites.html"),
-                      ("Start with the three statements", "How the balance sheet, income statement and cash flow fit together.", "prereq-three-statements.html")],
-    "Free resources": [("Free study planner", "Plan your hours, track every session, protect your streak.", "free-resources.html#planner"),
-                       ("Online BA II Plus", "A working calculator with every worksheet, free in your browser.", "blog-ba-ii-plus-calculator-guide.html")],
-}
+PROMOS = {}
 
 
 def menu_html(active):
@@ -483,7 +438,7 @@ def page(path, title, desc, main, active="", extra_head="", image="intro-poster.
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&amp;family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap">
-<link rel="stylesheet" href="style.css?v=17">
+<link rel="stylesheet" href="style.css?v=18">
 {extra_head}
 {('<meta name="fp-clarity" content="' + CLARITY_ID + '">') if CLARITY_ID else ""}
 </head>
@@ -492,16 +447,15 @@ def page(path, title, desc, main, active="", extra_head="", image="intro-poster.
   <a class="brand" href="index.html"><img src="logo.svg?v=8" alt="First Principles" width="160" height="70"></a>
   <button type="button" class="burger" aria-expanded="false" aria-controls="mainnav" aria-label="Menu"><span></span></button>
   <nav aria-label="Main" id="mainnav">{nav}</nav>
-  <a class="btn outline" href="prerequisites.html">Start learning</a>
 </div></header>
 {main}
 <footer class="foot">
 <div class="wrap flogo"><img src="logo.svg?v=8" alt="First Principles" width="160" height="70"></div>
 <div class="wrap fcols">
-  <div><p class="fh">Learn</p><a href="prerequisites.html">Prerequisite concepts</a><a href="cfa-level-1.html">CFA Level I</a><a href="cfa-level-2.html">CFA Level II</a><a href="cfa-level-3.html">CFA Level III</a><a href="cfa-level-1-practice-questions.html">Level I practice questions</a><a href="cfa-course.html">The CFA course</a></div>
-  <div><p class="fh">Most searched</p><a href="blog-ba-ii-plus-calculator-guide.html">BA II Plus calculator guide</a><a href="blog-cfa-salary.html">CFA salary by country</a><a href="blog-cfa-jobs-salaries.html">CFA jobs and salaries</a><a href="blog-cfa-roi.html">Is the CFA worth the money?</a><a href="cfa-dates-fees.html">2027 exam dates and fees</a><a href="cfa-by-country.html">CFA by country</a></div>
-  <div><p class="fh">Prepare</p><a href="how-to-prepare.html">How to prepare</a><a href="free-resources.html#planner">Free study planner (Excel)</a><a href="blog-cfa-study-order.html">Best order to study topics</a><a href="blog-mock-exams.html">Mock exams</a><a href="blog-exam-day.html">Exam day</a><a href="cfa-tutor.html">1-to-1 retake session</a></div>
-  <div><p class="fh">First Principles</p><a href="index.html#about">About</a><a href="mailto:{OBF}">Contact by email</a><a href="blog.html">Study blog</a><a href="free-resources.html">Free resources</a><a href="photo-credits.html">Photo credits</a></div>
+  <div><p class="fh">Courses</p><a href="prerequisites.html">All courses</a><a href="course-financial-statement-analysis.html">Financial statement analysis</a><a href="course-economics.html">Economics</a><a href="cfa-level-1-practice-questions.html">Level I exam-like questions</a></div>
+  <div><p class="fh">CFA Program</p><a href="cfa-level-1.html">Level I</a><a href="cfa-level-2.html">Level II</a><a href="cfa-level-3.html">Level III</a><a href="cfa-dates-fees.html">Dates and fees for 2027</a><a href="cfa-pass-rates.html">Pass rates</a><a href="cfa-by-country.html">The CFA in your country</a></div>
+  <div><p class="fh">Guides</p><a href="blog.html">All guides</a><a href="blog-study-plan.html">A study plan</a><a href="blog-ba-ii-plus-calculator-guide.html">BA II Plus calculator guide</a><a href="free-resources.html#planner">Study planner (Excel)</a><a href="cfa-tutor.html">1-to-1 sessions</a></div>
+  <div><p class="fh">First Principles</p><a href="index.html#about">About</a><a href="mailto:{OBF}">Contact by email</a><a href="privacy.html">Privacy</a><a href="photo-credits.html">Photo credits</a></div>
 </div>
 <div class="fbar"><div class="wrap">
   <p>{DISCLAIMER}</p>
@@ -509,7 +463,7 @@ def page(path, title, desc, main, active="", extra_head="", image="intro-poster.
   <p class="legal"><span>© 2026 {NAME}. Set in Newsreader and Public Sans (SIL Open Font License).</span><a href="privacy.html">Privacy</a><a href="#" data-consent-open>Cookie settings</a><a href="photo-credits.html">Photo credits</a><a href="sitemap.xml">Sitemap</a></p>
 </div></div>
 </footer>
-<script src="site.js?v=17" defer></script>{beacon}
+<script src="site.js?v=18" defer></script>{beacon}
 </body>
 </html>
 """
@@ -721,7 +675,7 @@ RETAKE_SLUGS = {"cfa-level-1", "cfa-level-2", "cfa-pass-rates", "blog-study-plan
                 "blog-cfa-study-order", "cfa-level-1-practice-questions"}
 
 
-def article(p, back, cat, eyebrow, pager="", keep="", suffix="First Principles", kind="default", extra="", head_extra="", extra_ld="", title_tag=None):
+def article(p, back, cat, eyebrow, pager="", keep="", suffix="First Principles", kind="default", extra="", head_extra="", extra_ld="", title_tag=None, side=""):
     url = f"{SITE}/{p['slug']}.html"
     if p["slug"] in RETAKE_SLUGS or p["slug"].startswith("cfa-level-1-practice-questions-"):
         kind = "retake"
@@ -735,17 +689,25 @@ def article(p, back, cat, eyebrow, pager="", keep="", suffix="First Principles",
                 '<div class="ba2-host"></div><p class="dock-note">Click the keys or type on your keyboard. Every grey box on this page plays its keystrokes here. '
                 'This is our own replica of the BA II Plus key layout and logic, built for practice; check your exam answers on the real calculator.</p></aside>')
         body_block = f'<div class="wrap calcpage">{inner}{dock}</div>'
+    elif side:
+        body_block = f'<div class="wrap lessonwrap">{side}{inner}</div>'
     else:
         body_block = f'<div class="wrap">{inner}</div>'
     art = "" if k else f'<img class="hart" src="thumb-{p["slug"]}.svg" alt="" width="640" height="360">'
-    main = f"""<main>
-<section class="ahead{' photo' if k else ''}"{photo_style(k)}>{art}<div class="wrap"><a class="back" href="{back[0]}">{back[1]}</a></div></section>
-<div class="wrap"><header class="acard">
+    head = f"""<header class="acard">
   <div class="ameta"><span class="rt">{minutes(p)} min read</span><span class="cat">{eyebrow}</span><span class="dt">Updated {show_date(upd(p))}</span></div>
   <h1>{p['title']}</h1>
   <div class="aby"><span>By <a href="index.html#about">{NAME}</a></span><span>{cat}</span></div>
   <p class="lead">{p.get('summary', '')}</p>
-</header></div>
+</header>"""
+    if side and p.get("layout") != "calc":
+        body_block = f'<div class="wrap lessonwrap">{side}<div class="lmain">{head}{inner}</div></div>'
+        head_block = ""
+    else:
+        head_block = f'<div class="wrap">{head}</div>'
+    main = f"""<main>
+<section class="ahead{' photo' if k else ''}"{photo_style(k)}>{art}<div class="wrap"><a class="back" href="{back[0]}">{back[1]}</a></div></section>
+{head_block}
 {body_block}
 {keep}
 </main>"""
@@ -767,6 +729,98 @@ def nxt(lst, i, n=3):
     return [lst[(i + k) % len(lst)] for k in range(1, n + 1)]
 
 
+COURSES = {
+    "Financial Statement Analysis": {
+        "slug": "course-financial-statement-analysis", "thumb": "prereq-three-statements",
+        "desc": "How the income statement, balance sheet and cash flow statement are built, how companies apply accounting choices, and how analysts adjust the figures so that companies can be compared.",
+        "outcomes": ["Trace any transaction through all three financial statements",
+                     "Explain how revenue recognition, inventory methods and depreciation change reported profit",
+                     "Account for deferred taxes and long-term debt, and their effect on ratios",
+                     "Adjust reported figures to compare two companies on the same basis"]},
+    "Economics": {
+        "slug": "course-economics", "thumb": "prereq-price-elasticity",
+        "desc": "How prices form in markets, how firms behave under different market structures, how output, inflation and unemployment are measured, and how trade and exchange rates connect economies.",
+        "outcomes": ["Use elasticity to predict how revenue responds to a price change",
+                     "Find the profit-maximising output under competition and monopoly",
+                     "Read GDP, inflation and unemployment figures and the links between them",
+                     "Explain the balance of payments and what moves exchange rates"]},
+}
+
+
+def course_mods(items):
+    mods = []
+    for q in items:
+        if q["module"] not in mods:
+            mods.append(q["module"])
+    return [(m, [q for q in items if q["module"] == m]) for m in mods]
+
+
+def course_hours(items):
+    return max(1, round(sum(minutes(q) + 12 for q in items) / 60))
+
+
+def lesson_outline(p, items, curl):
+    out = f'<aside class="outline" aria-label="Course outline"><a class="ohome" href="{curl}">{p["topic"]}</a>'
+    for mi, (m, its) in enumerate(course_mods(items)):
+        cur = any(q["slug"] == p["slug"] for q in its)
+        lis = "".join(f'<li data-s="{q["slug"]}"{" aria-current=\"page\" class=\"on\"" if q["slug"] == p["slug"] else ""}><a href="{q["slug"]}.html">{q["title"]}</a></li>' for q in its)
+        out += f'<details{" open" if cur else ""}><summary>{m}</summary><ol>{lis}</ol></details>'
+    return out + "</aside>"
+
+
+def course_card(topic, pre):
+    c = COURSES[topic]; its = [q for q in pre if q["topic"] == topic]
+    return (f'<article class="ccard"><a class="cc-img" href="{c["slug"]}.html" tabindex="-1" aria-hidden="true"><img src="thumb-{c["thumb"]}.svg" alt="" width="640" height="360" loading="lazy"></a>'
+            f'<div class="cc-b"><h3><a href="{c["slug"]}.html">{topic}</a></h3><p>{c["desc"]}</p>'
+            f'<p class="cmeta">{len(its)} lessons in {len(course_mods(its))} modules, about {course_hours(its)} hours.</p>'
+            f'<div class="cprog" data-lessons="{",".join(q["slug"] for q in its)}"><div class="cp-bar"><i></i></div><p class="cp-t"><b>0</b> of {len(its)} lessons complete</p>'
+            f'<a class="btn" href="{c["slug"]}.html">Open the course</a></div></div></article>')
+
+
+def course_page(topic, items, n_all):
+    c = COURSES[topic]
+    mods = course_mods(items)
+    order = ",".join(q["slug"] for q in items)
+    syl = ""
+    for mi, (m, its) in enumerate(mods):
+        rows = "".join(f'<li data-s="{q["slug"]}"><span class="cn">{q["n"]:02d}</span><a href="{q["slug"]}.html">{q["title"]}</a><span class="cm">{minutes(q) + 12} min</span><span class="cs" aria-label="status">Not started</span></li>' for q in its)
+        syl += (f'<details class="cmod" id="{slugify(m)}"{" open" if mi == 0 else ""}><summary class="cmh"><h3><span class="mnum">Module {mi + 1}</span> {m}</h3>'
+                f'<span class="cmp" data-n="{len(its)}">0 / {len(its)}</span></summary><ol>{rows}</ol></details>')
+    outs = "".join(f"<li>{o}</li>" for o in c["outcomes"])
+    main = f"""<main>
+<section class="cohead"><div class="wrap">
+  <p class="crumbs"><a href="index.html">Home</a> › <a href="prerequisites.html">Courses</a> › {topic}</p>
+  <h1>{topic}</h1>
+  <p class="lead">{c["desc"]}</p>
+  <p class="cmeta">{len(items)} lessons in {len(mods)} modules, about {course_hours(items)} hours of study.</p>
+  <div class="cprog" data-lessons="{order}">
+    <div class="cp-bar"><i></i></div>
+    <p class="cp-t"><b>0</b> of {len(items)} lessons complete</p>
+    <a class="btn" data-cont href="{items[0]["slug"]}.html">Start the course</a>
+  </div>
+</div></section>
+<div class="wrap cbody">
+  <div class="cgrid">
+    <div>
+      <h2>What you will be able to do</h2>
+      <ul class="outs">{outs}</ul>
+      <h2>Syllabus</h2>
+      {syl}
+    </div>
+    <aside class="chow">
+      <h2>How the course works</h2>
+      <p>Each lesson explains one idea from first principles, with an animated diagram and worked examples, and ends with five exam-style questions.</p>
+      <p>Three correct answers complete a lesson. Your progress is kept in this browser, so there is nothing to sign up for.</p>
+      <p>When both courses are finished, a <a href="course-test.html">final test</a> of 25 questions covers all {n_all} lessons.</p>
+    </aside>
+  </div>
+</div>
+</main>"""
+    return page(c["slug"] + ".html", f"{topic} for the CFA Program: a {len(items)}-lesson course | First Principles",
+                f"A {len(items)}-lesson course in {topic.lower()} for CFA candidates: {c['desc']}", main, active="prerequisites.html",
+                extra_head='<script src="course.js?v=19" defer></script>')
+
+
 def build():
     built = ["index.html"]
     cfa, blog, pre = load("cfa"), load("blog"), load("prereq")
@@ -782,9 +836,9 @@ def build():
         for p in pre:
             if p["topic"] == topic and p["module"] not in mods:
                 mods.append(p["module"])
-        pcols.append((topic, [(m, f"prerequisites.html#{slugify(m)}", "") for m in mods]))
+        pcols.append((topic, [("Course overview", COURSES[topic]["slug"] + ".html", "")] + [(m, f"{COURSES[topic]['slug']}.html#{slugify(m)}", "") for m in mods]))
     for k, m in enumerate(MENU):
-        if m[0] == "Prerequisites":
+        if m[0] == "Courses":
             MENU[k] = (m[0], m[1], pcols)
     for p in cfa + blog + pre + countries + practice + courses:
         make_thumb(p)
@@ -793,7 +847,7 @@ def build():
         built.append(article(p, ("cfa-program.html", "CFA Program guide"), f"Facts checked {CHECKED}", "CFA Program", suffix="CFA Program guide | First Principles",
                              keep=keep_reading(nxt(cfa, i), lambda q: "CFA guide", lambda q: "CFA Program guide")))
     for i, p in enumerate(blog):
-        built.append(article(p, ("blog.html", "Study blog"), "Study blog", ("Study guide" if (p.get("group") or "").startswith("Most searched") else (p.get("group") or "Study blog").split(":")[0]), kind=("default" if p.get("layout") == "calc" else "prereq"), suffix="CFA study blog | First Principles",
+        built.append(article(p, ("blog.html", "Guides"), "Guide", ("Study guide" if (p.get("group") or "").startswith("Most searched") else (p.get("group") or "Study blog").split(":")[0]), kind=("default" if p.get("layout") == "calc" else "prereq"), suffix="CFA study blog | First Principles",
                              keep=keep_reading(nxt(blog, i), lambda q: "Study blog", lambda q: "Study strategy")))
     for i, p in enumerate(pre):
         prev_p, next_p = (pre[i - 1] if i else None), (pre[i + 1] if i + 1 < len(pre) else None)
@@ -801,9 +855,12 @@ def build():
         pager += (f'<a href="{prev_p["slug"]}.html"><span>Previous lesson</span>{prev_p["title"]}</a>' if prev_p else "")
         pager += (f'<a class="next" href="{next_p["slug"]}.html"><span>Next lesson</span>{next_p["title"]}</a>' if next_p else "")
         pager += "</nav>"
-        built.append(article(p, ("prerequisites.html", "Prerequisites course"), f'Lesson {p["n"]} of {len(pre)}', p["topic"], pager, kind="calc", suffix="CFA prerequisite explained",
-                             extra=quiz_html(p, len(pre)), head_extra='<script src="course.js?v=17" defer></script>',
-                             keep=keep_reading(nxt(pre, i), lambda q: f'Concept {q["n"]:02d}', lambda q: q["topic"])))
+        ctopic = [q for q in pre if q["topic"] == p["topic"]]
+        curl = COURSES[p["topic"]]["slug"] + ".html"
+        built.append(article(p, (curl, p["topic"]), f'Lesson {p["n"]} of {len(pre)}', p["module"], pager, kind="calc", suffix="CFA prerequisite explained",
+                             extra=quiz_html(p, len(pre)), head_extra='<script src="course.js?v=19" defer></script>', side=lesson_outline(p, ctopic, curl)))
+    for topic in COURSES:
+        built.append(course_page(topic, [q for q in pre if q["topic"] == topic], len(pre)))
 
     # ---- CFA by country
     for i, p in enumerate(countries):
@@ -818,15 +875,15 @@ def build():
 
     # ---- Level I practice questions
     for i, p in enumerate(practice):
-        built.append(article(p, ("cfa-level-1-practice-questions.html", "Level I practice questions"), "Practice questions", "Level I practice", suffix="First Principles",
+        built.append(article(p, ("cfa-level-1-practice-questions.html", "Level I exam-like questions"), "Exam-like questions", "Level I", suffix="First Principles",
                              title_tag=f"{p['title']} | First Principles", extra_ld=practice_ld(p["pkey"], p),
                              keep=keep_reading(nxt(practice, i), lambda q: "Practice", lambda q: "Level I practice")))
     rows = "".join(f'<tr><td><a href="{p["slug"]}.html">{practice_bank.META[p["pkey"]][0]}</a></td><td>{practice_bank.META[p["pkey"]][1]}</td><td>{practice_bank.META[p["pkey"]][2]}</td><td>10</td></tr>' for p in practice)
     table = (f'<section class="group"><h2>All ten topics</h2><div class="tablewrap" style="margin-top:1.2rem"><table><thead><tr><th>Topic</th><th>2027 weight</th><th>What the questions cover</th><th>Questions</th></tr></thead>'
              f'<tbody>{rows}</tbody></table></div><p class="sub" style="margin-top:1rem">Every question is original, written for First Principles in the Level I format (a short stem and three options), with a worked explanation. None is taken from CFA Institute material.</p></section>')
-    out = hub("cfa-level-1-practice-questions.html", "CFA Level I practice questions: 100 free questions with worked answers | First Principles",
-              "100 free CFA Level I practice questions across all ten topics, in the exam's three-option format, each with a worked explanation. Ethics, quant, FSA, fixed income, equity and more.",
-              "Level I practice questions", "100 questions · 10 topics · free", "CFA Level I practice questions",
+    out = hub("cfa-level-1-practice-questions.html", "CFA Level I exam-like questions with worked answers | First Principles",
+              "100 CFA Level I exam-like questions across all ten topics, in the exam's three-option format, each with a worked explanation. Ethics, quant, FSA, fixed income, equity and more.",
+              "Level I exam-like questions", "Ten questions for each topic", "CFA Level I exam-like questions",
               "Ten original questions for every Level I topic, in the exam's format, each with a worked explanation of the right answer and why the others are wrong. Answer first, then check.",
               [("Pick a topic", "", practice, "10 questions")], "cfa-level-1-practice-questions.html")
     hp = (ROOT / out).read_text(encoding="utf-8")
@@ -840,73 +897,52 @@ def build():
                              title_tag=(p["seo_title"] + " | First Principles") if p.get("seo_title") else f"{p['title']} | First Principles", extra_ld=service_ld(p) if p.get("service") else course_ld(p),
                              keep=keep_reading([q for q in courses if q is not p][:3], lambda q: "Course", lambda q: "CFA course")))
 
-    # ---- prerequisites course page
-    bmap = {q["slug"]: q for q in blog}
-    def picks(slugs, head):
-        return (f'<section class="cpicks"><p class="cph">{head}</p><div class="grid">' +
-                "".join(card(bmap[x], "Study blog", (bmap[x].get("group") or "Study blog").split(":")[0]) for x in slugs if x in bmap) + "</div></section>")
-    syll = ""
-    for part, topic in (("Part 1", "Financial Statement Analysis"), ("Part 2", "Economics")):
-        items_t = [q for q in pre if q["topic"] == topic]
-        syll += f'<section class="cpart"><p class="cpk">{part} &nbsp;·&nbsp; {len(items_t)} lessons</p><h2>{"Financial statement analysis" if topic.startswith("Fin") else "Economics"}</h2>'
-        mods = []
-        for q in items_t:
-            if q["module"] not in mods: mods.append(q["module"])
-        for mi, mod in enumerate(mods):
-            its = [q for q in items_t if q["module"] == mod]
-            rows = "".join(f'<li data-s="{q["slug"]}"><span class="cn">{q["n"]:02d}</span><a href="{q["slug"]}.html">{q["title"]}</a><span class="cm">{minutes(q) + 2} min</span><span class="cs" aria-label="status">Not started</span></li>' for q in its)
-            syll += (f'<div class="cmod" id="{slugify(mod)}"><div class="cmh"><h3>{mod}</h3><span class="cmp" data-mod="{slugify(mod)}" data-n="{len(its)}">0 / {len(its)}</span></div><ol>{rows}</ol></div>')
-        syll += "</section>"
-        if part == "Part 1":
-            syll += picks(["blog-why-cfa-is-hard", "blog-hardest-cfa-topics", "blog-cfa-study-order"], "Worth reading between the two parts")
-    syll += picks(["blog-ba-ii-plus-calculator-guide", "blog-ready-for-cfa-level-1", "blog-history-of-cfa"], "When you have finished")
+    # ---- prerequisites: the two courses as a catalogue
     main = f"""<main>
 <section class="pagehead"><div class="wrap solo"><div>
-  <p class="crumbs"><a href="index.html">Home</a> › Prerequisites course</p>
-  <span class="eyebrow">Course: {len(pre)} lessons, {sum(len(quiz_bank.Q[q["slug"]]) for q in pre)} exam-style questions and a final test</span>
-  <h1>Prerequisites course: financial statements and economics</h1>
-  <p class="lead">Financial statement analysis and economics sit underneath every level of the CFA Program: Level I teaches them, Level II applies them to valuation, and Level III assumes you can use them without being reminded. This course rebuilds the ideas that come up again and again, one lesson at a time, each with a diagram, a worked example and a graded quiz.</p>
+  <p class="crumbs"><a href="index.html">Home</a> › Courses</p>
+  <h1>Prerequisites courses</h1>
+  <p class="lead">The accounting and economics that every CFA level assumes, taught from first principles in two short courses.</p>
 </div></div></section>
 <div class="wrap cwrap">
-  <section class="cdash" aria-label="Your progress">
+  <div class="ccards">{course_card("Financial Statement Analysis", pre)}{course_card("Economics", pre)}</div>
+  <section class="cdash" data-total="{len(pre)}" aria-label="Your progress">
     <div class="cd-main">
-      <p class="cd-k">Your progress</p>
+      <p class="cd-k">Your progress across both courses</p>
       <p class="cd-big"><b data-k="done">0</b> of {len(pre)} lessons complete</p>
       <div class="cd-bar"><i data-k="bar"></i></div>
       <div class="cd-stats">
-        <p><b data-k="avg">–</b><span>average score, lessons taken</span></p>
-        <p><b data-k="test">–</b><span>final test, best</span></p>
+        <p><b data-k="avg">–</b><span>average score on lessons taken</span></p>
+        <p><b data-k="test">–</b><span>best final test score</span></p>
         <p><b data-k="grade">–</b><span>course grade</span></p>
       </div>
     </div>
     <div class="cd-act">
-      <a class="btn" data-k="cont" href="{pre[0]["slug"]}.html">Start lesson 1</a>
       <a class="btn line" href="course-test.html">Take the final test</a>
       <button type="button" class="cd-reset" data-k="reset">Reset my progress</button>
     </div>
   </section>
   <details class="crules"><summary>How grading works</summary>
     <ul>
-      <li><b>Lessons.</b> Each lesson ends with five exam-style questions, most of them calculations or short cases. Three or more correct completes the lesson. You can retake a quiz as often as you like; your best score counts.</li>
-      <li><b>Final test.</b> 25 questions drawn at random from the whole course, about 40 minutes. Retake it as often as you like; your best score counts.</li>
-      <li><b>Course grade.</b> 70% from your best lesson scores across all lessons (a lesson not yet taken counts as zero), 30% from your best final test: A from 90%, B from 80%, C from 70%, D from 60%.</li>
-      <li><b>Completion.</b> Complete all {len(pre)} lessons and score 70% or more on the final test to unlock a printable completion record.</li>
-      <li><b>Privacy.</b> Progress is stored only in this browser, so it does not follow you to another device. Nothing is sent to us.</li>
+      <li>Each lesson ends with five exam-style questions. Three correct answers complete the lesson, and your best score counts.</li>
+      <li>The final test has 25 questions drawn at random from all {len(pre)} lessons and takes about 40 minutes.</li>
+      <li>The course grade is 70% from your best lesson scores (a lesson not taken counts as zero) and 30% from your best final test: A from 90%, B from 80%, C from 70%, D from 60%.</li>
+      <li>Complete all {len(pre)} lessons and score at least 70% on the final test to unlock a printable completion record.</li>
+      <li>Progress is stored only in this browser. Nothing is sent to us.</li>
     </ul>
   </details>
   <section class="crecord" data-k="record" hidden>
     <p class="cr-k">Course complete</p>
     <h2>Completion record</h2>
-    <p class="cr-line">This records that <input type="text" data-k="name" placeholder="your name" aria-label="Your name"> completed all {len(pre)} lessons of the First Principles prerequisites course in financial statement analysis and economics, with a course grade of <b data-k="grade2"></b> and a best final test score of <b data-k="test2"></b>, on <b data-k="date"></b>.</p>
+    <p class="cr-line">This records that <input type="text" data-k="name" placeholder="your name" aria-label="Your name"> completed all {len(pre)} lessons of the First Principles prerequisites courses in financial statement analysis and economics, with a course grade of <b data-k="grade2"></b> and a best final test score of <b data-k="test2"></b>, on <b data-k="date"></b>.</p>
     <p class="cr-note">A personal record from First Principles (firstprinciples.courses). It is not a CFA Institute credential and does not count towards the CFA Program.</p>
     <button type="button" class="btn" data-k="print">Print or save as PDF</button>
   </section>
-  {syll}
 </div>
 </main>"""
-    built.append(page("prerequisites.html", "CFA prerequisites course: financial statements and economics, with graded quizzes | First Principles",
+    built.append(page("prerequisites.html", "Prerequisites courses for the CFA Program: financial statement analysis and economics | First Principles",
                       f"A {len(pre)}-lesson course in the financial statement analysis and economics behind CFA Levels I to III, with a graded quiz after every lesson, a final test and progress saved in your browser.",
-                      main, active="prerequisites.html", extra_head='<script src="course.js?v=17" defer></script>'))
+                      main, active="prerequisites.html", extra_head='<script src="course.js?v=19" defer></script>'))
 
     # ---- final course test
     bank = []
@@ -925,25 +961,23 @@ def build():
 </main>"""
     built.append(page("course-test.html", "Final test: CFA prerequisites course | First Principles",
                       f"A 25-question final test on financial statement analysis and economics for CFA candidates, drawn at random from {len(bank)} questions, with instant grading and review.",
-                      main, active="prerequisites.html", extra_head='<script src="course.js?v=17" defer></script>'))
+                      main, active="prerequisites.html", extra_head='<script src="course.js?v=19" defer></script>'))
 
     # ---- blog index
     order = ["Most searched: the guides candidates look for most", "Before you start: requirements, cost and careers", "The CFA compared", "How the exams work", "Strategy: how to tackle the exams", "Tools: formulas, calculator and self-study"]
     blog_groups = "".join(f'<section class="group"><h2>{g}</h2><div class="grid" style="margin-top:1.4rem">' + "".join(card(p, "Study blog", g.split(":")[0]) for p in blog if p.get("group") == g) + "</div></section>" for g in order)
     main = f"""<main>
 <section class="pagehead"><div class="wrap solo"><div>
-  <p class="crumbs"><a href="index.html">Home</a> › Study blog</p>
-  <span class="eyebrow">Study blog</span>
-  <h1>Everything CFA candidates ask, answered</h1>
-  <p class="lead">Requirements, costs, salaries, how long it takes, how it compares with the FRM, MBA, CPA and ACCA, formulas and calculator settings, plus study plans, Level II vignettes, Level III written answers, ethics, mock exams and exam day. The advice draws on CFA Institute's own guidance and on what works for candidates, written as one consistent method.</p>
+  <p class="crumbs"><a href="index.html">Home</a> › Guides</p>
+  <h1>Guides</h1>
+  <p class="lead">Requirements, cost, careers, study strategy and exam technique for all three levels.</p>
 </div></div></section>
 <div class="wrap" style="padding-bottom:4rem">
 {blog_groups}
 <section class="group"><h2>The CFA Program, in facts</h2><div class="grid" style="margin-top:1.4rem">{''.join(card(p, "CFA guide", "CFA Program guide") for p in cfa)}</div></section>
-<section class="group"><h2>Prerequisite concepts</h2><p style="margin-top:1rem"><a class="more" href="prerequisites.html">All {len(pre)} financial statement analysis and economics concepts</a></p></section>
 </div>
 </main>"""
-    built.append(page("blog.html", "CFA study blog: strategies for Levels I, II and III | First Principles",
+    built.append(page("blog.html", "CFA guides: requirements, cost, careers and strategy for Levels I, II and III | First Principles",
                       "Practical strategies for the CFA exams: study plans, Level II item sets, Level III constructed response, ethics, mock exams and exam day.",
                       main, active="blog.html"))
 
@@ -1025,7 +1059,7 @@ def hub(path, title, desc, crumb, eyebrow, h1, lead, sections, active):
 
 
 PLANNER_BOX = """<section class="planner" id="planner"><div class="pl-text">
-<span class="eyebrow">Free download</span>
+<span class="eyebrow">Download</span>
 <h2>The CFA study planner (Excel)</h2>
 <p>Type in your level, start date, exam date and the hours you can give each day. The workbook does the rest:</p>
 <ul>
@@ -1036,7 +1070,7 @@ PLANNER_BOX = """<section class="planner" id="planner"><div class="pl-text">
 <li><b>A habit calendar and streak counter</b> built on a "never zero" daily minimum, plus time-management and discipline rules that work.</li>
 </ul>
 <p><a class="btn" href="cfa-study-planner.xlsx" download data-track="planner_download">Download the planner (.xlsx)</a></p>
-<p class="small">Works in Microsoft Excel, Google Sheets (File, Import) and LibreOffice. Levels I, II and III. Free, no sign-up.</p>
+<p class="small">Works in Microsoft Excel, Google Sheets (File, Import) and LibreOffice. Levels I, II and III.</p>
 </div><figure class="pl-fig"><div class="stage">{fig}</div></figure></section>"""
 
 
@@ -1056,7 +1090,7 @@ def how_to_prepare(cfa, blog):
          g("blog-hardest-cfa-topics", "blog-ethics", "blog-mock-exams", "blog-exam-day", "blog-cfa-results", "blog-cfa-results-dates"), "Every level"),
     ]
     out = hub("how-to-prepare.html", "How to prepare for CFA Level I, II and III: plans and strategy by level | First Principles",
-              "How to prepare for each CFA level: study plans, strategy for Level I multiple choice, Level II item sets and Level III written answers, mocks, ethics and a free Excel study planner.",
+              "How to prepare for each CFA level: study plans, strategy for Level I multiple choice, Level II item sets and Level III written answers, mocks, ethics and an Excel study planner.",
               "How to prepare", "Study plans by level", "How to prepare for the CFA exams",
               "A plan for each level, from first reading to exam day. Start with the method that works at every level, then go to your level.", sections, "how-to-prepare.html")
     html_ = (ROOT / out).read_text(encoding="utf-8")
@@ -1068,11 +1102,10 @@ def how_to_prepare(cfa, blog):
 def free_resources(blog, pre):
     pick = {p["slug"]: p for p in blog}
     tools = [pick[x] for x in ["blog-ba-ii-plus-calculator-guide", "blog-ready-for-cfa-level-1", "blog-cfa-level-1-formula-sheet", "blog-cfa-study-order"] if x in pick]
-    sections = [("Free tools", "", tools, "Free tool"),
-                ("Free lessons", f"All {len(pre)} prerequisite concepts are free, each with an animated diagram and a worked example. Start with these:", pre[:4], "Free lesson")]
-    out = hub("free-resources.html", "Free CFA resources: study planner (Excel), online BA II Plus calculator, formula sheet | First Principles",
-              "Free CFA study resources: an Excel study planner with time management and streaks, an online BA II Plus calculator, the Level I formula sheet, and the 50-lesson prerequisites course.",
-              "Free resources", "Free, no sign-up", "Free CFA resources",
+    sections = [("Tools", "", tools, "Tool")]
+    out = hub("free-resources.html", "CFA study tools: study planner (Excel), BA II Plus calculator guide, formula sheets | First Principles",
+              "CFA study tools: an Excel study planner with time management and streaks, an online BA II Plus calculator, the Level I formula sheet, and the 50-lesson prerequisites course.",
+              "Study tools", "Tools", "Study tools",
               "Tools and lessons you can use today: a study planner that keeps you on schedule, a calculator you can practise on in your browser, formula sheets and the foundations every level builds on.",
               sections, "free-resources.html")
     html_ = (ROOT / out).read_text(encoding="utf-8")
@@ -1175,139 +1208,70 @@ def home(cfa, blog, pre):
            '<text x="321" y="262" text-anchor="middle" font-size="14" fill="#5B6878">B, 30%</text>'
            '<text x="470" y="262" text-anchor="middle" font-size="14" fill="#5B6878">C, 20%</text>'
            '<text x="565" y="262" text-anchor="middle" font-size="14" fill="#5B6878">D, 10%</text></svg>')
-    chain = ('<svg viewBox="0 0 760 210" role="img" aria-label="One principle, present value, feeds bond price and duration at Level I, swap valuation at Level II and liability immunisation at Level III">'
-             '<rect x="270" y="8" width="220" height="52" rx="8" fill="#12233B"/>'
-             '<text x="380" y="31" text-anchor="middle" font-size="15" font-weight="600" fill="#fff">Present value</text>'
-             '<text x="380" y="49" text-anchor="middle" font-size="12" fill="#C9D3DF">money later is worth less today</text>'
-             '<path d="M380 60 V88 M130 88 H630 M130 88 V112 M380 88 V112 M630 88 V112" fill="none" stroke="#9AA8B8" stroke-width="1.5"/>'
-             '<rect x="20" y="112" width="220" height="86" rx="8" fill="#fff" stroke="#C9D2DE"/>'
-             '<text x="130" y="138" text-anchor="middle" font-size="13" font-weight="700" fill="#3C6E9C">Level I</text>'
-             '<text x="130" y="160" text-anchor="middle" font-size="14" fill="#12233B">bond price and duration</text>'
-             '<text x="130" y="180" text-anchor="middle" font-size="12" fill="#5B6878">present value of the coupons</text>'
-             '<rect x="270" y="112" width="220" height="86" rx="8" fill="#fff" stroke="#C9D2DE"/>'
-             '<text x="380" y="138" text-anchor="middle" font-size="13" font-weight="700" fill="#3C6E9C">Level II</text>'
-             '<text x="380" y="160" text-anchor="middle" font-size="14" fill="#12233B">value of a swap</text>'
-             '<text x="380" y="180" text-anchor="middle" font-size="12" fill="#5B6878">one bond minus another</text>'
-             '<rect x="520" y="112" width="220" height="86" rx="8" fill="#fff" stroke="#C9D2DE"/>'
-             '<text x="630" y="138" text-anchor="middle" font-size="13" font-weight="700" fill="#3C6E9C">Level III</text>'
-             '<text x="630" y="160" text-anchor="middle" font-size="14" fill="#12233B">immunising a liability</text>'
-             '<text x="630" y="180" text-anchor="middle" font-size="12" fill="#5B6878">match present value and duration</text></svg>')
-    hhi = ('<svg viewBox="0 0 600 270" role="img" aria-label="Four squares with sides 40, 30, 20 and 10. Their areas, 1,600, 900, 400 and 100, add up to an HHI of 3,000.">'
-           '<line x1="0" y1="240" x2="600" y2="240" stroke="#C9D2DE"/>'
-           '<rect class="sq" x="10" y="24" width="216" height="216" fill="#3C6E9C"/>'
-           '<rect class="sq s2" x="240" y="78" width="162" height="162" fill="#6A93BA"/>'
-           '<rect class="sq s3" x="416" y="132" width="108" height="108" fill="#A3BCD5"/>'
-           '<rect class="sq s4" x="538" y="186" width="54" height="54" fill="#CBD8E6"/>'
-           '<text x="118" y="138" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">40² = 1,600</text>'
-           '<text x="321" y="165" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">30² = 900</text>'
-           '<text x="470" y="191" text-anchor="middle" font-size="15" font-weight="700" fill="#12233B">20² = 400</text>'
-           '<text x="565" y="176" text-anchor="middle" font-size="13" font-weight="700" fill="#12233B">100</text>'
-           '<text x="118" y="262" text-anchor="middle" font-size="14" fill="#5B6878">firm A, 40%</text>'
-           '<text x="321" y="262" text-anchor="middle" font-size="14" fill="#5B6878">firm B, 30%</text>'
-           '<text x="470" y="262" text-anchor="middle" font-size="14" fill="#5B6878">firm C, 20%</text>'
-           '<text x="565" y="262" text-anchor="middle" font-size="14" fill="#5B6878">D, 10%</text></svg>')
+    stack = ('<svg viewBox="0 0 560 380" role="img" aria-label="Three first principles at the base support Level I tools, which support Level II valuation, which supports Level III portfolio management">'
+             '<g class="st s4"><rect x="160" y="20" width="240" height="64" rx="8" fill="#C7D6E6"/><text x="280" y="48" text-anchor="middle" font-size="16" font-weight="600" fill="#12233B">Level III</text><text x="280" y="68" text-anchor="middle" font-size="13" fill="#33445A">portfolio decisions for a client</text></g>'
+             '<g class="st s3"><rect x="110" y="96" width="340" height="64" rx="8" fill="#8FAED0"/><text x="280" y="124" text-anchor="middle" font-size="16" font-weight="600" fill="#12233B">Level II</text><text x="280" y="144" text-anchor="middle" font-size="13" fill="#12233B">valuing companies, bonds and derivatives</text></g>'
+             '<g class="st s2"><rect x="60" y="172" width="440" height="64" rx="8" fill="#4F7FAD"/><text x="280" y="200" text-anchor="middle" font-size="16" font-weight="600" fill="#fff">Level I</text><text x="280" y="220" text-anchor="middle" font-size="13" fill="#E8EEF6">the tools: accounts, statistics, bond maths, economics</text></g>'
+             '<g class="st s1"><rect x="10" y="256" width="172" height="104" rx="8" fill="#12233B"/><text x="96" y="296" text-anchor="middle" font-size="14" fill="#fff">Money today is</text><text x="96" y="316" text-anchor="middle" font-size="14" fill="#fff">worth more than</text><text x="96" y="336" text-anchor="middle" font-size="14" fill="#fff">money later</text>'
+             '<rect x="194" y="256" width="172" height="104" rx="8" fill="#12233B"/><text x="280" y="306" text-anchor="middle" font-size="14" fill="#fff">Assets = liabilities</text><text x="280" y="326" text-anchor="middle" font-size="14" fill="#fff">+ equity</text>'
+             '<rect x="378" y="256" width="172" height="104" rx="8" fill="#12233B"/><text x="464" y="296" text-anchor="middle" font-size="14" fill="#fff">Identical cash</text><text x="464" y="316" text-anchor="middle" font-size="14" fill="#fff">flows have one</text><text x="464" y="336" text-anchor="middle" font-size="14" fill="#fff">price</text></g></svg>')
+    looks = [("Level I", "The tools", figures.look_l1(), "A bond's price falls as its yield rises. Duration is the slope of that curve, and convexity is how much it bends."),
+             ("Level II", "Valuation", figures.look_l2(), "A swap that receives a fixed rate is a fixed-rate bond minus a floating-rate note. Value each, and subtract."),
+             ("Level III", "Portfolio management", figures.look_l3(), "An immunised portfolio matches the liability's value and duration, so it stays fully funded when yields move.")]
+    look_html = "".join(f'<figure class="look"><div class="stage">{svg}</div><figcaption><b>{lv}: {name}.</b> {cap}</figcaption></figure>' for lv, name, svg, cap in looks)
     main = f"""<main>
 <section class="h5" aria-label="Introduction"><div class="wrap">
   <div>
     <h1>Understand the CFA. Then the formulas remember themselves.</h1>
-    <p class="lead">First Principles teaches the CFA Program from the small number of ideas that the rest of the curriculum is built on. Each topic is reduced to those ideas, drawn, and rebuilt step by step, so that a formula is something you can derive and check rather than something you have to recall.</p>
-    <div class="actions"><a class="btn" href="prerequisites.html">Start the prerequisites course</a><a class="btn line" href="#method">Read how the method works</a></div>
+    <p class="lead">Every topic is taken back to the few ideas it is built on, drawn as a picture, and rebuilt one step at a time.</p>
+    <div class="actions"><a class="btn" href="prerequisites.html">See the courses</a><a class="btn line" href="#method">How the method works</a></div>
   </div>
-  <figure class="hfig">
-    <p class="ht">The Herfindahl–Hirschman Index, drawn instead of memorised</p>
-    <p class="hs">The index is the sum of the squared market shares of the firms in a market.</p>
-    {hhi}
-    <p class="hx tot">A squared share is an area. The index is therefore the area the firms cover, and the picture shows at once why one large firm raises it far more than several small ones: here the two largest firms account for 2,500 of the 3,000 points.</p>
-  </figure>
+  <figure class="hstack">{stack}</figure>
 </div></section>
 
-<section class="s5 prose5" id="method"><div class="wrap">
-  <h2>What first-principles learning means</h2>
-  <p>A first principle is a statement that cannot be derived from anything simpler within the subject: money available today is worth more than the same amount later; assets equal liabilities plus equity; two assets with identical cash flows must have the same price. Most of the CFA curriculum follows from a few statements of this kind. Learning from first principles means starting from them, deriving each result in turn, and only then giving the result its name and formula.</p>
-  <p>The alternative, which most candidates fall into under time pressure, is to learn each formula as a separate fact. The two approaches can produce the same score on a Level I mock. They differ in what remains six months later, and in how much of Level I is still usable when Level II and Level III build on it.</p>
-
-  <h2>What the research says about learning this way</h2>
-  <div class="find">
-    <div><h3>Meaning is retained; wording is not</h3><p>Memory depends on how deeply material is processed when it is learned: material processed for its meaning is retained far better than material processed for its surface form (Craik and Lockhart, 1972). In studies of text memory, readers lost the exact wording within days, while their understanding of the situation described showed little forgetting over the same period (Kintsch, Welsch, Schmalhofer and Zimny, 1990). A formula held as a string of symbols behaves like wording. A formula held as the consequence of an idea behaves like understanding.</p></div>
-    <div><h3>Experts organise knowledge by principle</h3><p>Asked to sort physics problems, novices grouped them by surface features such as inclined planes or springs; experts grouped them by the principle that solves them, such as conservation of energy (Chi, Feltovich and Glaser, 1981). The CFA examinations reward the expert's organisation: a Level II item set rarely announces which model it needs, and a Level III case never does.</p></div>
-    <div><h3>What you already know largely determines what you will know</h3><p>A meta-analysis of 493 studies found that prior knowledge correlates at about 0.53 with knowledge after further instruction (Simonsmeier, Flaig, Deiglmayr, Schalk and Schneider, 2021). The same study is a useful caution: prior knowledge does not by itself make the next gain larger. Its value lies in the starting point it gives you, which is why the quality of Level I learning matters so much for Levels II and III.</p></div>
-    <div><h3>Relearning is faster than learning</h3><p>Ebbinghaus (1885) showed that material which can no longer be recalled is still relearned in markedly less time than it took to learn originally. Bjork and Bjork (1992) explain the effect by separating how well something is stored from how easily it can be retrieved at a given moment: well-stored knowledge returns quickly with a little practice. Most of the revision for Levels II and III is relearning Level I. How quickly it returns depends on how it was stored the first time.</p></div>
-    <div><h3>Organised knowledge leaves room to think</h3><p>Working memory holds only a few items at once. Knowledge organised into schemas is handled as a single unit, leaving capacity for the problem itself (Sweller, 1988). In a Level II vignette that capacity goes to reading the case, rather than to reconstructing a formula from memory.</p></div>
+<section class="s5" id="method"><div class="wrap split">
+  <div>
+    <h2>Why understanding saves time</h2>
+    <p>Each level of the CFA Program builds on the one before. A formula you memorised fades within weeks, and you learn it again before the next exam. An idea you understood stays, and the next level adds to it.</p>
+    <ol class="steps3">
+      <li><b>Take it apart.</b> Reduce a topic to the ideas it rests on.</li>
+      <li><b>Rebuild it with a picture.</b> Add one step at a time and check that each follows.</li>
+      <li><b>Test it like the exam.</b> Answer exam-style questions on what you have just built.</li>
+    </ol>
   </div>
-  <p class="caveat">No study has yet measured how many hours CFA candidates save by learning in one way rather than another, so we do not quote a figure. The research above explains the mechanism: knowledge stored as principles is retained longer, relearned faster and recognised in unfamiliar questions, and each of these reduces the time needed to prepare for the next level.</p>
+  <figure class="figure" style="margin:0"><div class="stage">{figures.forgetting()}</div><figcaption>What you still know over the months between exams. The red line is relearned before each level; the blue line is built on.</figcaption></figure>
 </div></section>
 
-<section class="s5 mist prose5"><div class="wrap">
-  <h2>One principle, three levels</h2>
-  <p>The clearest way to see the effect is to follow one principle, present value, through the three examinations. The same bond appears in each example below.</p>
-  <figure class="chain">{chain}</figure>
-  <div class="lvx">
-    <div>
-      <h3>Level I: the price and duration of a bond</h3>
-      <p>A three-year bond pays an annual coupon of 5 per 100 of face value. At a yield of 4%, its price is the present value of its three payments:</p>
-      <p class="eq">\\[ P = \\frac{{5}}{{1.04}} + \\frac{{5}}{{1.04^2}} + \\frac{{105}}{{1.04^3}} = 102.78 \\]</p>
-      <p>Its Macaulay duration is the average time to each payment, weighted by that payment's share of the price, which gives 2.86 years. A candidate who has derived duration this way knows why it is shorter than the maturity, why it falls as the coupon rises, and why a longer bond is more sensitive to a change in yield. None of these needs to be memorised separately.</p>
-    </div>
-    <div>
-      <h3>Level II: the value of an interest rate swap</h3>
-      <p>Suppose the same 5% fixed rate was agreed on a three-year swap with a notional of 100, and rates have since fallen to 4%. Receiving fixed and paying floating is equivalent to holding a fixed-rate bond and having issued a floating-rate note. On a reset date the floating-rate note is worth par.</p>
-      <p class="eq">\\[ V_{{\\text{{receive fixed}}}} = 102.78 - 100 = 2.78 \\]</p><p>per 100 of notional.</p>
-      <p>The Level II reading adds terminology and the treatment of dates between resets, but no new principle. For a candidate who memorised the Level I bond formula, swap valuation is a new procedure to learn. For one who derived it, it is the same calculation applied to a different contract.</p>
-    </div>
-    <div>
-      <h3>Level III: immunising a liability</h3>
-      <p>A pension fund must pay 1,000,000 in three years. At a 4% yield the present value of that payment is 888,996. The fund holds bonds with a present value of 888,996, a Macaulay duration of three years and a convexity slightly above that of the liability.</p>
-      <p>The condition works because of the Level I result: when yields change, the change in the bonds' price and the change in the income from reinvesting their coupons move in opposite directions and offset at the duration. The Level III question asks the candidate to recommend and justify a portfolio. A candidate who understands that offset can write the justification; one who has memorised "match the durations" can only repeat the rule.</p>
-    </div>
-  </div>
+<section class="s5 mist"><div class="wrap">
+  <h2>What each level looks like</h2>
+  <p class="sub">The same idea, present value, at three depths.</p>
+  <div class="looks">{look_html}</div>
 </div></section>
 
 <section class="s5"><div class="wrap">
-  <h2>Where to begin</h2>
-  <div class="paths">
-    <a href="prerequisites.html"><b>If you are new to finance</b><span>The prerequisites course covers the accounting and economics that the CFA Program assumes, one idea at a time, with a diagram and worked examples in each lesson.</span><em>Open the course</em></a>
-    <a href="blog-cfa-level-differences.html"><b>If you are choosing when to start</b><span>How the three examinations differ in what they test, how they are set and how long candidates typically spend on each.</span><em>Compare the levels</em></a>
-    <a href="cfa-dates-fees.html"><b>If you are about to register</b><span>Examination windows, fees and registration deadlines for 2027, as published by CFA Institute.</span><em>See dates and fees</em></a>
-  </div>
+  <h2>Start with the foundations</h2>
+  <p class="sub">Two courses cover the accounting and economics that all three levels assume.</p>
+  <div class="ccards">{course_card("Financial Statement Analysis", pre)}{course_card("Economics", pre)}</div>
+  <ul class="alsos">
+    <li><a href="cfa-level-1-practice-questions.html">Level I exam-like questions</a></li>
+    <li><a href="cfa-program.html">The three CFA levels</a></li>
+    <li><a href="blog.html">Guides</a></li>
+    <li><a href="cfa-tutor.html">1-to-1 sessions</a></li>
+  </ul>
 </div></section>
 
-<section class="s5 mist" id="about"><div class="wrap about5">
-  <div>
-    <h2>Who writes First Principles</h2>
-    <p style="font-size:1.1rem;margin:.6rem 0 0">The lessons, diagrams and questions are written by {NAME}.</p>
-    <ul>
-      <li>MSc in Quantitative Finance, Frankfurt School of Finance &amp; Management</li>
-      <li>Fixed income index management in Frankfurt</li>
-      <li>CFA Level III candidate</li>
-    </ul>
-    <p style="margin-top:1rem">Questions and corrections are welcome at <a href="mailto:{email}">{email}</a>.</p>
-  </div>
-  <div class="checks">
-    <div><b>Sources</b>Examination facts are taken from CFA Institute's published pages and were last checked on {CHECKED}. Other figures name their source and the date they were retrieved.</div>
-    <div><b>Original material</b>Every explanation, diagram and question on this site is written here. No text is taken from the CFA Program curriculum.</div>
-  </div>
-</div></section>
-
-<section class="s5 refs"><div class="wrap">
-  <h2>References</h2>
-  <ol>
-    <li>Bjork, R. A., and Bjork, E. L. (1992). A new theory of disuse and an old theory of stimulus fluctuation. In A. Healy, S. Kosslyn and R. Shiffrin (eds.), <i>From Learning Processes to Cognitive Processes: Essays in Honor of William K. Estes</i>, vol. 2, 35–67. Erlbaum.</li>
-    <li>Chi, M. T. H., Feltovich, P. J., and Glaser, R. (1981). Categorization and representation of physics problems by experts and novices. <i>Cognitive Science</i>, 5(2), 121–152.</li>
-    <li>Craik, F. I. M., and Lockhart, R. S. (1972). Levels of processing: A framework for memory research. <i>Journal of Verbal Learning and Verbal Behavior</i>, 11(6), 671–684.</li>
-    <li>Ebbinghaus, H. (1885). <i>Über das Gedächtnis</i>. Duncker &amp; Humblot. English translation: <i>Memory: A Contribution to Experimental Psychology</i> (1913).</li>
-    <li>Kintsch, W., Welsch, D., Schmalhofer, F., and Zimny, S. (1990). Sentence memory: A theoretical analysis. <i>Journal of Memory and Language</i>, 29(2), 133–159.</li>
-    <li>Simonsmeier, B. A., Flaig, M., Deiglmayr, A., Schalk, L., and Schneider, M. (2021). Domain-specific prior knowledge and learning: A meta-analysis. <i>Educational Psychologist</i>. doi:10.1080/00461520.2021.1939700</li>
-    <li>Sweller, J. (1988). Cognitive load during problem solving: Effects on learning. <i>Cognitive Science</i>, 12(2), 257–285.</li>
-  </ol>
+<section class="s5 mist" id="about"><div class="wrap">
+  <h2>Who writes First Principles</h2>
+  <p class="sub" style="margin-bottom:.4rem">{NAME} works in fixed income index management in Frankfurt and holds an MSc in Quantitative Finance from the Frankfurt School of Finance &amp; Management. He writes the lessons, draws the diagrams and answers questions at <a href="mailto:{email}">{email}</a>.</p>
 </div></section>
 </main>"""
     org = {"@context": "https://schema.org", "@graph": [
         {**PUBLISHER, "@id": f"{SITE}/#org", "founder": AUTHOR,
-         "description": "CFA Program lessons built from first principles: free guides, practice questions, a prerequisites course and a video course opening in 2027."},
+         "description": "CFA Program lessons built from first principles: prerequisites courses, exam-like questions and guides to every level."},
         {"@type": "WebSite", "@id": f"{SITE}/#site", "url": f"{SITE}/", "name": "First Principles", "publisher": {"@id": f"{SITE}/#org"}, "inLanguage": "en"}]}
-    page("index.html", "First Principles: CFA Level I, II and III course, practice questions and free study guides",
-         "A CFA course built from first principles: 100 free Level I practice questions, a 50-lesson prerequisites course, guides to every level, exam dates and fees, and country guides. Video lessons open in 2027.",
-         main, active="index.html", image="hero-poster.jpg", extra_head='<script type="application/ld+json">' + json.dumps(org) + "</script>")
+    page("index.html", "First Principles: the CFA Program taught from first principles",
+         "CFA Level I, II and III taught from the few ideas each topic is built on: courses in financial statement analysis and economics, exam-like questions and guides to every level.",
+         main, active="index.html", image="hero-poster.jpg", extra_head='<script type="application/ld+json">' + json.dumps(org) + '</script><script src="course.js?v=19" defer></script>')
 
 
 if __name__ == "__main__":

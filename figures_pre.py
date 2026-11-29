@@ -948,3 +948,62 @@ def difficulty_matrix():
         s.rect(X(lo), y + 2, X(hi) - X(lo), 15, c, 0.9, 0.2 + i * 0.1, cls="gx")
     s.text("share of the Level I exam, 2027", (x0 + x1) / 2, 326, 11, DIM, "middle", True, cls="")
     return s.svg()
+
+
+# ---------------------------------------------------------------- home: what each level looks like
+def _bond_p(y):
+    return sum(5 / (1 + y) ** t for t in range(1, 11)) + 100 / (1 + y) ** 10
+
+
+def look_l1():
+    s = S(480, 300, "Level I: the price of a ten-year 5% bond against its yield. Price falls as the yield rises, and the curve bends upward, which is convexity")
+    x0, y0, x1, y1 = frame(s, "yield", "price", 54, 262, 462, 30)
+    X = lambda y: x0 + y / 0.14 * (x1 - x0); Y = lambda p: y0 - (p - 40) / 120 * (y0 - y1)
+    s.curve(_bond_p, 0.0, 0.14, X, Y, color=BLUE, width=2.8, t=0.2)
+    p0 = _bond_p(0.05); d = 7.72 / 1.05
+    s.curve(lambda y: p0 * (1 - d * (y - 0.05)), 0.0, 0.12, X, Y, color=SOFT, width=1.6, t=1.2, dash="5 4")
+    s.dot(X(0.05), Y(p0), 6, INK, 1.0)
+    s.text("price 100 at a 5% yield", X(0.05) + 10, Y(p0) - 10, 12, INK, t=1.1)
+    s.text("duration: the slope of the line", X(0.004), Y(52), 12, SOFT, t=1.6)
+    s.text("convexity: the curve stays above the line", X(0.14), Y(150), 12, BLUE, "end", t=2.0)
+    for v in (0.04, 0.08, 0.12):
+        s.text(f"{v:.0%}", X(v), y0 + 16, 11, DIM, "middle", cls="")
+    return s.svg()
+
+
+def look_l2():
+    s = S(480, 300, "Level II: a receive-fixed swap is a fixed-rate bond worth 102.78 minus a floating-rate note worth 100, so the swap is worth 2.78")
+    base, k = 250, 1.9
+    s.raw(f'<line x1="40" y1="{base}" x2="440" y2="{base}" stroke="{RULE}"/>')
+    s.rect(80, base - 102.78 * k, 100, 102.78 * k, BLUE, 0.85, 0.2)
+    s.text("fixed-rate bond", 130, base + 20, 12, SOFT, "middle", cls="")
+    s.text("102.78", 130, base - 102.78 * k - 8, 14, INK, "middle", t=0.5)
+    s.rect(230, base - 100 * k, 100, 100 * k, SOFT, 0.55, 0.8)
+    s.text("floating-rate note", 280, base + 20, 12, SOFT, "middle", cls="")
+    s.text("100 at reset", 280, base - 100 * k - 8, 14, INK, "middle", t=1.0)
+    s.rect(370, base - 2.78 * k * 6, 50, 2.78 * k * 6, TEAL, 0.9, 1.6)
+    s.text("swap = 2.78", 395, base - 2.78 * k * 6 - 8, 14, TEAL, "middle", t=1.9)
+    s.text("(scaled up)", 395, base + 20, 11, DIM, "middle", True, cls="")
+    s.text("receive fixed = own the bond, owe the note", 240, 26, 13, SOFT, "middle", t=0.1)
+    return s.svg()
+
+
+def look_l3():
+    s = S(480, 300, "Level III: an immunised portfolio. The surplus of assets over the liability is zero at today's yield and positive if yields move either way, because the assets are more convex")
+    x0, y0, x1, y1 = frame(s, "change in yield (percentage points)", "surplus (thousands)", 64, 262, 462, 30)
+    pv = 1e6 / 1.04 ** 3; w = 7 / 9
+    L = lambda y: 1e6 / (1 + y) ** 3
+    A = lambda y: pv * w * (1.04 / (1 + y)) + pv * (1 - w) * (1.04 / (1 + y)) ** 10
+    S_ = lambda dy: (A(0.04 + dy) - L(0.04 + dy)) / 1000
+    X = lambda dy: x0 + (dy + 0.03) / 0.06 * (x1 - x0)
+    top = max(S_(-0.03), S_(0.03)) * 1.1
+    Y = lambda v: y0 - 30 - v / top * (y0 - 30 - y1)
+    s.raw(f'<line x1="{x0}" x2="{x1}" y1="{Y(0):.1f}" y2="{Y(0):.1f}" stroke="{RULE}" stroke-width="1.5"/>')
+    s.curve(S_, -0.03, 0.03, X, Y, color=TEAL, width=3, t=0.3)
+    s.dot(X(0), Y(0), 6, INK, 1.2)
+    s.text("today: assets = liability,", X(0), Y(top * 0.62), 12, INK, "middle", t=1.4); s.text("with the same duration", X(0), Y(top * 0.62) + 16, 12, INK, "middle", t=1.4)
+    s.text(f"+{S_(-0.03):.0f}", X(-0.03) + 6, Y(S_(-0.03)) + 4, 12, TEAL, t=1.8)
+    s.text(f"+{S_(0.03):.0f}", X(0.03) - 6, Y(S_(0.03)) + 4, 12, TEAL, "end", t=1.8)
+    for v in (-0.02, 0, 0.02):
+        s.text(f"{v * 100:+.0f}" if v else "0", X(v), y0 + 16, 11, DIM, "middle", cls="")
+    return s.svg()

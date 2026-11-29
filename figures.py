@@ -41,7 +41,8 @@ class S:
         self.p.append(f'<rect class="{cls}" style="--t:{t}s" x="{x:.1f}" y="{y:.1f}" width="{max(w, 0):.1f}" height="{max(h, 0):.1f}" fill="{fill}" fill-opacity="{op}"{sk}/>')
         return self
 
-    def dot(self, x, y, r=5, fill=YEL, t=0.0):
+    def dot(self, x, y, r=5, fill=BLUE, t=0.0):
+        fill = INK if fill == YEL else fill   # Nov 2026: no yellow dots anywhere
         self.p.append(f'<circle class="f" style="--t:{t}s" cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{fill}"/>'); return self
 
     def box(self, x, y, w, h, label, stroke=BLUE, fill="none", size=14, t=0.0, color=INK, sub=None):
@@ -345,7 +346,7 @@ def review_loop():
     P = [(gx0 + 20 + i * 38, Y(v)) for i, v in enumerate(sc)]
     s.line(P, YEL, 2.2, 1.0)
     for i, (x, y) in enumerate(P):
-        s.dot(x, y, 4, YEL, 1.1 + i * 0.15)
+        s.dot(x, y, 4, INK, 1.1 + i * 0.15)
         s.text(str(i + 1), x, gy0 + 15, 11, DIM, "middle", cls="")
     return s.svg()
 
@@ -394,9 +395,9 @@ def forgetting():
     s.curve(lambda m: 0.95 * (0.55 + 0.45 * math.exp(-m / 8)) + 0.04 * min(m, 30) / 30, 0, 30, X, Y, n=200, color=BLUE, width=2.6, t=0.9)
     for i, (m, lab) in enumerate([(10, "Level II"), (20, "Level III")]):
         s.line([(X(m), y0), (X(m), y1)], RULE, 1, 1.4 + i * 0.2, dash="3 4")
-        s.text(lab, X(m) + 4, y1 + 12, 12, DIM, italic=True, t=1.5 + i * 0.2)
-    s.text("memorised: re-learn each time", X(3.2), Y(0.22), 13, RED, italic=True, t=1.2)
-    s.text("understood: stays, and builds", x1, Y(0.66), 13, BLUE, "end", True, t=1.9)
+        s.text(lab, X(m) + 4, y0 - 6, 12, DIM, italic=True, t=1.5 + i * 0.2)
+    s.text("memorised: relearned before each level", x1, y1 + 2, 13, RED, "end", t=1.2)
+    s.text("understood: stays, and builds", x1, y1 + 20, 13, BLUE, "end", t=1.9)
     return s.svg()
 
 
@@ -760,7 +761,7 @@ def market_spectrum():
     s.line([(40, 120), (600, 120)], DIM, 1.4)
     for i, (a, b) in enumerate(names):
         x = 40 + i * 186.6
-        s.dot(x, 120, 7, [TEAL, BLUE, BLUE, YEL][i], i * 0.25)
+        s.dot(x, 120, 7, [TEAL, BLUE, BLUE, INK][i], i * 0.25)
         s.text(a, x, 95 if i % 2 == 0 else 160, 14, INK, "middle" if 0 < i < 3 else ("start" if i == 0 else "end"), t=i * 0.25)
         s.text(b, x, 113 if i % 2 == 0 else 178, 12, SOFT, "middle" if 0 < i < 3 else ("start" if i == 0 else "end"), True, t=i * 0.25)
     s.text("pricing power rises →", 600, 40, 13, DIM, "end", True, cls="")
@@ -966,7 +967,7 @@ def dep_methods():
     for t in range(6):
         db.append((X(t), Y(max(v, 100)))); v = max(v * 0.6, 100)
     s.line(sl, BLUE, 2.4, 0.1); s.line(db, YEL, 2.4, 0.8)
-    for i, (x, y) in enumerate(db): s.dot(x, y, 4, YEL, 0.9 + i * 0.12)
+    for i, (x, y) in enumerate(db): s.dot(x, y, 4, INK, 0.9 + i * 0.12)
     s.text("straight-line", X(3.2), Y(1000 - 180 * 3.2) - 10, 13, BLUE, italic=True, t=1.0)
     s.text("double-declining", X(1.4), Y(500), 13, YEL, italic=True, t=1.5)
     return s.svg()

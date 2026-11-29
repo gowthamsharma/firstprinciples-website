@@ -67,13 +67,41 @@
   /* ---------- course dashboard ---------- */
   var dash = document.querySelector(".cdash");
   function summary(d) {
-    var rows = document.querySelectorAll(".cmod li[data-s]"), total = rows.length || 50, done = 0, sum = 0, n = 0;
+    var rows = document.querySelectorAll(".cmod li[data-s]"), total = (dash && dash.getAttribute("data-total")) ? +dash.getAttribute("data-total") : (rows.length || 50), done = 0, sum = 0, n = 0;
     Object.keys(d.lessons).forEach(function (k) { var r = d.lessons[k]; sum += r.best / (r.of || 3); n++; if (passed(r.best, r.of)) done++; });
     var avg = n ? sum / n * 100 : 0;                // average over lessons taken
     var avgAll = sum / total * 100;                  // for the grade, lessons not taken count as zero
     var test = d.test ? d.test.best / d.test.of * 100 : null;
     var grade = n ? 0.7 * avgAll + 0.3 * (test || 0) : null;
     return { total: total, done: done, avg: avg, test: test, grade: grade, attempted: n };
+  }
+  var dAll = load();
+  document.querySelectorAll(".outline li[data-s]").forEach(function (li) {
+    var r = dAll.lessons[li.getAttribute("data-s")]; if (r && passed(r.best, r.of)) li.classList.add("done");
+  });
+  document.querySelectorAll(".cprog[data-lessons]").forEach(function (box) {
+    var list = box.getAttribute("data-lessons").split(","), done = 0, next = null, any = false;
+    list.forEach(function (s) { var r = dAll.lessons[s]; if (r) any = true; if (r && passed(r.best, r.of)) done++; else if (!next) next = s; });
+    box.querySelector(".cp-bar i").style.width = (done / list.length * 100).toFixed(1) + "%";
+    box.querySelector(".cp-t b").textContent = done;
+    var c = box.querySelector("[data-cont]");
+    if (c) {
+      if (!next) { c.textContent = "Course complete: review any lesson"; }
+      else { c.href = next + ".html"; if (any) c.textContent = "Continue where you stopped"; }
+    }
+  });
+  if (document.querySelector(".cmod") && !dash) {
+    document.querySelectorAll(".cmod").forEach(function (mod) {
+      var c = 0, lis = mod.querySelectorAll("li[data-s]");
+      lis.forEach(function (li) {
+        var r = dAll.lessons[li.getAttribute("data-s")], st = li.querySelector(".cs");
+        if (!r) return;
+        if (passed(r.best, r.of)) { c++; li.classList.add("done"); st.textContent = r.best + "/" + (r.of || 3); }
+        else { li.classList.add("tried"); st.textContent = r.best + "/" + (r.of || 3) + " · retry"; }
+      });
+      var mp = mod.querySelector(".cmp"); mp.textContent = c + " / " + lis.length;
+      if (c === lis.length) { mp.classList.add("full"); mod.classList.add("full"); } else if (c) mod.classList.add("some");
+    });
   }
   if (dash) {
     var d = load(), S = summary(d), q = function (k) { return document.querySelector('[data-k="' + k + '"]'); };
@@ -96,7 +124,7 @@
     var order = Array.prototype.map.call(document.querySelectorAll(".cmod li[data-s]"), function (li) { return li; });
     var nextLi = order.filter(function (li) { var r = d.lessons[li.getAttribute("data-s")]; return !r || !passed(r.best, r.of); })[0];
     var cont = q("cont");
-    if (nextLi) {
+    if (!cont) {} else if (nextLi) {
       var a = nextLi.querySelector("a");
       cont.href = a.getAttribute("href");
       cont.textContent = S.attempted ? "Continue: lesson " + +nextLi.querySelector(".cn").textContent : "Start lesson 1";

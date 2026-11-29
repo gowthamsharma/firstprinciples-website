@@ -206,7 +206,7 @@
         g.appendChild(el("line", { x1: X(0), y1: Y(100), x2: X(100), y2: Y(0), stroke: C.blue, "stroke-width": 2.4 }));
         g.appendChild(el("circle", { cx: X(50), cy: Y(50), r: 3, fill: C.dim }));
         g.appendChild(T("unit elastic", X(50) + 8, Y(50) - 6, { italic: true }));
-        g.appendChild(el("circle", { cx: X(Q), cy: Y(P), r: 6, fill: C.yellow }));
+        g.appendChild(el("circle", { cx: X(Q), cy: Y(P), r: 6, fill: C.ink }));
         g.appendChild(T("revenue = " + fmt(P * Q), x0 + 10, y0 - 10, { fill: C.ink }));
         g.appendChild(T("elastic", X(12), Y(80), { italic: true })); g.appendChild(T("inelastic", X(80), Y(14), { italic: true }));
         var verdict = E > 1.02 ? "elastic, so a small price cut would raise revenue" : E < 0.98 ? "inelastic, so a small price rise would raise revenue" : "unit elastic, so revenue is at its maximum";
@@ -296,7 +296,7 @@
         var cv = price, pts = [[X(0), Y(cv)]], ie1 = cv * r;
         for (t = 1; t <= n; t++) { cv = cv + cv * r - c; pts.push([X(t), Y(cv)]); }
         g.appendChild(el("polyline", { points: pts.map(function (p) { return p.join(","); }).join(" "), fill: "none", stroke: C.blue, "stroke-width": 2.6 }));
-        pts.forEach(function (p, i) { g.appendChild(el("circle", { cx: p[0], cy: p[1], r: i === 0 ? 6 : 3.5, fill: i === 0 ? C.yellow : C.blue })); g.appendChild(T(String(i), p[0], y0 + 18, { anchor: "middle" })); });
+        pts.forEach(function (p, i) { g.appendChild(el("circle", { cx: p[0], cy: p[1], r: i === 0 ? 6 : 3.5, fill: i === 0 ? C.ink : C.blue })); g.appendChild(T(String(i), p[0], y0 + 18, { anchor: "middle" })); });
         var kind = Math.abs(price - face) < 0.5 ? "at par" : price < face ? "at a discount" : "at a premium";
         f.out.innerHTML = "Market rate " + fmt(r * 100, 1) + "% vs 5% coupon: issued " + kind + " for <b>" + fmt(price, 1) + "</b>. Year-1 interest expense = " + fmt(r * 100, 1) + "% × " + fmt(price, 1) + " = " + fmt(ie1, 1) + ", cash coupon 50, so the carrying amount moves by " + fmt(ie1 - c, 1) + " towards 1,000.";
       }
@@ -370,7 +370,7 @@
         '<text x="82" y="114" font-size="10" fill="' + C.t + '">−1σ</text><text x="116" y="114" font-size="10" fill="' + C.t + '">μ</text><text x="150" y="114" font-size="10" fill="' + C.t + '">+1σ</text><text x="120" y="70" font-size="13" text-anchor="middle" fill="' + C.b + '" font-weight="700">?</text>');
     })(),
     grow: svg(240, 120, [0, 1, 2, 3, 4, 5].map(function (k) { var h = 50 * Math.pow(1.05, k) * 1.25; return '<rect x="' + (20 + k * 36) + '" y="' + (106 - h) + '" width="24" height="' + h + '" fill="' + (k === 5 ? C.y : C.s) + '"/><text x="' + (32 + k * 36) + '" y="118" font-size="10" text-anchor="middle" fill="' + C.t + '">' + k + "</text>"; }).join("")),
-    pv: svg(240, 120, '<line x1="30" x2="210" y1="70" y2="70" stroke="' + C.t + '" stroke-width="2"/><circle cx="30" cy="70" r="5" fill="' + C.b + '"/><circle cx="210" cy="70" r="5" fill="' + C.y + '"/><text x="30" y="98" text-anchor="middle" font-size="11" fill="' + C.t + '">today</text><text x="210" y="98" text-anchor="middle" font-size="11" fill="' + C.t + '">1 year</text><text x="210" y="56" text-anchor="middle" font-size="13" fill="#102742" font-weight="700">1,100</text><text x="30" y="56" text-anchor="middle" font-size="13" fill="' + C.b + '" font-weight="700">?</text><path d="M195,40 Q120,10 45,40" fill="none" stroke="' + C.b + '" stroke-width="1.5" marker-end="url(#ah)"/><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="' + C.b + '"/></marker></defs><text x="120" y="22" text-anchor="middle" font-size="10" fill="' + C.t + '">discount at 10%</text>'),
+    pv: svg(240, 120, '<line x1="30" x2="210" y1="70" y2="70" stroke="' + C.t + '" stroke-width="2"/><circle cx="30" cy="70" r="5" fill="' + C.b + '"/><circle cx="210" cy="70" r="5" fill="' + C.b + '"/><text x="30" y="98" text-anchor="middle" font-size="11" fill="' + C.t + '">today</text><text x="210" y="98" text-anchor="middle" font-size="11" fill="' + C.t + '">1 year</text><text x="210" y="56" text-anchor="middle" font-size="13" fill="#102742" font-weight="700">1,100</text><text x="30" y="56" text-anchor="middle" font-size="13" fill="' + C.b + '" font-weight="700">?</text><path d="M195,40 Q120,10 45,40" fill="none" stroke="' + C.b + '" stroke-width="1.5" marker-end="url(#ah)"/><defs><marker id="ah" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 Z" fill="' + C.b + '"/></marker></defs><text x="120" y="22" text-anchor="middle" font-size="10" fill="' + C.t + '">discount at 10%</text>'),
     spread: svg(240, 120, (function () {
       var a = [112, 116, 120, 121, 124, 128, 118], b = [60, 85, 102, 130, 150, 172, 190], o = '<text x="8" y="40" font-size="12" fill="#102742" font-weight="700">A</text><text x="8" y="90" font-size="12" fill="#102742" font-weight="700">B</text><line x1="24" x2="232" y1="36" y2="36" stroke="' + C.l + '"/><line x1="24" x2="232" y1="86" y2="86" stroke="' + C.l + '"/>';
       a.forEach(function (x) { o += '<circle cx="' + x + '" cy="36" r="5" fill="' + C.s + '"/>'; }); b.forEach(function (x) { o += '<circle cx="' + x + '" cy="86" r="5" fill="' + C.b + '"/>'; }); return o; })()),

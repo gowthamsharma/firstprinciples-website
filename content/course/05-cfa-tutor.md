@@ -41,7 +41,7 @@ The session runs on a video call. You need a camera only if you want one; a work
 
 ## Who you'll talk to
 
-Gowtham Kumar writes every guide on this site. He works in fixed-income index management in Frankfurt, holds an MSc in Quantitative Finance from Frankfurt School of Finance & Management, has passed FRM Part I, and is a CFA Level III candidate. He has written the [100 practice questions](cfa-level-1-practice-questions.html), the [formula sheets](blog-cfa-level-1-formula-sheet.html) and the [retake guide](blog-failed-cfa-level-1.html) on this site.
+Gowtham Kumar writes every guide on this site. He works in fixed-income index management in Frankfurt, holds an MSc in Quantitative Finance from Frankfurt School of Finance & Management and has passed FRM Part I.
 
 ## Price and booking
 

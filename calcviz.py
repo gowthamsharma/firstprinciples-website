@@ -55,7 +55,7 @@ def tl(n, flows, title="", unit="", h=226):
             if u is None:
                 continue
             if up is None:  # unknown value sits on the line as a pulsing ring
-                s.raw(f'<circle class="f" style="--t:{tt + d}s" cx="{x:.1f}" cy="{ym:.1f}" r="9" fill="none" stroke="{YEL}" stroke-width="2.4"/>')
+                s.raw(f'<circle class="f" style="--t:{tt + d}s" cx="{x:.1f}" cy="{ym:.1f}" r="9" fill="none" stroke="{BLUE}" stroke-width="2.4"/>')
             elif up:
                 s.arrow(x, ym - 6, x, ym - 48, col, tt + d, 2.4)
             else:
@@ -96,7 +96,7 @@ def path(vals, labels=None, geo=None, title="", fmt="{:.3f}", smooth=False, h=H,
             for i, (x, y) in enumerate(pts):
                 if labels[i]:
                     s.text(labels[i], x, yb + 20, 11, DIM, "middle", cls="")
-        s.dot(*pts[-1], 5, YEL, 1.6)
+        s.dot(*pts[-1], 5, INK, 1.6)
         s.text(fmt.format(vals[-1]), pts[-1][0] - 8, pts[-1][1] - 12, 13, YEL, "end", t=1.7)
     if note:
         s.text(note, x0 + 8, yb - 8, 13, YEL, "start", t=1.4)
@@ -141,7 +141,7 @@ def dots(n=10, r=3, title=""):
         for i in range(n):
             s.raw(f'<circle cx="{40 + i * 38:.1f}" cy="{y}" r="13" fill="none" stroke="{DIM}" stroke-width="1.4"/>')
         for i in combo:
-            s.raw(f'<circle class="f" style="--t:{t}s" cx="{40 + i * 38:.1f}" cy="{y}" r="10" fill="{col}"/>')
+            s.raw(f'<circle class="f" style="--t:{t}s" cx="{40 + i * 38:.1f}" cy="{y}" r="10" fill="{INK if col == YEL else col}"/>')
         s.text("pick " + ", ".join(str(c + 1) for c in combo), 420, y + 5, 14, col, t=t)
     s.text("… and so on: 120 different groups of 3", 320, 196, 14, INK, "middle", t=3.0)
     return s.svg()
@@ -173,7 +173,7 @@ def accrued(title=""):
     for x, lab in [(x0, "last coupon"), (x1, "next coupon")]:
         s.line([(x, ym - 7), (x, ym + 7)], DIM, 1.4, 0.05, cls="f")
         s.text(lab, x, ym + 26, 12, DIM, "middle", cls="")
-    s.dot(xs, ym, 6, YEL, 0.4)
+    s.dot(xs, ym, 6, INK, 0.4)
     s.text("settlement", xs, ym + 26, 12, YEL, "middle", t=0.5)
     s.line([(x0, ym - 22), (xs, ym - 22)], TEAL, 3, 0.7)
     s.text("t = 60 days", (x0 + xs) / 2, ym - 32, 13, TEAL, "middle", t=0.9)
