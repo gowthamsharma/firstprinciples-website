@@ -824,17 +824,37 @@
   }
   if (still) { sec.classList.add("static"); draw(1); return; }
   sec.classList.add("live");
+  /* Scroll only chooses the step; each movement then plays to its end on its own, so the scene always rests
+     in a clean state. Rest points: formula, three facts, cash flows, discounted, balanced, reused. */
+  var REST = (sec.getAttribute("data-rest") || "0,0.36,0.54,0.66,0.77,1").split(",").map(Number);
+  var cur = 0, from = 0, to = 0, t0 = 0, dur = 1, raf2 = 0;
+  function ease(x) { return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; }
+  function step(now) {
+    var x = Math.min(1, (now - t0) / dur);
+    cur = from + (to - from) * ease(x); draw(cur);
+    raf2 = x < 1 ? requestAnimationFrame(step) : 0;
+  }
+  function go(target) {
+    if (Math.abs(target - to) < 1e-4) return;
+    from = cur; to = target; t0 = performance.now();
+    dur = Math.min(2600, 700 + Math.abs(to - from) * 4200);      /* about a second per movement */
+    if (!raf2) raf2 = requestAnimationFrame(step);
+  }
   var ticking = false;
   function frame() {
     ticking = false;
     var r = sec.getBoundingClientRect(), span = sec.offsetHeight - window.innerHeight;
-    draw(Math.max(0, Math.min(1, -r.top / Math.max(1, span))));
+    var p = Math.max(0, Math.min(0.9999, -r.top / Math.max(1, span)));
+    go(REST[Math.floor(p * REST.length)]);
   }
   window.addEventListener("scroll", function () { if (!ticking) { ticking = true; requestAnimationFrame(frame); } }, { passive: true });
   window.addEventListener("resize", frame);
   steps.forEach(function (s) { s.addEventListener("click", function () {
-    var u = +s.getAttribute("data-u") + 0.02, span = sec.offsetHeight - window.innerHeight;
-    window.scrollTo({ top: window.scrollY + sec.getBoundingClientRect().top + span * u, behavior: "smooth" });
+    var u = +s.getAttribute("data-u"), k = 0;
+    REST.forEach(function (v, i) { if (v <= u + 1e-6) k = i; });
+    if (u > 0) for (var i = 0; i < REST.length; i++) if (REST[i] >= u) { k = i; break; }
+    var span = sec.offsetHeight - window.innerHeight;
+    window.scrollTo({ top: window.scrollY + sec.getBoundingClientRect().top + span * (k + 0.5) / REST.length, behavior: "smooth" });
   }); });
   draw(0); frame();
 })();

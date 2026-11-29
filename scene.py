@@ -74,7 +74,7 @@ def scene_svg(name):
         bx = X(t + 1)
         # ghost of the undiscounted cash flow
         out.append(f'<rect data-k="{_k(vis(DISC0, DISC0 + .03))}" x="{bx - 22}" y="{ay - h}" width="44" height="{h}" fill="none" stroke="{TEAL}" stroke-opacity=".45" stroke-dasharray="5 5"/>')
-        out.append(f'<g data-k="{_k([(0, bx, ay, 1, 0, 0), (GROW0, bx, ay, 1, 1, 0.001), (GROW1, bx, ay, 1, 1, 1), (DISC0, bx, ay, 1, 1, 1), (DISC1, bx, ay, 1, 1, r), (1, bx, ay, 1, 1, r)])}">'
+        out.append(f'<g data-k="{_k([(0, bx, ay, 1, 0, 0), (GROW0 - .005, bx, ay, 1, 0, 0), (GROW0, bx, ay, 1, 1, 0.001), (GROW1, bx, ay, 1, 1, 1), (DISC0, bx, ay, 1, 1, 1), (DISC1, bx, ay, 1, 1, r), (1, bx, ay, 1, 1, r)])}">'
                    f'<rect x="-22" y="{-h}" width="44" height="{h}" rx="3" fill="{TEAL}"/></g>')
     # fulcrum
     xd = X(D)
@@ -123,7 +123,7 @@ def scene_html():
     caps = "".join(f'<div class="fps-cap{" on" if i == 0 else ""}" data-u="{u}"><p class="fps-big">{big}</p><p class="fps-small">{small}</p></div>'
                    for i, (u, lab, big, small) in enumerate(STEPS))
     steps = "".join(f'<li data-u="{u}"{" class=on" if i == 0 else ""}>{lab}</li>' for i, (u, lab, big, small) in enumerate(STEPS))
-    return f"""<section class="fps" id="method" aria-labelledby="fps-h"><div class="fps-pin"><div class="wrap fps-in">
+    return f"""<section class="fps" id="method" aria-labelledby="fps-h" data-rest="0,{BREAK1},{GROW1},{DISC1},{BAL1},1"><div class="fps-pin"><div class="wrap fps-in">
   <div class="fps-head">
     <h2 id="fps-h"><span>First-principles learning</span> means breaking an idea down to what is certainly true, then rebuilding it yourself.</h2>
     <ol class="fps-steps">{steps}</ol>
