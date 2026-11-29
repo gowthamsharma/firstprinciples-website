@@ -823,40 +823,47 @@
     sec.style.setProperty("--u", u.toFixed(3));
   }
   if (still) { sec.classList.add("static"); draw(1); return; }
-  sec.classList.add("live");
-  /* Scroll only chooses the step; each movement then plays to its end on its own, so the scene always rests
-     in a clean state. Rest points: formula, three facts, cash flows, discounted, balanced, reused. */
+  sec.classList.add("auto");
+  /* The scene plays by itself while it is on screen: each movement eases to the next rest point, holds,
+     then moves on; after the last step it fades and starts again. A step chip jumps there and pauses. */
   var REST = (sec.getAttribute("data-rest") || "0,0.36,0.54,0.66,0.77,1").split(",").map(Number);
-  var cur = 0, from = 0, to = 0, t0 = 0, dur = 1, raf2 = 0;
+  var HOLD = [2600, 3400, 2200, 2400, 3000, 5200];
+  var cur = 0, idx = 0, raf2 = 0, tm = 0, onScreen = false, paused = false;
+  var svgs = sec.querySelectorAll(".fps-svg");
   function ease(x) { return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; }
-  function step(now) {
-    var x = Math.min(1, (now - t0) / dur);
-    cur = from + (to - from) * ease(x); draw(cur);
-    raf2 = x < 1 ? requestAnimationFrame(step) : 0;
+  function tween(to, done) {
+    cancelAnimationFrame(raf2);
+    var from = cur, t0 = performance.now(), dur = Math.min(2400, 900 + Math.abs(to - from) * 3500);
+    (function step(now) {
+      var x = Math.min(1, (now - t0) / dur); cur = from + (to - from) * ease(x); draw(cur);
+      if (x < 1) raf2 = requestAnimationFrame(step); else if (done) done();
+    })(t0);
   }
-  function go(target) {
-    if (Math.abs(target - to) < 1e-4) return;
-    from = cur; to = target; t0 = performance.now();
-    dur = Math.min(2600, 700 + Math.abs(to - from) * 4200);      /* about a second per movement */
-    if (!raf2) raf2 = requestAnimationFrame(step);
+  function schedule() {
+    clearTimeout(tm);
+    if (!onScreen || paused) return;
+    tm = setTimeout(function () {
+      if (idx < REST.length - 1) { idx++; tween(REST[idx], schedule); }
+      else {   /* fade out, reset, fade in, start again */
+        svgs.forEach(function (s) { s.style.opacity = 0; });
+        tm = setTimeout(function () { idx = 0; cur = 0; draw(0); svgs.forEach(function (s) { s.style.opacity = 1; }); schedule(); }, 600);
+      }
+    }, HOLD[idx]);
   }
-  var ticking = false;
-  function frame() {
-    ticking = false;
-    var r = sec.getBoundingClientRect(), span = sec.offsetHeight - window.innerHeight;
-    var p = Math.max(0, Math.min(0.9999, -r.top / Math.max(1, span)));
-    go(REST[Math.floor(p * REST.length)]);
-  }
-  window.addEventListener("scroll", function () { if (!ticking) { ticking = true; requestAnimationFrame(frame); } }, { passive: true });
-  window.addEventListener("resize", frame);
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(function (es) {
+      onScreen = es[0].isIntersecting;
+      if (onScreen) schedule(); else clearTimeout(tm);
+    }, { threshold: 0.45 }).observe(sec);
+  } else { onScreen = true; }
   steps.forEach(function (s) { s.addEventListener("click", function () {
     var u = +s.getAttribute("data-u"), k = 0;
-    REST.forEach(function (v, i) { if (v <= u + 1e-6) k = i; });
-    if (u > 0) for (var i = 0; i < REST.length; i++) if (REST[i] >= u) { k = i; break; }
-    var span = sec.offsetHeight - window.innerHeight;
-    window.scrollTo({ top: window.scrollY + sec.getBoundingClientRect().top + span * (k + 0.5) / REST.length, behavior: "smooth" });
+    for (var i = 0; i < REST.length; i++) if (REST[i] >= u) { k = i; break; }
+    if (u === 0) k = 0;
+    idx = k; tween(REST[k], function () { paused = false; HOLD[k] = Math.max(HOLD[k], 4000); schedule(); });
+    clearTimeout(tm);
   }); });
-  draw(0); frame();
+  draw(0); schedule();
 })();
 
 /* ---- "what each level looks like": one level at a time, advancing on its own while in view ---- */
