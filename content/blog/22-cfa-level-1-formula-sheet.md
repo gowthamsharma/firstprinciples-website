@@ -527,8 +527,7 @@ Reading a list of formulas doesn't make them stick. Recalling them does. So this
 - **Group them by idea**, not by chapter: most valuation formulas are "discount future cash", and most risk formulas are "variance plus a covariance term".
 - **Write the sheet from memory** once a week and check the gaps against this page, or use *Quiz me* at the top of this page, which keeps track for you.
 - **Understand the units**: a ratio of days to turnover, or of risk to return, is half the formula.
-- **Practise with numbers:** work through the [Level I practice questions](cfa-level-1-practice-questions.html) and the [BA II Plus guide](blog-ba-ii-plus-calculator-guide.html), which shows the calculator steps for the time value, cash flow and statistics formulas.
-- For the reasoning behind many of these, see the [prerequisite concepts](prerequisites.html).
+- **Practise with numbers:** work each formula on the calculator with exam-style figures until the keystrokes for time value, cash flows and statistics are automatic.
 
 ## Questions people ask
 

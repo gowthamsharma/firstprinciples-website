@@ -40,7 +40,6 @@ Registering for Level I is easy; being ready is not. Most people who fail Level 
 | Economics | Demand and supply, GDP, inflation, exchange rates | 1–2 weeks |
 | English | Timed practice with question banks from month one | Ongoing |
 
-Our free [prerequisite concepts](prerequisites.html) cover the accounting and economics foundations from the basics, and the [BA II Plus guide](blog-ba-ii-plus-calculator-guide.html) covers the calculator.
 
 ## A five-question warm-up
 

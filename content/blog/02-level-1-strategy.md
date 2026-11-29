@@ -54,7 +54,7 @@ From the practice block onwards, do questions in timed sets of 30 or more (45 mi
 | 17–18 | Mixed question practice, weakest topics first |
 | 19–24 | Full mock exams with review; ethics second pass |
 
-About 12–13 hours a week. Our free [Excel study planner](free-resources.html#planner) builds this for your dates.
+About 12–13 hours a week.
 
 ## Topic weights for 2027
 
@@ -73,7 +73,6 @@ About 12–13 hours a week. Our free [Excel study planner](free-resources.html#p
 
 See [the best order to study](blog-cfa-study-order.html) for why the plan runs in this sequence.
 
-[[retake]]
 
 ## Questions people ask
 

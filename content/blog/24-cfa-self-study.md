@@ -23,7 +23,7 @@ Classroom coaching is popular in many countries, from New York and London to Mum
 
 ## Self-study without a finance background
 
-Engineers, scientists and other non-finance candidates pass every year. Expect to spend **extra hours at Level I** on financial statement analysis, economics and fixed income. Build those foundations first; understanding them properly pays off at every later level. Our [prerequisite concepts](prerequisites.html) explain them from the basics.
+Engineers, scientists and other non-finance candidates pass every year. Expect to spend **extra hours at Level I** on financial statement analysis, economics and fixed income. Build those foundations first; understanding them properly pays off at every later level.
 
 ## How to pass first time
 
@@ -55,9 +55,6 @@ That is about **12–13 hours**, enough for 300 hours in six months. Adjust the 
 ## Free resources that are enough to start
 
 - The **CFA Institute curriculum, practice questions and mock exams**, included in your exam fee.
-- Our free [prerequisite concepts](prerequisites.html) for accounting and economics foundations.
-- The [online BA II Plus calculator guide](blog-ba-ii-plus-calculator-guide.html) for calculator skills.
-- Our free [Excel study planner](free-resources.html#planner) to keep you on schedule.
 
 ## Self-study vs coaching, honestly
 

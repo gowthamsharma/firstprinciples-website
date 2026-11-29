@@ -63,8 +63,8 @@ You qualify with 4,000 hours of work experience and/or higher education over at 
 
 ## The common plan for any non-finance candidate
 
-1. **Foundations first (4–8 weeks):** the three financial statements, accruals, basic economics and compounding. Our free [prerequisite concepts](prerequisites.html) are written for exactly this.
-2. **Calculator early:** learn time value and statistics on the [BA II Plus](blog-ba-ii-plus-calculator-guide.html) before you meet them in the curriculum.
+1. **Foundations first (4–8 weeks):** the three financial statements, accruals, basic economics and compounding.
+2. **Calculator early:** learn time value and statistics on the calculator before you meet them in the curriculum.
 3. **Then the normal Level I plan:** 300+ hours over five to six months, with mocks at the end. Check your readiness with our [self-check](blog-ready-for-cfa-level-1.html).
 4. **Build relevant experience** alongside the exams, so the charter is not delayed by the experience requirement.
 

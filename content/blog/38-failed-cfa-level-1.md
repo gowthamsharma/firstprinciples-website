@@ -50,14 +50,11 @@ Most candidates who fail studied hard. What usually went wrong is one of these:
 | 15–19 | Four to six full mocks, each followed by a full review | 15–20 |
 | 20 | Light review, formula sheet, ethics cases, exam-day logistics | 8 |
 
-That is roughly 250 hours: a little less than a first attempt, because you are not starting from zero. Our free [Excel study planner](free-resources.html#planner) builds this week by week from your exam date.
+That is roughly 250 hours: a little less than a first attempt, because you are not starting from zero.
 
 ## Step 5: test the weak topics now
 
-Before you plan anything, try ten questions in your weakest topic and see how it feels today:
-
-- [Ethics](cfa-level-1-practice-questions-ethics.html) · [Quantitative methods](cfa-level-1-practice-questions-quant.html) · [Financial statements](cfa-level-1-practice-questions-fsa.html) · [Fixed income](cfa-level-1-practice-questions-fixed-income.html) · [Equity](cfa-level-1-practice-questions-equity.html)
-- [All ten topics, 100 questions](cfa-level-1-practice-questions.html)
+Before planning anything, answer ten timed questions from your weakest topic, without notes. The result tells you whether that topic needs relearning from the foundations or only practice.
 
 ## Want a second pair of eyes?
 

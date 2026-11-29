@@ -32,7 +32,6 @@ Why does LIFO lower profit when prices rise? Not "because LIFO is conservative".
 
 First-principles study is slower per topic: maybe 20% more time on the first pass. It pays back at revision, because there is less to re-memorise, and again at the next level, because the foundations are still there.
 
-That is the method behind every lesson on this site, starting with the [prerequisite concepts](prerequisites.html).
 
 ## A second example: why deferred tax exists
 

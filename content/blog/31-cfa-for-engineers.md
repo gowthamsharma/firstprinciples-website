@@ -35,7 +35,6 @@ Yes. An engineering degree meets the CFA Program's education requirement like an
 | 4–5 | Economics basics: demand and supply, inflation, interest rates, currencies | Appears across the curriculum |
 | 6 onwards | Start the full Level I plan; use your maths strength to move fast through quant and fixed income | Bank time early for harder readings |
 
-Our free [prerequisite concepts](prerequisites.html) cover the accounting and economics foundations from first principles, and the free [Excel study planner](free-resources.html#planner) turns your plan into weekly targets.
 
 ## Roles where an engineer with a CFA stands out
 

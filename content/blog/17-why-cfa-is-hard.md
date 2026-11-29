@@ -69,13 +69,12 @@ Score reports, which show performance by topic, and candidates' own accounts sug
 - **Treat 300 hours as a minimum, not a target.** Candidates without a finance or accounting background often need 350 to 400 hours at Level I.
 - **Build in a buffer.** Plan for six months per level, not four, so that a busy month at work does not end the attempt.
 - **Expect to repeat at least one level.** At average pass rates, most candidates fail at least once. Planning for that possibility makes it less of a shock. Our guide to [what to do after failing Level I](blog-failed-cfa-level-1.html) covers the retake rules.
-- **Use the right tools:** a [study plan](blog-study-plan.html), the [formula sheets](blog-cfa-level-1-formula-sheet.html), [practice questions in the exam format](cfa-level-1-practice-questions.html) and full [mock exams](blog-mock-exams.html).
+- **Practise under exam conditions:** a written [study plan](blog-study-plan.html), timed questions in the exam format and full [mock exams](blog-mock-exams.html).
 
 ## Is it getting harder?
 
 Not obviously. Pass rates fell after the move to computer-based testing in 2021, when windows became more frequent, and have since recovered to roughly 40–50% at most levels. The curriculum keeps changing: more quantitative methods and data science, less traditional economics and accounting. The new material is not harder, but older study notes and question banks become out of date, so use materials for your exam year.
 
-[[retake]]
 
 ## Questions people ask
 

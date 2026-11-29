@@ -42,7 +42,7 @@ The three CFA exams share a name and a curriculum style, but they test very diff
 
 ## What carries over
 
-Ideas build on each other. Financial statement analysis and economics run through all three levels; time value of money and statistics never go away; ethics appears at every level. Understanding these foundations properly at Level I saves time at Levels II and III (see the [prerequisite concepts](prerequisites.html)).
+Ideas build on each other. Financial statement analysis and economics run through all three levels; time value of money and statistics never go away; ethics appears at every level. Understanding these foundations properly at Level I saves time at Levels II and III.
 
 ## The three exams at a glance
 

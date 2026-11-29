@@ -7,7 +7,8 @@ Every number in these pictures is invented for teaching; nothing is copied from 
 """
 import math
 
-BLUE, TEAL, YEL, INK, SOFT, DIM, RULE, RED, BLUEB = "#58C4DD", "#5CD0B3", "#FFFF00", "#ECECEC", "#BDBDBD", "#8C8C8C", "#3a3a3a", "#FC6255", "#9CDCEB"
+# Nov 2026: muted version of the video palette, so diagrams sit quietly on light pages
+BLUE, TEAL, YEL, INK, SOFT, DIM, RULE, RED, BLUEB = "#7AAED6", "#78C2AE", "#E5C86E", "#E9EDF2", "#BAC4CF", "#8D98A5", "#3A4757", "#E07F73", "#A8C8E4"
 FONT = 'font-family="Public Sans, Segoe UI, Arial, sans-serif"'
 
 

@@ -57,7 +57,7 @@ Question banks and mock packs usually cost **a few hundred dollars per level**; 
 
 ## Free help before you spend
 
-Start with the free tools: the official curriculum and practice questions, our [prerequisite concepts](prerequisites.html), the [BA II Plus guide](blog-ba-ii-plus-calculator-guide.html) and the [study planner](free-resources.html#planner). Buy more only when you know which gap you are filling.
+Start with what comes with your registration: the official curriculum, practice questions and mock exams. Buy more only when you know which gap you are filling.
 
 ## Questions people ask
 

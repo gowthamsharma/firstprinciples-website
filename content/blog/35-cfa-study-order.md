@@ -63,7 +63,6 @@ At Level III, start practising **written answers** from the first topic, not onl
 2. **Questions every week**, from the first topic. Reading without practice gives a false sense of progress.
 3. **Leave six weeks** at the end for mock exams and review, whatever order you choose.
 
-Our free [Excel study planner](free-resources.html#planner) follows these orders automatically: choose your level and dates, and it assigns a focus topic to every week.
 
 ## Questions people ask
 

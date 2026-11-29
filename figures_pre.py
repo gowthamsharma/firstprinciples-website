@@ -929,3 +929,22 @@ def absorption():
         tb = y - a
         s.text(f"trade balance {tb:+d}", x + 53, base - max(y, a) * k - 10, 13, YEL if tb == 0 else RED, "middle", t=i * 0.6 + 0.5)
     return s.svg()
+
+
+# ---------------------------------------------------------------- blog: hardest topics
+def difficulty_matrix():
+    s = S(640, 330, "Level I topic weight ranges for 2027. The topics where candidates most often lose marks are highlighted; four of them are also among the heaviest")
+    rows = [("Ethics", 10, 15, BLUE), ("Financial statements", 11, 14, BLUE), ("Fixed income", 11, 14, BLUE), ("Quantitative methods", 11, 14, BLUE),
+            ("Equity", 11, 14, SOFT), ("Portfolio management", 8, 12, SOFT), ("Alternatives", 6, 9, SOFT), ("Economics", 6, 9, SOFT),
+            ("Corporate issuers", 6, 9, SOFT), ("Derivatives", 6, 9, RED)]
+    x0, x1 = 200, 600
+    X = lambda v: x0 + v / 20 * (x1 - x0)
+    for v in (0, 5, 10, 15, 20):
+        s.raw(f'<line x1="{X(v):.1f}" x2="{X(v):.1f}" y1="24" y2="292" stroke="{RULE}"/>')
+        s.text(f"{v}%", X(v), 310, 11, DIM, "middle", cls="")
+    for i, (n, lo, hi, c) in enumerate(rows):
+        y = 30 + i * 26
+        s.text(n, x0 - 12, y + 13, 13, INK if c != SOFT else SOFT, "end", cls="")
+        s.rect(X(lo), y + 2, X(hi) - X(lo), 15, c, 0.9, 0.2 + i * 0.1, cls="gx")
+    s.text("share of the Level I exam, 2027", (x0 + x1) / 2, 326, 11, DIM, "middle", True, cls="")
+    return s.svg()

@@ -36,7 +36,7 @@ Log two numbers each week: **hours studied** and **percentage correct** on pract
 
 ## The first-principles part
 
-Most wasted hours come from re-learning things you memorised and forgot. When you meet a formula, spend five extra minutes on *why* it has the shape it has. The [prerequisite concepts](prerequisites.html) on this site are written that way.
+Most wasted hours come from re-learning things you memorised and forgot. When you meet a formula, spend five extra minutes on *why* it has the shape it has.
 
 ## An example week for someone working full time
 

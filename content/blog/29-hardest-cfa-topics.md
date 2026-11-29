@@ -4,8 +4,8 @@ slug: blog-hardest-cfa-topics
 order: 29
 top: 6
 summary: Difficulty is weight times trouble. At Level I the danger is financial statements and fixed income; at Level II, the valuation-heavy vignettes in financial statements, equity and derivatives; at Level III, writing answers for asset allocation, derivatives and your pathway.
-figure: level_formats
-caption: The question format changes at every level, and so does what makes a topic hard: breadth at Level I, depth at Level II, written judgement at Level III.
+figure: difficulty_matrix
+caption: Level I topic weights for 2027. The four heavy topics where candidates most often lose marks are in blue; derivatives, light but frequently misread, is in red.
 tags: hardest CFA topics, most difficult CFA topic, hardest topic CFA level 1, hardest topic CFA level 2, hardest topic CFA level 3, CFA FSA difficult, CFA fixed income difficult, CFA derivatives difficult, CFA level 2 pensions, CFA level 3 constructed response
 group: Most searched: the guides candidates look for most
 ---
@@ -23,7 +23,7 @@ group: Most searched: the guides candidates look for most
 | Ethics | 10–15% | Feels like common sense but is not: the right answer follows the Standards, not instinct. |
 | Derivatives | 6–9% | Abstract payoffs; easy to memorise and still misread. |
 
-**How to beat them:** learn financial statements from the logic of double entry (our free [prerequisites](prerequisites.html) start there); do bond price and duration questions by hand once, then on the calculator; practise ethics with hundreds of questions, not by reading. Use the [BA II Plus guide](blog-ba-ii-plus-calculator-guide.html) until time value is automatic.
+**How to beat them:** learn financial statements from the logic of double entry rather than as a list of rules; do bond price and duration questions by hand once, then on the calculator; practise ethics through many cases rather than by rereading the Standards.
 
 ## Level II: valuation under a case study
 
@@ -64,7 +64,6 @@ Topics are not the only problem. Across all levels, candidates lose marks to:
 
 Fix these with timed question practice every week, a spaced-repetition review of old topics, and mock exams in the final six weeks.
 
-[[retake]]
 
 ## Questions people ask
 

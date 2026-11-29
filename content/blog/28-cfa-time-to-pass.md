@@ -52,13 +52,12 @@ Passing Level III is not the end. The charter also needs **4,000 hours of releva
 
 ## How to land in the faster group
 
-- **Plan 300+ hours per level** and protect them in your calendar (our free [Excel study planner](free-resources.html#planner) does this).
+- **Plan 300+ hours per level** and protect them in your calendar.
 - **Pick your windows backwards** from when you want to finish, leaving a six-month gap each time.
 - **Book Level III with a buffer**: with only two windows, a retake is expensive in time.
 - **Take full mock exams** in the last six weeks; they are the best predictor of a pass.
 - **Avoid long breaks** between levels. Knowledge from Level I fades, and Level II builds directly on it.
 
-[[retake]]
 
 ## Questions people ask
 

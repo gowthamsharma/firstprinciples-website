@@ -1231,3 +1231,29 @@ footer.foot .legal a { color: #9DBDF5; }
 .pager span { font-size: .88rem; }
 .ba2-tools button, .try-play { font-size: .85rem; font-weight: 600; border-radius: 6px; }
 .fs-tools { border-top: 0; border-radius: 10px; }
+/* toned-down diagram screens (Nov 2026): slate instead of saturated navy */
+:root { --navy: #1E2B3A; --tile: #273648; }
+.stage, .widget, .card .thumb, .card.feat { background-color: #1E2B3A; }
+.card.feat { background: #fff; }
+.widget .out b { color: #E5C86E; }
+.mega .mt.mt2 b { color: #fff; }
+.try.playing { border-left-color: var(--blue); }
+.prose5 p { max-width: 46rem; font-size: 1.1rem; line-height: 1.75; }
+.prose5 h2 { margin: 0 0 1rem; }
+.prose5 h2:not(:first-child) { margin-top: 3rem; }
+.find { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem 3rem; margin-top: 1.4rem; }
+.find h3 { font-size: 1.15rem; margin-bottom: .5rem; }
+.find p { font-size: 1.02rem; margin: 0; }
+.caveat { margin-top: 2.2rem; padding-top: 1.4rem; border-top: 1px solid var(--line); color: var(--text); }
+.chain { margin: 2rem 0 2.4rem; max-width: 52rem; }
+.chain svg { width: 100%; height: auto; }
+.lvx { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2.4rem; }
+.lvx h3 { font-size: 1.15rem; margin-bottom: .6rem; }
+.lvx p { font-size: 1rem; }
+.lvx .eq { overflow-x: auto; color: var(--head); }
+.refs h2 { font-size: 1.6rem; }
+.refs ol { padding-left: 1.3rem; max-width: 52rem; font-size: .95rem; color: var(--text); }
+.refs li { margin-bottom: .6rem; line-height: 1.55; }
+@media (max-width: 960px) { .find, .lvx { grid-template-columns: 1fr; } }
+.top nav .mi.hl .ml { color: #DCE4EE; }
+.mi.hl .ml::before { display: none; }

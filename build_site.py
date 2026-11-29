@@ -123,7 +123,7 @@ def make_thumb(p):
     inner = re.sub(r"<svg[^>]*>|</svg>", "", svg)
     if len(re.findall(r"<(?:path|rect|circle)", re.sub(r"<text[^>]*>.*?</text>", "", inner, flags=re.S))) > 2:
         inner = re.sub(r"<text[^>]*>.*?</text>", "", inner, flags=re.S)   # a picture: drop its labels
-    inner = inner.replace('fill="#000"', 'fill="#0B1F38"').replace('stroke="#000"', 'stroke="#0B1F38"').replace('stroke="#3a3a3a"', 'stroke="#4A6E96"')
+    inner = inner.replace('fill="#000"', 'fill="#1A2532"').replace('stroke="#000"', 'stroke="#1A2532"').replace('stroke="#3A4757"', 'stroke="#556579"')
     inner = re.sub(r' class="[^"]*"| style="[^"]*"', "", inner)
     inner = re.sub(r'stroke-width="([\d.]+)"', lambda m: f'stroke-width="{float(m.group(1)) * 1.9:.1f}"', inner)
     inner = re.sub(r'<rect([^>]*?) fill="none" stroke="(#[0-9A-Fa-f]{6})"', r'<rect\1 fill="\2" fill-opacity=".22" stroke="\2"', inner)
@@ -132,7 +132,7 @@ def make_thumb(p):
     grid = "".join(f'<path d="M{x},0 V360" stroke="#ffffff" stroke-opacity=".04"/>' for x in range(40, 640, 40))
     grid += "".join(f'<path d="M0,{y} H640" stroke="#ffffff" stroke-opacity=".04"/>' for y in range(40, 360, 40))
     out = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">'
-           f'<defs><radialGradient id="g" cx="70%" cy="20%" r="90%"><stop offset="0" stop-color="#1D4573"/><stop offset="1" stop-color="#0B1F38"/></radialGradient></defs>'
+           f'<defs><radialGradient id="g" cx="70%" cy="20%" r="90%"><stop offset="0" stop-color="#2A3A4D"/><stop offset="1" stop-color="#1A2532"/></radialGradient></defs>'
            f'<rect width="640" height="360" fill="url(#g)"/>{grid}<g transform="translate({tx:.1f},{ty:.1f}) scale({k:.4f})">{inner}</g></svg>')
     name = f"thumb-{p['slug']}.svg"
     (ROOT / name).write_text(out, encoding="utf-8")
@@ -709,6 +709,7 @@ def service_ld(p):
 
 
 def promo(kind):
+    return ""  # Nov 2026: no promotional boxes at the end of articles
     t, x, h, b = PROMO[kind]
     return (f'<aside class="promo"><div><h3>{t}</h3><p>{x}</p></div>'
             f'<a class="go" href="{h}" data-track="promo_click"><span>{b}</span><i aria-hidden="true"></i></a></aside>')
@@ -792,7 +793,7 @@ def build():
         built.append(article(p, ("cfa-program.html", "CFA Program guide"), f"Facts checked {CHECKED}", "CFA Program", suffix="CFA Program guide | First Principles",
                              keep=keep_reading(nxt(cfa, i), lambda q: "CFA guide", lambda q: "CFA Program guide")))
     for i, p in enumerate(blog):
-        built.append(article(p, ("blog.html", "Study blog"), "Study blog", (p.get("group") or "Study blog").split(":")[0], kind=("default" if p.get("layout") == "calc" else "prereq"), suffix="CFA study blog | First Principles",
+        built.append(article(p, ("blog.html", "Study blog"), "Study blog", ("Study guide" if (p.get("group") or "").startswith("Most searched") else (p.get("group") or "Study blog").split(":")[0]), kind=("default" if p.get("layout") == "calc" else "prereq"), suffix="CFA study blog | First Principles",
                              keep=keep_reading(nxt(blog, i), lambda q: "Study blog", lambda q: "Study strategy")))
     for i, p in enumerate(pre):
         prev_p, next_p = (pre[i - 1] if i else None), (pre[i + 1] if i + 1 < len(pre) else None)
@@ -1160,7 +1161,6 @@ def home(cfa, blog, pre):
         return (f'<div class="tile {cls}"><div class="chips"><span class="chip">{chip}</span><span class="chip fill">2027</span></div>'
                 f'<h3>{name}</h3><p>{text}</p><dl><dt>Latest pass rate</dt><dd class="big">{rate}</dd>{dl}</dl><a class="more" href="{href}">In detail</a></div>')
 
-    nq = sum(len(quiz_bank.Q[q["slug"]]) for q in pre)
     hhi = ('<svg viewBox="0 0 600 270" role="img" aria-label="Four squares with sides 40, 30, 20 and 10. Their areas, 1,600, 900, 400 and 100, add up to an HHI of 3,000.">'
            '<line x1="0" y1="240" x2="600" y2="240" stroke="#C9D2DE"/>'
            '<rect class="sq" x="10" y="24" width="216" height="216" fill="#1F5FD6"/>'
@@ -1175,104 +1175,130 @@ def home(cfa, blog, pre):
            '<text x="321" y="262" text-anchor="middle" font-size="14" fill="#5B6878">B, 30%</text>'
            '<text x="470" y="262" text-anchor="middle" font-size="14" fill="#5B6878">C, 20%</text>'
            '<text x="565" y="262" text-anchor="middle" font-size="14" fill="#5B6878">D, 10%</text></svg>')
+    chain = ('<svg viewBox="0 0 760 210" role="img" aria-label="One principle, present value, feeds bond price and duration at Level I, swap valuation at Level II and liability immunisation at Level III">'
+             '<rect x="270" y="8" width="220" height="52" rx="8" fill="#12233B"/>'
+             '<text x="380" y="31" text-anchor="middle" font-size="15" font-weight="600" fill="#fff">Present value</text>'
+             '<text x="380" y="49" text-anchor="middle" font-size="12" fill="#C9D3DF">money later is worth less today</text>'
+             '<path d="M380 60 V88 M130 88 H630 M130 88 V112 M380 88 V112 M630 88 V112" fill="none" stroke="#9AA8B8" stroke-width="1.5"/>'
+             '<rect x="20" y="112" width="220" height="86" rx="8" fill="#fff" stroke="#C9D2DE"/>'
+             '<text x="130" y="138" text-anchor="middle" font-size="13" font-weight="700" fill="#3C6E9C">Level I</text>'
+             '<text x="130" y="160" text-anchor="middle" font-size="14" fill="#12233B">bond price and duration</text>'
+             '<text x="130" y="180" text-anchor="middle" font-size="12" fill="#5B6878">present value of the coupons</text>'
+             '<rect x="270" y="112" width="220" height="86" rx="8" fill="#fff" stroke="#C9D2DE"/>'
+             '<text x="380" y="138" text-anchor="middle" font-size="13" font-weight="700" fill="#3C6E9C">Level II</text>'
+             '<text x="380" y="160" text-anchor="middle" font-size="14" fill="#12233B">value of a swap</text>'
+             '<text x="380" y="180" text-anchor="middle" font-size="12" fill="#5B6878">one bond minus another</text>'
+             '<rect x="520" y="112" width="220" height="86" rx="8" fill="#fff" stroke="#C9D2DE"/>'
+             '<text x="630" y="138" text-anchor="middle" font-size="13" font-weight="700" fill="#3C6E9C">Level III</text>'
+             '<text x="630" y="160" text-anchor="middle" font-size="14" fill="#12233B">immunising a liability</text>'
+             '<text x="630" y="180" text-anchor="middle" font-size="12" fill="#5B6878">match present value and duration</text></svg>')
+    hhi = ('<svg viewBox="0 0 600 270" role="img" aria-label="Four squares with sides 40, 30, 20 and 10. Their areas, 1,600, 900, 400 and 100, add up to an HHI of 3,000.">'
+           '<line x1="0" y1="240" x2="600" y2="240" stroke="#C9D2DE"/>'
+           '<rect class="sq" x="10" y="24" width="216" height="216" fill="#3C6E9C"/>'
+           '<rect class="sq s2" x="240" y="78" width="162" height="162" fill="#6A93BA"/>'
+           '<rect class="sq s3" x="416" y="132" width="108" height="108" fill="#A3BCD5"/>'
+           '<rect class="sq s4" x="538" y="186" width="54" height="54" fill="#CBD8E6"/>'
+           '<text x="118" y="138" text-anchor="middle" font-size="22" font-weight="700" fill="#fff">40² = 1,600</text>'
+           '<text x="321" y="165" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">30² = 900</text>'
+           '<text x="470" y="191" text-anchor="middle" font-size="15" font-weight="700" fill="#12233B">20² = 400</text>'
+           '<text x="565" y="176" text-anchor="middle" font-size="13" font-weight="700" fill="#12233B">100</text>'
+           '<text x="118" y="262" text-anchor="middle" font-size="14" fill="#5B6878">firm A, 40%</text>'
+           '<text x="321" y="262" text-anchor="middle" font-size="14" fill="#5B6878">firm B, 30%</text>'
+           '<text x="470" y="262" text-anchor="middle" font-size="14" fill="#5B6878">firm C, 20%</text>'
+           '<text x="565" y="262" text-anchor="middle" font-size="14" fill="#5B6878">D, 10%</text></svg>')
     main = f"""<main>
 <section class="h5" aria-label="Introduction"><div class="wrap">
   <div>
     <h1>Understand the CFA. Then the formulas remember themselves.</h1>
-    <p class="lead">Every topic is taken back to a few ideas that cannot be broken down further, shown as a picture, then tested with exam-style questions.</p>
-    <div class="actions"><a class="btn" href="prerequisites.html">Start the prerequisites course</a><a class="btn line" href="blog-ready-for-cfa-level-1.html" data-track="discover_ready">Take the 5-minute self-check</a></div>
-    <p class="proof">{len(pre)} lessons · {nq} exam-style questions · 100 Level I practice questions · progress saved in your browser</p>
+    <p class="lead">First Principles teaches the CFA Program from the small number of ideas that the rest of the curriculum is built on. Each topic is reduced to those ideas, drawn, and rebuilt step by step, so that a formula is something you can derive and check rather than something you have to recall.</p>
+    <div class="actions"><a class="btn" href="prerequisites.html">Start the prerequisites course</a><a class="btn line" href="#method">Read how the method works</a></div>
   </div>
   <figure class="hfig">
-    <p class="ht">Most people memorise this formula. Here is what it looks like.</p>
-    <p class="hs">Market concentration (HHI) = the sum of squared market shares</p>
+    <p class="ht">The Herfindahl–Hirschman Index, drawn instead of memorised</p>
+    <p class="hs">The index is the sum of the squared market shares of the firms in a market.</p>
     {hhi}
-    <p class="hx tot"><b>HHI = 3,000.</b> Squared shares are areas, so the index is how much of the picture the big firms cover. <a href="prereq-market-structures.html">See the lesson</a></p>
+    <p class="hx tot">A squared share is an area. The index is therefore the area the firms cover, and the picture shows at once why one large firm raises it far more than several small ones: here the two largest firms account for 2,500 of the 3,000 points.</p>
   </figure>
 </div></section>
 
-<section class="s5 mist"><div class="wrap">
-  <h2>Where are you starting from?</h2>
-  <p class="sub">Pick the line that describes you. Each one leads to a single next step.</p>
-  <div class="paths">
-    <a href="prerequisites.html"><b>I'm new to finance</b><span>Accounting and economics from zero: {len(pre)} short lessons, each with a diagram and five exam-style questions.</span><em>Start lesson 1</em></a>
-    <a href="cfa-level-1-practice-questions.html"><b>I'm preparing for Level I</b><span>100 practice questions in the exam's three-option format, each with a worked answer.</span><em>Try the questions</em></a>
-    <a href="blog-is-cfa-worth-it.html"><b>I'm deciding whether to start</b><span>What it costs, how long it takes and what charterholders earn in 19 countries.</span><em>Read the guide</em></a>
+<section class="s5 prose5" id="method"><div class="wrap">
+  <h2>What first-principles learning means</h2>
+  <p>A first principle is a statement that cannot be derived from anything simpler within the subject: money available today is worth more than the same amount later; assets equal liabilities plus equity; two assets with identical cash flows must have the same price. Most of the CFA curriculum follows from a few statements of this kind. Learning from first principles means starting from them, deriving each result in turn, and only then giving the result its name and formula.</p>
+  <p>The alternative, which most candidates fall into under time pressure, is to learn each formula as a separate fact. The two approaches can produce the same score on a Level I mock. They differ in what remains six months later, and in how much of Level I is still usable when Level II and Level III build on it.</p>
+
+  <h2>What the research says about learning this way</h2>
+  <div class="find">
+    <div><h3>Meaning is retained; wording is not</h3><p>Memory depends on how deeply material is processed when it is learned: material processed for its meaning is retained far better than material processed for its surface form (Craik and Lockhart, 1972). In studies of text memory, readers lost the exact wording within days, while their understanding of the situation described showed little forgetting over the same period (Kintsch, Welsch, Schmalhofer and Zimny, 1990). A formula held as a string of symbols behaves like wording. A formula held as the consequence of an idea behaves like understanding.</p></div>
+    <div><h3>Experts organise knowledge by principle</h3><p>Asked to sort physics problems, novices grouped them by surface features such as inclined planes or springs; experts grouped them by the principle that solves them, such as conservation of energy (Chi, Feltovich and Glaser, 1981). The CFA examinations reward the expert's organisation: a Level II item set rarely announces which model it needs, and a Level III case never does.</p></div>
+    <div><h3>What you already know largely determines what you will know</h3><p>A meta-analysis of 493 studies found that prior knowledge correlates at about 0.53 with knowledge after further instruction (Simonsmeier, Flaig, Deiglmayr, Schalk and Schneider, 2021). The same study is a useful caution: prior knowledge does not by itself make the next gain larger. Its value lies in the starting point it gives you, which is why the quality of Level I learning matters so much for Levels II and III.</p></div>
+    <div><h3>Relearning is faster than learning</h3><p>Ebbinghaus (1885) showed that material which can no longer be recalled is still relearned in markedly less time than it took to learn originally. Bjork and Bjork (1992) explain the effect by separating how well something is stored from how easily it can be retrieved at a given moment: well-stored knowledge returns quickly with a little practice. Most of the revision for Levels II and III is relearning Level I. How quickly it returns depends on how it was stored the first time.</p></div>
+    <div><h3>Organised knowledge leaves room to think</h3><p>Working memory holds only a few items at once. Knowledge organised into schemas is handled as a single unit, leaving capacity for the problem itself (Sweller, 1988). In a Level II vignette that capacity goes to reading the case, rather than to reconstructing a formula from memory.</p></div>
   </div>
+  <p class="caveat">No study has yet measured how many hours CFA candidates save by learning in one way rather than another, so we do not quote a figure. The research above explains the mechanism: knowledge stored as principles is retained longer, relearned faster and recognised in unfamiliar questions, and each of these reduces the time needed to prepare for the next level.</p>
 </div></section>
 
-<section class="s5"><div class="wrap">
-  <h2>How every lesson works</h2>
-  <p class="sub">A first principle is a statement that cannot be reduced any further. The CFA curriculum runs to thousands of pages, yet almost all of it rests on a handful of them.</p>
-  <div class="steps5">
-    <div><span class="n">Step 1</span><h3>Take it apart</h3><p>Ask what has to be true for the result to hold, until only a statement like the ones below is left.</p></div>
-    <div><span class="n">Step 2</span><h3>Rebuild it with a picture</h3><p>Add one idea at a time, each with a diagram, and check that every step follows from the one before.</p></div>
-    <div><span class="n">Step 3</span><h3>Test it like the exam</h3><p>Five questions per lesson, mostly calculations, with the working and why each wrong answer is wrong.</p></div>
-  </div>
-  <div class="bedrock">
-    <p class="bh">The ideas almost everything rests on</p>
-    <ul>
-      <li><b>Money now is worth more than money later</b><span>Discounting, bond pricing, valuation, capital budgeting</span></li>
-      <li><b>Assets = liabilities + equity, always</b><span>Every accounting entry, the three statements, analyst adjustments</span></li>
-      <li><b>Identical cash flows have one price</b><span>No-arbitrage pricing of forwards, swaps and options</span></li>
-      <li><b>Investors want more return for more risk</b><span>Required returns, the cost of capital, the CAPM</span></li>
-      <li><b>Risk that can be diversified away earns nothing</b><span>Portfolio theory, beta, asset allocation</span></li>
-      <li><b>Prices move until supply meets demand</b><span>Elasticity, market structures, exchange rates, interest rates</span></li>
-    </ul>
-  </div>
-  <div class="example">
+<section class="s5 mist prose5"><div class="wrap">
+  <h2>One principle, three levels</h2>
+  <p>The clearest way to see the effect is to follow one principle, present value, through the three examinations. The same bond appears in each example below.</p>
+  <figure class="chain">{chain}</figure>
+  <div class="lvx">
     <div>
-      <h3>An example: why bond prices fall when rates rise</h3>
-      <p class="bad">Memorise: "price and yield are inversely related."</p>
-      <p>Reason: a bond is a fixed set of future payments. Its price today is what those payments are worth today. A higher interest rate means each future payment is worth less today, so the total, the price, must fall. And the further away a payment is, the more it shrinks. That last sentence is all <em>duration</em> really is.</p>
+      <h3>Level I: the price and duration of a bond</h3>
+      <p>A three-year bond pays an annual coupon of 5 per 100 of face value. At a yield of 4%, its price is the present value of its three payments:</p>
+      <p class="eq">\\[ P = \\frac{{5}}{{1.04}} + \\frac{{5}}{{1.04^2}} + \\frac{{105}}{{1.04^3}} = 102.78 \\]</p>
+      <p>Its Macaulay duration is the average time to each payment, weighted by that payment's share of the price, which gives 2.86 years. A candidate who has derived duration this way knows why it is shorter than the maturity, why it falls as the coupon rises, and why a longer bond is more sensitive to a change in yield. None of these needs to be memorised separately.</p>
     </div>
-    <figure class="figure" style="margin:0"><div class="stage">{figures.bond_reason()}</div></figure>
-  </div>
-</div></section>
-
-<section class="s5 mist"><div class="wrap">
-  <h2>The three exams</h2>
-  <p class="sub">Fewer than half of candidates pass any level in a typical session. Facts are CFA Institute's, checked {CHECKED}.</p>
-  <div class="lvwrap">
-    <div class="tablewrap"><table class="lv left"><thead><tr><th>Level</th><th>What it tests</th><th>Format</th><th class="r">Latest pass rate</th></tr></thead><tbody>
-      <tr><td><a href="cfa-level-1.html"><b>Level I</b></a></td><td>The tools</td><td>180 multiple choice</td><td class="r"><b>43%</b></td></tr>
-      <tr><td><a href="cfa-level-2.html"><b>Level II</b></a></td><td>Valuation</td><td>22 item sets</td><td class="r"><b>45%</b></td></tr>
-      <tr><td><a href="cfa-level-3.html"><b>Level III</b></a></td><td>Portfolio management</td><td>11 item sets + 11 written</td><td class="r"><b>47%</b></td></tr>
-    </tbody></table>
-    <p style="margin-top:1rem"><a class="more" href="cfa-dates-fees.html">2027 exam dates and fees</a> &nbsp; <a class="more" href="cfa-pass-rates.html">All pass rates</a></p></div>
-    <figure class="figure" style="margin:0"><div class="stage">{figures.pass_rates()}</div></figure>
+    <div>
+      <h3>Level II: the value of an interest rate swap</h3>
+      <p>Suppose the same 5% fixed rate was agreed on a three-year swap with a notional of 100, and rates have since fallen to 4%. Receiving fixed and paying floating is equivalent to holding a fixed-rate bond and having issued a floating-rate note. On a reset date the floating-rate note is worth par.</p>
+      <p class="eq">\\[ V_{{\\text{{receive fixed}}}} = 102.78 - 100 = 2.78 \\]</p><p>per 100 of notional.</p>
+      <p>The Level II reading adds terminology and the treatment of dates between resets, but no new principle. For a candidate who memorised the Level I bond formula, swap valuation is a new procedure to learn. For one who derived it, it is the same calculation applied to a different contract.</p>
+    </div>
+    <div>
+      <h3>Level III: immunising a liability</h3>
+      <p>A pension fund must pay 1,000,000 in three years. At a 4% yield the present value of that payment is 888,996. The fund holds bonds with a present value of 888,996, a Macaulay duration of three years and a convexity slightly above that of the liability.</p>
+      <p>The condition works because of the Level I result: when yields change, the change in the bonds' price and the change in the income from reinvesting their coupons move in opposite directions and offset at the duration. The Level III question asks the candidate to recommend and justify a portfolio. A candidate who understands that offset can write the justification; one who has memorised "match the durations" can only repeat the rule.</p>
+    </div>
   </div>
 </div></section>
 
 <section class="s5"><div class="wrap">
-  <h2>Read now</h2>
-  <p class="sub">While the video course is in production, the written material is open: the {len(pre)}-lesson prerequisites course, exam guides and study strategy.</p>
-  {pre_row}
-  {blog_row}
+  <h2>Where to begin</h2>
+  <div class="paths">
+    <a href="prerequisites.html"><b>If you are new to finance</b><span>The prerequisites course covers the accounting and economics that the CFA Program assumes, one idea at a time, with a diagram and worked examples in each lesson.</span><em>Open the course</em></a>
+    <a href="blog-cfa-level-differences.html"><b>If you are choosing when to start</b><span>How the three examinations differ in what they test, how they are set and how long candidates typically spend on each.</span><em>Compare the levels</em></a>
+    <a href="cfa-dates-fees.html"><b>If you are about to register</b><span>Examination windows, fees and registration deadlines for 2027, as published by CFA Institute.</span><em>See dates and fees</em></a>
+  </div>
 </div></section>
 
 <section class="s5 mist" id="about"><div class="wrap about5">
   <div>
-    <h2>Who builds First Principles</h2>
-    <p style="font-size:1.1rem;margin:.6rem 0 0"><b style="color:var(--head)">{NAME}</b> writes the lessons, draws the diagrams and answers the questions.</p>
+    <h2>Who writes First Principles</h2>
+    <p style="font-size:1.1rem;margin:.6rem 0 0">The lessons, diagrams and questions are written by {NAME}.</p>
     <ul>
-      <li>MSc Quantitative Finance, Frankfurt School of Finance &amp; Management</li>
-      <li>Works in fixed income index management in Frankfurt</li>
-      <li>CFA Level III candidate, so the exams are seen from the candidate's side too</li>
+      <li>MSc in Quantitative Finance, Frankfurt School of Finance &amp; Management</li>
+      <li>Fixed income index management in Frankfurt</li>
+      <li>CFA Level III candidate</li>
     </ul>
-    <p style="margin-top:1rem">Questions and corrections: <a href="mailto:{email}">{email}</a></p>
+    <p style="margin-top:1rem">Questions and corrections are welcome at <a href="mailto:{email}">{email}</a>.</p>
   </div>
   <div class="checks">
-    <div><b>Sources on every page</b>Exam facts come from CFA Institute; salaries from named surveys with the date they were retrieved.</div>
-    <div><b>Dated updates</b>Exam facts were last checked on {CHECKED}. Every lesson shows when it was revised.</div>
-    <div><b>Original material</b>Every lesson, diagram and question is written here. No curriculum text is copied.</div>
+    <div><b>Sources</b>Examination facts are taken from CFA Institute's published pages and were last checked on {CHECKED}. Other figures name their source and the date they were retrieved.</div>
+    <div><b>Original material</b>Every explanation, diagram and question on this site is written here. No text is taken from the CFA Program curriculum.</div>
   </div>
 </div></section>
 
-<section class="rband" aria-label="1-to-1 retake session"><div class="wrap">
-  <div><p class="rk">1-to-1 retake session</p><h2>Didn't pass Level I or Level II?</h2>
-  <p>Book 30 minutes with Gowtham. We read your score report together, find where the marks went and build a week-by-week plan for your retake.</p></div>
-  <a class="btn" href="cfa-tutor.html" data-track="home_retake">Choose a time</a>
+<section class="s5 refs"><div class="wrap">
+  <h2>References</h2>
+  <ol>
+    <li>Bjork, R. A., and Bjork, E. L. (1992). A new theory of disuse and an old theory of stimulus fluctuation. In A. Healy, S. Kosslyn and R. Shiffrin (eds.), <i>From Learning Processes to Cognitive Processes: Essays in Honor of William K. Estes</i>, vol. 2, 35–67. Erlbaum.</li>
+    <li>Chi, M. T. H., Feltovich, P. J., and Glaser, R. (1981). Categorization and representation of physics problems by experts and novices. <i>Cognitive Science</i>, 5(2), 121–152.</li>
+    <li>Craik, F. I. M., and Lockhart, R. S. (1972). Levels of processing: A framework for memory research. <i>Journal of Verbal Learning and Verbal Behavior</i>, 11(6), 671–684.</li>
+    <li>Ebbinghaus, H. (1885). <i>Über das Gedächtnis</i>. Duncker &amp; Humblot. English translation: <i>Memory: A Contribution to Experimental Psychology</i> (1913).</li>
+    <li>Kintsch, W., Welsch, D., Schmalhofer, F., and Zimny, S. (1990). Sentence memory: A theoretical analysis. <i>Journal of Memory and Language</i>, 29(2), 133–159.</li>
+    <li>Simonsmeier, B. A., Flaig, M., Deiglmayr, A., Schalk, L., and Schneider, M. (2021). Domain-specific prior knowledge and learning: A meta-analysis. <i>Educational Psychologist</i>. doi:10.1080/00461520.2021.1939700</li>
+    <li>Sweller, J. (1988). Cognitive load during problem solving: Effects on learning. <i>Cognitive Science</i>, 12(2), 257–285.</li>
+  </ol>
 </div></section>
 </main>"""
     org = {"@context": "https://schema.org", "@graph": [
