@@ -250,6 +250,15 @@ def minutes(p):
 
 
 # ---- header menu: (label, hub page, columns); each column is (heading, [(text, href, note)])
+def _latest_brief():
+    fs = sorted((pathlib.Path(__file__).resolve().parent / "content" / "learning").glob("*.md"))
+    if not fs:
+        return "continued-learning.html"
+    m = re.search(r"^slug:\s*(\S+)", fs[-1].read_text(encoding="utf-8"), re.M)
+    return (m.group(1) if m else fs[-1].stem) + ".html"
+
+
+LATEST_BRIEF = _latest_brief()
 MENU = [
     ("Most asked questions", "most-searched.html", [
         ("Flagship guides", [("BA II Plus calculator guide", "blog-ba-ii-plus-calculator-guide.html", ""),
@@ -293,6 +302,7 @@ MENU = [
                               ("Pick your pathway", "blog-level-3-pathways.html", ""), ("The last four weeks", "blog-level-3-last-month.html", "")]),
         ("Every level", [("Most challenging topics", "blog-hardest-cfa-topics.html", ""), ("Ethics", "blog-ethics.html", ""), ("Mock exams", "blog-mock-exams.html", ""),
                          ("Exam day", "blog-exam-day.html", ""), ("The first-principles method", "blog-first-principles-method.html", "")]),
+        ("Continued learning", [("This week's research brief", LATEST_BRIEF, ""), ("All research briefs", "continued-learning.html", "")]),
         ("About the charter", [("How long the CFA takes", "blog-how-long-cfa.html", ""), ("Why the CFA is prestigious", "blog-why-cfa-is-prestigious.html", ""),
                                ("History of the CFA", "blog-history-of-cfa.html", ""), ("All blog posts", "blog.html", "")])]),
     ("Failed an exam? Book a 1-to-1 session", "cfa-tutor.html", []),
@@ -479,7 +489,7 @@ def page(path, title, desc, main, active="", extra_head="", image="intro-poster.
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&amp;family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap">
-<link rel="stylesheet" href="style.css?v=28">
+<link rel="stylesheet" href="style.css?v=30">
 <script>try{{var fpm=JSON.parse(localStorage.getItem("fp-member")||"null");if(fpm&&fpm.e)document.documentElement.classList.add("fp-member")}}catch(e){{}}</script>
 {extra_head}
 {('<meta name="fp-clarity" content="' + CLARITY_ID + '">') if CLARITY_ID else ""}
@@ -496,7 +506,7 @@ def page(path, title, desc, main, active="", extra_head="", image="intro-poster.
 <div class="wrap fcols">
   <div><p class="fh">Courses</p><a href="prerequisites.html">All courses</a><a href="course-financial-statement-analysis.html">Financial statement analysis</a><a href="course-economics.html">Economics</a><a href="cfa-level-1-practice-questions.html">Level I exam-like questions</a></div>
   <div><p class="fh">CFA Program</p><a href="cfa-level-1.html">Level I</a><a href="cfa-level-2.html">Level II</a><a href="cfa-level-3.html">Level III</a><a href="cfa-dates-fees.html">Dates and fees for 2027</a><a href="cfa-pass-rates.html">Pass rates</a><a href="cfa-by-country.html">The CFA in your country</a></div>
-  <div><p class="fh">Blog</p><a href="blog.html">All blog posts</a><a href="most-searched.html">Most asked questions</a><a href="blog-study-plan.html">A study plan</a><a href="blog-ba-ii-plus-calculator-guide.html">BA II Plus calculator guide</a><a href="free-resources.html#planner">Study planner (Excel)</a><a href="cfa-tutor.html">1-to-1 sessions</a></div>
+  <div><p class="fh">Blog</p><a href="blog.html">All blog posts</a><a href="most-searched.html">Most asked questions</a><a href="blog-study-plan.html">A study plan</a><a href="blog-ba-ii-plus-calculator-guide.html">BA II Plus calculator guide</a><a href="free-resources.html#planner">Study planner (Excel)</a><a href="continued-learning.html">Continued learning</a><a href="cfa-tutor.html">1-to-1 sessions</a></div>
   <div><p class="fh">First Principles</p><a href="index.html#about">About</a><a href="mailto:{OBF}">Contact by email</a><a href="privacy.html">Privacy</a><a href="photo-credits.html">Photo credits</a></div>
 </div>
 <div class="fbar"><div class="wrap">
@@ -1049,6 +1059,7 @@ def build():
                       "Practical strategies for the CFA exams: study plans, Level II item sets, Level III constructed response, ethics, mock exams and exam day.",
                       main, active="blog.html"))
 
+    built += learning_pages()
     built.append(most_searched(blog))
     built.append(how_to_prepare(cfa, blog))
     built.append(free_resources(blog, pre))
@@ -1084,6 +1095,41 @@ def result_page():
 
 MEMBERS_PRIVACY = """<h2 id="members">Signing in to the courses</h2>
 <p>Some prerequisites lessons ask you to sign in with Google. Google tells us your name, email address and Google account ID; we never see your password. We keep these in a Google Sheet, with the dates you signed in and whether you asked for course and discount emails, to give you access. We email you about courses and discounts only if you ticked that box, and every such email lets you unsubscribe. To see or delete your details, email us. Your sign-in is remembered in this browser until you sign out.</p>"""
+
+
+LEARN_THUMB = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360"><rect width="640" height="360" fill="#1A2532"/>'
+               + "".join(f'<path d="M{x},0 V360" stroke="#fff" stroke-opacity=".04"/>' for x in range(40, 640, 40))
+               + "".join(f'<path d="M0,{y} H640" stroke="#fff" stroke-opacity=".04"/>' for y in range(40, 360, 40))
+               + '<g fill="#22324A" stroke="#7AAED6" stroke-width="2"><rect x="150" y="70" width="170" height="220" rx="6" transform="rotate(-6 235 180)"/>'
+               '<rect x="235" y="62" width="170" height="220" rx="6"/></g>'
+               '<g stroke="#BAC4CF" stroke-width="5" stroke-linecap="round" opacity=".7"><path d="M260 100h120M260 125h120M260 150h90"/></g>'
+               '<path d="M262 250 L295 228 L325 238 L355 200 L385 186" fill="none" stroke="#78C2AE" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>'
+               '<circle cx="470" cy="120" r="44" fill="none" stroke="#E07F73" stroke-width="5"/><path d="M501 151 L540 190" stroke="#E07F73" stroke-width="7" stroke-linecap="round"/></svg>')
+
+
+def learning_pages():
+    """Continued learning: a weekly brief summarising recent research in asset and portfolio management,
+    with a PDF of the brief (tools/learning_pdf.js) and links to the original papers."""
+    briefs = sorted(load("learning"), key=lambda p: p["slug"], reverse=True)
+    out = []
+    for i, p in enumerate(briefs):
+        (ROOT / f"thumb-{p['slug']}.svg").write_text(LEARN_THUMB, encoding="utf-8")
+        day = show_date(p["date"])
+        pdf = f"pdf/{p['slug']}.pdf"
+        box = (f'<aside class="lbox"><p><b>Keep this brief.</b> <a href="{pdf}" download data-track="learning_pdf">Download it as a PDF</a>. '
+               f'The original papers are linked under each summary.</p></aside>')
+        older = [q for q in briefs if q is not p][:3]
+        keep = keep_reading(older, lambda q: "Continued learning", lambda q: "Research brief") if older else ""
+        out.append(article(p, ("continued-learning.html", "Continued learning"), f"Research brief, {day}", "Continued learning",
+                           suffix="Continued learning | First Principles", extra=box, keep=keep))
+    latest, rest = briefs[:1], briefs[1:]
+    secs = [("This week's brief", "", latest, "Continued learning")] + ([("Earlier briefs", "", rest, "Continued learning")] if rest else [])
+    out.append(hub("continued-learning.html", "Continued learning: weekly research briefs on asset and portfolio management | First Principles",
+                   "Every week, a short brief on recent research in asset and portfolio management: what the papers ask, what they find, why it matters for the CFA Program, with a PDF to keep.",
+                   "Continued learning", "Continued learning", "Continued learning",
+                   "Every week, a short brief on recent working papers in asset and portfolio management: what each paper asks, what it finds, where it fits in the CFA Program and what to read with care. Each brief links to the original papers and comes as a PDF to keep.",
+                   secs, "blog.html"))
+    return out
 
 
 def privacy():

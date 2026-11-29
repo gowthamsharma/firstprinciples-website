@@ -781,7 +781,7 @@ footer.foot .legal a:first-of-type { padding-left: 0; }
   .lq { padding: 1.4rem 1.1rem; margin-left: -0.2rem; margin-right: -0.2rem; }
 }
 @media print {
-  body * { visibility: hidden; }
+  body:has(.crecord) * { visibility: hidden; }
   .crecord, .crecord * { visibility: visible; }
   .crecord { position: absolute; left: 0; top: 0; width: 100%; border: 3px double #102742; padding: 3rem; }
   .crecord .btn { display: none; }
@@ -1791,3 +1791,19 @@ html:not(.fp-member) .cmod li.locked .cn::after { content: ""; display: inline-b
 .outline li.on a { background: var(--panel-2); color: var(--head); }
 .outline li a:hover { background: var(--bg-2); }
 .katex-display { overflow-x: auto; overflow-y: hidden; padding: .1rem 0; }
+/* Continued learning */
+.lbox { margin: 1.6rem 0; padding: 1rem 1.2rem; border-radius: 12px; background: var(--panel); border: 1px solid var(--line); }
+.lbox p { margin: 0; }
+/* print (also used to make the PDF of each research brief) */
+@media print {
+  @page { size: A4; margin: 16mm 16mm 18mm; }
+  html, body { background: #fff !important; background-image: none !important; color: #1B2533 !important; }
+  header.top, footer.foot, .ahead, .tags, .share, .sharebar, .keep, .lbox, .promo, .consent, .credit, .pager, #ba2dock, .burger { display: none !important; }
+  main, .wrap, .acard, article.post, .body { background: none !important; color: #1B2533 !important; max-width: none !important; padding: 0 !important; margin: 0 !important; box-shadow: none !important; }
+  h1, h2, h3, b, strong, .acard h1 { color: #0E2240 !important; }
+  h2 { break-after: avoid; margin-top: 1.4em !important; } p, li { orphans: 3; widows: 3; }
+  a { color: #1F4E9C !important; }
+  .acard .ameta, .acard .aby, .acard .lead { color: #44515F !important; }
+  .print-head { display: block !important; }
+}
+.print-head { display: none; }
