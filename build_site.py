@@ -31,8 +31,8 @@ BOOKING_ENDPOINT = "https://script.google.com/macros/s/AKfycbwquUJALMblqX-KFEehO
 # Sign in with Google for the prerequisites courses: the first FREE_LESSONS lessons of each course are open;
 # the rest ask visitors to sign in. Members are recorded by tools/members_apps_script.gs in a Google Sheet.
 # The gate switches on only when both values are filled in.
-GOOGLE_CLIENT_ID = ""   # OAuth 2.0 Web client ID, authorised JavaScript origin https://firstprinciples.courses
-MEMBERS_ENDPOINT = ""   # web app URL of tools/members_apps_script.gs
+GOOGLE_CLIENT_ID = "85594225552-9ldvuqcasveuigiooemodksvftaqcsap.apps.googleusercontent.com"   # OAuth 2.0 Web client ID, authorised JavaScript origin https://firstprinciples.courses
+MEMBERS_ENDPOINT = "https://script.google.com/macros/s/AKfycbyFfIjq2nr76MZAfa7rPPw7_cTlohi0FOzg-FcGoy0cQHMqB89MxDDxGKjIGPLS3cWd/exec"   # web app URL of tools/members_apps_script.gs
 FREE_LESSONS = 3
 GATE_ON = bool(GOOGLE_CLIENT_ID and MEMBERS_ENDPOINT)
 CLARITY_ID = "zf2slpx8uv"  # Microsoft Clarity project ID; loads only after the visitor accepts the banner
