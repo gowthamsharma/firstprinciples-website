@@ -1492,3 +1492,25 @@ body { font-size: 1rem; line-height: 1.65; }
   .fps-big { font-size: 1.05rem; } .fps-small { display: none; } .fps-caps { min-height: 2.8rem; }
   .fps-in { gap: .6rem; }
 }
+
+/* ---- 29 Nov 2026 (b): hero video restored; maths fonts; most asked questions; shorter scene ---- */
+@font-face { font-family: "fp-math-main"; src: url("https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/fonts/KaTeX_Main-Regular.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "fp-math-italic"; src: url("https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/fonts/KaTeX_Math-Italic.woff2") format("woff2"); font-style: italic; font-display: swap; }
+@font-face { font-family: "fp-math-size2"; src: url("https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/fonts/KaTeX_Size2-Regular.woff2") format("woff2"); font-display: swap; }
+.hero { min-height: clamp(24rem, 62vh, 34rem); background: #000 url("hero-poster.jpg") center / cover; }
+.hero::before { background: linear-gradient(90deg, rgba(10,18,30,.92) 0%, rgba(10,18,30,.75) 38%, rgba(10,18,30,.15) 62%, rgba(10,18,30,0) 80%), linear-gradient(0deg, rgba(10,18,30,.8) 0%, rgba(10,18,30,0) 30%); }
+.hero .wrap { padding-top: 3rem; padding-bottom: 3.5rem; }
+.hero h1 { font-family: var(--serif); font-weight: 500; color: #fff; font-size: clamp(2rem, 3.6vw, 2.9rem); line-height: 1.1; max-width: 17ch; letter-spacing: -0.01em; }
+.hero .lead { font-size: 1.05rem; color: rgba(255,255,255,.85); max-width: 32rem; margin: 1rem 0 1.4rem; }
+.hero .btn.line { background: transparent; color: #fff; border-color: rgba(255,255,255,.5); }
+.hero .btn.line:hover { background: rgba(255,255,255,.1); color: #fff; }
+.fps.live { height: 250vh; }
+.fps-svg { font-family: var(--sans); }
+.asked { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .8rem; margin-top: 1.2rem; }
+.asked a { display: block; text-decoration: none; padding: 1rem 1.1rem; border: 1px solid var(--line); border-radius: 10px; background: #fff; transition: border-color .2s, transform .2s var(--ease); }
+.asked a:hover { border-color: var(--blue); transform: translateY(-2px); }
+.asked b { display: block; color: var(--head); font-size: 1.02rem; }
+.asked b::after { content: " ›"; color: var(--blue); }
+.asked span { display: block; color: var(--muted); font-size: .9rem; margin-top: .2rem; }
+@media (max-width: 900px) { .asked { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .asked { grid-template-columns: 1fr; } }

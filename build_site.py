@@ -477,7 +477,7 @@ def page(path, title, desc, main, active="", extra_head="", image="intro-poster.
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&amp;family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap">
-<link rel="stylesheet" href="style.css?v=20">
+<link rel="stylesheet" href="style.css?v=21">
 {extra_head}
 {('<meta name="fp-clarity" content="' + CLARITY_ID + '">') if CLARITY_ID else ""}
 </head>
@@ -502,7 +502,7 @@ def page(path, title, desc, main, active="", extra_head="", image="intro-poster.
   <p class="legal"><span>© 2026 {NAME}. Set in Newsreader and Public Sans (SIL Open Font License).</span><a href="privacy.html">Privacy</a><a href="#" data-consent-open>Cookie settings</a><a href="photo-credits.html">Photo credits</a><a href="sitemap.xml">Sitemap</a></p>
 </div></div>
 </footer>
-<script src="site.js?v=20" defer></script>{beacon}
+<script src="site.js?v=21" defer></script>{beacon}
 </body>
 </html>
 """
@@ -1259,16 +1259,28 @@ def home(cfa, blog, pre):
     look_steps = "".join(f'<li class="sy-step{" on" if i == 0 else ""}" data-i="{i}"><b>{lv}: {name}</b><span>{cap}</span></li>' for i, (lv, name, svg, cap) in enumerate(looks))
     look_figs = "".join(f'<figure class="sy-fig{" on" if i == 0 else ""}" data-i="{i}"><div class="stage">{svg}</div></figure>' for i, (lv, name, svg, cap) in enumerate(looks))
     main = f"""<main>
-<section class="h5" aria-label="Introduction"><div class="wrap">
-  <div>
+<section class="hero" aria-label="Introduction">
+  <video autoplay muted loop playsinline preload="metadata" poster="hero-poster.jpg" aria-hidden="true"><source src="hero.mp4" type="video/mp4"></video>
+  <div class="wrap">
     <h1>Understand the CFA. Then the formulas remember themselves.</h1>
     <p class="lead">Every topic is taken back to the few ideas it is built on, drawn as a picture, and rebuilt one step at a time.</p>
     <div class="actions"><a class="btn" href="prerequisites.html">See the courses</a><a class="btn line" href="#method">How the method works</a></div>
   </div>
-  <figure class="hstack" data-par>{stack}</figure>
-</div></section>
+</section>
 
 {scene.scene_html()}
+
+<section class="s5 asked-s"><div class="wrap">
+  <h2>Most asked questions</h2>
+  <div class="asked">
+    <a href="blog-ready-for-cfa-level-1.html"><b>Are you ready for Level I?</b><span>A short self-check with instant marking, by topic.</span></a>
+    <a href="blog-cfa-any-background.html"><b>CFA from any background</b><span>What to learn first if you did not study finance.</span></a>
+    <a href="blog-ba-ii-plus-calculator-guide.html"><b>BA II Plus calculator guide</b><span>Every key on a calculator you can press in your browser.</span></a>
+    <a href="blog-cfa-salary.html"><b>CFA salary by country</b><span>What charterholders earn in 19 countries.</span></a>
+    <a href="blog-cfa-total-cost.html"><b>Total cost of the CFA</b><span>Fees, materials and the hours behind them.</span></a>
+    <a href="cfa-by-country.html"><b>The CFA in your country</b><span>Test centres, fees and employers in 12 countries.</span></a>
+  </div>
+</div></section>
 
 <section class="s5" id="why"><div class="wrap split">
   <div>
