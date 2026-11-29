@@ -751,7 +751,7 @@
   var hero = document.querySelector(".h5");
   var sy = document.querySelector(".scrolly");
   var steps = sy ? sy.querySelectorAll(".sy-step") : [], figs = sy ? sy.querySelectorAll(".sy-fig") : [], rail = sy ? sy.querySelector(".sy-rail i") : null, cur = 0;
-  function pin() { return sy && window.innerWidth > 900 && window.innerHeight > 560; }
+  function pin() { return false; }
   function setStep(i) {
     if (i === cur) return; cur = i;
     steps.forEach(function (s, k) { s.classList.toggle("on", k === i); s.classList.toggle("past", k < i); });
@@ -789,4 +789,65 @@
   window.addEventListener("scroll", onScroll, { passive: true });
   window.addEventListener("resize", function () { if (sy) sy.classList.toggle("pinned", pin()); onScroll(); });
   frame();
+})();
+
+/* ---- first-principles scene (Nov 2026): scroll progress u drives keyframes data-k="u,x,y,s,o,sy;..." ---- */
+(function () {
+  var sec = document.querySelector(".fps"); if (!sec) return;
+  var still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var els = [].slice.call(sec.querySelectorAll("[data-k]")).map(function (e) {
+    return { e: e, k: e.getAttribute("data-k").split(";").map(function (f) { return f.split(",").map(Number); }) };
+  });
+  var caps = sec.querySelectorAll(".fps-cap"), steps = sec.querySelectorAll(".fps-steps li");
+  function sm(t) { return t * t * (3 - 2 * t); }
+  function at(k, u) {
+    if (u <= k[0][0]) return k[0];
+    for (var i = 1; i < k.length; i++) if (u <= k[i][0]) {
+      var a = k[i - 1], b = k[i], t = sm((u - a[0]) / Math.max(1e-6, b[0] - a[0])), r = [u];
+      for (var j = 1; j < a.length; j++) r.push(a[j] + (b[j] - a[j]) * t);
+      return r;
+    }
+    return k[k.length - 1];
+  }
+  var last = -1;
+  function draw(u) {
+    if (Math.abs(u - last) < 0.0005) return; last = u;
+    els.forEach(function (o) {
+      var v = at(o.k, u);
+      o.e.setAttribute("transform", "translate(" + v[1].toFixed(1) + " " + v[2].toFixed(1) + ") scale(" + v[3].toFixed(3) + " " + (v[3] * v[5]).toFixed(4) + ")");
+      o.e.style.opacity = v[4].toFixed(3);
+    });
+    var cur = 0; caps.forEach(function (c, i) { if (u >= +c.getAttribute("data-u")) cur = i; });
+    caps.forEach(function (c, i) { c.classList.toggle("on", i === cur); });
+    steps.forEach(function (s, i) { s.classList.toggle("on", i === cur); s.classList.toggle("past", i < cur); });
+    sec.style.setProperty("--u", u.toFixed(3));
+  }
+  if (still) { sec.classList.add("static"); draw(1); return; }
+  sec.classList.add("live");
+  var ticking = false;
+  function frame() {
+    ticking = false;
+    var r = sec.getBoundingClientRect(), span = sec.offsetHeight - window.innerHeight;
+    draw(Math.max(0, Math.min(1, -r.top / Math.max(1, span))));
+  }
+  window.addEventListener("scroll", function () { if (!ticking) { ticking = true; requestAnimationFrame(frame); } }, { passive: true });
+  window.addEventListener("resize", frame);
+  steps.forEach(function (s) { s.addEventListener("click", function () {
+    var u = +s.getAttribute("data-u") + 0.02, span = sec.offsetHeight - window.innerHeight;
+    window.scrollTo({ top: window.scrollY + sec.getBoundingClientRect().top + span * u, behavior: "smooth" });
+  }); });
+  draw(0); frame();
+})();
+
+/* ---- "what each level looks like": one level at a time, advancing on its own while in view ---- */
+(function () {
+  var sy = document.querySelector(".scrolly"); if (!sy) return;
+  var steps = sy.querySelectorAll(".sy-step"), figs = sy.querySelectorAll(".sy-fig"), i = 0, tm = 0, user = false;
+  function show(k) { i = k; steps.forEach(function (s, n) { s.classList.toggle("on", n === k); }); figs.forEach(function (f, n) { f.classList.toggle("on", n === k); f.classList.toggle("past", n < k); }); }
+  steps.forEach(function (s, n) { s.addEventListener("click", function () { user = true; clearInterval(tm); show(n); }); });
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches || !("IntersectionObserver" in window)) return;
+  new IntersectionObserver(function (es) {
+    clearInterval(tm);
+    if (es[0].isIntersecting && !user) tm = setInterval(function () { show((i + 1) % steps.length); }, 7000);
+  }, { threshold: 0.5 }).observe(sy);
 })();

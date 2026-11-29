@@ -18,6 +18,7 @@ import re
 import markdown
 
 import figures
+import scene
 import calcviz
 
 ROOT = pathlib.Path(__file__).resolve().parent
@@ -1267,7 +1268,9 @@ def home(cfa, blog, pre):
   <figure class="hstack" data-par>{stack}</figure>
 </div></section>
 
-<section class="s5" id="method"><div class="wrap split">
+{scene.scene_html()}
+
+<section class="s5" id="why"><div class="wrap split">
   <div>
     <h2>Why understanding saves time</h2>
     <p>Each level of the CFA Program builds on the one before. A formula you memorised fades within weeks, and you learn it again before the next exam. An idea you understood stays, and the next level adds to it.</p>
@@ -1280,10 +1283,10 @@ def home(cfa, blog, pre):
   <figure class="figure" style="margin:0" data-par><div class="stage">{figures.forgetting()}</div><figcaption>What you still know over the months between exams. The red line is relearned before each level; the blue line is built on.</figcaption></figure>
 </div></section>
 
-<section class="s5 mist scrolly" data-steps="3"><div class="sy-pin"><div class="wrap sy-grid">
+<section class="s5 mist scrolly" data-steps="3" aria-label="What each level looks like"><div class="sy-pin"><div class="wrap sy-grid">
   <div class="sy-text">
     <h2>What each level looks like</h2>
-    <p class="sub">The same idea, present value, at three depths. Scroll to move through the levels.</p>
+    <p class="sub">The same idea, present value, at three depths. Choose a level.</p>
     <ol class="sy-steps">{look_steps}</ol>
   </div>
   <div class="sy-figs">{look_figs}</div>
