@@ -859,3 +859,30 @@
     if (es[0].isIntersecting && !user) tm = setInterval(function () { show((i + 1) % steps.length); }, 7000);
   }, { threshold: 0.5 }).observe(sy);
 })();
+
+/* Signed-in indicator: when the visitor has signed in with Google on a course lesson (fp-member, set by gate.js),
+   show their initial and first name in the header on every page, with their email and a sign-out button. */
+(function () {
+  var m; try { m = JSON.parse(localStorage.getItem("fp-member") || "null"); } catch (e) { m = null; }
+  var bar = document.querySelector("header.top .wrap");
+  if (!m || !m.e || !bar) return;
+  var name = (m.n || m.e.split("@")[0]).split(" ")[0];
+  var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); };
+  var box = document.createElement("div");
+  box.className = "acct";
+  box.innerHTML = '<button type="button" class="acct-btn" aria-expanded="false" aria-haspopup="true" aria-label="Signed in as ' + esc(m.e) + '">' +
+    '<span class="acct-i" aria-hidden="true">' + esc(name.charAt(0).toUpperCase()) + '</span><span class="acct-n">' + esc(name) + '</span></button>' +
+    '<div class="acct-menu" hidden><p>Signed in with Google as<br><b>' + esc(m.e) + '</b></p>' +
+    '<p class="acct-s">All prerequisites lessons are open to you.</p><a href="prerequisites.html">Go to the courses</a>' +
+    '<button type="button" class="linkbtn" data-signout>Sign out</button></div>';
+  var burger = bar.querySelector(".burger");
+  bar.appendChild(box);
+  var btn = box.querySelector(".acct-btn"), menu = box.querySelector(".acct-menu");
+  btn.addEventListener("click", function (e) { e.stopPropagation(); var o = menu.hidden; menu.hidden = !o; btn.setAttribute("aria-expanded", o ? "true" : "false"); });
+  document.addEventListener("click", function (e) { if (!box.contains(e.target)) { menu.hidden = true; btn.setAttribute("aria-expanded", "false"); } });
+  box.querySelector("[data-signout]").addEventListener("click", function () {
+    try { localStorage.removeItem("fp-member"); } catch (x) {}
+    if (window.google && google.accounts && google.accounts.id) google.accounts.id.disableAutoSelect();
+    location.reload();
+  });
+})();

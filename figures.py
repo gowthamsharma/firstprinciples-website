@@ -1663,3 +1663,5 @@ def frontier():
 
 # second diagrams for the prerequisite lessons
 from figures_pre import *  # noqa: E402,F401,F403
+
+from figures_learn import *  # noqa: E402,F401,F403

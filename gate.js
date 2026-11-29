@@ -26,8 +26,9 @@
     put({ e: p.email, n: p.given_name || p.name || "", t: Date.now() });
     root.classList.add("fp-member");
     members();
-    fetch(C.ep, { method: "POST", body: JSON.stringify({ credential: r.credential, consent: !!(mk && mk.checked), page: location.pathname.replace(/^\//, "") }) }).catch(function () {});
+    fetch(C.ep, { method: "POST", keepalive: true, body: JSON.stringify({ credential: r.credential, consent: !!(mk && mk.checked), page: location.pathname.replace(/^\//, "") }) }).catch(function () {});
     if (window.fpTrack) window.fpTrack("member_signin");
+    setTimeout(function () { location.reload(); }, 400);   /* show the signed-in header and the whole lesson */
   }
   function button() {
     var host = document.getElementById("gate-btn");

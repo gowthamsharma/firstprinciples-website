@@ -24,7 +24,7 @@ const server = http.createServer((req, res) => {
     await page.goto(`http://localhost:${port}/${s}.html`, { waitUntil: "networkidle" });
     await page.evaluate(() => { document.documentElement.classList.remove("consent-open"); document.querySelectorAll(".consent").forEach((e) => e.remove()); });
     await page.emulateMedia({ media: "print" });
-    await page.pdf({ path: path.join(ROOT, "pdf", `${s}.pdf`), format: "A4", printBackground: false, displayHeaderFooter: true,
+    await page.pdf({ path: path.join(ROOT, "pdf", `${s}.pdf`), format: "A4", printBackground: true, displayHeaderFooter: true,
       headerTemplate: '<div style="font:8px sans-serif;color:#667;width:100%;padding:0 16mm">First Principles: Continued learning</div>',
       footerTemplate: '<div style="font:8px sans-serif;color:#667;width:100%;padding:0 16mm;display:flex;justify-content:space-between"><span>firstprinciples.courses/continued-learning.html</span><span><span class="pageNumber"></span> of <span class="totalPages"></span></span></div>',
       margin: { top: "18mm", bottom: "18mm", left: "16mm", right: "16mm" } });
