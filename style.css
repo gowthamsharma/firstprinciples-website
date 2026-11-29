@@ -1794,3 +1794,19 @@ body.has-mine .asked-s { display: none; }
 .ra-hand[open] summary { margin-bottom: .9rem; }
 .ra-ov { width: 100%; height: auto; display: block; margin: .2rem 0 .6rem; }
 .ra-avg { width: 3px; margin-left: -1px; background: #BAC4CF; top: -3px !important; bottom: -3px !important; border-radius: 1px; }
+/* Sign in with Google: gated prerequisites lessons */
+html:not(.fp-member) .post.gated .body > :nth-child(n+6) { display: none; }
+html:not(.fp-member) .post.gated .body > :nth-child(5) { -webkit-mask-image: linear-gradient(#000 0%, transparent 90%); mask-image: linear-gradient(#000 0%, transparent 90%); max-height: 9rem; overflow: hidden; pointer-events: none; }
+html:not(.fp-member) .post.gated > :not(.body):not(.gate):not(.pager) { display: none; }
+html.fp-member .gate { display: none; }
+.gate { margin: 1.4rem 0 2rem; padding: 1.4rem 1.4rem 1.2rem; border-radius: 14px; background: var(--panel); border: 1px solid var(--line); }
+.gate h2 { margin: 0 0 .4rem; font-size: 1.35rem; }
+.gate p { margin: 0 0 1rem; font-size: .95rem; }
+.gate-btn { min-height: 44px; margin: 0 0 1rem; }
+.gate-ok { display: flex; gap: .55rem; align-items: flex-start; font-size: .9rem; color: var(--text); cursor: pointer; margin: 0 0 .8rem; }
+.gate-ok input { margin-top: .2rem; accent-color: var(--blue); }
+.gate .gate-note { font-size: .82rem; color: var(--muted); margin: 0; }
+html:not(.fp-member) .cmod li.locked .cn::after { content: ""; display: inline-block; width: .7em; height: .7em; margin-left: .35em; vertical-align: -.05em;
+  background: currentColor; -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 7V5a4 4 0 0 1 8 0v2h1v8H3V7zm2 0h4V5a2 2 0 0 0-4 0z'/%3E%3C/svg%3E") center/contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 7V5a4 4 0 0 1 8 0v2h1v8H3V7zm2 0h4V5a2 2 0 0 0-4 0z'/%3E%3C/svg%3E") center/contain no-repeat; opacity: .7; }
+.linkbtn { background: none; border: 0; padding: 0; color: var(--link); font: inherit; text-decoration: underline; cursor: pointer; }

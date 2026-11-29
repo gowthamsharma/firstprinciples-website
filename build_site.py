@@ -28,6 +28,13 @@ TODAY = datetime.date.today().isoformat()
 NAME, EMAIL = "Gowtham Kumar", "gkinba@gmail.com"
 # 1-to-1 retake sessions: Google Apps Script web app (tools/booking_apps_script.gs) that stores requests and emails them.
 BOOKING_ENDPOINT = "https://script.google.com/macros/s/AKfycbwquUJALMblqX-KFEehOaV0l7_CEOiJGb3Bnw-H8bFsCSdn79giW_QrqIAAtVNy0GeB4A/exec"
+# Sign in with Google for the prerequisites courses: the first FREE_LESSONS lessons of each course are open;
+# the rest ask visitors to sign in. Members are recorded by tools/members_apps_script.gs in a Google Sheet.
+# The gate switches on only when both values are filled in.
+GOOGLE_CLIENT_ID = ""   # OAuth 2.0 Web client ID, authorised JavaScript origin https://firstprinciples.courses
+MEMBERS_ENDPOINT = ""   # web app URL of tools/members_apps_script.gs
+FREE_LESSONS = 3
+GATE_ON = bool(GOOGLE_CLIENT_ID and MEMBERS_ENDPOINT)
 CLARITY_ID = "zf2slpx8uv"  # Microsoft Clarity project ID; loads only after the visitor accepts the banner
 CF_BEACON = "a9877ea4bed648d990739f9b34199681"  # Cloudflare Web Analytics token (cookieless); empty = no tracking
 CHECKED = "16 November 2026"
@@ -472,7 +479,8 @@ def page(path, title, desc, main, active="", extra_head="", image="intro-poster.
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&amp;family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap">
-<link rel="stylesheet" href="style.css?v=26">
+<link rel="stylesheet" href="style.css?v=27">
+<script>try{{var fpm=JSON.parse(localStorage.getItem("fp-member")||"null");if(fpm&&fpm.e)document.documentElement.classList.add("fp-member")}}catch(e){{}}</script>
 {extra_head}
 {('<meta name="fp-clarity" content="' + CLARITY_ID + '">') if CLARITY_ID else ""}
 </head>
@@ -709,7 +717,7 @@ RETAKE_SLUGS = {"cfa-level-1", "cfa-level-2", "cfa-pass-rates", "blog-study-plan
                 "blog-cfa-study-order", "cfa-level-1-practice-questions"}
 
 
-def article(p, back, cat, eyebrow, pager="", keep="", suffix="First Principles", kind="default", extra="", head_extra="", extra_ld="", title_tag=None, side=""):
+def article(p, back, cat, eyebrow, pager="", keep="", suffix="First Principles", kind="default", extra="", head_extra="", extra_ld="", title_tag=None, side="", gated=False):
     url = f"{SITE}/{p['slug']}.html"
     if p["slug"] in RETAKE_SLUGS or p["slug"].startswith("cfa-level-1-practice-questions-"):
         kind = "retake"
@@ -717,7 +725,12 @@ def article(p, back, cat, eyebrow, pager="", keep="", suffix="First Principles",
     chips = (f'<aside class="tags"><span>Tags:</span>' + "".join(f'<span>{html.escape(t)}</span>' for t in tg) + "</aside>") if tg else ""
     k = photo_key(p["slug"], p)
     cred = f'<p class="credit">{credit(k)}</p>' if k else ""
-    inner = f'<article class="post"><div class="body">{render_md(p)}</div>{extra}{promo(kind) if not extra else ""}{chips}{cred}{pager}</article>'
+    gate = gate_html() if gated else ""
+    if gated:
+        head_extra += gate_head()
+        extra_ld += '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@type": "WebPage", "url": url, "isAccessibleForFree": False,
+                     "hasPart": {"@type": "WebPageElement", "isAccessibleForFree": False, "cssSelector": ".gated .body"}}) + "</script>"
+    inner = f'<article class="post{" gated" if gated else ""}"><div class="body">{render_md(p)}</div>{gate}{extra}{promo(kind) if not extra else ""}{chips}{cred}{pager}</article>'
     if p.get("layout") == "calc":
         dock = ('<aside id="ba2dock" aria-label="Calculator"><button type="button" class="dock-toggle" aria-expanded="false">Calculator</button>'
                 '<div class="ba2-host"></div><p class="dock-note">Click the keys or type on your keyboard. Every grey box on this page plays its keystrokes here. '
@@ -817,7 +830,7 @@ def course_page(topic, items, n_all):
     order = ",".join(q["slug"] for q in items)
     syl = ""
     for mi, (m, its) in enumerate(mods):
-        rows = "".join(f'<li data-s="{q["slug"]}"><span class="cn">{q["n"]:02d}</span><a href="{q["slug"]}.html">{q["title"]}</a><span class="cm">{minutes(q) + 12} min</span><span class="cs" aria-label="status">Not started</span></li>' for q in its)
+        rows = "".join(f'<li data-s="{q["slug"]}"{' class="locked"' if GATE_ON and items.index(q) >= FREE_LESSONS else ""}><span class="cn">{q["n"]:02d}</span><a href="{q["slug"]}.html">{q["title"]}</a><span class="cm">{minutes(q) + 12} min</span><span class="cs" aria-label="status">Not started</span></li>' for q in its)
         syl += (f'<details class="cmod" id="{slugify(m)}"{" open" if mi == 0 else ""}><summary class="cmh"><h3><span class="mnum">Module {mi + 1}</span> {m}</h3>'
                 f'<span class="cmp" data-n="{len(its)}">0 / {len(its)}</span></summary><ol>{rows}</ol></details>')
     outs = "".join(f"<li>{o}</li>" for o in c["outcomes"])
@@ -844,7 +857,8 @@ def course_page(topic, items, n_all):
     <aside class="chow">
       <h2>How the course works</h2>
       <p>Each lesson explains one idea from first principles, with an animated diagram and worked examples, and ends with five exam-style questions.</p>
-      <p>Three correct answers complete a lesson. Your progress is kept in this browser, so there is nothing to sign up for.</p>
+      <p>Three correct answers complete a lesson. Your progress is kept in this browser.</p>
+      {('<p>The first ' + str(FREE_LESSONS) + ' lessons are open to everyone. Sign in with Google to open the rest of the course.</p><p class="member-line" data-member hidden>Signed in as <b></b>. <button type="button" class="linkbtn" data-signout>Sign out</button></p>') if GATE_ON else ""}
       <p>When both courses are finished, a <a href="course-test.html">final test</a> of 25 questions covers all {n_all} lessons.</p>
     </aside>
   </div>
@@ -852,7 +866,22 @@ def course_page(topic, items, n_all):
 </main>"""
     return page(c["slug"] + ".html", f"{topic} for the CFA Program: a {len(items)}-lesson course | First Principles",
                 f"A {len(items)}-lesson course in {topic.lower()} for CFA candidates: {c['desc']}", main, active="prerequisites.html",
-                extra_head='<script src="course.js?v=19" defer></script>')
+                extra_head='<script src="course.js?v=19" defer></script>' + (gate_head() if GATE_ON else ""))
+
+
+def gate_head():
+    return (f'<script>window.FP_GATE={json.dumps({"id": GOOGLE_CLIENT_ID, "ep": MEMBERS_ENDPOINT})};</script>'
+            '<script src="gate.js?v=1" defer></script>')
+
+
+def gate_html():
+    return f"""<section class="gate" aria-labelledby="gate-h">
+  <h2 id="gate-h">Sign in to keep reading</h2>
+  <p>The first {FREE_LESSONS} lessons of each course are open to everyone. Sign in with your Google account to read the rest of this lesson, its questions and the whole course.</p>
+  <div class="gate-btn" id="gate-btn"><noscript>Sign-in needs JavaScript.</noscript></div>
+  <label class="gate-ok"><input type="checkbox" id="gate-mkt"> Email me about new courses and discounts. You can unsubscribe at any time.</label>
+  <p class="gate-note">We keep your name and email address to give you access to the courses. We do not share them. <a href="privacy.html#members">How we use them</a>.</p>
+</section>"""
 
 
 def build():
@@ -892,7 +921,8 @@ def build():
         ctopic = [q for q in pre if q["topic"] == p["topic"]]
         curl = COURSES[p["topic"]]["slug"] + ".html"
         built.append(article(p, (curl, p["topic"]), f'Lesson {p["n"]} of {len(pre)}', p["module"], pager, kind="calc", suffix="CFA prerequisite explained",
-                             extra=quiz_html(p, len(pre)), head_extra='<script src="course.js?v=19" defer></script>', side=lesson_outline(p, ctopic, curl)))
+                             extra=quiz_html(p, len(pre)), head_extra='<script src="course.js?v=19" defer></script>', side=lesson_outline(p, ctopic, curl),
+                             gated=GATE_ON and ctopic.index(p) >= FREE_LESSONS))
     for topic in COURSES:
         built.append(course_page(topic, [q for q in pre if q["topic"] == topic], len(pre)))
 
@@ -1052,6 +1082,10 @@ def result_page():
     return path
 
 
+MEMBERS_PRIVACY = """<h2 id="members">Signing in to the courses</h2>
+<p>Some prerequisites lessons ask you to sign in with Google. Google tells us your name, email address and Google account ID; we never see your password. We keep these in a Google Sheet, with the dates you signed in and whether you asked for course and discount emails, to give you access. We email you about courses and discounts only if you ticked that box, and every such email lets you unsubscribe. To see or delete your details, email us. Your sign-in is remembered in this browser until you sign out.</p>"""
+
+
 def privacy():
     main = f"""<main>
 <section class="pagehead"><div class="wrap solo"><div>
@@ -1061,7 +1095,7 @@ def privacy():
   <p class="lead">What this site measures, why, and how to change your choice.</p>
 </div></div></section>
 <div class="wrap"><article class="post"><div class="body">
-<h2>Visit counts (always on, no cookies)</h2>
+{MEMBERS_PRIVACY if GATE_ON else ""}<h2>Visit counts (always on, no cookies)</h2>
 <p>We use Cloudflare Web Analytics to count page views. It sets no cookies and does not track you across sites; it tells us which pages are read, where visitors come from (country, referring site) and which devices they use.</p>
 <h2>Usage insights (only if you accept)</h2>
 <p>If you click <b>Accept</b> on the banner, we load Microsoft Clarity. It records how pages are used: clicks, scrolling, time on page and anonymised session replays, so we can see which explanations work and redesign the ones that do not. Text you type into forms is masked. Clarity sets cookies and is provided by Microsoft; see the <a href="https://privacy.microsoft.com/privacystatement" rel="noopener">Microsoft privacy statement</a> and <a href="https://learn.microsoft.com/clarity/setup-and-installation/cookie-list" rel="noopener">Clarity's cookie list</a>.</p>
