@@ -274,14 +274,6 @@ MENU = [
         ("All three levels", [("How the levels differ", "blog-cfa-level-differences.html", ""), ("Pass rates by level", "cfa-pass-rates.html", ""),
                               ("Exam dates 2027 and fees", "cfa-dates-fees.html", ""), ("Results dates", "blog-cfa-results-dates.html", "")])]),
     ("Prerequisites courses", "prerequisites.html", None),       # filled from the two prerequisite courses at build time
-    ("Sample exam-like question bank", "cfa-level-1-practice-questions.html", [
-        ("Level I, by topic", [("Ethics", "cfa-level-1-practice-questions-ethics.html", ""), ("Quantitative methods", "cfa-level-1-practice-questions-quant.html", ""),
-                               ("Economics", "cfa-level-1-practice-questions-economics.html", ""), ("Financial statement analysis", "cfa-level-1-practice-questions-fsa.html", ""),
-                               ("Corporate issuers", "cfa-level-1-practice-questions-corporate.html", "")]),
-        ("", [("Equity investments", "cfa-level-1-practice-questions-equity.html", ""), ("Fixed income", "cfa-level-1-practice-questions-fixed-income.html", ""),
-              ("Derivatives", "cfa-level-1-practice-questions-derivatives.html", ""), ("Alternative investments", "cfa-level-1-practice-questions-alternatives.html", ""),
-              ("Portfolio management", "cfa-level-1-practice-questions-portfolio.html", "")]),
-        ("Prerequisites", [("Prerequisites final test", "course-test.html", "")])]),
     ("Blog", "blog.html", [
         ("Start here", [("Are you ready? Self-check", "blog-ready-for-cfa-level-1.html", ""), ("Build your study plan", "blog-study-plan.html", ""),
                         ("Best order to study topics", "blog-cfa-study-order.html", ""), ("Study planner (Excel)", "free-resources.html#planner", ""),
@@ -299,8 +291,7 @@ MENU = [
 ]
 MENU_HTML = ""
 # shorter labels for medium-width screens, where the full labels do not fit on one line
-SHORT = {"Most asked questions": "Most asked", "Prerequisites courses": "Prerequisites", "Sample exam-like question bank": "Question bank",
-         "Failed an exam? Book a 1-to-1 session": "Book a 1-to-1"}
+SHORT = {"Most asked questions": "Most asked", "Prerequisites courses": "Prerequisites", "Failed an exam? Book a 1-to-1 session": "Book a 1-to-1"}
 
 def nav_label(label):
     sh = SHORT.get(label)
@@ -478,7 +469,7 @@ def page(path, title, desc, main, active="", extra_head="", image="intro-poster.
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&amp;family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap">
-<link rel="stylesheet" href="style.css?v=23">
+<link rel="stylesheet" href="style.css?v=24">
 {extra_head}
 {('<meta name="fp-clarity" content="' + CLARITY_ID + '">') if CLARITY_ID else ""}
 </head>
@@ -503,7 +494,7 @@ def page(path, title, desc, main, active="", extra_head="", image="intro-poster.
   <p class="legal"><span>© 2026 {NAME}. Set in Newsreader and Public Sans (SIL Open Font License).</span><a href="privacy.html">Privacy</a><a href="#" data-consent-open>Cookie settings</a><a href="photo-credits.html">Photo credits</a><a href="sitemap.xml">Sitemap</a></p>
 </div></div>
 </footer>
-<script src="site.js?v=23" defer></script>{beacon}
+<script src="site.js?v=24" defer></script>{beacon}
 </body>
 </html>
 """
@@ -1330,7 +1321,7 @@ def home(cfa, blog, pre):
         {"@type": "WebSite", "@id": f"{SITE}/#site", "url": f"{SITE}/", "name": "First Principles", "publisher": {"@id": f"{SITE}/#org"}, "inLanguage": "en"}]}
     page("index.html", "First Principles: the CFA Program taught from first principles",
          "CFA Level I, II and III taught from the few ideas each topic is built on: courses in financial statement analysis and economics, exam-like questions and guides to every level.",
-         main, active="index.html", image="hero-poster.jpg", extra_head='<script type="application/ld+json">' + json.dumps(org) + '</script><script src="course.js?v=19" defer></script><script src="library.js?v=1" defer></script>')
+         main, active="index.html", image="hero-poster.jpg", extra_head='<script type="application/ld+json">' + json.dumps(org) + '</script><script src="course.js?v=19" defer></script><script src="library.js?v=2" defer></script>')
 
 
 if __name__ == "__main__":

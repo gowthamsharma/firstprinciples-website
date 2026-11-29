@@ -118,21 +118,12 @@ def section():
     known = {i["s"] for i in its}
     topics = [{"k": k, "l": label, "s": [s for s in slugs if s in known]} for k, label, slugs in TOPICS]
     chips = "".join(f'<button type="button" class="lib-chip" data-k="{t["k"]}" aria-pressed="false">{html.escape(t["l"])}</button>' for t in topics)
-    books = []
-    for n, i in enumerate(its):
-        h = 128 + (sum(map(ord, i["s"])) * 7) % 46          # a varied but stable height for each spine
-        w = 30 + (len(i["n"]) // 9) * 3
-        books.append(f'<a class="book" href="{i["s"]}.html" data-s="{i["s"]}" style="--c:{i["c"]};--h:{h}px;--w:{w}px" title="{html.escape(i["t"])}">'
-                     f'<span>{html.escape(i["n"])}</span></a>')
     data = json.dumps({"topics": topics, "items": {i["s"]: i for i in its}}, ensure_ascii=False).replace("</", "<\\/")
     return f"""<section class="lib" id="library" aria-labelledby="lib-h"><div class="wrap">
-  <div class="lib-head">
-    <h2 id="lib-h">Build your own First Principles</h2>
-    <p class="sub">Choose what you want to know first. The library takes those pages off the shelf and lays them out as your own page. Everything else stays on the shelf.</p>
-  </div>
-  <div class="lib-chips" role="group" aria-label="Topics to put first">{chips}</div>
-  <div class="lib-actions"><button type="button" class="btn" data-build disabled>Build my page</button><span class="lib-note" aria-live="polite">Choose one or more topics.</span><button type="button" class="lib-reset" hidden>Start again</button></div>
-  <div class="shelf-wrap"><p class="shelf-h">The library</p><div class="shelf">{"".join(books)}</div></div>
-  <div class="mine" hidden aria-live="polite"></div>
+  <h2 id="lib-h">Choose your topics</h2>
+  <p class="sub">Pick what you want to know first. The pages for each topic appear below, and they will still be here next time you visit.</p>
+  <div class="lib-chips" role="group" aria-label="Topics">{chips}</div>
+  <div class="mine" aria-live="polite"></div>
+  <p class="lib-more" hidden><a href="blog.html">Every guide, in the blog</a><button type="button" class="lib-reset">Clear my topics</button></p>
 </div></section>
 <script type="application/json" id="lib-data">{data}</script>"""

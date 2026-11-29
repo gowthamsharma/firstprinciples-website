@@ -21,15 +21,19 @@ REST = [0, BREAK1, GROW1, DISC1, BAL1, 1]
 CF = [5, 5, 5, 5, 105]
 Y = 0.05
 PV = [c / (1 + Y) ** (t + 1) for t, c in enumerate(CF)]
-D = sum((t + 1) * v for t, v in enumerate(PV)) / sum(PV)       # 4.55 years
+D = sum((t + 1) * v for t, v in enumerate(PV)) / sum(PV)       # 4.55 years (Macaulay duration)
+P5 = sum(PV)
+P6 = sum(c / 1.06 ** (t + 1) for t, c in enumerate(CF))
+import math
+CROSS = math.log(P5 / P6) / math.log(1.06 / 1.05)          # 4.54 years: where the coupon effect has offset the capital effect
 
 LAYOUTS = {
-    "wide": dict(W=1200, H=610, fc=(560, 250), fs=0.95, tf=21, rf=18, up=265,
+    "wide": dict(W=1200, H=610, fc=(560, 250), fs=0.95, tf=19, rf=17, up=265,
                  bins=[(40, 440, 360, 160), (420, 440, 360, 160), (800, 440, 360, 160)],
-                 ax=(230, 118, 370, 2.6), mini=(1075, 215, 0.42), lab=(40, 150, 230)),
+                 ax=(270, 108, 120, 52), mini=(1075, 215, 0.42), lab=(30, 52, 230), lf=19),
     "narrow": dict(W=600, H=1000, fc=(330, 210), fs=0.9, tf=27, rf=21, up=250,
                    bins=[(14, 470, 572, 166), (14, 648, 572, 166), (14, 826, 572, 166)],
-                   ax=(50, 96, 360, 2.4), mini=(300, 56, 0.42), lab=(300, 416, 0)),
+                   ax=(70, 92, 120, 48), mini=(300, 56, 0.42), lab=(300, 380, 0), lf=22),
 }
 
 F = 40                                 # formula font size (before the layout scale)
@@ -75,8 +79,8 @@ def tokens():
     ]
 
 
-BIN_TITLES = [("A bond is just a list", "of cash flows."), ("Money later is worth less", "than money today."), ("An average weights each value", "by its share of the total.")]
-REUSE = ["Level II: a swap is two bonds' cash flows.", "Every level: every valuation discounts.", "Level III: match a liability's duration."]
+BIN_TITLES = [("A bond is coupons along the way", "and the principal at the end."), ("When yields rise, money later", "is worth less: the price falls."), ("Coupons reinvested at a higher", "yield earn more every year.")]
+REUSE = ["Level II: a swap is two bonds' cash flows.", "Every level: price change ≈ −duration × Δy.", "Level III: hold for the duration to immunise."]
 BIN_COL = [TEAL, BLUE, CORAL]
 
 
@@ -93,8 +97,8 @@ def scene_svg(name):
     up = L["up"]                      # how far the boxes sit above their final place while the picture is empty
     lift0, lift1 = GROW0 - .07, GROW0 - .005
     out = [f'<svg class="fps-svg fps-{name}" viewBox="0 0 {W} {H}" role="img" aria-label="Macaulay duration broken into three facts: '
-           f'a bond is a list of cash flows, money later is worth less, and an average weights each value. Rebuilt as a picture, the discounted '
-           f'cash flows balance at 4.55 years, which is the duration.">']
+           f'when yields rise from 5% to 6% the price of a 5-year 5% bond falls 4.2 today, and the higher coupon income reinvested at 6% '
+           f'wins the loss back; the two effects cancel after 4.55 years, which is the duration.">']
     # the three facts
     for b, (x, y, w, h) in enumerate(L["bins"]):
         col = BIN_COL[b]
@@ -106,29 +110,38 @@ def scene_svg(name):
                    f'<text x="{x + 24}" y="{y + 40 + L["tf"] * 1.25:.0f}" font-size="{L["tf"]}" font-weight="700" fill="{INK}">{t2}</text></g>')
         out.append(f'<text data-k="{_k([(0, 0, 0, 1, 0, 1), (REUSE0, 0, 0, 1, 0, 1), (REUSE1, 0, 0, 1, 1, 1), (1, 0, 0, 1, 1, 1)])}" '
                    f'x="{x + 24}" y="{y + h - 32}" font-size="{L["rf"]}" font-style="italic" fill="{col}">{REUSE[b]}</text>')
-    # the picture
-    x0, step, ay, unit = L["ax"]
+    # the picture: yields rise 5% -> 6%. Net gain or loss against no change, held for H years:
+    # the price falls today (capital effect); higher coupon income claws it back (coupon effect); they cancel at the duration.
+    x0, step, y0, unit = L["ax"]
     X = lambda t: x0 + t * step
     vis = lambda a, b_: [(0, 0, 0, 1, 0, 1), (a, 0, 0, 1, 0, 1), (b_, 0, 0, 1, 1, 1), (1, 0, 0, 1, 1, 1)]
-    out.append(f'<g data-k="{_k(vis(GROW0 - .02, GROW0 + .03))}"><line x1="{x0 - 10}" y1="{ay}" x2="{X(5) + 40}" y2="{ay}" stroke="{SOFT}" stroke-width="2"/>'
-               + "".join(f'<text x="{X(t)}" y="{ay + 26}" text-anchor="middle" font-size="16" fill="{DIM}">year {t}</text>' for t in range(1, 6)) + '</g>')
-    for t in range(5):
-        h = CF[t] * unit
-        r = PV[t] / CF[t]
-        bx = X(t + 1)
-        out.append(f'<rect data-k="{_k(vis(DISC0, DISC0 + .03))}" x="{bx - 22}" y="{ay - h}" width="44" height="{h}" fill="none" stroke="{TEAL}" stroke-opacity=".45" stroke-dasharray="5 5"/>')
-        out.append(f'<g data-k="{_k([(0, bx, ay, 1, 0, 0), (GROW0 - .005, bx, ay, 1, 0, 0), (GROW0, bx, ay, 1, 1, 0.001), (GROW1, bx, ay, 1, 1, 1), (DISC0, bx, ay, 1, 1, 1), (DISC1, bx, ay, 1, 1, r), (1, bx, ay, 1, 1, r)])}">'
-                   f'<rect x="-22" y="{-h}" width="44" height="{h}" rx="3" fill="{TEAL}"/></g>')
-    xd = X(D)
-    out.append(f'<g data-k="{_k([(0, X(0.4), ay, 1, 0, 1), (BAL0, X(0.4), ay, 1, 0, 1), (BAL0 + .02, X(0.4), ay, 1, 1, 1), (BAL1, xd, ay, 1, 1, 1), (1, xd, ay, 1, 1, 1)])}">'
-               f'<path d="M0 2 L-16 30 L16 30 Z" fill="{CORAL}"/></g>')
+    ly_years = y0 + 4.4 * unit + 26
+    out.append(f'<g data-k="{_k(vis(GROW0 - .03, GROW0 + .01))}"><line x1="{X(0) - 30}" y1="{y0}" x2="{X(5) + 30}" y2="{y0}" stroke="{SOFT}" stroke-width="2"/>'
+               f'<text x="{X(0) - 30}" y="{y0 - 10}" text-anchor="start" font-size="14" fill="{DIM}">0 = no change in yields</text>'
+               + "".join(f'<text x="{X(t)}" y="{ly_years:.0f}" text-anchor="middle" font-size="15" fill="{DIM}">{"today" if t == 0 else f"year {t}"}</text>' for t in range(0, 6)) + '</g>')
+    bw = step * .3
+    for i in range(11):
+        hz = i / 2
+        net = P6 * 1.06 ** hz - P5 * 1.05 ** hz
+        hgt = abs(net) * unit
+        col = CORAL if net < 0 else TEAL
+        a0 = GROW0 if i == 0 else DISC0 + (i - 1) * .0075
+        a1 = (GROW1 - .02) if i == 0 else a0 + .025
+        rect = (f'<rect x="{-bw / 2:.1f}" y="0" width="{bw:.1f}" height="{hgt:.1f}" rx="2" fill="{col}"/>' if net < 0 else
+                f'<rect x="{-bw / 2:.1f}" y="{-hgt:.1f}" width="{bw:.1f}" height="{hgt:.1f}" rx="2" fill="{col}"/>')
+        out.append(f'<g data-k="{_k([(0, X(hz), y0, 1, 0, 0), (a0 - .002, X(hz), y0, 1, 0, 0), (a0, X(hz), y0, 1, 1, .001), (a1, X(hz), y0, 1, 1, 1), (1, X(hz), y0, 1, 1, 1)])}">{rect}</g>')
+    xd = X(CROSS)
+    out.append(f'<g data-k="{_k([(0, X(0), y0, 1, 0, 1), (BAL0, X(0), y0, 1, 0, 1), (BAL0 + .02, X(0), y0, 1, 1, 1), (BAL1, xd, y0, 1, 1, 1), (1, xd, y0, 1, 1, 1)])}">'
+               f'<path d="M0 3 L-13 26 L13 26 Z" fill="{INK}"/></g>')
+    out.append(f'<line data-k="{_k(vis(BAL1 - .01, BAL1 + .02))}" x1="{xd:.1f}" y1="{y0 - 40}" x2="{xd:.1f}" y2="{ly_years - 18:.0f}" stroke="{INK}" stroke-opacity=".5" stroke-dasharray="4 5"/>')
     lx, ly, lw = L["lab"]
     anchor = "start" if lw else "middle"
-    labs = [(GROW0, DISC0, ["Cash flows:", "5, 5, 5, 5 and 105"]), (DISC0, BAL0, ["Worth today at a", "5% yield: 4.8 … 82.3"]),
-            (BAL0, 1.01, [f"Balance point: {D:.2f} years.", "That is the duration."])]
+    labs = [(GROW0, DISC0, ["Yields rise from 5% to 6%.", "The price falls 4.2 today."]),
+            (DISC0, BAL0, ["Higher coupons, reinvested", "at 6%, claw the loss back."]),
+            (BAL0, 1.01, [f"The two cancel after {D:.2f} years.", "That is the duration."])]
     for a, b_, lines in labs:
         out.append(f'<g data-k="{_k([(0, 0, 0, 1, 0, 1), (a, 0, 0, 1, 0, 1), (a + .03, 0, 0, 1, 1, 1), (b_ - .02, 0, 0, 1, 1, 1), (min(b_, 1), 0, 0, 1, 0 if b_ <= 1 else 1, 1)])}">'
-                   + "".join(f'<text x="{lx}" y="{ly + i * 28}" text-anchor="{anchor}" font-size="21" font-weight="700" fill="{INK if i == 0 else SOFT}">{s}</text>' for i, s in enumerate(lines)) + '</g>')
+                   + "".join(f'<text x="{lx}" y="{ly + i * 27}" text-anchor="{anchor}" font-size="{L["lf"]}" font-weight="700" fill="{INK if i == 0 else SOFT}">{t}</text>' for i, t in enumerate(lines)) + '</g>')
     # main fraction bar
     out.append(f'<g data-k="{_k([(0, cx, cy, fs, 1, 1), (BREAK0, cx, cy, fs, 1, 1), (BREAK0 + .06, cx, cy, fs, 0, 1), (BACK0 + .04, mx, my, fs * ms, 0, 1), (BACK1, mx, my, fs * ms, 1, 1), (1, mx, my, fs * ms, 1, 1)])}">'
                f'<line x1="-170" y1="0" x2="160" y2="0" stroke="{SOFT}" stroke-width="2"/></g>')
@@ -159,7 +172,7 @@ def scene_svg(name):
 
 STEPS = [(0.0, "Memorise", "Most students memorise this formula.", "Macaulay duration, from Level I fixed income. Learned by heart, it is gone in a few weeks."),
          (BREAK0, "Break down", "Break it into facts you know are true.", "Three plain facts, each one you could explain to a friend."),
-         (GROW0, "Rebuild", "Rebuild it from those facts, one step at a time.", "Lay out the cash flows, discount them, and find where they balance."),
+         (GROW0, "Rebuild", "Rebuild it from those facts, one step at a time.", "Yields rise: the price falls today, and higher coupon income wins it back. Where the two cancel is the duration."),
          (BACK0, "Reuse", "Now the formula is just the picture, written down.", "The same three facts carry you through Level II and Level III.")]
 
 
