@@ -34,7 +34,7 @@ CHECKED = "16 November 2026"
 DEFAULT_UPDATED = "2026-11-17"   # pages without an `updated:` field were last changed on this date
 LASTMOD = {}                     # page -> ISO date, for the sitemap
 AUTHOR = {"@type": "Person", "name": NAME, "url": "https://firstprinciples.courses/index.html#about",
-          "jobTitle": "Fixed income index management professional, Frankfurt",
+          "jobTitle": "Fixed income indexing professional, Frankfurt",
           "alumniOf": "Frankfurt School of Finance & Management"}
 PUBLISHER = {"@type": "Organization", "name": "First Principles", "url": "https://firstprinciples.courses/",
              "logo": {"@type": "ImageObject", "url": "https://firstprinciples.courses/logo-512.png", "width": 512, "height": 512}}
@@ -263,9 +263,10 @@ MENU = [
                            ("Results: when and how", "blog-cfa-results.html", ""), ("Results dates by level", "blog-cfa-results-dates.html", ""), ("CFA vs FRM", "blog-cfa-vs-frm.html", ""),
                            ("CFA vs MBA", "blog-cfa-vs-mba.html", ""), ("CFA vs CPA, CFP, ACCA, CA", "blog-cfa-vs-cpa-cfp-acca.html", "")])]),
     ("CFA levels", "cfa-program.html", [
-        ("Level I", [("Level I: format and topics", "cfa-level-1.html", ""), ("Level I strategy", "blog-level-1-strategy.html", ""),
-                     ("Level I exam-like questions", "cfa-level-1-practice-questions.html", ""), ("Level I formula sheet", "blog-cfa-level-1-formula-sheet.html", ""),
-                     ("Level I course", "cfa-level-1-course.html", "")]),
+        ("Level I", [("Are you ready for Level I?", "blog-ready-for-cfa-level-1.html", ""), ("Level I: format and topics", "cfa-level-1.html", ""),
+                     ("Level I strategy", "blog-level-1-strategy.html", ""), ("Level I exam-like questions", "cfa-level-1-practice-questions.html", ""),
+                     ("Level I formula sheet", "blog-cfa-level-1-formula-sheet.html", ""), ("BA II Plus calculator guide", "blog-ba-ii-plus-calculator-guide.html", ""),
+                     ("Failed Level I? What next", "blog-failed-cfa-level-1.html", ""), ("Level I course", "cfa-level-1-course.html", "")]),
         ("Level II", [("Level II: format and topics", "cfa-level-2.html", ""), ("Item sets (vignettes)", "blog-level-2-item-sets.html", ""),
                       ("Level II formula sheet", "blog-cfa-level-2-formula-sheet.html", "")]),
         ("Level III", [("Level III: format and topics", "cfa-level-3.html", ""), ("Written (constructed response) answers", "blog-level-3-constructed-response.html", ""),
@@ -290,6 +291,8 @@ MENU = [
     ("Failed an exam? Book a 1-to-1 session", "cfa-tutor.html", []),
 ]
 MENU_HTML = ""
+# posts labelled "Level I" on their own page (Level I is where most students start)
+LEVEL1_POSTS = {"blog-ready-for-cfa-level-1", "blog-level-1-strategy", "blog-cfa-level-1-formula-sheet", "blog-failed-cfa-level-1", "blog-cfa-level-1-job"}
 # shorter labels for medium-width screens, where the full labels do not fit on one line
 SHORT = {"Most asked questions": "Most asked", "Prerequisites courses": "Prerequisites", "Failed an exam? Book a 1-to-1 session": "Book a 1-to-1"}
 
@@ -878,7 +881,7 @@ def build():
         built.append(article(p, ("cfa-program.html", "CFA Program guide"), f"Facts checked {CHECKED}", "CFA Program", suffix="CFA Program guide | First Principles",
                              keep=keep_reading(nxt(cfa, i), lambda q: "CFA guide", lambda q: "CFA Program guide")))
     for i, p in enumerate(blog):
-        built.append(article(p, ("blog.html", "Blog"), "Blog", ("Most asked" if (p.get("group") or "").startswith("Most searched") else (p.get("group") or "Blog").split(":")[0]), kind=("default" if p.get("layout") == "calc" else "prereq"), suffix="CFA study blog | First Principles",
+        built.append(article(p, ("blog.html", "Blog"), "Blog", ("Level I" if p["slug"] in LEVEL1_POSTS else "Most asked" if (p.get("group") or "").startswith("Most searched") else (p.get("group") or "Blog").split(":")[0]), kind=("default" if p.get("layout") == "calc" else "prereq"), suffix="CFA study blog | First Principles",
                              keep=keep_reading(nxt(blog, i), lambda q: "Study blog", lambda q: "Study strategy")))
     for i, p in enumerate(pre):
         prev_p, next_p = (pre[i - 1] if i else None), (pre[i + 1] if i + 1 < len(pre) else None)
@@ -996,7 +999,11 @@ def build():
 
     # ---- blog index
     order = ["Most searched: the guides candidates look for most", "Before you start: requirements, cost and careers", "The CFA compared", "How the exams work", "Strategy: how to tackle the exams", "Tools: formulas, calculator and self-study"]
-    blog_groups = "".join(f'<section class="group"><h2>{g.replace("Most searched", "Most asked")}</h2><div class="grid" style="margin-top:1.4rem">' + "".join(card(p, "Blog", g.split(":")[0].replace("Most searched", "Most asked")) for p in blog if p.get("group") == g) + "</div></section>" for g in order)
+    l1 = [p for s in ["blog-ready-for-cfa-level-1", "blog-level-1-strategy", "blog-cfa-level-1-formula-sheet", "blog-ba-ii-plus-calculator-guide",
+                      "blog-cfa-calculator-settings", "blog-study-plan", "blog-cfa-study-order", "blog-hardest-cfa-topics", "blog-ethics",
+                      "blog-mock-exams", "blog-exam-day", "blog-failed-cfa-level-1", "blog-cfa-level-1-job"] for p in blog if p["slug"] == s]
+    l1_group = '<section class="group"><h2>Level I</h2><div class="grid" style="margin-top:1.4rem">' + "".join(card(p, "Blog", "Level I") for p in l1) + "</div></section>"
+    blog_groups = l1_group + "".join(f'<section class="group"><h2>{g.replace("Most searched", "Most asked")}</h2><div class="grid" style="margin-top:1.4rem">' + "".join(card(p, "Blog", g.split(":")[0].replace("Most searched", "Most asked")) for p in blog if p.get("group") == g) + "</div></section>" for g in order)
     main = f"""<main>
 <section class="pagehead"><div class="wrap solo"><div>
   <p class="crumbs"><a href="index.html">Home</a> › Blog</p>
@@ -1312,7 +1319,7 @@ def home(cfa, blog, pre):
 
 <section class="s5 mist" id="about"><div class="wrap">
   <h2>Who writes First Principles</h2>
-  <p class="sub" style="margin-bottom:.4rem">{NAME} works in fixed income index management in Frankfurt and holds an MSc in Quantitative Finance from the Frankfurt School of Finance &amp; Management. He writes the lessons, draws the diagrams and answers questions at <a href="mailto:{email}">{email}</a>.</p>
+  <p class="sub" style="margin-bottom:.4rem">{NAME} works in fixed income indexing in Frankfurt, after three years at Deutsche Börse, the German stock exchange. He holds an MSc in Quantitative Finance from the Frankfurt School of Finance &amp; Management. He writes the lessons, draws the diagrams and answers questions at <a href="mailto:{email}">{email}</a>.</p>
 </div></section>
 </main>"""
     org = {"@context": "https://schema.org", "@graph": [

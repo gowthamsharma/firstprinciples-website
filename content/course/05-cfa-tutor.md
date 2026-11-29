@@ -41,7 +41,7 @@ The session runs on a video call. You need a camera only if you want one; a work
 
 ## Who you'll talk to
 
-Gowtham Kumar writes every guide on this site. He works in fixed-income index management in Frankfurt, holds an MSc in Quantitative Finance from Frankfurt School of Finance & Management and has passed FRM Part I.
+Gowtham Kumar writes every guide on this site. He works in fixed income indexing in Frankfurt, spent three years at Deutsche Börse, the German stock exchange, holds an MSc in Quantitative Finance from Frankfurt School of Finance & Management and has passed FRM Part I.
 
 ## Price and booking
 

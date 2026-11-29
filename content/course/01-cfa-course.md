@@ -19,7 +19,7 @@ Most CFA courses teach you **what** to remember. This one teaches you **why** ea
 - **The intuition first.** Every lesson starts from a question a practitioner would ask, reaches the idea with a picture or an everyday analogy, and only then names the formula.
 - **Pause and predict.** Short questions inside each lesson ask you to commit to an answer before you see it, which is what makes ideas stick.
 - **Exam questions, solved.** Each topic ends with questions in the exam's format, answered the way the exam marks them, including why each wrong option is wrong.
-- **Written by a practitioner.** The course is built by [Gowtham Kumar](index.html#about), who works in fixed income index management in Frankfurt and holds an MSc in Quantitative Finance.
+- **Written by a practitioner.** The course is built by [Gowtham Kumar](index.html#about), who works in fixed income indexing in Frankfurt, spent three years at Deutsche Börse, the German stock exchange, and holds an MSc in Quantitative Finance.
 
 ## The three courses
 

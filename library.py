@@ -11,10 +11,12 @@ from pathlib import Path
 ROOT = Path(__file__).parent
 
 TOPICS = [
-    ("start", "Getting started", ["cfa-program", "blog-cfa-requirements", "blog-ready-for-cfa-level-1", "blog-cfa-any-background",
-                                  "blog-cfa-for-engineers", "blog-cfa-level-differences", "prerequisites"]),
-    ("l1", "Level I", ["cfa-level-1", "blog-level-1-strategy", "cfa-level-1-practice-questions", "blog-cfa-level-1-formula-sheet",
-                        "blog-ready-for-cfa-level-1", "blog-cfa-level-1-job"]),
+    ("l1", "Level I", ["blog-ready-for-cfa-level-1", "cfa-level-1", "blog-level-1-strategy", "cfa-level-1-practice-questions",
+                        "blog-cfa-level-1-formula-sheet", "blog-ba-ii-plus-calculator-guide", "blog-cfa-calculator-settings", "blog-study-plan",
+                        "blog-cfa-study-order", "blog-hardest-cfa-topics", "blog-ethics", "blog-mock-exams", "blog-exam-day", "cfa-dates-fees",
+                        "cfa-pass-rates", "blog-cfa-results-dates", "blog-failed-cfa-level-1", "blog-cfa-level-1-job", "prerequisites"]),
+    ("start", "Getting started", ["cfa-program", "blog-cfa-requirements", "blog-cfa-any-background", "blog-cfa-for-engineers",
+                                  "blog-cfa-level-differences", "blog-cfa-total-cost", "prerequisites"]),
     ("l2", "Level II", ["cfa-level-2", "blog-level-2-item-sets", "blog-cfa-level-2-formula-sheet"]),
     ("l3", "Level III", ["cfa-level-3", "blog-level-3-constructed-response", "blog-level-3-pathways", "blog-level-3-last-month",
                           "blog-cfa-level-3-formula-sheet"]),
