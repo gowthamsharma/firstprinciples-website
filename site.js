@@ -739,3 +739,54 @@
     }).catch(function () { err.textContent = "That didn't go through. Please check your connection and try again."; btn.disabled = false; btn.textContent = "Send my request"; });
   });
 })();
+
+/* ---- scroll-linked motion (Nov 2026): figures drift and settle as you scroll; the hero stack opens up;
+   the "what each level looks like" section pins and steps through Level I, II and III. Off for reduced motion. ---- */
+(function () {
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  var root = document.documentElement; root.classList.add("sm");
+  var par = [].slice.call(document.querySelectorAll("[data-par], .post .figure, .ccard"));
+  par = par.filter(function (e, i) { return par.indexOf(e) === i && !e.closest(".scrolly") && !(e.parentNode.closest && e.parentNode.closest("[data-par]")); });
+  par.forEach(function (e) { e.classList.add("par"); });
+  var hero = document.querySelector(".h5");
+  var sy = document.querySelector(".scrolly");
+  var steps = sy ? sy.querySelectorAll(".sy-step") : [], figs = sy ? sy.querySelectorAll(".sy-fig") : [], rail = sy ? sy.querySelector(".sy-rail i") : null, cur = 0;
+  function pin() { return sy && window.innerWidth > 900 && window.innerHeight > 560; }
+  function setStep(i) {
+    if (i === cur) return; cur = i;
+    steps.forEach(function (s, k) { s.classList.toggle("on", k === i); s.classList.toggle("past", k < i); });
+    figs.forEach(function (f, k) { f.classList.toggle("on", k === i); f.classList.toggle("past", k < i); });
+  }
+  if (sy) {
+    sy.classList.toggle("pinned", pin());
+    steps.forEach(function (s, k) { s.addEventListener("click", function () {
+      if (!sy.classList.contains("pinned")) { setStep(k); return; }
+      var r = sy.getBoundingClientRect(), span = sy.offsetHeight - window.innerHeight;
+      window.scrollTo({ top: window.scrollY + r.top + span * (k + 0.5) / steps.length, behavior: "smooth" });
+    }); });
+  }
+  var ticking = false;
+  function frame() {
+    ticking = false;
+    var vh = window.innerHeight;
+    par.forEach(function (e) {
+      var r = e.getBoundingClientRect();
+      if (r.bottom < -100 || r.top > vh + 100) return;
+      var p = Math.max(0, Math.min(1, (vh - r.top) / (vh + r.height)));   /* 0 entering at the bottom, 1 leaving at the top */
+      e.style.setProperty("--p", p.toFixed(3));
+    });
+    if (hero) {
+      var h = hero.getBoundingClientRect(), q = Math.max(0, Math.min(1, -h.top / Math.max(1, h.height)));
+      hero.style.setProperty("--q", q.toFixed(3));
+    }
+    if (sy && sy.classList.contains("pinned")) {
+      var r2 = sy.getBoundingClientRect(), span2 = sy.offsetHeight - vh, u = Math.max(0, Math.min(0.9999, -r2.top / Math.max(1, span2)));
+      setStep(Math.floor(u * steps.length));
+      sy.style.setProperty("--u", Math.max(0.02, u).toFixed(3));
+    }
+  }
+  function onScroll() { if (!ticking) { ticking = true; requestAnimationFrame(frame); } }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  window.addEventListener("resize", function () { if (sy) sy.classList.toggle("pinned", pin()); onScroll(); });
+  frame();
+})();

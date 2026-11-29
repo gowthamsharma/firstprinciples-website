@@ -242,29 +242,67 @@ def minutes(p):
 
 # ---- header menu: (label, hub page, columns); each column is (heading, [(text, href, note)])
 MENU = [
-    ("Courses", "prerequisites.html", None),       # filled from the two prerequisite courses at build time
+    ("Most asked questions", "most-searched.html", [
+        ("Flagship guides", [("BA II Plus calculator guide", "blog-ba-ii-plus-calculator-guide.html", ""),
+                             ("CFA salary by country", "blog-cfa-salary.html", ""),
+                             ("CFA jobs and salaries", "blog-cfa-jobs-salaries.html", ""),
+                             ("Is the CFA worth the money?", "blog-cfa-roi.html", ""),
+                             ("How long it takes to pass", "blog-cfa-time-to-pass.html", "")]),
+        ("Before you start", [("Are you ready for Level I?", "blog-ready-for-cfa-level-1.html", ""),
+                              ("CFA for engineers", "blog-cfa-for-engineers.html", ""), ("CFA from any background", "blog-cfa-any-background.html", ""),
+                              ("How Level I helps your job", "blog-cfa-level-1-job.html", ""), ("CIPM and other CFA Institute programs", "blog-cipm-and-cfa-institute-programs.html", "")]),
+        ("CFA Program guide", [("The CFA Program explained", "cfa-program.html", ""), ("2027 exam dates and fees", "cfa-dates-fees.html", ""),
+                               ("Pass rates", "cfa-pass-rates.html", ""), ("Requirements and eligibility", "blog-cfa-requirements.html", ""),
+                               ("Total cost", "blog-cfa-total-cost.html", ""), ("Most challenging topics", "blog-hardest-cfa-topics.html", "")]),
+        ("CFA in your country", [("United States", "cfa-in-us.html", ""), ("United Kingdom", "cfa-in-uk.html", ""), ("India", "cfa-in-india.html", ""),
+                                 ("Canada", "cfa-in-canada.html", ""), ("UAE", "cfa-in-uae.html", ""), ("Germany", "cfa-in-germany.html", ""),
+                                 ("All 12 countries", "cfa-by-country.html", "")]),
+        ("Big questions", [("Is the CFA worth it?", "blog-is-cfa-worth-it.html", ""), ("Why the CFA is hard", "blog-why-cfa-is-hard.html", ""),
+                           ("Results: when and how", "blog-cfa-results.html", ""), ("Results dates by level", "blog-cfa-results-dates.html", ""), ("CFA vs FRM", "blog-cfa-vs-frm.html", ""),
+                           ("CFA vs MBA", "blog-cfa-vs-mba.html", ""), ("CFA vs CPA, CFP, ACCA, CA", "blog-cfa-vs-cpa-cfp-acca.html", "")])]),
     ("CFA levels", "cfa-program.html", [
-        ("Level I", [("Format and topics", "cfa-level-1.html", ""), ("How to prepare", "blog-level-1-strategy.html", ""),
-                     ("Formula sheet", "blog-cfa-level-1-formula-sheet.html", ""), ("Exam-like questions", "cfa-level-1-practice-questions.html", "")]),
-        ("Level II", [("Format and topics", "cfa-level-2.html", ""), ("Item sets", "blog-level-2-item-sets.html", ""),
-                      ("Formula sheet", "blog-cfa-level-2-formula-sheet.html", "")]),
-        ("Level III", [("Format and topics", "cfa-level-3.html", ""), ("Written answers", "blog-level-3-constructed-response.html", ""),
-                       ("Choosing a pathway", "blog-level-3-pathways.html", ""), ("Formula sheet", "blog-cfa-level-3-formula-sheet.html", "")]),
-        ("All levels", [("How the levels differ", "blog-cfa-level-differences.html", ""), ("Dates and fees for 2027", "cfa-dates-fees.html", ""),
-                        ("Pass rates", "cfa-pass-rates.html", ""), ("The CFA in your country", "cfa-by-country.html", "")])]),
-    ("Exam-like questions", "cfa-level-1-practice-questions.html", []),
-    ("Guides", "blog.html", [
-        ("Before you start", [("Requirements", "blog-cfa-requirements.html", ""), ("Total cost", "blog-cfa-total-cost.html", ""),
-                              ("How long it takes", "blog-cfa-time-to-pass.html", ""), ("Is it worth it?", "blog-is-cfa-worth-it.html", "")]),
-        ("Preparing", [("A study plan", "blog-study-plan.html", ""), ("The order to study topics", "blog-cfa-study-order.html", ""),
-                       ("Mock exams", "blog-mock-exams.html", ""), ("Exam day", "blog-exam-day.html", "")]),
-        ("Careers", [("Salaries by country", "blog-cfa-salary.html", ""), ("Jobs and salaries", "blog-cfa-jobs-salaries.html", ""),
-                     ("CFA or FRM", "blog-cfa-vs-frm.html", ""), ("CFA or MBA", "blog-cfa-vs-mba.html", "")]),
-        ("Tools", [("BA II Plus calculator guide", "blog-ba-ii-plus-calculator-guide.html", ""), ("Study planner", "free-resources.html#planner", ""),
-                   ("All guides", "blog.html", "")])]),
-    ("1-to-1 sessions", "cfa-tutor.html", []),
+        ("Level I", [("Level I: format and topics", "cfa-level-1.html", ""), ("Level I strategy", "blog-level-1-strategy.html", ""),
+                     ("Level I exam-like questions", "cfa-level-1-practice-questions.html", ""), ("Level I formula sheet", "blog-cfa-level-1-formula-sheet.html", ""),
+                     ("Level I course", "cfa-level-1-course.html", "")]),
+        ("Level II", [("Level II: format and topics", "cfa-level-2.html", ""), ("Item sets (vignettes)", "blog-level-2-item-sets.html", ""),
+                      ("Level II formula sheet", "blog-cfa-level-2-formula-sheet.html", "")]),
+        ("Level III", [("Level III: format and topics", "cfa-level-3.html", ""), ("Written (constructed response) answers", "blog-level-3-constructed-response.html", ""),
+                       ("Choosing your pathway", "blog-level-3-pathways.html", ""), ("The last month before the exam", "blog-level-3-last-month.html", ""),
+                       ("Level III formula sheet", "blog-cfa-level-3-formula-sheet.html", "")]),
+        ("All three levels", [("How the levels differ", "blog-cfa-level-differences.html", ""), ("Pass rates by level", "cfa-pass-rates.html", ""),
+                              ("Exam dates 2027 and fees", "cfa-dates-fees.html", ""), ("Results dates", "blog-cfa-results-dates.html", "")])]),
+    ("Prerequisites courses", "prerequisites.html", None),       # filled from the two prerequisite courses at build time
+    ("Sample exam-like question bank", "cfa-level-1-practice-questions.html", [
+        ("Level I, by topic", [("Ethics", "cfa-level-1-practice-questions-ethics.html", ""), ("Quantitative methods", "cfa-level-1-practice-questions-quant.html", ""),
+                               ("Economics", "cfa-level-1-practice-questions-economics.html", ""), ("Financial statement analysis", "cfa-level-1-practice-questions-fsa.html", ""),
+                               ("Corporate issuers", "cfa-level-1-practice-questions-corporate.html", "")]),
+        ("", [("Equity investments", "cfa-level-1-practice-questions-equity.html", ""), ("Fixed income", "cfa-level-1-practice-questions-fixed-income.html", ""),
+              ("Derivatives", "cfa-level-1-practice-questions-derivatives.html", ""), ("Alternative investments", "cfa-level-1-practice-questions-alternatives.html", ""),
+              ("Portfolio management", "cfa-level-1-practice-questions-portfolio.html", "")]),
+        ("Prerequisites", [("Prerequisites final test", "course-test.html", "")])]),
+    ("Blog", "blog.html", [
+        ("Start here", [("Are you ready? Self-check", "blog-ready-for-cfa-level-1.html", ""), ("Build your study plan", "blog-study-plan.html", ""),
+                        ("Best order to study topics", "blog-cfa-study-order.html", ""), ("Study planner (Excel)", "free-resources.html#planner", ""),
+                        ("Self-study without coaching", "blog-cfa-self-study.html", ""), ("Choosing prep materials", "blog-choosing-prep-materials.html", "")]),
+        ("Level I", [("How to pass Level I", "blog-level-1-strategy.html", ""), ("Formula sheet", "blog-cfa-level-1-formula-sheet.html", ""),
+                     ("Calculator guide", "blog-ba-ii-plus-calculator-guide.html", ""), ("Calculator settings", "blog-cfa-calculator-settings.html", ""),
+                     ("Failed Level I? What next", "blog-failed-cfa-level-1.html", "")]),
+        ("Level II and III", [("How to pass Level II", "blog-level-2-item-sets.html", ""), ("How to pass Level III", "blog-level-3-constructed-response.html", ""),
+                              ("Pick your pathway", "blog-level-3-pathways.html", ""), ("The last four weeks", "blog-level-3-last-month.html", "")]),
+        ("Every level", [("Most challenging topics", "blog-hardest-cfa-topics.html", ""), ("Ethics", "blog-ethics.html", ""), ("Mock exams", "blog-mock-exams.html", ""),
+                         ("Exam day", "blog-exam-day.html", ""), ("The first-principles method", "blog-first-principles-method.html", "")]),
+        ("About the charter", [("How long the CFA takes", "blog-how-long-cfa.html", ""), ("Why the CFA is prestigious", "blog-why-cfa-is-prestigious.html", ""),
+                               ("History of the CFA", "blog-history-of-cfa.html", ""), ("All blog posts", "blog.html", "")])]),
+    ("Failed an exam? Book a 1-to-1 session", "cfa-tutor.html", []),
 ]
 MENU_HTML = ""
+# shorter labels for medium-width screens, where the full labels do not fit on one line
+SHORT = {"Most asked questions": "Most asked", "Prerequisites courses": "Prerequisites", "Sample exam-like question bank": "Question bank",
+         "Failed an exam? Book a 1-to-1 session": "Book a 1-to-1"}
+
+def nav_label(label):
+    sh = SHORT.get(label)
+    return f'<span class="ll">{label}</span><span class="ls" aria-hidden="true">{sh}</span>' if sh else label
 
 
 # feature tiles on the right of each menu panel: (title, text, link)
@@ -280,13 +318,13 @@ def menu_html(active):
         cur = ' aria-current="page"' if (active == hub or active in links) else ""
         if not cols:
             hl = " hl" if hub == "cfa-tutor.html" else ""
-            out += f'<div class="mi{hl}"><a class="ml" href="{hub}"{cur}>{label}</a></div>'
+            out += f'<div class="mi{hl}"><a class="ml" href="{hub}"{cur}>{nav_label(label)}</a></div>'
             continue
-        body = "".join(f'<div class="mc"><p class="mh">{head}</p><ul>' + "".join(f'<li><a href="{h}">{t}</a></li>' for t, h, _ in items) + "</ul></div>"
+        body = "".join(f'<div class="mc">' + (f'<p class="mh">{head}</p>' if head else '<p class="mh" aria-hidden="true">&nbsp;</p>') + '<ul>' + "".join(f'<li><a href="{h}">{t}</a></li>' for t, h, _ in items) + "</ul></div>"
                        for head, items in cols)
         tiles = "".join(f'<a class="mt mt{k}" href="{h}"><b>{t}</b><span>{x}</span><i aria-hidden="true"></i></a>'
                         for k, (t, x, h) in enumerate(PROMOS.get(label, [])))
-        out += (f'<div class="mi has"><a class="ml" href="{hub}"{cur} aria-haspopup="true">{label}</a>'
+        out += (f'<div class="mi has"><a class="ml" href="{hub}"{cur} aria-haspopup="true">{nav_label(label)}</a>'
                 f'<button type="button" class="mx" aria-expanded="false" aria-label="Show {label} links"></button>'
                 f'<div class="mega"><div class="wrap"><div class="mleft"><a class="mhome" href="{hub}">{label} home</a>'
                 f'<div class="mcols">{body}</div></div>' + (f'<div class="mtiles">{tiles}</div>' if tiles else "") + '</div></div></div>')
@@ -438,7 +476,7 @@ def page(path, title, desc, main, active="", extra_head="", image="intro-poster.
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&amp;family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap">
-<link rel="stylesheet" href="style.css?v=18">
+<link rel="stylesheet" href="style.css?v=19">
 {extra_head}
 {('<meta name="fp-clarity" content="' + CLARITY_ID + '">') if CLARITY_ID else ""}
 </head>
@@ -454,7 +492,7 @@ def page(path, title, desc, main, active="", extra_head="", image="intro-poster.
 <div class="wrap fcols">
   <div><p class="fh">Courses</p><a href="prerequisites.html">All courses</a><a href="course-financial-statement-analysis.html">Financial statement analysis</a><a href="course-economics.html">Economics</a><a href="cfa-level-1-practice-questions.html">Level I exam-like questions</a></div>
   <div><p class="fh">CFA Program</p><a href="cfa-level-1.html">Level I</a><a href="cfa-level-2.html">Level II</a><a href="cfa-level-3.html">Level III</a><a href="cfa-dates-fees.html">Dates and fees for 2027</a><a href="cfa-pass-rates.html">Pass rates</a><a href="cfa-by-country.html">The CFA in your country</a></div>
-  <div><p class="fh">Guides</p><a href="blog.html">All guides</a><a href="blog-study-plan.html">A study plan</a><a href="blog-ba-ii-plus-calculator-guide.html">BA II Plus calculator guide</a><a href="free-resources.html#planner">Study planner (Excel)</a><a href="cfa-tutor.html">1-to-1 sessions</a></div>
+  <div><p class="fh">Blog</p><a href="blog.html">All blog posts</a><a href="most-searched.html">Most asked questions</a><a href="blog-study-plan.html">A study plan</a><a href="blog-ba-ii-plus-calculator-guide.html">BA II Plus calculator guide</a><a href="free-resources.html#planner">Study planner (Excel)</a><a href="cfa-tutor.html">1-to-1 sessions</a></div>
   <div><p class="fh">First Principles</p><a href="index.html#about">About</a><a href="mailto:{OBF}">Contact by email</a><a href="privacy.html">Privacy</a><a href="photo-credits.html">Photo credits</a></div>
 </div>
 <div class="fbar"><div class="wrap">
@@ -463,7 +501,7 @@ def page(path, title, desc, main, active="", extra_head="", image="intro-poster.
   <p class="legal"><span>© 2026 {NAME}. Set in Newsreader and Public Sans (SIL Open Font License).</span><a href="privacy.html">Privacy</a><a href="#" data-consent-open>Cookie settings</a><a href="photo-credits.html">Photo credits</a><a href="sitemap.xml">Sitemap</a></p>
 </div></div>
 </footer>
-<script src="site.js?v=18" defer></script>{beacon}
+<script src="site.js?v=19" defer></script>{beacon}
 </body>
 </html>
 """
@@ -838,7 +876,7 @@ def build():
                 mods.append(p["module"])
         pcols.append((topic, [("Course overview", COURSES[topic]["slug"] + ".html", "")] + [(m, f"{COURSES[topic]['slug']}.html#{slugify(m)}", "") for m in mods]))
     for k, m in enumerate(MENU):
-        if m[0] == "Courses":
+        if m[0] == "Prerequisites courses":
             MENU[k] = (m[0], m[1], pcols)
     for p in cfa + blog + pre + countries + practice + courses:
         make_thumb(p)
@@ -847,7 +885,7 @@ def build():
         built.append(article(p, ("cfa-program.html", "CFA Program guide"), f"Facts checked {CHECKED}", "CFA Program", suffix="CFA Program guide | First Principles",
                              keep=keep_reading(nxt(cfa, i), lambda q: "CFA guide", lambda q: "CFA Program guide")))
     for i, p in enumerate(blog):
-        built.append(article(p, ("blog.html", "Guides"), "Guide", ("Study guide" if (p.get("group") or "").startswith("Most searched") else (p.get("group") or "Study blog").split(":")[0]), kind=("default" if p.get("layout") == "calc" else "prereq"), suffix="CFA study blog | First Principles",
+        built.append(article(p, ("blog.html", "Blog"), "Blog", ("Most asked" if (p.get("group") or "").startswith("Most searched") else (p.get("group") or "Blog").split(":")[0]), kind=("default" if p.get("layout") == "calc" else "prereq"), suffix="CFA study blog | First Principles",
                              keep=keep_reading(nxt(blog, i), lambda q: "Study blog", lambda q: "Study strategy")))
     for i, p in enumerate(pre):
         prev_p, next_p = (pre[i - 1] if i else None), (pre[i + 1] if i + 1 < len(pre) else None)
@@ -965,11 +1003,11 @@ def build():
 
     # ---- blog index
     order = ["Most searched: the guides candidates look for most", "Before you start: requirements, cost and careers", "The CFA compared", "How the exams work", "Strategy: how to tackle the exams", "Tools: formulas, calculator and self-study"]
-    blog_groups = "".join(f'<section class="group"><h2>{g}</h2><div class="grid" style="margin-top:1.4rem">' + "".join(card(p, "Study blog", g.split(":")[0]) for p in blog if p.get("group") == g) + "</div></section>" for g in order)
+    blog_groups = "".join(f'<section class="group"><h2>{g.replace("Most searched", "Most asked")}</h2><div class="grid" style="margin-top:1.4rem">' + "".join(card(p, "Blog", g.split(":")[0].replace("Most searched", "Most asked")) for p in blog if p.get("group") == g) + "</div></section>" for g in order)
     main = f"""<main>
 <section class="pagehead"><div class="wrap solo"><div>
-  <p class="crumbs"><a href="index.html">Home</a> › Guides</p>
-  <h1>Guides</h1>
+  <p class="crumbs"><a href="index.html">Home</a> › Blog</p>
+  <h1>Blog</h1>
   <p class="lead">Requirements, cost, careers, study strategy and exam technique for all three levels.</p>
 </div></div></section>
 <div class="wrap" style="padding-bottom:4rem">
@@ -977,7 +1015,7 @@ def build():
 <section class="group"><h2>The CFA Program, in facts</h2><div class="grid" style="margin-top:1.4rem">{''.join(card(p, "CFA guide", "CFA Program guide") for p in cfa)}</div></section>
 </div>
 </main>"""
-    built.append(page("blog.html", "CFA guides: requirements, cost, careers and strategy for Levels I, II and III | First Principles",
+    built.append(page("blog.html", "CFA blog: requirements, cost, careers and strategy for Levels I, II and III | First Principles",
                       "Practical strategies for the CFA exams: study plans, Level II item sets, Level III constructed response, ethics, mock exams and exam day.",
                       main, active="blog.html"))
 
@@ -1118,13 +1156,12 @@ def most_searched(blog):
     top = sorted([p for p in blog if p.get("top")], key=lambda p: float(p["top"]))
     pick = {p["slug"]: p for p in blog}
     also = [pick[s] for s in ["blog-cfa-requirements", "blog-cfa-total-cost", "blog-how-long-cfa", "blog-is-cfa-worth-it", "blog-cfa-level-1-formula-sheet", "blog-cfa-results"] if s in pick]
-    feats = "".join(card(p, f"Most searched #{i + 1}", "Flagship guide") for i, p in enumerate(top))
+    feats = "".join(card(p, "Most asked", "Flagship guide") for i, p in enumerate(top))
     main = f"""<main>
 <section class="pagehead"><div class="wrap solo"><div>
-  <p class="crumbs"><a href="index.html">Home</a> › Most searched</p>
-  <span class="eyebrow">What candidates search for most</span>
-  <h1>The most searched CFA questions, answered in depth</h1>
-  <p class="lead">We track what CFA candidates around the world type into search engines, then write the deepest answer we can for the biggest questions: interactive where it helps, global rather than one-country, and in plain English.</p>
+  <p class="crumbs"><a href="index.html">Home</a> › Most asked questions</p>
+  <h1>The most asked CFA questions</h1>
+  <p class="lead">The questions CFA candidates search for most, each answered in depth.</p>
 </div></div></section>
 <div class="wrap" style="padding-bottom:4rem">
 <section class="group"><h2>Flagship guides</h2><div class="grid big" style="margin-top:1.4rem">{feats}</div></section>
@@ -1218,7 +1255,8 @@ def home(cfa, blog, pre):
     looks = [("Level I", "The tools", figures.look_l1(), "A bond's price falls as its yield rises. Duration is the slope of that curve, and convexity is how much it bends."),
              ("Level II", "Valuation", figures.look_l2(), "A swap that receives a fixed rate is a fixed-rate bond minus a floating-rate note. Value each, and subtract."),
              ("Level III", "Portfolio management", figures.look_l3(), "An immunised portfolio matches the liability's value and duration, so it stays fully funded when yields move.")]
-    look_html = "".join(f'<figure class="look"><div class="stage">{svg}</div><figcaption><b>{lv}: {name}.</b> {cap}</figcaption></figure>' for lv, name, svg, cap in looks)
+    look_steps = "".join(f'<li class="sy-step{" on" if i == 0 else ""}" data-i="{i}"><b>{lv}: {name}</b><span>{cap}</span></li>' for i, (lv, name, svg, cap) in enumerate(looks))
+    look_figs = "".join(f'<figure class="sy-fig{" on" if i == 0 else ""}" data-i="{i}"><div class="stage">{svg}</div></figure>' for i, (lv, name, svg, cap) in enumerate(looks))
     main = f"""<main>
 <section class="h5" aria-label="Introduction"><div class="wrap">
   <div>
@@ -1226,7 +1264,7 @@ def home(cfa, blog, pre):
     <p class="lead">Every topic is taken back to the few ideas it is built on, drawn as a picture, and rebuilt one step at a time.</p>
     <div class="actions"><a class="btn" href="prerequisites.html">See the courses</a><a class="btn line" href="#method">How the method works</a></div>
   </div>
-  <figure class="hstack">{stack}</figure>
+  <figure class="hstack" data-par>{stack}</figure>
 </div></section>
 
 <section class="s5" id="method"><div class="wrap split">
@@ -1239,14 +1277,17 @@ def home(cfa, blog, pre):
       <li><b>Test it like the exam.</b> Answer exam-style questions on what you have just built.</li>
     </ol>
   </div>
-  <figure class="figure" style="margin:0"><div class="stage">{figures.forgetting()}</div><figcaption>What you still know over the months between exams. The red line is relearned before each level; the blue line is built on.</figcaption></figure>
+  <figure class="figure" style="margin:0" data-par><div class="stage">{figures.forgetting()}</div><figcaption>What you still know over the months between exams. The red line is relearned before each level; the blue line is built on.</figcaption></figure>
 </div></section>
 
-<section class="s5 mist"><div class="wrap">
-  <h2>What each level looks like</h2>
-  <p class="sub">The same idea, present value, at three depths.</p>
-  <div class="looks">{look_html}</div>
-</div></section>
+<section class="s5 mist scrolly" data-steps="3"><div class="sy-pin"><div class="wrap sy-grid">
+  <div class="sy-text">
+    <h2>What each level looks like</h2>
+    <p class="sub">The same idea, present value, at three depths. Scroll to move through the levels.</p>
+    <ol class="sy-steps">{look_steps}</ol>
+  </div>
+  <div class="sy-figs">{look_figs}</div>
+</div></div></section>
 
 <section class="s5"><div class="wrap">
   <h2>Start with the foundations</h2>
@@ -1255,7 +1296,7 @@ def home(cfa, blog, pre):
   <ul class="alsos">
     <li><a href="cfa-level-1-practice-questions.html">Level I exam-like questions</a></li>
     <li><a href="cfa-program.html">The three CFA levels</a></li>
-    <li><a href="blog.html">Guides</a></li>
+    <li><a href="blog.html">Blog</a></li>
     <li><a href="cfa-tutor.html">1-to-1 sessions</a></li>
   </ul>
 </div></section>
