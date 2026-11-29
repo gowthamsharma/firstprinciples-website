@@ -523,6 +523,8 @@ def page(path, title, desc, main, active="", extra_head="", image="intro-poster.
 </html>
 """
     out = mathify(out)
+    # link the home page as "./" (its canonical address), never "index.html", so Google sees one address for it
+    out = out.replace('href="index.html"', 'href="./"').replace('href="index.html#', 'href="./#')
     (ROOT / path).write_text(out, encoding="utf-8")
     return path
 
@@ -1106,7 +1108,7 @@ def build():
     built.append(free_resources(blog, pre))
     (ROOT / "glossary.html").write_text('<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="https://firstprinciples.courses/blog.html"><meta http-equiv="refresh" content="0; url=blog.html"><title>Moved</title><a href="blog.html">This page has moved to the study blog.</a>', encoding="utf-8")
     built.append(result_page())
-    (ROOT / "photo-credits.html").write_text('<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="https://firstprinciples.courses/"><meta http-equiv="refresh" content="0; url=index.html"><title>Moved</title><a href="index.html">This page has been retired: every picture on First Principles is now our own.</a>', encoding="utf-8")
+    (ROOT / "photo-credits.html").write_text('<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="https://firstprinciples.courses/"><meta http-equiv="refresh" content="0; url=./"><title>Moved</title><a href="./">This page has been retired: every picture on First Principles is now our own.</a>', encoding="utf-8")
     built.append(privacy())
     home(cfa, blog, pre)
 
