@@ -61,7 +61,7 @@ def page(key, i):
     tags = [f"CFA Level 1 {inf['short']} practice questions", f"CFA Level 1 {inf['short']} questions", f"CFA Level 1 {inf['short']} mock",
             f"CFA level 1 {inf['short']} questions and answers", "CFA Level 1 practice questions free", "CFA Level 1 sample questions"]
     tips = "\n".join(f"- {t}" for t in inf["tips"])
-    links = " · ".join(f"[{a}]({b})" for a, b in inf["links"])
+    _l = [f"[{a}]({b})" for a, b in inf["links"]]; links = (", ".join(_l[:-1]) + " and " + _l[-1]) if len(_l) > 1 else "".join(_l)
     others = [k for k in ORDER if k != key]
     nav = ", ".join(f"[{META[k][0]}](cfa-level-1-practice-questions-{k}.html)" for k in others)
     body = f"""{inf['intro']}

@@ -13,7 +13,7 @@ meta: The complete CFA Level II formula sheet: regression, currencies, pensions,
 ---
 Level II builds on Level I: you still need everything on the [Level I formula sheet](blog-cfa-level-1-formula-sheet.html), and Level II adds the valuation and modelling tools below. The exam does not give you a formula sheet, and item-set vignettes rarely tell you which formula to use. That is why knowing **when** a formula applies matters as much as remembering it.
 
-Formula sheets for the other levels: [Level I](blog-cfa-level-1-formula-sheet.html) · [Level III](blog-cfa-level-3-formula-sheet.html).
+Formula sheets for the other levels: [Level I](blog-cfa-level-1-formula-sheet.html) and [Level III](blog-cfa-level-3-formula-sheet.html).
 
 [[figure]]
 

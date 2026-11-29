@@ -417,12 +417,12 @@
     admin: 'Check eligibility before anything else: see <a href="blog-cfa-requirements.html">CFA requirements</a>.'
   };
   var h = '<div class="rd"><p class="rd-intro">Part 1 is about your situation; part 2 is a quick knowledge check with answers explained as you go. Nothing is sent anywhere.</p>';
-  h += '<h3 class="rd-h">Part 1 · Your situation</h3><ol class="rd-s">';
+  h += '<h3 class="rd-h">Part 1: your situation</h3><ol class="rd-s">';
   S1.forEach(function (q, i) {
     h += '<li><p>' + q[1] + '</p><div class="rd-opts" role="radiogroup">' + q[2].map(function (o, j) {
       return '<label><input type="radio" name="rs' + i + '" value="' + j + '"><span>' + o + "</span></label>"; }).join("") + "</div></li>";
   });
-  h += '</ol><h3 class="rd-h">Part 2 · Do you know the basics?</h3><ol class="rd-k">';
+  h += '</ol><h3 class="rd-h">Part 2: do you know the basics?</h3><ol class="rd-k">';
   K.forEach(function (q, i) {
     h += '<li class="rd-q" data-i="' + i + '"><div class="rd-pic">' + V[q[1]] + '<span class="rd-tag">' + AREA[q[0]] + '</span></div><div><p>' + q[2] + '</p><div class="rd-opts four" role="radiogroup">' +
       q[3].map(function (o, j) { return '<label><input type="radio" name="rk' + i + '" value="' + j + '"><span>' + o + "</span></label>"; }).join("") +
@@ -532,7 +532,7 @@
   }
   function tally() {
     var a = box.querySelectorAll("li[data-a]").length, r = box.querySelectorAll("li.ok").length;
-    score.innerHTML = a ? "<b>" + r + " of " + a + "</b> correct" + (a < items.length ? " · " + (items.length - a) + " to go" : " · all answered") : "Choose an answer to see the explanation.";
+    score.innerHTML = a ? "<b>" + r + " of " + a + "</b> correct" + (a < items.length ? ", " + (items.length - a) + " to go" : ", all answered") : "Choose an answer to see the explanation.";
   }
   items.forEach(function (li, i) {
     if (saved[i] !== undefined) show(li, saved[i]);
@@ -702,7 +702,7 @@
   }
   function choose(t) {
     chosen = t;
-    bk.querySelector(".bk-chosen").innerHTML = "Your time: <b>" + fDay.format(new Date(t)) + ", " + fTime.format(new Date(t)) + "</b> (" + zone.replace(/_/g, " ") + ") · " + fBerlin.format(new Date(t)) + " in Germany";
+    bk.querySelector(".bk-chosen").innerHTML = "Your time: <b>" + fDay.format(new Date(t)) + ", " + fTime.format(new Date(t)) + "</b> (" + zone.replace(/_/g, " ") + "), which is " + fBerlin.format(new Date(t)) + " in Germany";
     form.classList.add("ready"); drawDays();
   }
   mEl.addEventListener("click", function (e) { var b = e.target.closest("button"); if (!b) return; cur = b.getAttribute("data-k"); drawMonths(); drawDays(); });

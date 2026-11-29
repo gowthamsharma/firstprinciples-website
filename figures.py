@@ -21,6 +21,7 @@ class S:
 
     def text(self, s, x, y, size=14, fill=SOFT, anchor="start", italic=False, t=0.0, cls="f"):
         st = ' font-style="italic"' if italic else ""
+        s = str(s).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;") if not str(s).lstrip().startswith("<tspan") else s
         self.p.append(f'<text class="{cls}" style="--t:{t}s" x="{x:.1f}" y="{y:.1f}" fill="{fill}" font-size="{size}" text-anchor="{anchor}"{st} {FONT}>{s}</text>')
         return self
 
@@ -211,7 +212,7 @@ def pass_rates():
             s.rect(x, Y(v), bw, y0 - Y(v), col, 0.85, t); s.text(f"{v}%", x + bw / 2, Y(v) - 6, 12, INK, "middle", t=t + 0.6)
             s.text(lab, x + bw / 2, y0 + 15, 11, DIM, "middle", cls=""); x += bw + 8; t += 0.08
         s.line([(gx0 - 4, Y(avg)), (x - 4, Y(avg))], INK, 1.2, t + 0.4, dash="4 3")
-        s.text(f"{name} · 5-yr avg {avg}%", (gx0 + x) / 2 - 4, y0 + 32, 12, col, "middle", cls="")
+        s.text(f"{name}: five-year average {avg}%", (gx0 + x) / 2 - 4, y0 + 32, 12, col, "middle", cls="")
         x += 34
     return s.svg()
 

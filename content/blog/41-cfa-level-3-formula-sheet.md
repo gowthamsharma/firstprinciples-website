@@ -13,7 +13,7 @@ meta: The complete CFA Level III formula sheet: capital market expectations, ass
 ---
 Level III has fewer formulas than Level II, but the exam uses them differently. In constructed-response questions you must **show the calculation and justify the result**: why a hedge ratio, why that asset allocation, what the attribution says about the manager. This sheet covers the core curriculum, which every candidate sits, plus the formulas specific to each pathway: Portfolio Management, Private Wealth and Private Markets.
 
-Formula sheets for the other levels: [Level I](blog-cfa-level-1-formula-sheet.html) · [Level II](blog-cfa-level-2-formula-sheet.html). For the pathway choice itself, see [choosing your Level III pathway](blog-level-3-pathways.html).
+Formula sheets for the other levels: [Level I](blog-cfa-level-1-formula-sheet.html) and [Level II](blog-cfa-level-2-formula-sheet.html). For the pathway choice itself, see [choosing your Level III pathway](blog-level-3-pathways.html).
 
 [[figure]]
 

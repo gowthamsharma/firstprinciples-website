@@ -23,7 +23,7 @@ Financial statement analysis is one of the four heavyweights at Level I. Questio
 
 ## Keep going
 
-- Background reading: [The three statements, connected](prereq-three-statements.html) · [FIFO, LIFO and weighted average](prereq-fifo-lifo-weighted-average.html) · [Deferred tax](prereq-deferred-tax.html).
+- Background reading: [The three statements, connected](prereq-three-statements.html), [FIFO, LIFO and weighted average](prereq-fifo-lifo-weighted-average.html) and [Deferred tax](prereq-deferred-tax.html).
 - The other nine topics: [Ethical and professional standards](cfa-level-1-practice-questions-ethics.html), [Quantitative methods](cfa-level-1-practice-questions-quant.html), [Economics](cfa-level-1-practice-questions-economics.html), [Corporate issuers](cfa-level-1-practice-questions-corporate.html), [Equity investments](cfa-level-1-practice-questions-equity.html), [Fixed income](cfa-level-1-practice-questions-fixed-income.html), [Derivatives](cfa-level-1-practice-questions-derivatives.html), [Alternative investments](cfa-level-1-practice-questions-alternatives.html), [Portfolio management](cfa-level-1-practice-questions-portfolio.html).
 - All 100 questions in one place: [Level I practice questions](cfa-level-1-practice-questions.html).
 

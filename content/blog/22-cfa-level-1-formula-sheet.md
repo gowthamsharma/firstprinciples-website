@@ -13,7 +13,7 @@ meta: The complete CFA Level I formula sheet: about 200 formulas for quant, econ
 ---
 No formula sheet is given in the exam, so you must carry these in your head. The good news: most are short, and many follow from a few ideas. Learn **what each one says** and you will rebuild the ones you forget. This sheet is our own summary of the formulas used in Level I calculations, organised by topic in the order of the curriculum. Ethics has no formulas.
 
-Formula sheets for the other levels: [Level II](blog-cfa-level-2-formula-sheet.html) · [Level III](blog-cfa-level-3-formula-sheet.html).
+Formula sheets for the other levels: [Level II](blog-cfa-level-2-formula-sheet.html) and [Level III](blog-cfa-level-3-formula-sheet.html).
 
 [[figure]]
 

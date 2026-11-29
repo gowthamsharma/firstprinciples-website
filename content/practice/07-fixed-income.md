@@ -23,7 +23,7 @@ Fixed income is where many Level I candidates lose marks: bond pricing, yield me
 
 ## Keep going
 
-- Background reading: [Bonds and the effective interest method](prereq-bonds-effective-interest.html) · [Credit analysis basics](prereq-credit-analysis.html).
+- Background reading: [Bonds and the effective interest method](prereq-bonds-effective-interest.html) and [Credit analysis basics](prereq-credit-analysis.html).
 - The other nine topics: [Ethical and professional standards](cfa-level-1-practice-questions-ethics.html), [Quantitative methods](cfa-level-1-practice-questions-quant.html), [Economics](cfa-level-1-practice-questions-economics.html), [Financial statement analysis](cfa-level-1-practice-questions-fsa.html), [Corporate issuers](cfa-level-1-practice-questions-corporate.html), [Equity investments](cfa-level-1-practice-questions-equity.html), [Derivatives](cfa-level-1-practice-questions-derivatives.html), [Alternative investments](cfa-level-1-practice-questions-alternatives.html), [Portfolio management](cfa-level-1-practice-questions-portfolio.html).
 - All 100 questions in one place: [Level I practice questions](cfa-level-1-practice-questions.html).
 

@@ -25,7 +25,7 @@
       var answered = 0, right = 0;
       items.forEach(function (li) { if (li.hasAttribute("data-a")) { answered++; if (li.getAttribute("data-a") === li.getAttribute("data-c")) right++; } });
       if (answered < items.length) {
-        res.innerHTML = prev ? '<p class="lq-prev">Your best so far: <b>' + prev.best + " / " + items.length + "</b>" + (passed(prev.best, prev.of || items.length) ? " · lesson complete" : "") + "</p>" : "";
+        res.innerHTML = prev ? '<p class="lq-prev">Your best so far: <b>' + prev.best + " / " + items.length + "</b>" + (passed(prev.best, prev.of || items.length) ? ". Lesson complete." : "") + "</p>" : "";
         return;
       }
       var d = load(), rec = d.lessons[slug] || { best: 0 };
@@ -36,7 +36,7 @@
       var nextA = document.querySelector(".pager .next");
       res.innerHTML = '<div class="lq-score ' + (passed(right, items.length) ? "pass" : "fail") + '"><b>' + right + " / " + items.length + "</b><span>" +
         (right === items.length ? "Full marks. Lesson complete." : passed(right, items.length) ? "Lesson complete." : "Not yet: review the lesson and try again.") +
-        "</span></div><p class=\"lq-meta\">Best score " + rec.best + " / " + items.length + " · " + done + " of " + total + " lessons complete</p>" +
+        "</span></div><p class=\"lq-meta\">Best score " + rec.best + " / " + items.length + ". " + done + " of " + total + " lessons complete</p>" +
         '<p class="lq-acts"><button type="button" class="btn line" data-retry>Try again</button>' +
         (nextA ? ' <a class="btn" href="' + nextA.getAttribute("href") + '">Next lesson</a>' : ' <a class="btn" href="course-test.html">Take the final test</a>') +
         ' <a class="lq-link" href="prerequisites.html">Course overview</a></p>';
@@ -97,7 +97,7 @@
         var r = dAll.lessons[li.getAttribute("data-s")], st = li.querySelector(".cs");
         if (!r) return;
         if (passed(r.best, r.of)) { c++; li.classList.add("done"); st.textContent = r.best + "/" + (r.of || 3); }
-        else { li.classList.add("tried"); st.textContent = r.best + "/" + (r.of || 3) + " · retry"; }
+        else { li.classList.add("tried"); st.textContent = r.best + "/" + (r.of || 3) + ", try again"; }
       });
       var mp = mod.querySelector(".cmp"); mp.textContent = c + " / " + lis.length;
       if (c === lis.length) { mp.classList.add("full"); mod.classList.add("full"); } else if (c) mod.classList.add("some");
@@ -111,7 +111,7 @@
         var r = d.lessons[li.getAttribute("data-s")], st = li.querySelector(".cs");
         if (!r) return;
         if (passed(r.best, r.of)) { c++; li.classList.add("done"); st.textContent = r.best + "/" + (r.of || 3); }
-        else { li.classList.add("tried"); st.textContent = r.best + "/" + (r.of || 3) + " · retry"; }
+        else { li.classList.add("tried"); st.textContent = r.best + "/" + (r.of || 3) + ", try again"; }
       });
       var mp = mod.querySelector(".cmp"); mp.textContent = c + " / " + lis.length;
       if (c === lis.length) { mp.classList.add("full"); mod.classList.add("full"); } else if (c) mod.classList.add("some");
@@ -154,7 +154,7 @@
       picked = idx.slice(0, N).sort(function (a, b) { return a - b; }).map(function (i) { return bank[i]; });
       var h = '<p class="ct-top"><span data-k="count">0 of ' + N + ' answered</span><span class="ct-time" data-k="time">40:00</span></p><ol class="ct-q">';
       picked.forEach(function (q, i) {
-        h += '<li data-i="' + i + '"><p class="ct-m">' + (q.p === 1 ? "Financial statements" : "Economics") + " · " + q.m + "</p><p>" + q.q + '</p><div class="lq-o">' +
+        h += '<li data-i="' + i + '"><p class="ct-m">' + (q.p === 1 ? "Financial statements" : "Economics") + ": " + q.m + "</p><p>" + q.q + '</p><div class="lq-o">' +
           q.o.map(function (o, j) { return '<button type="button" data-v="' + j + '"><b>' + "ABCD"[j] + "</b>" + o + "</button>"; }).join("") + "</div></li>";
       });
       h += '</ol><p class="ct-sub"><button type="button" class="btn" data-k="submit" disabled>Submit the test</button> <span class="ct-hint">Answer every question to submit.</span></p><div class="ct-res" aria-live="polite"></div>';
@@ -192,7 +192,7 @@
       if (window.fpTrack) window.fpTrack("final_test_submitted", "final_test_score", Math.round(pct));
       var bar = function (lab, x) { var p = x[1] ? Math.round(x[0] / x[1] * 100) : 0; return '<div class="rd-bar"><span>' + lab + '</span><i><b style="width:' + Math.max(p, 3) + "%;background:" + (p >= 75 ? "#0FA968" : p >= 50 ? "#F2C200" : "#D64545") + '"></b></i><em>' + x[0] + "/" + x[1] + "</em></div>"; };
       var lessons = {}; miss.forEach(function (q) { lessons[q.s] = q.t; });
-      box.querySelector(".ct-res").innerHTML = '<div class="ct-score ' + (pct >= 70 ? "pass" : "fail") + '"><b>' + right + " / " + N + "</b><span>" + Math.round(pct) + "% · " + (pct >= 70 ? "Pass" : "Below the 70% mark") + "</span></div>" +
+      box.querySelector(".ct-res").innerHTML = '<div class="ct-score ' + (pct >= 70 ? "pass" : "fail") + '"><b>' + right + " / " + N + "</b><span>" + Math.round(pct) + "%: " + (pct >= 70 ? "Pass" : "Below the 70% mark") + "</span></div>" +
         bar("Financial statements", parts[1]) + bar("Economics", parts[2]) +
         (miss.length ? "<p><b>Lessons to revisit:</b></p><ul>" + Object.keys(lessons).map(function (s) { return '<li><a href="' + s + '.html">' + lessons[s] + "</a></li>"; }).join("") + "</ul>" : "<p>Every answer correct.</p>") +
         '<p class="lq-acts"><button type="button" class="btn" data-k="again">New test</button> <a class="lq-link" href="prerequisites.html">Back to the course (best score ' + best + "/" + N + ")</a></p>";

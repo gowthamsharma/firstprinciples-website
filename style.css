@@ -1657,25 +1657,6 @@ tbody tr:hover td { background: rgba(141,184,242,.06) !important; }
 .lib-note { color: var(--muted); font-size: .92rem; }
 .lib-reset { background: none; border: 0; color: var(--link); font: inherit; font-size: .92rem; text-decoration: underline; cursor: pointer; }
 
-.shelf-h { font-size: .85rem; font-weight: 600; color: var(--muted); margin: 0 0 .5rem; }
-.shelf { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 0 3px; padding: 0 .4rem; row-gap: 18px;
-  background-image: linear-gradient(to bottom, transparent calc(100% - 0px), transparent);
-  border-bottom: 0; position: relative; }
-.book { position: relative; flex: none; width: var(--w); height: var(--h); border-radius: 3px 3px 2px 2px; text-decoration: none;
-  background: linear-gradient(90deg, rgba(0,0,0,.28) 0, rgba(255,255,255,.07) 18%, rgba(0,0,0,0) 40%, rgba(0,0,0,.22) 100%), var(--c);
-  box-shadow: inset 0 0 0 1px rgba(255,255,255,.06), 0 10px 0 -6px #0A1422;
-  display: flex; align-items: center; justify-content: center; overflow: hidden;
-  transition: transform .25s var(--ease), width .45s var(--ease), margin .45s var(--ease), opacity .3s; }
-.book::before, .book::after { content: ""; position: absolute; left: 4px; right: 4px; height: 2px; background: rgba(255,255,255,.28); }
-.book::before { top: 10px; } .book::after { bottom: 10px; }
-.book span { writing-mode: vertical-rl; transform: rotate(180deg); font: 600 .72rem/1.15 var(--sans); color: #F1F4F8; max-height: calc(100% - 28px); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; letter-spacing: .01em; }
-.book:hover { transform: translateY(-8px); }
-.book:focus-visible { outline: 2px solid #8DB8F2; outline-offset: 2px; }
-.shelf::after { content: ""; position: absolute; left: 0; right: 0; bottom: -8px; height: 8px; border-radius: 2px; background: linear-gradient(#2A3B53, #1A2638); }
-.book.out { visibility: hidden; }
-.book.gone { width: 0 !important; margin: 0 -3px 0 0; opacity: 0; pointer-events: none; }
-.book.ghost { pointer-events: none; box-shadow: 0 18px 40px rgba(0,0,0,.45); transition: none; }
-
 .mine { margin-top: 2.6rem; }
 .mine-top h3 { font-family: var(--serif); font-weight: 500; font-size: clamp(1.5rem, 2.6vw, 1.95rem); margin: 0 0 .3rem; }
 .mine-top p { color: var(--muted); margin: 0 0 1.2rem; max-width: 46rem; }
@@ -1693,13 +1674,7 @@ tbody tr:hover td { background: rgba(141,184,242,.06) !important; }
 .mcard.opening { animation: bookopen .55s var(--ease) both; }
 @keyframes bookopen { from { transform: rotateY(-80deg); opacity: .4; } to { transform: none; opacity: 1; } }
 body.has-mine .asked-s { display: none; }
-@media (max-width: 700px) {
-  .shelf { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 12px; }
-  .book { --h: 130px !important; }
-}
-@media (prefers-reduced-motion: reduce) { .mcard.opening { animation: none; } .book { transition: none; } }
-.book { box-shadow: inset 0 0 0 1px rgba(255,255,255,.06), 0 9px 0 -1px #24354D, 3px 9px 0 -1px #24354D; }
-.shelf { row-gap: 22px; } .shelf::after { display: none; }
+@media (prefers-reduced-motion: reduce) { .mcard.opening { animation: none; } }
 /* Choose your topics (replaces the bookshelf) */
 .lib h2 { font-size: clamp(1.5rem, 2.6vw, 1.95rem); margin: 0 0 .4rem; }
 .lib .sub { max-width: 44rem; margin: 0; }
@@ -1810,3 +1785,9 @@ html:not(.fp-member) .cmod li.locked .cn::after { content: ""; display: inline-b
   background: currentColor; -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 7V5a4 4 0 0 1 8 0v2h1v8H3V7zm2 0h4V5a2 2 0 0 0-4 0z'/%3E%3C/svg%3E") center/contain no-repeat;
   mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 7V5a4 4 0 0 1 8 0v2h1v8H3V7zm2 0h4V5a2 2 0 0 0-4 0z'/%3E%3C/svg%3E") center/contain no-repeat; opacity: .7; }
 .linkbtn { background: none; border: 0; padding: 0; color: var(--link); font: inherit; text-decoration: underline; cursor: pointer; }
+/* fixes 29 Nov 2026: hidden MathML no longer widens the page on phones; lesson outline fits small screens; readable current lesson */
+.katex { position: relative; }
+@media (max-width: 1100px) { .lessonwrap { grid-template-columns: minmax(0, 1fr); } .outline { min-width: 0; } .outline li a { overflow-wrap: anywhere; } }
+.outline li.on a { background: var(--panel-2); color: var(--head); }
+.outline li a:hover { background: var(--bg-2); }
+.katex-display { overflow-x: auto; overflow-y: hidden; padding: .1rem 0; }

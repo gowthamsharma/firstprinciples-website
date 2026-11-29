@@ -23,7 +23,7 @@ Ethics is the topic candidates most often leave too late. The questions are shor
 
 ## Keep going
 
-- Background reading: [How to study ethics](blog-ethics.html) · [The hardest CFA topics](blog-hardest-cfa-topics.html).
+- Background reading: [How to study ethics](blog-ethics.html) and [The hardest CFA topics](blog-hardest-cfa-topics.html).
 - The other nine topics: [Quantitative methods](cfa-level-1-practice-questions-quant.html), [Economics](cfa-level-1-practice-questions-economics.html), [Financial statement analysis](cfa-level-1-practice-questions-fsa.html), [Corporate issuers](cfa-level-1-practice-questions-corporate.html), [Equity investments](cfa-level-1-practice-questions-equity.html), [Fixed income](cfa-level-1-practice-questions-fixed-income.html), [Derivatives](cfa-level-1-practice-questions-derivatives.html), [Alternative investments](cfa-level-1-practice-questions-alternatives.html), [Portfolio management](cfa-level-1-practice-questions-portfolio.html).
 - All 100 questions in one place: [Level I practice questions](cfa-level-1-practice-questions.html).
 

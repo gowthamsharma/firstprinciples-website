@@ -234,7 +234,7 @@ def render_md(p):
     body = re.sub(r"<p>\[\[practice:([\w-]+)\]\]</p>", lambda m: practice_html(m.group(1)), body)
     body = body.replace("<blockquote>\n<p><strong>The one idea.</strong>", '<blockquote class="idea">\n<p><strong>The one idea.</strong>')
     body = body.replace("<p>[[studymode]]</p>", f'<div class="fs-tools" data-fs="{p["slug"]}"></div>')
-    body = body.replace("<p>[[book]]</p>", '<p class="book"><a class="btn" href="#book" data-track="tutor_cta">Choose a time</a><span>30 minutes · €25 · Levels I and II · weekend slots up to six months ahead</span></p>')
+    body = body.replace("<p>[[book]]</p>", '<p class="book"><a class="btn" href="#book" data-track="tutor_cta">Choose a time</a><span>A 30-minute video call for €25, for Levels I and II, with weekend times up to six months ahead.</span></p>')
     body = body.replace("<p>[[retake]]</p>", RETAKE_BOX)
     body = body.replace("<p>[[booking]]</p>", BOOKING_FORM.replace("{endpoint}", BOOKING_ENDPOINT))
     body = body.replace("<p>[[waitlist]]</p>", f'<p class="waitlist"><a class="btn" href="mailto:{obfuscate(EMAIL)}?subject=First%20Principles%20course%20waitlist" data-track="waitlist_click">Email me when it opens</a><span>One email when the course opens. No newsletter, no sharing your address.</span></p>')
@@ -479,7 +479,7 @@ def page(path, title, desc, main, active="", extra_head="", image="intro-poster.
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&amp;family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap">
-<link rel="stylesheet" href="style.css?v=27">
+<link rel="stylesheet" href="style.css?v=28">
 <script>try{{var fpm=JSON.parse(localStorage.getItem("fp-member")||"null");if(fpm&&fpm.e)document.documentElement.classList.add("fp-member")}}catch(e){{}}</script>
 {extra_head}
 {('<meta name="fp-clarity" content="' + CLARITY_ID + '">') if CLARITY_ID else ""}
@@ -505,7 +505,7 @@ def page(path, title, desc, main, active="", extra_head="", image="intro-poster.
   <p class="legal"><span>© 2026 {NAME}. Set in Newsreader and Public Sans (SIL Open Font License).</span><a href="privacy.html">Privacy</a><a href="#" data-consent-open>Cookie settings</a><a href="photo-credits.html">Photo credits</a><a href="sitemap.xml">Sitemap</a></p>
 </div></div>
 </footer>
-<script src="site.js?v=25" defer></script>{beacon}
+<script src="site.js?v=26" defer></script>{beacon}
 </body>
 </html>
 """
@@ -614,7 +614,7 @@ def quiz_html(p, total):
         btns = "".join(f'<button type="button" data-v="{j}"><b>{"ABCD"[j]}</b>{html.escape(o)}</button>' for j, o in enumerate(opts))
         lis += f'<li data-c="{c}" data-x="{html.escape(x)}"><p>{html.escape(q)}</p><div class="lq-o">{btns}</div><p class="lq-e" hidden></p></li>'
     return (f'<section class="lq" id="quiz" data-lesson="{p["slug"]}" data-n="{p["n"]}" data-total="{total}">'
-            f'<p class="lq-k">Lesson {p["n"]} of {total} &nbsp;·&nbsp; {p["module"]}</p><h2>Check your understanding</h2>'
+            f'<p class="lq-k">Lesson {p["n"]} of {total}: {p["module"]}</p><h2>Check your understanding</h2>'
             f'<p class="lq-sub">{len(quiz_bank.Q[p["slug"]])} exam-style questions. Get {-(-len(quiz_bank.Q[p["slug"]]) * 3 // 5)} or more right to complete the lesson; work them on paper first. Your best score is saved in this browser and counts towards your <a href="prerequisites.html">course grade</a>.</p>'
             f'<ol>{lis}</ol><div class="lq-r" aria-live="polite"></div></section>')
 
@@ -665,7 +665,7 @@ def practice_html(key):
         btns = "".join(f'<button type="button" data-v="{j}"><b>{"ABC"[j]}</b>{html.escape(o)}</button>' for j, o in enumerate(opts))
         lis += (f'<li data-c="{c}"><div class="pq-q">{rich(q)}</div><div class="lq-o">{btns}</div>'
                 f'<div class="pq-e" hidden><p class="pq-a"><b>Answer: {"ABC"[c]}.</b></p>{rich(x)}</div></li>')
-    return (f'<section class="pq" id="questions" data-key="{key}"><div class="pq-head"><p class="pq-k">{len(items)} questions · Level I format · about 15 to 20 minutes</p>'
+    return (f'<section class="pq" id="questions" data-key="{key}"><div class="pq-head"><p class="pq-k">{len(items)} questions in the Level I format, about 15 to 20 minutes</p>'
             f'<p class="pq-score" aria-live="polite">Choose an answer to see the explanation.</p></div><ol>{lis}</ol>'
             f'<p class="pq-foot"><button type="button" class="btn line pq-reset">Clear my answers</button></p></section>')
 
@@ -866,7 +866,7 @@ def course_page(topic, items, n_all):
 </main>"""
     return page(c["slug"] + ".html", f"{topic} for the CFA Program: a {len(items)}-lesson course | First Principles",
                 f"A {len(items)}-lesson course in {topic.lower()} for CFA candidates: {c['desc']}", main, active="prerequisites.html",
-                extra_head='<script src="course.js?v=19" defer></script>' + (gate_head() if GATE_ON else ""))
+                extra_head='<script src="course.js?v=20" defer></script>' + (gate_head() if GATE_ON else ""))
 
 
 def gate_head():
@@ -921,7 +921,7 @@ def build():
         ctopic = [q for q in pre if q["topic"] == p["topic"]]
         curl = COURSES[p["topic"]]["slug"] + ".html"
         built.append(article(p, (curl, p["topic"]), f'Lesson {p["n"]} of {len(pre)}', p["module"], pager, kind="calc", suffix="CFA prerequisite explained",
-                             extra=quiz_html(p, len(pre)), head_extra='<script src="course.js?v=19" defer></script>', side=lesson_outline(p, ctopic, curl),
+                             extra=quiz_html(p, len(pre)), head_extra='<script src="course.js?v=20" defer></script>', side=lesson_outline(p, ctopic, curl),
                              gated=GATE_ON and ctopic.index(p) >= FREE_LESSONS))
     for topic in COURSES:
         built.append(course_page(topic, [q for q in pre if q["topic"] == topic], len(pre)))
@@ -1006,7 +1006,7 @@ def build():
 </main>"""
     built.append(page("prerequisites.html", "Prerequisites courses for the CFA Program: financial statement analysis and economics | First Principles",
                       f"A {len(pre)}-lesson course in the financial statement analysis and economics behind CFA Levels I to III, with a graded quiz after every lesson, a final test and progress saved in your browser.",
-                      main, active="prerequisites.html", extra_head='<script src="course.js?v=19" defer></script>'))
+                      main, active="prerequisites.html", extra_head='<script src="course.js?v=20" defer></script>'))
 
     # ---- final course test
     bank = []
@@ -1016,7 +1016,7 @@ def build():
     main = f"""<main>
 <section class="pagehead"><div class="wrap solo"><div>
   <p class="crumbs"><a href="index.html">Home</a> › <a href="prerequisites.html">Prerequisites course</a> › Final test</p>
-  <span class="eyebrow">Final test · 25 questions · about 40 minutes</span>
+  <span class="eyebrow">Final test: 25 questions, about 40 minutes</span>
   <h1>Prerequisites course: final test</h1>
   <p class="lead">Twenty-five questions drawn at random from all {len(pre)} lessons, so every attempt is different. Answer them all, then submit to see your score, your grade, a breakdown by part and a review of anything you missed.</p>
 </div></div></section>
@@ -1025,7 +1025,7 @@ def build():
 </main>"""
     built.append(page("course-test.html", "Final test: CFA prerequisites course | First Principles",
                       f"A 25-question final test on financial statement analysis and economics for CFA candidates, drawn at random from {len(bank)} questions, with instant grading and review.",
-                      main, active="prerequisites.html", extra_head='<script src="course.js?v=19" defer></script>'))
+                      main, active="prerequisites.html", extra_head='<script src="course.js?v=20" defer></script>'))
 
     # ---- blog index
     order = ["Most searched: the guides candidates look for most", "Before you start: requirements, cost and careers", "The CFA compared", "How the exams work", "Strategy: how to tackle the exams", "Tools: formulas, calculator and self-study"]
@@ -1370,7 +1370,7 @@ def home(cfa, blog, pre):
         {"@type": "WebSite", "@id": f"{SITE}/#site", "url": f"{SITE}/", "name": "First Principles", "publisher": {"@id": f"{SITE}/#org"}, "inLanguage": "en"}]}
     page("index.html", "First Principles: the CFA Program taught from first principles",
          "CFA Level I, II and III taught from the few ideas each topic is built on: courses in financial statement analysis and economics, exam-like questions and guides to every level.",
-         main, active="index.html", image="hero-poster.jpg", extra_head='<script type="application/ld+json">' + json.dumps(org) + '</script><script src="course.js?v=19" defer></script><script src="library.js?v=3" defer></script>')
+         main, active="index.html", image="hero-poster.jpg", extra_head='<script type="application/ld+json">' + json.dumps(org) + '</script><script src="course.js?v=20" defer></script><script src="library.js?v=3" defer></script>')
 
 
 if __name__ == "__main__":

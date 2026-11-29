@@ -308,8 +308,8 @@ def cost_layers():
         s.text(title, x + 75, 258, 14, INK, "middle", cls="")
     stack(70, (0, 1), "FIFO", 0)
     stack(400, (1, 2), "LIFO", 0.8)
-    s.text("cost of sales 2,200 · inventory 1,400", 145, 280, 12, SOFT, "middle", t=1.6)
-    s.text("cost of sales 2,600 · inventory 1,000", 475, 280, 12, SOFT, "middle", t=1.8)
+    s.text("cost of sales 2,200, inventory 1,400", 145, 280, 12, SOFT, "middle", t=1.6)
+    s.text("cost of sales 2,600, inventory 1,000", 475, 280, 12, SOFT, "middle", t=1.8)
     s.text("oldest at the bottom, newest on top", 320, 30, 12, DIM, "middle", True, cls="")
     return s.svg()
 
