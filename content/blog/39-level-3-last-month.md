@@ -74,5 +74,5 @@ Results usually arrive five to nine weeks after the window closes, so expect the
 
 ## Sources
 
-- [CFA Institute: Level III exam](https://www.cfainstitute.org/programs/cfa-program/exam/level-iii)
+- [CFA Institute: Level III exam](https://www.cfainstitute.org/programs/cfa-program/candidate-resources/level-iii-exam)
 - [CFA Institute: dates and fees](https://www.cfainstitute.org/programs/cfa-program/dates-fees)
