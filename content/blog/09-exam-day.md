@@ -9,7 +9,7 @@ tags: CFA exam day, what to bring to CFA exam, CFA exam rules, CFA test centre, 
 group: Strategy: how to tackle the exams
 seo_title: CFA exam day checklist: what to bring and what to expect
 meta: Your CFA exam day checklist: passport, approved calculator, what you can bring into the test centre, arrival times, breaks and security.
-updated: 2026-11-22
+updated: 2026-11-30
 ---
 The CFA exams are computer-based and taken at test centres. Nothing on the day should be a surprise.
 
@@ -24,7 +24,7 @@ The CFA exams are computer-based and taken at test centres. Nothing on the day s
 
 ## Leave at home or in the locker
 
-Phones, smartwatches and other watches, bags, wallets, notes, food. Rules on water, scratch paper and breaks are set by CFA Institute and the test centre, so read the current candidate guide before you go.
+Phones, smartwatches and other watches, bags, wallets and notes. Food stays in your locker. Water is allowed in a clear bottle with no label, images or writing. Extra layers of clothing and personal care items need no pre-approval. Rules can change, so read CFA Institute's current exam day guide before you go.
 
 ## Timing
 
@@ -49,6 +49,8 @@ Do not learn new material. A light review of formulas and your error log, a calc
 | Level II | 22 item sets (88 questions) in two sessions | 4 h 24 min in total, with an optional break |
 | Level III | 11 item sets and 11 written (constructed-response) sets in two sessions | 4 h 24 min in total, with an optional break |
 
+With the pledge, tutorial, break and survey you are at the screen for about five and a half hours. The full breakdown is in [how long the CFA exam is](blog-how-long-is-cfa-exam.html).
+
 The clock does not stop for the optional break once you start it, and you cannot go back to the first session's questions after the break. Use the break to eat, drink and reset, not to review notes (you have none).
 
 ## A timeline for the day
@@ -65,6 +67,10 @@ The clock does not stop for the optional break once you start it, and you cannot
 If your screen freezes, the calculator fails or there is a disturbance, **raise your hand and tell the proctor at once**, and report it to CFA Institute before you leave. Issues reported on the day can be investigated; issues raised later usually cannot.
 
 ## Questions people ask
+
+### What should I bring to the CFA exam?
+
+Your valid international passport, an approved calculator (BA II Plus or HP 12C family), and, if you like, water in a clear unlabelled bottle and an extra layer of clothing. Everything else goes in the locker.
 
 ### What ID do I need for the CFA exam?
 
@@ -83,5 +89,7 @@ Yes, an optional break between the two sessions. Breaks taken during a session c
 Light review only, check the route and arrival time, pack ID and calculator, and sleep. Last-minute cramming rarely adds marks and often costs sleep.
 
 ## Sources
+
+- [CFA Institute: CFA exam day guide](https://www.cfainstitute.org/programs/cfa-program/candidate-resources/exam-day-preparation-guide)
 
 - [CFA Institute: calculator policy](https://www.cfainstitute.org/about/governance/policies/cfa-calculator-policy)

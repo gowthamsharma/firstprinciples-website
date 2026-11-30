@@ -302,7 +302,7 @@ MENU = [
         ("Level II and III", [("How to pass Level II", "blog-level-2-item-sets.html", ""), ("How to pass Level III", "blog-level-3-constructed-response.html", ""),
                               ("Pick your pathway", "blog-level-3-pathways.html", ""), ("The last four weeks", "blog-level-3-last-month.html", "")]),
         ("Every level", [("Most challenging topics", "blog-hardest-cfa-topics.html", ""), ("Ethics", "blog-ethics.html", ""), ("Mock exams", "blog-mock-exams.html", ""),
-                         ("Exam day", "blog-exam-day.html", ""), ("The first-principles method", "blog-first-principles-method.html", "")]),
+                         ("Exam day", "blog-exam-day.html", ""), ("How long the exam is", "blog-how-long-is-cfa-exam.html", ""), ("The first-principles method", "blog-first-principles-method.html", "")]),
         ("Continued learning", [("This week's research brief", LATEST_BRIEF, ""), ("All research briefs", "continued-learning.html", "")]),
         ("About the charter", [("How long the CFA takes", "blog-how-long-cfa.html", ""), ("Why the CFA is prestigious", "blog-why-cfa-is-prestigious.html", ""),
                                ("History of the CFA", "blog-history-of-cfa.html", ""), ("All blog posts", "blog.html", "")])]),

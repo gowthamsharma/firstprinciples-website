@@ -4,9 +4,9 @@ slug: cfa-level-2
 order: 3
 summary: Level II is valuation, tested through 22 case studies with four questions each. The format, the weights, and why it feels harder than Level I.
 tags: CFA Level 2 exam format, CFA Level 2 topics, CFA Level 2 topic weights, CFA Level 2 syllabus, CFA Level 2 item sets, CFA level 2 2027, CFA level 2 exam dates 2027, what is CFA level 2, CFA level 2 fees
-updated: 2026-11-22
-seo_title: CFA Level 2 2027: exam dates, item sets, topics and weights
-meta: CFA Level II in 2027: exam dates (May, Aug, Nov), fees, the 22 item-set format, topic weights, a 300-hour study plan and how Level II is scored.
+updated: 2026-11-30
+seo_title: CFA Level 2 2027: exam structure, weightings, length and dates
+meta: CFA Level 2 exam structure: 22 item sets in two 132-minute sessions, topic weightings, exam dates for 2027 (May, Aug, Nov) and how Level II is scored.
 ---
 Level II takes the Level I tools and asks you to **apply** them, mostly to valuation: what is this share, bond, derivative or company worth, which model fits, and which assumption drives the answer?
 
@@ -21,7 +21,7 @@ Every question belongs to an **item set**: a one- or two-page case study (the *v
 
 Because the four questions share one vignette, one misunderstanding can cost all four. That is the main reason Level II feels harder than Level I even though the content is related.
 
-## Topic weights
+## CFA Level 2 topic weightings
 
 [[fig:weights_l2|Level II topic weight ranges.]]
 
@@ -98,6 +98,10 @@ The fix in all three cases is the same: fewer readings at a time, more item sets
 ### How many questions are on CFA Level 2?
 
 88 multiple-choice questions grouped into 22 item sets, each built around a short case study.
+
+### How long is the CFA Level 2 exam?
+
+4 hours 24 minutes of questions, in two sessions of 132 minutes with 11 item sets each, and an optional break between them. The whole appointment, with tutorial and survey, is about 5 hours 25 minutes. See [how long the CFA exam is](blog-how-long-is-cfa-exam.html).
 
 ### Which topics carry the most weight at Level 2?
 

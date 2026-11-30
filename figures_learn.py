@@ -64,3 +64,77 @@ def learn_crowd():
             if p in (0, 0.75, 1.5):
                 s.text(fmt.format(v), X(p), Y(v) - 12, 12, INK, "middle", t=0.9 + k * 0.4)
     return s.svg()
+
+
+def learn_20261130_a():
+    s = S(680, 400, "Maximum drawdown of seven ETF portfolios, 2022 to 2024, before and after 20 basis points of trading cost: "
+                    "equal weight 20.0% and 20.1%; long-only minimum variance 17.9% and 18.4%; long-only CVaR 95% 19.2% and 20.3%; "
+                    "long-only CVaR 99% 16.5% and 18.1%; long-short minimum variance 9.1% and 14.0%; long-short CVaR 95% 9.7% and 31.5%; "
+                    "long-short CVaR 99% 11.4% and 48.8%")
+    rows = [("Equal weight", 20.006, 20.144), ("Long-only, minimum variance", 17.880, 18.395),
+            ("Long-only, minimum CVaR 95%", 19.228, 20.256), ("Long-only, minimum CVaR 99%", 16.492, 18.149),
+            ("Long-short, minimum variance", 9.146, 13.999), ("Long-short, minimum CVaR 95%", 9.711, 31.503),
+            ("Long-short, minimum CVaR 99%", 11.371, 48.754)]
+    x0, x1 = 250, 600
+    X = lambda v: x0 + (x1 - x0) * v / 50
+    s.text("Maximum drawdown (%)", x0, 24, 13, DIM, italic=True, cls="")
+    s.rect(x0, 34, 14, 10, BLUE, 0.85, cls="f"); s.text("no trading cost", x0 + 20, 44, 12, SOFT, cls="")
+    s.rect(x0 + 140, 34, 14, 10, RED, 0.85, cls="f"); s.text("20 basis points per trade", x0 + 160, 44, 12, SOFT, cls="")
+    for i, (lab, a, b) in enumerate(rows):
+        y = 64 + i * 46
+        s.text(lab, x0 - 10, y + 17, 13, SOFT, "end", t=0.1 * i)
+        s.rect(x0, y, X(a) - x0, 15, BLUE, 0.85, t=0.2 + 0.12 * i, cls="gx")
+        s.text(f"{a:.1f}", X(a) + 6, y + 12, 12, INK, t=0.5 + 0.12 * i)
+        s.rect(x0, y + 18, X(b) - x0, 15, RED, 0.8, t=0.3 + 0.12 * i, cls="gx")
+        s.text(f"{b:.1f}", X(b) + 6, y + 30, 12, INK, t=0.6 + 0.12 * i)
+    return s.svg()
+
+
+def learn_20261130_b():
+    s = S(680, 330, "Out-of-sample Sharpe ratio on Dow Jones stocks, 2010 to 2026, net of costs: minimum risk 0.774 with variance and "
+                    "0.767 with semivolatility; maximum reward-to-risk 0.885 and 0.860; risk parity 1.040 and 1.039; most diversified "
+                    "1.028 and 1.071; equal weight 1.049")
+    rows = [("Minimum risk", 0.774, 0.767), ("Maximum reward-to-risk", 0.885, 0.860),
+            ("Risk parity", 1.040, 1.039), ("Most diversified", 1.028, 1.071)]
+    x0, x1 = 230, 560
+    X = lambda v: x0 + (x1 - x0) * v / 1.2
+    s.text("Sharpe ratio, Dow Jones stocks", x0, 24, 13, DIM, italic=True, cls="")
+    s.rect(x0, 34, 14, 10, BLUE, 0.85, cls="f"); s.text("variance or volatility", x0 + 20, 44, 12, SOFT, cls="")
+    s.rect(x0 + 170, 34, 14, 10, TEAL, 0.85, cls="f"); s.text("semivolatility (downside only)", x0 + 190, 44, 12, SOFT, cls="")
+    for i, (lab, a, b) in enumerate(rows):
+        y = 64 + i * 52
+        s.text(lab, x0 - 10, y + 20, 13, SOFT, "end", t=0.1 * i)
+        s.rect(x0, y, X(a) - x0, 17, BLUE, 0.85, t=0.2 + 0.12 * i, cls="gx")
+        s.text(f"{a:.3f}", X(a) + 6, y + 13, 12, INK, t=0.5 + 0.12 * i)
+        s.rect(x0, y + 20, X(b) - x0, 17, TEAL, 0.85, t=0.3 + 0.12 * i, cls="gx")
+        s.text(f"{b:.3f}", X(b) + 6, y + 33, 12, INK, t=0.6 + 0.12 * i)
+    y = 64 + 4 * 52
+    s.text("Equal weight", x0 - 10, y + 14, 13, SOFT, "end", t=0.5)
+    s.rect(x0, y, X(1.049) - x0, 17, DIM, 0.7, t=0.7, cls="gx")
+    s.text("1.049", X(1.049) + 6, y + 13, 12, INK, t=0.9)
+    return s.svg()
+
+
+def learn_20261130_c():
+    s = S(680, 320, "Relative out-of-sample error for 50 US stocks with 100-day estimation windows (0 is perfect, 1 equals forecasting zero): "
+                    "cokurtosis 3.048 sample, 1.685 cross-validated, 0.783 oracle filter; portfolio volatility 0.202, 0.190 and 0.101; "
+                    "portfolio kurtosis 0.339, 0.259 and 0.148")
+    groups = [("Cokurtosis tensor", [3.048, 1.685, 0.783]), ("Portfolio volatility", [0.202, 0.190, 0.101]),
+              ("Portfolio kurtosis", [0.339, 0.259, 0.148])]
+    cols = [DIM, BLUE, TEAL]
+    names = ["sample estimate", "cross-validated filter", "historical oracle filter"]
+    x0, x1 = 200, 600
+    X = lambda v: x0 + (x1 - x0) * v / 3.2
+    s.text("Relative out-of-sample error (lower is better)", x0, 24, 13, DIM, italic=True, cls="")
+    for k, n in enumerate(names):
+        ox = (0, 128, 290)[k]
+        s.rect(x0 + ox, 34, 14, 10, cols[k], 0.85, cls="f"); s.text(n, x0 + ox + 20, 44, 12, SOFT, cls="")
+    s.line([(X(1), 56), (X(1), 300)], RULE, 1, dash="3 4", cls="f")
+    s.text("error of forecasting zero", X(1) + 4, 300, 11, DIM, italic=True, cls="")
+    for i, (lab, vals) in enumerate(groups):
+        y = 64 + i * 76
+        s.text(lab, x0 - 10, y + 28, 13, SOFT, "end", t=0.1 * i)
+        for k, v in enumerate(vals):
+            s.rect(x0, y + k * 19, X(v) - x0, 16, cols[k], 0.85, t=0.2 + 0.1 * (i * 3 + k), cls="gx")
+            s.text(f"{v:.3f}", X(v) + 6, y + k * 19 + 13, 12, INK, t=0.5 + 0.1 * (i * 3 + k))
+    return s.svg()

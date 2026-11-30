@@ -1133,6 +1133,27 @@ def cfa_vs_mba():
     return s.svg()
 
 
+def exam_length():
+    s = S(640, 250, "How long each CFA exam lasts: Level I has two 135-minute sessions, Level II and Level III two 132-minute sessions, each with a 19-minute introduction and tutorial, a 31-minute optional break and about 10 minutes of survey")
+    rows = [("Level I", 135, "5 h 31 min"), ("Level II", 132, "5 h 25 min"), ("Level III", 132, "5 h 25 min")]
+    x0, k = 96, 470 / 335
+    for i, (lv, sess, tot) in enumerate(rows):
+        y = 34 + i * 62
+        s.text(lv, x0 - 12, y + 27, 14, INK, "end", t=i * 0.3)
+        x = x0
+        for j, (n, m, col) in enumerate([("intro", 19, DIM), (f"session 1: {sess} min", sess, BLUE), ("break", 31, TEAL), (f"session 2: {sess} min", sess, BLUE), ("", 10, DIM)]):
+            s.rect(x + 1, y + 6, m * k - 2, 32, col, 0.85 if col == BLUE else 0.55, i * 0.3 + j * 0.15, "gx")
+            if n and m > 25:
+                s.text(n, x + m * k / 2, y + 27, 12, "#000", "middle", t=0.2 + i * 0.3 + j * 0.15)
+            x += m * k
+        s.text(tot, x + 8, y + 27, 13, SOFT, t=0.9 + i * 0.3)
+    s.text("19 min", x0 + 9.5 * k, 228, 11, DIM, "middle", cls="")
+    s.text("31-min optional break", x0 + (19 + 135 + 15.5) * k, 228, 11, TEAL, "middle", cls="")
+    s.text("survey 10 min", x0 + 330 * k, 228, 11, DIM, "end", cls="")
+    s.text("time on screen from the pledge to the end of the survey", 20, 20, 12, DIM, italic=True, cls="")
+    return s.svg()
+
+
 def level_formats():
     s = S(640, 260, "How the three exams differ in format")
     rows = [("Level I", "180 standalone multiple-choice questions", "recall and apply", BLUE),

@@ -4,7 +4,7 @@ slug: cfa-level-3
 order: 4
 summary: Level III mixes item sets with written answers, adds a specialised pathway worth a third of the exam, and asks you to synthesise everything for a client.
 tags: CFA Level 3 exam format, CFA Level 3 topics, CFA Level 3 topic weights, CFA Level 3 syllabus, CFA Level 3 pathways, CFA Level 3 essay, CFA level 3 2027, CFA level 3 exam dates 2027, CFA level 3 registration deadline, what is CFA level 3
-updated: 2026-11-22
+updated: 2026-11-30
 seo_title: CFA Level 3 2027: exam dates, pathways, format and weights
 meta: CFA Level III in 2027: exam dates (Feb and Aug), fees, the item-set and constructed-response format, the three pathways and topic weights.
 ---
@@ -99,6 +99,10 @@ About a third of the exam. The rest is a core covering asset allocation, portfol
 ### When is Level 3 offered?
 
 In two windows a year. Check the current calendar for exact dates and deadlines.
+
+### How long is the CFA Level 3 exam?
+
+4 hours 24 minutes of questions, in two sessions of 132 minutes, each mixing item sets and written-answer sets, with an optional break between them. See [how long the CFA exam is](blog-how-long-is-cfa-exam.html).
 
 ### Is Level 3 harder than Level 2?
 
