@@ -19,6 +19,7 @@ import re
 import markdown
 
 import figures
+import thumbs
 import scene
 import library
 import calcviz
@@ -128,6 +129,11 @@ def fig_key(p):
 
 def make_thumb(p):
     """A 16:9 picture for cards: the page's own diagram, labels removed, on the navy stage."""
+    own = thumbs.picture(p["slug"])
+    if own:
+        name = f"thumb-{p['slug']}.svg"
+        (ROOT / name).write_text(own, encoding="utf-8")
+        return name
     svg = getattr(figures, fig_key(p))()
     w, h = map(float, re.search(r'viewBox="0 0 ([\d.]+) ([\d.]+)"', svg).groups())
     inner = re.sub(r"<svg[^>]*>|</svg>", "", svg)
