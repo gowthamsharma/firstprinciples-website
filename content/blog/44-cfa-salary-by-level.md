@@ -6,13 +6,15 @@ top: 15
 summary: No survey reports pay by CFA level, but the jobs people hold at each stage do have salary data. What Level I, Level II and Level III candidates and new charterholders typically earn in the US, UK, Europe, the Gulf, Singapore and India, per year and per month, and why passing a level rarely changes pay on its own.
 figure: jobs_ladder
 caption: United States base salary by role: the bar spans the middle 80% of reported salaries (10th to 90th percentile), the dot is the median. Level I and II candidates usually sit in the analyst roles at the top; charterholders move into the manager roles below.
-tags: CFA level 1 salary, CFA level 2 salary, CFA level 3 salary, CFA level 3 salary in India, CFA level 1 salary in India, CFA salary in India per month, CFA starting salary, salary after CFA level 1, salary after CFA level 3, CFA level 1 salary in Dubai, CFA charterholder salary
+tags: CFA level 1 salary, CFA level 3 salary in US, CFA level 3 salary in UK, CFA salary by level by country, CFA level 2 salary, CFA level 3 salary, CFA level 3 salary in India, CFA level 1 salary in India, CFA salary in India per month, CFA starting salary, salary after CFA level 1, salary after CFA level 3, CFA level 1 salary in Dubai, CFA charterholder salary
 group: Most searched: the guides candidates look for most
 updated: 2026-12-01
-seo_title: CFA Level 1, Level 2 and Level 3 salary (2026), including India and per month
-meta: What CFA Level 1, 2 and 3 candidates and new charterholders earn: typical salaries by stage in the US, UK, Dubai, Singapore and India, per year and per month.
+seo_title: CFA Level 1, 2 and 3 salary (2026) in the US, UK, Germany, Switzerland, Singapore, Dubai and India
+meta: CFA Level 1, 2 and 3 salaries country by country: the US, UK, Germany, Switzerland, Singapore, Dubai (UAE) and India, per year and, for India, per month.
 ---
 People search for a "CFA Level 1 salary" or a "CFA Level 3 salary in India" as if each level came with a pay grade. It does not. Employers pay for the **job** and the **experience** behind it; the levels you have passed help you get shortlisted for that job. The useful question is therefore what the jobs held at each stage of the programme pay, and that question has good data.
+
+Every figure on this page names its country. We cover seven: **the United States, the United Kingdom, Germany, Switzerland, Singapore, the United Arab Emirates (Dubai) and India**. India gets extra sections because it is the only country where CFA Institute has published a recent pay survey of its own charterholders; for the other countries the figures are PayScale job medians.
 
 This page uses two sources that are already the basis of our [CFA salary by country](blog-cfa-salary.html) and [CFA jobs and salaries](blog-cfa-jobs-salaries.html) guides: PayScale's median base salaries by job (retrieved 16 November 2026) and CFA Institute's 2026 compensation study for India. All figures are base pay before tax; bonuses come on top.
 
@@ -28,7 +30,23 @@ Three facts explain why level-by-level salary figures should be read with care:
 
 With that in mind, the stages below map each level to the roles people most often hold at that point.
 
-## CFA salary by level at a glance
+## CFA salary by level in seven countries
+
+Median base salary for the roles people typically hold at each stage, in thousands of US dollars a year (PayScale, retrieved 16 November 2026, converted at ECB rates of that day). "Level I–II stage" is the range across financial, credit and investment analyst roles; "Level III and new charterholder" is the range across risk manager and portfolio manager roles. An asterisk marks a small sample.
+
+| Country | Level I–II stage (analyst roles) | Level III and new charterholder (manager roles) |
+|---|---|---|
+| Switzerland | 102k–119k* | 140k–142k |
+| United States | 64k–80k | 102k–107k |
+| United Kingdom | 46k–49k | 75k–90k |
+| Germany | 61k–72k* | 80k–87k* |
+| Singapore | 46k–54k | 76k–102k* |
+| United Arab Emirates (Dubai) | 20k–28k | 27k–61k* |
+| India | 6k–9k | 14k–15k |
+
+In the UAE, housing and other allowances and the absence of personal income tax make packages much larger than the base. In India, CFA Institute's own survey finds charterholders earning well above the PayScale figures; see the India sections below.
+
+## CFA salary by level in the United States and India
 
 | Stage | Typical roles | United States (median base) | India (typical base) |
 |---|---|---|---|
