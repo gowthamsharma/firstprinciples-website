@@ -304,7 +304,7 @@ MENU = [
                               ("Pick your pathway", "blog-level-3-pathways.html", ""), ("The last four weeks", "blog-level-3-last-month.html", "")]),
         ("Every level", [("Most challenging topics", "blog-hardest-cfa-topics.html", ""), ("Ethics", "blog-ethics.html", ""), ("Mock exams", "blog-mock-exams.html", ""),
                          ("Exam day", "blog-exam-day.html", ""), ("How long the exam is", "blog-how-long-is-cfa-exam.html", ""), ("The first-principles method", "blog-first-principles-method.html", "")]),
-        ("Continued learning", [("This week's research brief", LATEST_BRIEF, ""), ("All research briefs", "continued-learning.html", "")]),
+        ("Continued learning", [("Trending research in finance", LATEST_BRIEF, ""), ("All research briefs", "continued-learning.html", "")]),
         ("About the charter", [("How long the CFA takes", "blog-how-long-cfa.html", ""), ("Why the CFA is prestigious", "blog-why-cfa-is-prestigious.html", ""),
                                ("History of the CFA", "blog-history-of-cfa.html", ""), ("All blog posts", "blog.html", "")])]),
     ("Failed an exam? Book a 1-to-1 session", "cfa-tutor.html", []),
@@ -493,7 +493,7 @@ def page(path, title, desc, main, active="", extra_head="", image="intro-poster.
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&amp;family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap">
-<link rel="stylesheet" href="style.css?v=33">
+<link rel="stylesheet" href="style.css?v=34">
 <script>try{{var fpm=JSON.parse(localStorage.getItem("fp-member")||"null");if(fpm&&fpm.e)document.documentElement.classList.add("fp-member")}}catch(e){{}}</script>
 {extra_head}
 {('<meta name="fp-clarity" content="' + CLARITY_ID + '">') if CLARITY_ID else ""}
@@ -871,7 +871,7 @@ def lesson_outline(p, items, curl):
 
 def course_card(topic, pre):
     c = COURSES[topic]; its = [q for q in pre if q["topic"] == topic]
-    return (f'<article class="ccard"><a class="cc-img" href="{c["slug"]}.html" tabindex="-1" aria-hidden="true"><img src="thumb-{c["thumb"]}.svg" alt="" width="640" height="360" loading="lazy"></a>'
+    return (f'<article class="ccard"><a class="cc-img" href="{c["slug"]}.html" tabindex="-1" aria-hidden="true">{figures.course_art_fsa() if topic == "Financial Statement Analysis" else figures.course_art_econ()}</a>'
             f'<div class="cc-b"><h3><a href="{c["slug"]}.html">{topic}</a></h3><p>{c["desc"]}</p>'
             f'<p class="cmeta">{len(its)} lessons in {len(course_mods(its))} modules, about {course_hours(its)} hours.</p>'
             f'<div class="cprog" data-lessons="{",".join(q["slug"] for q in its)}"><div class="cp-bar"><i></i></div><p class="cp-t"><b>0</b> of {len(its)} lessons complete</p>'
@@ -1167,7 +1167,7 @@ def learning_pages():
         out.append(article(p, ("continued-learning.html", "Continued learning"), f"Research brief, {day}", "Continued learning",
                            suffix="Continued learning | First Principles", extra=box, keep=keep))
     latest, rest = briefs[:1], briefs[1:]
-    secs = [("This week's brief", "", latest, "Continued learning")] + ([("Earlier briefs", "", rest, "Continued learning")] if rest else [])
+    secs = [("Trending research in finance", "", latest, "Continued learning")] + ([("Earlier briefs", "", rest, "Continued learning")] if rest else [])
     out.append(hub("continued-learning.html", "Continued learning: weekly research briefs on asset and portfolio management | First Principles",
                    "Every week, a short brief on recent research in asset and portfolio management: what the papers ask, what they find, why it matters for the CFA Program, with a PDF to keep.",
                    "Continued learning", "Continued learning", "Continued learning",

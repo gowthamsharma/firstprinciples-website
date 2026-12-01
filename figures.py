@@ -1686,3 +1686,88 @@ def frontier():
 from figures_pre import *  # noqa: E402,F401,F403
 
 from figures_learn import *  # noqa: E402,F401,F403
+
+
+# ---- Course card art (home page "Start with the foundations"), our own drawings, 1 Dec 2026 ----
+_CA_FONT = "Figtree, 'Public Sans', Arial, sans-serif"
+
+
+def course_art_fsa():
+    """An annual-report page of an illustrative company: the income statement an analyst reads first."""
+    rows = [("Revenue", "4,812", "4,365", False), ("Cost of sales", "(2,887)", "(2,640)", False),
+            ("Gross profit", "1,925", "1,725", True), ("Operating expenses", "(1,222)", "(1,108)", False),
+            ("Operating profit", "703", "617", True), ("Net finance costs", "(58)", "(61)", False),
+            ("Profit before tax", "645", "556", True), ("Income tax", "(161)", "(139)", False),
+            ("Net income", "484", "417", True)]
+    y0, dy = 128, 21
+    body = ""
+    for i, (lab, a, b, bold) in enumerate(rows):
+        y = y0 + i * dy
+        w = "600" if bold else "400"
+        if lab == "Operating profit":
+            body += f'<rect x="150" y="{y - 14}" width="318" height="19" rx="3" fill="#E8C95A" fill-opacity=".22"/>'
+        if bold:
+            body += f'<line x1="150" y1="{y - 15}" x2="468" y2="{y - 15}" stroke="#7F95B5" stroke-width=".6"/>'
+        body += (f'<text x="158" y="{y}" font-weight="{w}">{lab}</text>'
+                 f'<text x="398" y="{y}" text-anchor="end" font-weight="{w}">{a}</text>'
+                 f'<text x="460" y="{y}" text-anchor="end" font-weight="{w}" fill="#9FB3CF">{b}</text>')
+    return f'''<svg viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration: the consolidated income statement page of an illustrative company's 2026 annual report, with operating profit of 703 million euros on revenue of 4,812 million highlighted, an operating margin of 14.6 per cent.">
+<defs><linearGradient id="caf-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22344F"/><stop offset="1" stop-color="#18263B"/></linearGradient></defs>
+<rect width="640" height="360" fill="url(#caf-bg)"/>
+<g transform="rotate(-4 300 190)"><rect x="168" y="44" width="330" height="280" rx="6" fill="#273A57" stroke="#3E5677"/>
+<text x="186" y="74" font-family="{_CA_FONT}" font-size="10" fill="#7F95B5" letter-spacing="1">CONSOLIDATED BALANCE SHEET</text>
+<g stroke="#3E5677" stroke-width="5" stroke-linecap="round"><line x1="186" y1="96" x2="330" y2="96"/><line x1="186" y1="114" x2="300" y2="114"/><line x1="186" y1="132" x2="318" y2="132"/></g></g>
+<rect x="138" y="30" width="342" height="290" rx="6" fill="#2E4566" stroke="#4B6A92"/>
+<g font-family="{_CA_FONT}" fill="#DCE6F2" font-size="11.5">
+<text x="158" y="56" font-size="10" fill="#9FB3CF" letter-spacing="1.2">NORTHWIND INDUSTRIALS, ANNUAL REPORT 2026</text>
+<text x="158" y="80" font-size="15" font-weight="600" fill="#F2F6FB">Consolidated income statement</text>
+<text x="398" y="102" text-anchor="end" font-size="10" fill="#9FB3CF">2026 (€m)</text>
+<text x="460" y="102" text-anchor="end" font-size="10" fill="#9FB3CF">2025</text>
+<line x1="150" y1="109" x2="468" y2="109" stroke="#7F95B5" stroke-width=".8"/>
+{body}
+</g>
+<g font-family="{_CA_FONT}">
+<path d="M468 208 C 492 208, 496 216, 500 218" fill="none" stroke="#E8C95A" stroke-width="1.4"/>
+<rect x="500" y="196" width="122" height="44" rx="8" fill="#1B2A40" stroke="#E8C95A" stroke-opacity=".7"/>
+<text x="561" y="214" text-anchor="middle" font-size="10" fill="#9FB3CF">Operating margin</text>
+<text x="561" y="232" text-anchor="middle" font-size="15" font-weight="600" fill="#E8C95A">14.6%</text>
+<path d="M468 124 C 488 124, 492 98, 500 96" fill="none" stroke="#58C4DD" stroke-width="1.2" stroke-opacity=".8"/>
+<rect x="500" y="74" width="122" height="44" rx="8" fill="#1B2A40" stroke="#58C4DD" stroke-opacity=".7"/>
+<text x="561" y="92" text-anchor="middle" font-size="10" fill="#9FB3CF">Revenue growth</text>
+<text x="561" y="110" text-anchor="middle" font-size="15" font-weight="600" fill="#58C4DD">+10.2%</text>
+<text x="20" y="346" font-size="9" fill="#7F95B5">Illustrative company and figures</text>
+</g></svg>'''
+
+
+def course_art_econ():
+    """A macro dashboard: real GDP growth, inflation and the policy rate through a recession and an inflation shock."""
+    yrs = list(range(2016, 2027))
+    gdp = [1.9, 2.6, 1.8, 1.6, -6.1, 5.9, 3.4, 0.4, 0.9, 1.1, 1.3]
+    inf = [0.2, 1.5, 1.8, 1.2, 0.3, 2.6, 8.4, 5.4, 2.4, 2.1, 2.0]
+    pol = [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.3, 4.0, 3.9, 2.3, 2.0]
+    x0, x1, ytop, ybot, lo, hi = 70, 600, 52, 300, -7, 9
+    X = lambda i: x0 + i * (x1 - x0) / (len(yrs) - 1)
+    Y = lambda v: ytop + (hi - v) * (ybot - ytop) / (hi - lo)
+    pts = lambda s: " ".join(f"{X(i):.1f},{Y(v):.1f}" for i, v in enumerate(s))
+    grid = "".join(f'<line x1="{x0}" y1="{Y(v):.1f}" x2="{x1}" y2="{Y(v):.1f}" stroke="#3E5677" stroke-width="{1.2 if v == 0 else .6}"/>'
+                   f'<text x="{x0 - 8}" y="{Y(v) + 3.5:.1f}" text-anchor="end">{v:+d}%</text>'.replace("+0%", "0%") for v in (-6, -3, 0, 3, 6, 9))
+    xl = "".join(f'<text x="{X(i):.1f}" y="{ybot + 18}" text-anchor="middle">{y}</text>' for i, y in enumerate(yrs) if i % 2 == 0)
+    rec = f'<rect x="{X(3.75):.1f}" y="{ytop}" width="{X(4.75) - X(3.75):.1f}" height="{ybot - ytop}" fill="#9FB3CF" fill-opacity=".10"/>'
+    return f'''<svg viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration: a macro chart for an illustrative economy from 2016 to 2026. Real GDP growth falls to minus 6.1 per cent in the 2020 recession and rebounds; inflation peaks at 8.4 per cent in 2022; the policy rate rises from zero to 4 per cent in 2023 and eases to 2 per cent by 2026.">
+<defs><linearGradient id="cae-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22344F"/><stop offset="1" stop-color="#18263B"/></linearGradient></defs>
+<rect width="640" height="360" fill="url(#cae-bg)"/>
+<g font-family="{_CA_FONT}" font-size="10" fill="#9FB3CF">
+{rec}<text x="{X(4.25):.1f}" y="{ytop + 14}" text-anchor="middle" fill="#9FB3CF">recession</text>
+{grid}{xl}
+<polyline points="{pts(pol)}" fill="none" stroke="#B8C6DA" stroke-width="2" stroke-dasharray="6 4"/>
+<polyline points="{pts(inf)}" fill="none" stroke="#58C4DD" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="{pts(gdp)}" fill="none" stroke="#E8C95A" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="{X(6):.1f}" cy="{Y(8.4):.1f}" r="4" fill="#58C4DD"/>
+<circle cx="{X(4):.1f}" cy="{Y(-6.1):.1f}" r="4" fill="#E8C95A"/>
+<text x="{X(6) + 8:.1f}" y="{Y(8.4) - 6:.1f}" fill="#58C4DD" font-size="11" font-weight="600">Inflation 8.4%</text>
+<text x="{X(4) + 8:.1f}" y="{Y(-6.1) + 4:.1f}" fill="#E8C95A" font-size="11" font-weight="600">GDP −6.1%</text>
+<g font-size="11" fill="#DCE6F2"><line x1="70" y1="28" x2="90" y2="28" stroke="#E8C95A" stroke-width="3"/><text x="96" y="32">Real GDP growth</text>
+<line x1="210" y1="28" x2="230" y2="28" stroke="#58C4DD" stroke-width="3"/><text x="236" y="32">Inflation</text>
+<line x1="310" y1="28" x2="330" y2="28" stroke="#B8C6DA" stroke-width="2" stroke-dasharray="6 4"/><text x="336" y="32">Policy rate</text></g>
+<text x="20" y="346" font-size="9" fill="#7F95B5">Illustrative economy, annual data</text>
+</g></svg>'''

@@ -1262,6 +1262,7 @@ footer.foot .legal a { color: #9DBDF5; }
 .ccards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.6rem; margin-bottom: 2rem; }
 .ccard { border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: #fff; display: flex; flex-direction: column; }
 .cc-img img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: #1E2B3A; }
+.cc-img svg { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; }
 .cc-b { padding: 1.4rem 1.5rem 1.5rem; display: flex; flex-direction: column; gap: .7rem; flex: 1; }
 .cc-b h2 { font-size: 1.7rem; margin: 0; }
 .cc-b h2 a { color: var(--head); text-decoration: none; }
