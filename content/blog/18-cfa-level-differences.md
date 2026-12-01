@@ -5,11 +5,11 @@ order: 18
 summary: Level I tests whether you know the tools, Level II whether you can value things with them, and Level III whether you can build and defend a portfolio for a real client.
 figure: level_formats
 caption: The format changes at every level, and so does the skill being tested.
-tags: CFA level 1 vs level 2, CFA level 2 vs level 3, difference between CFA levels, CFA level 1 vs 2 vs 3, CFA level 3 vs level 2, CFA levels explained
+tags: 3 levels of CFA, CFA subjects, CFA level 1 vs level 2, CFA level 2 vs level 3, difference between CFA levels, CFA level 1 vs 2 vs 3, CFA level 3 vs level 2, CFA levels explained
 group: How the exams work
-updated: 2026-11-22
-seo_title: CFA Level 1 vs Level 2 vs Level 3: how the three exams differ
-meta: CFA Level I vs II vs III: question format, difficulty, pass rates, study hours and what each level tests, from tools to valuation to portfolios.
+updated: 2026-12-01
+seo_title: CFA Level 1 vs 2 vs 3: the 3 levels of CFA, subjects and difficulty
+meta: The 3 levels of CFA compared: Level 1 vs 2 vs 3 question format, subjects, difficulty, pass rates and study hours, from tools to valuation to portfolios.
 ---
 The three CFA exams share a name and a curriculum style, but they test very different things. Knowing how they differ helps you change your study method at each step, which is where many candidates who passed one level stumble on the next.
 
@@ -106,7 +106,7 @@ Most candidates say yes, because the material is deeper and every question sits 
 
 ### Is Level III easier than Level II?
 
-It is different rather than easier: less calculation, more judgement and writing. Candidates who are strong in calculation can find the written answers the toughest part.
+It is different rather than easier: less calculation, more judgement and writing, and pass rates are similar. Candidates who write clearly and practise constructed responses often find Level III more manageable; those who struggle to write under time pressure find it the hardest.
 
 ### Can I skip a level?
 
@@ -117,9 +117,13 @@ No. Each level must be passed before you can register for the next.
 
 Level II, because it adds equity, fixed income and derivatives valuation models on top of the Level I toolkit. Level III has fewer formulas but asks you to justify how you use them.
 
-### Is Level III easier than Level II?
+### What are the 3 levels of CFA?
 
-Not easier, but different. Pass rates are similar. Candidates who write clearly and practise constructed responses often find Level III more manageable; those who struggle to write under time pressure find it the hardest.
+Level I tests the tools of investment analysis with 180 stand-alone multiple-choice questions. Level II tests valuation through item sets: short cases followed by multiple-choice questions. Level III tests portfolio management and wealth planning through item sets and constructed-response (written) answers, with a core plus one of three pathways. You must pass them in order, and each is a single exam day.
+
+### What subjects are covered in the CFA levels?
+
+Levels I and II cover the same ten topic areas at different depths: ethics, quantitative methods, economics, financial statement analysis, corporate issuers, equity, fixed income, derivatives, alternative investments and portfolio management. Level III narrows to asset allocation, portfolio construction, performance measurement, derivatives and risk management and ethics, plus the [pathway](blog-level-3-pathways.html) you choose. The topic weights for each level are on our [Level I](cfa-level-1.html), [Level II](cfa-level-2.html) and [Level III](cfa-level-3.html) pages.
 
 ## Sources
 

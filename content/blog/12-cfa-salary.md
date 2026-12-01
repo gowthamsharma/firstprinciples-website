@@ -8,8 +8,9 @@ figure: salary_world
 caption: Average base salary reported by people who list the CFA qualification, by country, converted to US dollars at ECB rates of 16 November 2026. Base pay only: bonuses and allowances come on top.
 tags: CFA salary, CFA salary by country, CFA charterholder salary, CFA salary USA, CFA salary UK, CFA salary Canada, CFA salary Germany, CFA salary Switzerland, CFA salary Dubai, CFA salary UAE, CFA salary Singapore, CFA salary Hong Kong, CFA salary Australia, CFA salary India, CFA salary Pakistan, CFA salary South Africa, CFA salary Nigeria, CFA salary after level 3, CFA jobs, CFA vs non-CFA salary, highest paying country for CFA
 group: Most searched: the guides candidates look for most
-seo_title: CFA salary by country (2026): what charterholders earn in 19 countries
-meta: CFA salaries in 19 countries, including the US, Switzerland, Ireland, Australia, Dubai, Singapore, Germany and India, in local currency and US dollars.
+seo_title: CFA salary by country (2026): Switzerland, US, Dubai, UK, India and 14 more
+meta: CFA salaries in 19 countries, per year and per month: Switzerland, the US, Dubai, Singapore, the UK, Germany and India, in local currency and US dollars.
+updated: 2026-12-01
 ---
 "How much does a CFA earn?" is one of the most searched questions about the program in every country where people take it. The honest answer starts with a warning: **there is no single CFA salary**. Pay in investment work depends on the job, the city, the size of the firm and, above all, years of experience. The charter changes which jobs you can get and how quickly you are trusted with more. The market sets the price of those jobs.
 
@@ -118,13 +119,25 @@ In this comparison, Switzerland and the United States have the highest average b
 
 The reported average base is about AED 175,000 a year (about $48,000). Packages often add housing and other allowances, and there is no personal income tax, so total take-home pay is much higher than the base.
 
+### What is the CFA Level 1 salary in Dubai?
+
+No published source reports pay by CFA level, so a "Level 1 salary" is really the pay of the junior roles that Level I candidates usually hold. In the UAE, PayScale's median base salary is about **$26,000 a year for a financial analyst** and about **$28,000 for an investment analyst**, roughly **AED 95,000–103,000**, or **AED 8,000–8,600 a month**, before housing and other allowances. Passing Level I helps you get shortlisted for these roles; it does not move the pay band on its own. Our [jobs and salaries guide](blog-cfa-jobs-salaries.html) has the figures for ten roles.
+
+### What is the CFA salary in Switzerland?
+
+The highest in this comparison: an average base of about **CHF 133,000 a year** (about $158,000), or roughly **CHF 11,000 a month** before bonus. Most of these roles are in Zurich and Geneva, in private banking and asset management, where living costs are also among the highest in the world.
+
+### What is a CFA salary per month abroad?
+
+Dividing the yearly averages in the table by twelve gives a rough monthly base: about **$9,200 in the United States**, **CHF 11,000 in Switzerland**, **S$9,600 in Singapore**, **£5,100 in the UK**, **€6,300 in Germany** and **AED 14,600 in the UAE**. Bonuses and allowances come on top, and taxes differ widely, so compare take-home pay rather than these gross figures when you weigh a move.
+
 ### What is the CFA salary in Germany?
 
 About €76,000 base on average among people who list the CFA, mostly in Frankfurt and Munich. Asset managers, banks and index providers are the main employers; bonuses come on top.
 
 ### What is the salary after CFA Level 3?
 
-It depends on your role and experience more than on the exam. Passing Level III and receiving the charter (which also needs 4,000 hours of relevant experience) opens senior investment roles; the pay comes from those roles.
+It depends on your role and experience more than on the exam. Passing Level III and receiving the charter (which also needs 4,000 hours of relevant experience) opens senior investment roles; the pay comes from those roles. Our guide to [CFA salary by level](blog-cfa-salary-by-level.html) sets out what candidates at each level and new charterholders typically earn.
 
 ### Is the CFA worth it for the salary alone?
 

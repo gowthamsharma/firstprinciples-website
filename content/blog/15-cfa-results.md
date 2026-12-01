@@ -7,9 +7,9 @@ figure: results_timeline
 caption: The wait after the window closes, and the one thing that can delay your result.
 tags: CFA results, CFA results date, CFA level 1 results, CFA score report, CFA minimum passing score, CFA MPS, CFA result example, how CFA results are released
 group: How the exams work
-updated: 2026-11-22
-seo_title: When do CFA results come out? November 2026 results date and score report
-meta: November 2026 Level I and II CFA results are expected mid-January 2027. Last year's dates and pass rates, and how to read your score report.
+updated: 2026-12-01
+seo_title: CFA results November 2026: Level 1 on 12 January, Level 2 on 14 January 2027
+meta: CFA Level 1 November 2026 results come out on 12 January 2027 and Level 2 on 14 January, after 9:00 am ET. How to read your score report.
 ---
 After months of study, the wait for a result feels long. Knowing exactly what you will receive, and what it means, makes it easier.
 
@@ -20,9 +20,9 @@ After months of study, the wait for a result feels long. Knowing exactly what yo
 
 CFA Institute emails candidates **five to nine weeks after the close of the exam window**, not after your individual exam day. Candidates who sat early in a window wait a little longer than those who sat at the end. The exact release date for each window is published on the results page.
 
-### Next up: results for the November 2026 windows
+### CFA results for November 2026: 12 and 14 January 2027
 
-Level I and Level II candidates who sat in **November 2026** (Level I ran 11–17 November) should expect results around **mid-January 2027**. A year earlier, November 2025 results came out on **13 January 2026** for Level I (43% passed) and **15 January 2026** for Level II (42% passed). CFA Institute confirms the exact date by email and on its results page a few weeks ahead. If you did not pass, read [what to do after failing Level I](blog-failed-cfa-level-1.html) before you register again.
+CFA Institute has confirmed the release dates for the November 2026 exams. **Level I results will be emailed on 12 January 2027 and Level II results on 14 January 2027, after 9:00 am Eastern Time** (14:00 in London, 19:30 in India, 22:00 in Singapore). That is in line with the previous November window, whose results came on **13 January 2026** for Level I (43% passed) and **15 January 2026** for Level II (42% passed). There was no Level III exam in November. If you did not pass, read [what to do after failing Level I](blog-failed-cfa-level-1.html) before you register again; release dates for every level and window are on our [CFA results dates](blog-cfa-results-dates.html) page.
 
 One thing can hold your result back: you must complete a **Practical Skills Module** for that level. If it is not finished, your result is not released, however well you did.
 
@@ -71,6 +71,14 @@ At average pass rates, most candidates fail at least one level on the way to the
 ### When are CFA Level 1 results released?
 
 Within five to nine weeks after the Level I window closes. The exact date is announced on CFA Institute's results page for each window.
+
+### When will the CFA Level 1 November 2026 results come out?
+
+On **12 January 2027**, after 9:00 am Eastern Time, by email and in your CFA Institute account. You must have finished the Practical Skills Module for Level I, or the result is held back.
+
+### When will the CFA Level 2 November 2026 results come out?
+
+On **14 January 2027**, after 9:00 am Eastern Time, two days after Level I.
 
 ### What is the CFA minimum passing score?
 

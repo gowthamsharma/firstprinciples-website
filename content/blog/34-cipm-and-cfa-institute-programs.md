@@ -10,6 +10,7 @@ tags: CIPM, CIPM certificate, what is CIPM, CIPM vs CFA, CIPM exam, CIPM fees, C
 group: Most searched: the guides candidates look for most
 seo_title: CIPM vs CFA: is the CIPM worth it? CFA Institute programs compared
 meta: CIPM vs CFA: who the CIPM is for, its two exams, cost and hours, whether it is worth it, and how it compares with the CFA and shorter certificates.
+updated: 2026-12-01
 ---
 CFA Institute runs several programs besides the CFA Program. Some are serious credentials in their own right; others are short certificates that show knowledge in one area. Choosing well can make you more employable faster, especially alongside CFA Level I or while you build experience.
 
@@ -77,7 +78,7 @@ Prices change and discounts are common; check before you register.
 | ESG or stewardship roles | CFA Level I + Sustainable Investing certificate |
 | Climate-focused investing | CFA Program + Climate Investing certificate |
 | Private equity or private credit | CFA Program (Private Markets pathway at Level III) + Private Markets or Private Equity certificate |
-| Risk management | CFA Program and/or FRM (from GARP), plus CIPM for performance risk |
+| Risk management | CFA Program and/or FRM (from GARP; see [CFA vs FRM](blog-cfa-vs-frm.html)), plus CIPM for performance risk |
 
 A certificate will not replace the CFA charter for portfolio management or research roles. It is best used to **show focus** in a specific area, or to **bridge** the time before and between CFA levels.
 

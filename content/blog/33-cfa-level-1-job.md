@@ -8,7 +8,7 @@ figure: worth_it
 caption: What a Level I pass signals to an employer: commitment, a common vocabulary and the basics of every investment topic.
 tags: does CFA level 1 help get a job, CFA level 1 jobs, jobs after CFA level 1, CFA level 1 salary, CFA level 1 on resume, CFA level 1 benefits, CFA level 1 worth it, CFA level 1 for freshers, CFA level 1 passed how to write on CV
 group: Most searched: the guides candidates look for most
-updated: 2026-11-22
+updated: 2026-12-01
 ---
 Passing Level I does not make you a charterholder, and no employer treats it as one. But it changes more at work than many people expect, because it proves three things at once: you can learn a large body of material, you can do it alongside work or study, and you now speak the language of investment teams.
 
@@ -74,7 +74,7 @@ Yes, typically in junior analyst, research associate, risk, fund analysis or wea
 
 ### Does CFA Level I increase salary?
 
-Passing Level I rarely brings a raise on its own; pay depends mainly on the role and employer. What it does, according to employers in CFA Institute's India study, is make early-career candidates more credible and speed their move into investment roles, where pay is higher.
+Passing Level I rarely brings a raise on its own; pay depends mainly on the role and employer. What it does, according to employers in CFA Institute's India study, is make early-career candidates more credible and speed their move into investment roles, where pay is higher. Typical pay in the analyst roles open to Level I candidates is set out in [CFA salary by level](blog-cfa-salary-by-level.html).
 
 ### How do I write CFA Level I on my resume?
 

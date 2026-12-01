@@ -5,11 +5,11 @@ order: 19
 summary: The CFA is the broad investment credential; the FRM is the specialist risk credential. Choose by the job you want, and know that many risk professionals end up holding both.
 figure: cfa_vs_frm
 caption: Exams, approximate study hours, early-registration fees and experience required for each.
-tags: CFA vs FRM, should I do CFA or FRM, FRM vs CFA salary, FRM vs CFA difficulty, CFA or FRM for risk management, FRM exam, GARP FRM
+tags: CFA vs FRM, CFA or FRM which is better, difference between CFA and FRM, CFA or FRM which is tougher, should I do CFA or FRM, FRM vs CFA salary, FRM vs CFA difficulty, CFA or FRM for risk management, FRM exam, GARP FRM
 group: The CFA compared
-updated: 2026-11-22
-seo_title: CFA vs FRM: which is harder, which is better, and salaries
-meta: CFA or FRM? Difficulty, pass rates, cost, study time, salaries and the jobs each leads to, and why many risk professionals hold both.
+updated: 2026-12-01
+seo_title: CFA vs FRM: the difference, which is better, which is tougher, and salary
+meta: CFA or FRM, which is better? The difference between CFA and FRM in difficulty, pass rates, cost, study time and salary, and the jobs each one leads to.
 ---
 The CFA (from CFA Institute) and the FRM (from GARP, the Global Association of Risk Professionals) are often compared because both are rigorous, global and finance-focused. They are built for different jobs.
 
@@ -100,6 +100,14 @@ If you are strong in maths and weak in accounting, the FRM will feel easier. If 
 | Not sure yet | CFA Level I | The broader foundation; you can add the FRM later |
 
 ## Questions people ask
+
+### What is the difference between CFA and FRM?
+
+The CFA, from CFA Institute, is a three-level programme covering the whole of investment management: valuation, accounting, economics, portfolio construction and ethics. The FRM, from GARP, is a two-part programme focused on measuring and managing risk: market, credit, operational and liquidity risk and the models behind them. The CFA needs about 900 hours of study and the FRM about 480; both require relevant work experience before you can use the designation.
+
+### CFA vs FRM salary: which pays more?
+
+Neither credential sets your pay; the job does. Portfolio managers, where the CFA is the usual credential, and risk managers, where the FRM is, earn similar base salaries at the same seniority in most markets: in the US, PayScale's medians are about $107,000 for a portfolio manager and $102,000 for a risk manager. Our [jobs and salaries guide](blog-cfa-jobs-salaries.html) shows median pay for both roles in ten countries.
 
 ### Should I do CFA or FRM first?
 

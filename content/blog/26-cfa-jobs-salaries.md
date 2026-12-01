@@ -8,6 +8,7 @@ figure: jobs_ladder
 caption: United States base salary by role: the bar spans the middle 80% of reported salaries (10th to 90th percentile), the dot is the median. Bonuses come on top.
 tags: CFA jobs, CFA career paths, jobs after CFA, CFA job profiles, what jobs can you get with a CFA, CFA salary by job, portfolio manager salary, investment analyst salary, equity research analyst salary, credit analyst salary, risk manager salary, quantitative analyst salary, private banker salary, chief investment officer salary, CFA career options, CFA jobs for freshers, CFA level 1 jobs
 group: Most searched: the guides candidates look for most
+updated: 2026-12-01
 ---
 The CFA charter is not a job title. It is a signal, recognised in nearly every financial centre, that you can analyse investments and act ethically for clients. Employers in investment roles value that signal, so the charter opens doors; what you are then paid depends on **which door you walk through**, in which city, and how long you stay.
 
@@ -80,6 +81,8 @@ A better picture of India, combining the job data with the charterholder study:
 | Chief investment officers | about ₹65 lakh median base, ₹80 lakh with bonus (small sample) | PayScale |
 
 The pattern is clear: Indian pay starts low in dollar terms but **rises steeply with the charter and experience**, and senior investment professionals at large fund houses and insurers earn well above these averages, usually with performance bonuses on top.
+
+For the same figures arranged by CFA level, from Level I candidates to experienced charterholders, see [CFA salary by level](blog-cfa-salary-by-level.html).
 
 ## China and other fast-growing markets
 

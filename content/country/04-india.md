@@ -6,7 +6,7 @@ summary: Where to sit the CFA exams in India, what they cost in INR, what people
 figure: country_india
 caption: The exam fees in INR at early and standard registration, at November 2026 exchange rates.
 tags: CFA in India, CFA India, CFA exam fees India, CFA fees in INR, CFA exam centres in India, CFA salary in India, is CFA recognised in India, CFA Society India, CFA fees in rupees, CFA course India, CFA exam centres India, CFA vs CA India
-updated: 2026-11-22
+updated: 2026-12-01
 ---
 India is one of the CFA Program's largest and fastest-growing markets. Candidates come from commerce, engineering and chartered accountancy, and many work in Mumbai's asset managers and brokers or in the research, valuation and analytics centres of global banks in Bengaluru, Hyderabad, Gurugram and Pune.
 
@@ -68,9 +68,9 @@ CFA Institute's **Access Scholarship** reduces the exam fee to **USD 400** for c
 
 ## Questions people ask
 
-### How much does the CFA cost in India?
+### What are the CFA course fees in Indian rupees?
 
-At early registration Level I costs USD 1,140, about ₹1.06 lakh, and all three levels USD 3,520, about ₹3.26 lakh at November 2026 exchange rates. Standard registration costs more: USD 4,570 in total. Study materials are extra.
+The exam fees are charged in US dollars. At early registration Level I or Level II costs USD 1,140, about ₹1.06 lakh, and Level III USD 1,240, about ₹1.15 lakh. At the standard rate Level I or II costs USD 1,490, about ₹1.38 lakh. All three levels cost USD 3,520 (about ₹3.26 lakh) at early registration and USD 4,570 (about ₹4.24 lakh) at the standard rate, at November 2026 exchange rates. Paying by card in dollars can add a foreign-currency markup and bank charges, and study materials are extra.
 
 ### Is the CFA recognised in India?
 

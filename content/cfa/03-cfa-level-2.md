@@ -3,9 +3,9 @@ title: CFA Level II: item sets, topics and weights
 slug: cfa-level-2
 order: 3
 summary: Level II is valuation, tested through 22 case studies with four questions each. The format, the weights, and why it feels harder than Level I.
-tags: CFA Level 2 exam format, CFA Level 2 topics, CFA Level 2 topic weights, CFA Level 2 syllabus, CFA Level 2 item sets, CFA level 2 2027, CFA level 2 exam dates 2027, what is CFA level 2, CFA level 2 fees
-updated: 2026-11-30
-seo_title: CFA Level 2 2027: exam structure, weightings, length and dates
+tags: CFA level 2 exam pattern, CFA level 2 minimum passing score, CFA Level 2 exam format, CFA Level 2 topics, CFA Level 2 topic weights, CFA Level 2 syllabus, CFA Level 2 item sets, CFA level 2 2027, CFA level 2 exam dates 2027, what is CFA level 2, CFA level 2 fees
+updated: 2026-12-01
+seo_title: CFA Level 2 2027: exam pattern, topic weights, passing score and dates
 meta: CFA Level 2 exam structure: 22 item sets in two 132-minute sessions, topic weightings, exam dates for 2027 (May, Aug, Nov) and how Level II is scored.
 ---
 Level II takes the Level I tools and asks you to **apply** them, mostly to valuation: what is this share, bond, derivative or company worth, which model fits, and which assumption drives the answer?
@@ -123,6 +123,18 @@ Plan for at least 300 hours. Candidates without a finance or accounting backgrou
 ### Is there a formula sheet for Level 2?
 
 No sheet is given in the exam. Our [Level II formula sheet](blog-cfa-level-2-formula-sheet.html) collects the formulas by topic so you can learn them.
+
+### What is the CFA Level 2 exam pattern?
+
+Level II has 88 multiple-choice questions arranged in 22 item sets: each set is a short case (a vignette) followed by four questions. They are split into two sessions of 132 minutes with an optional break of up to 31 minutes between them. There is no penalty for a wrong answer, so answer every question.
+
+### What is the minimum passing score for CFA Level 2?
+
+The minimum passing score is 2600 on CFA Institute's Level II scale. It is a scale score set after each exam, not a fixed percentage, and the share of questions it corresponds to is not published. Your score report shows your own scale score against it.
+
+### When do CFA Level 2 results come out?
+
+About five to six weeks after the window closes, a few days after Level I. November 2026 Level II results come out on **14 January 2027**, after 9:00 am Eastern Time. Every past and expected date is on our [CFA results dates](blog-cfa-results-dates.html) page.
 
 ### When is CFA Level 2 in 2027?
 

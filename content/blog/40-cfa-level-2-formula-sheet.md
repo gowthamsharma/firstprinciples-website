@@ -5,11 +5,11 @@ order: 40
 summary: The complete Level II formula sheet: multiple regression and time series, currencies and growth, pensions and multinational accounting, residual income and free cash flow valuation, bond trees and credit default swaps, Black–Scholes–Merton, real estate and private equity, and multifactor models, each with a one-line note.
 figure: ddm_stack
 caption: Most of Level II valuation is the Level I idea taken further: forecast the cash, then discount it at the right rate.
-tags: CFA level 2 formulas, CFA level 2 formula sheet, CFA level II formula sheet, CFA level 2 formulas list, CFA level 2 equity valuation formulas, CFA level 2 fixed income formulas, CFA level 2 derivatives formulas, CFA level 2 quant formulas
+tags: CFA level 2 cheat sheet, CFA level 2 formulas, CFA level 2 formula sheet, CFA level II formula sheet, CFA level 2 formulas list, CFA level 2 equity valuation formulas, CFA level 2 fixed income formulas, CFA level 2 derivatives formulas, CFA level 2 quant formulas
 group: Tools: formulas, calculator and self-study
-updated: 2026-11-23
-seo_title: CFA Level II formula sheet: every formula by topic (2026–2027)
-meta: The complete CFA Level II formula sheet: regression, currencies, pensions, FCFF and residual income, bond trees, CDS, Black–Scholes–Merton, real estate and multifactor models.
+updated: 2026-12-01
+seo_title: CFA Level 2 formula sheet and cheat sheet (2027): every formula by topic
+meta: The CFA Level 2 formula sheet and cheat sheet: regression, currencies, pensions, FCFF and residual income, bond trees, CDS, Black–Scholes–Merton, real estate and multifactor models.
 ---
 Level II builds on Level I: you still need everything on the [Level I formula sheet](blog-cfa-level-1-formula-sheet.html), and Level II adds the valuation and modelling tools below. The exam does not give you a formula sheet, and item-set vignettes rarely tell you which formula to use. That is why knowing **when** a formula applies matters as much as remembering it.
 
@@ -385,6 +385,10 @@ Reading a list of formulas doesn't make them stick. Recalling them does. So this
 - **Read the strategy guide** on [Level II item sets](blog-level-2-item-sets.html) for how vignettes hide the inputs.
 
 ## Questions people ask
+
+### Is there a CFA Level 2 cheat sheet?
+
+You cannot take one into the exam; only the on-screen exam, the writing materials the test centre provides and an approved calculator are allowed. For revision, this page is a one-page cheat sheet of every Level II formula by topic, and the quiz mode hides the formulas or their meanings so you can drill the ones you still miss.
 
 ### Is a formula sheet provided in the CFA Level II exam?
 

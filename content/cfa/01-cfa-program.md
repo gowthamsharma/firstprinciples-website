@@ -6,7 +6,7 @@ summary: What the CFA Program is, how the three levels fit together, what it cos
 tags: what is the CFA charter, CFA program explained, CFA levels, CFA requirements, CFA work experience, is CFA worth it, what is CFA course, CFA course details, about CFA course, what is the CFA exam, CFA course duration, CFA course fees
 seo_title: What is the CFA course? Levels, duration, fees and eligibility
 meta: What the CFA course is: three exams, what each level tests, how long it takes, what it costs in 2027 and who can register for the charter.
-updated: 2026-11-22
+updated: 2026-12-01
 ---
 The CFA® Program is a three-exam, self-study qualification run by CFA Institute. Each level builds on the one before: Level I teaches the tools, Level II applies them to valuation, and Level III uses everything to manage a portfolio for a real client. Passing all three is necessary for the charter, but it is not sufficient on its own (see the last section).
 
@@ -66,7 +66,7 @@ Most candidates take two to four years to pass all three levels, then complete t
 
 ### Do I need a finance degree?
 
-No. You need a bachelor's degree, to be close to finishing one, or enough combined study and work experience; the exact cut-offs are in the entry rules. Candidates come from engineering, science and many other fields.
+No. You need a bachelor's degree, to be close to finishing one, or enough combined study and work experience; the exact cut-offs, including the 23-month rule for students and the 4,000-hour route, are in our guide to [CFA requirements and eligibility](blog-cfa-requirements.html). Candidates come from engineering, science and many other fields.
 
 ### Is the CFA charter worth it?
 
@@ -74,7 +74,7 @@ It is widely respected in investment management, research and wealth management,
 
 ### Can I take the levels in any order?
 
-No. Each level must be passed before the next one can be taken.
+No. Each level must be passed before the next one can be taken. How the three exams differ in format, subjects and difficulty is set out in [CFA Level 1 vs 2 vs 3](blog-cfa-level-differences.html).
 
 ### What is the CFA course?
 

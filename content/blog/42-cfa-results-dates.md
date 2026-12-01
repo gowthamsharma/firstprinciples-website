@@ -2,14 +2,14 @@
 title: CFA results dates for Level I, II and III: every window in 2026 and 2027
 slug: blog-cfa-results-dates
 order: 42
-summary: When CFA results come out, level by level: the actual release dates for every 2026 exam window, the expected dates for the November 2026 and 2027 windows, and how many days after the exam each level usually takes.
+summary: When CFA results come out, level by level: the actual release dates for every 2026 exam window, the confirmed dates for the November 2026 window, the expected 2027 dates, and how many days after the exam each level usually takes.
 figure: results_timeline
 caption: Level I results come first, Level II about a week later, and Level III, with its written answers to grade, last.
 tags: CFA results date, when do CFA results come out, CFA level 1 result date, CFA level 2 results date, CFA level 3 results date, CFA result comes in how many days, CFA November 2026 results, CFA score release date, CFA results 2027
 group: How the exams work
-updated: 2026-11-22
-seo_title: CFA results dates 2026–2027: when Level I, II and III results come out
-meta: CFA results release dates by level: every 2026 window, expected dates for November 2026 and 2027, and how many weeks after the exam Level I, II and III results arrive.
+updated: 2026-12-01
+seo_title: CFA result date November 2026 and 2027: when Level 1, 2 and 3 results come out
+meta: CFA November 2026 results: Level 1 on 12 January 2027, Level 2 on 14 January. Every 2026 release date and the expected 2027 dates by level.
 ---
 CFA Institute emails results **five to nine weeks after an exam window closes**. Within that range, the order is always the same: **Level I first, Level II a few days to a week later, and Level III last**, because its written answers are graded by hand. This page lists the actual dates for every 2026 window and what to expect next. For what the result email and score report contain, see our guide to [CFA exam results](blog-cfa-results.html).
 
@@ -30,12 +30,22 @@ Dates are when CFA Institute released results and published the pass rates.
 
 | Exam window | Level I | Level II | Level III |
 |---|---|---|---|
-| November 2026 | expected mid-January 2027 | expected mid-January 2027 | — |
+| November 2026 | **12 January 2027** (confirmed) | **14 January 2027** (confirmed) | — (no November window) |
 | February 2027 | expected second half of March 2027 | — | expected early to mid-April 2027 |
 | May 2027 | expected second half of June 2027 | expected second half of June 2027 | — |
 | August 2027 | expected late September 2027 | expected late September or early October 2027 | expected second half of October 2027 |
 
-These are estimates based on the pattern of the last two years. CFA Institute confirms each date by email and on its exam results page a few weeks in advance; trust that over any estimate, including ours.
+The November 2026 dates were confirmed by CFA Institute on its exam results page (checked 1 December 2026); results are emailed after 9:00 am Eastern Time. The 2027 dates are estimates based on the pattern of the last two years. CFA Institute confirms each date by email and on its exam results page a few weeks in advance; trust that over any estimate, including ours.
+
+## CFA result date for November 2026
+
+| Level | Result date | Time |
+|---|---|---|
+| Level I | 12 January 2027 | after 9:00 am Eastern Time |
+| Level II | 14 January 2027 | after 9:00 am Eastern Time |
+| Level III | no November window | — |
+
+Both fall inside CFA Institute's usual five-to-nine-week range. The November windows wait longer than May or August because the year-end holidays sit in between.
 
 ## When do CFA Level I results come out?
 
@@ -75,7 +85,7 @@ Registration deadlines for each window are on our [dates and fees page](cfa-date
 
 ### When will the November 2026 CFA results be released?
 
-Expect Level I and Level II results in mid-January 2027. In the previous November window, results came on 13 January (Level I) and 15 January (Level II). CFA Institute will confirm the exact date by email.
+Level I results come out on **12 January 2027** and Level II results on **14 January 2027**, both after 9:00 am Eastern Time. A year earlier, the November 2025 results came on 13 January (Level I) and 15 January (Level II).
 
 ### Do you get CFA results immediately after the exam?
 
@@ -87,7 +97,7 @@ About half of Level III is written answers, which graders mark by hand against a
 
 ### At what time are CFA results released?
 
-CFA Institute sends results by email and posts them in your account on the release date. The time varies, so check both your inbox (and spam folder) and your CFA Institute account.
+For the November 2026 exams, CFA Institute says results are emailed **after 9:00 am Eastern Time** on the release day: 14:00 in London, 15:00 in Central Europe, 18:00 in Dubai, 19:30 in India, 22:00 in Singapore and Hong Kong, and 01:00 the next morning in Sydney. Emails go out in batches, so check your inbox, your spam folder and your CFA Institute account.
 
 ### Where can I see the CFA pass rates for each window?
 
@@ -96,6 +106,7 @@ Our [pass rates page](cfa-pass-rates.html) lists every window by level, with fiv
 ## Sources
 
 - [CFA Institute: Exam results](https://www.cfainstitute.org/programs/cfa-program/candidate-resources/exam-results)
+- [CFA Institute: Exam results page, November 2026 release dates (checked 1 December 2026)](https://www.cfainstitute.org/programs/cfa-program/candidate-resources/exam-results)
 - [CFA Institute: Level I results, November 2025 (13 January 2026)](https://cfainstitute.org/about/press-room/2026/cfa-program-results-level-i-november-2025)
 - [CFA Institute: Level II results, November 2025 (15 January 2026)](https://www.cfainstitute.org/about/press-room/2026/cfa-program-level-ii-results-nov-2025)
 - [CFA Institute: Level I results, February 2026 (19 March 2026)](https://www.cfainstitute.org/about/press-room/2026/cfa-program-level-i-results-feb-2026)

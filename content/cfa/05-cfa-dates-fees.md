@@ -4,13 +4,13 @@ slug: cfa-dates-fees
 order: 5
 summary: Every CFA exam date for 2027, level by level, with each window's registration opening, early and final deadlines, scheduling and rescheduling deadlines, the fees, and which windows you can still book.
 tags: CFA exam dates 2027, CFA level 1 exam dates 2027, CFA level 2 exam dates 2027, CFA level 3 exam dates 2027, CFA level 1 2027, CFA exam registration, CFA registration deadline, CFA exam fees 2027, CFA level 1 fees, CFA exam cost, CFA exam dates 2026
-updated: 2026-11-22
+updated: 2026-12-01
 seo_title: CFA exam dates 2027 for Level I, II and III: deadlines and fees
 meta: All CFA exam dates for 2027 by level: Level I in Feb, May, Aug and Nov; Level II in May, Aug and Nov; Level III in Feb and Aug. Registration deadlines and fees.
 ---
 **The 2027 CFA exam dates are:** Level I on **22–28 February, 11–17 May, 15–22 August and 13–19 November**; Level II on **18–22 May, 23–27 August and 20–24 November**; and Level III on **18–21 February and 11–14 August**. You book a day and a test centre inside your window when you register.
 
-Below are the full key dates for each level, taken from CFA Institute's dates and fees tool on 22 November 2026, followed by the fees and the rules that decide which window you can sit.
+Below are the full key dates for each level, taken from CFA Institute's dates and fees tool (last checked on 1 December 2026), followed by the fees and the rules that decide which window you can sit.
 
 ## CFA exam dates 2027 at a glance
 
@@ -30,7 +30,7 @@ Below are the full key dates for each level, taken from CFA Institute's dates an
 
 ## Which 2027 windows can you still book?
 
-As of late November 2026:
+As of 1 December 2026:
 
 | Window | Status | What it costs | Deadline |
 |---|---|---|---|
@@ -39,7 +39,7 @@ As of late November 2026:
 | August 2027 (Level I, II and III) | **Open at the early fee** | USD 1,140 (Level III: USD 1,240) | early fee until **20 Jan 2027**; registration closes **29 Apr 2027** |
 | November 2027 (Level I and II) | **Not open yet** | expected USD 1,140 early | registration window not yet published |
 
-The cheapest open option is **early registration for August 2027, until 20 January 2027**.
+The cheapest open option is **early registration for August 2027, until 20 January 2027**. If you sat Level I or Level II in November 2026, your result arrives on 12 January (Level I) or 14 January 2027 (Level II), a week before that early deadline, so you can decide on August with your result in hand.
 
 ## CFA Level 1 exam dates 2027
 
@@ -126,7 +126,7 @@ Results arrive five to nine weeks after each window closes: Level I first, Level
 
 ## Before you book
 
-The dates, deadlines and fees on this page come from CFA Institute's dates and fees tool, checked on 22 November 2026. CFA Institute can change them, so always confirm on its page before paying. We update this page every month.
+The dates, deadlines and fees on this page come from CFA Institute's dates and fees tool, checked on 1 December 2026. CFA Institute can change them, so always confirm on its page before paying. We update this page every month.
 
 ## Questions people ask
 

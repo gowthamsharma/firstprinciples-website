@@ -8,6 +8,9 @@ figure: background_fit
 caption: An illustration of where each background usually starts: the darker the cell, the more you learn from scratch. Engineers are strong in quantitative work and newest to accounting.
 tags: CFA for engineers, can engineers do CFA, CFA after engineering, CFA after BTech, CFA after BE, engineer to finance career, CFA for software engineers, CFA for IT professionals, career switch from engineering to finance, CFA quant jobs
 group: Most searched: the guides candidates look for most
+updated: 2026-12-01
+seo_title: CFA after engineering: can engineers do the CFA, and how to make it work
+meta: CFA after engineering (BTech, BE or any engineering degree): eligibility, what engineers find easy and hard, the jobs it opens, and CFA or FRM for engineers.
 ---
 Yes. An engineering degree meets the CFA Program's education requirement like any other bachelor's degree, and engineers are among the most common career-switchers into investment work. The question is not whether you can, but how to use your strengths and close your gaps quickly.
 

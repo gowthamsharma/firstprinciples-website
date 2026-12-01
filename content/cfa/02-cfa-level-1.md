@@ -4,7 +4,7 @@ slug: cfa-level-1
 order: 2
 summary: Level I tests breadth across ten topics in 180 multiple-choice questions. Here is the format, the topic weights, and what changes for exams from February 2027.
 tags: CFA Level 1 exam format, CFA Level 1 topics, CFA Level 1 topic weights 2027, CFA Level 1 syllabus, CFA Level 1 changes 2027, CFA level 1 2027, CFA level 1 exam dates 2027, CFA level 1 fees, CFA level 1 pdf, what is CFA level 1
-updated: 2026-11-30
+updated: 2026-12-01
 seo_title: CFA Level 1 2027: exam dates, fees, format, topics and weights
 meta: CFA Level I in 2027: exam dates (Feb, May, Aug, Nov), fees, the 180-question format, topic weights from 2027 and how to study for it.
 ---
@@ -67,7 +67,7 @@ For practice in the exam format, try our [100 Level I practice questions](cfa-le
 
 - **Every question carries the same weight**, and there is no penalty for a wrong answer.
 - **The pass mark is a scale score, not a percentage.** The minimum passing score is 1600 on a scale of 1000 to 1900; the share of questions it corresponds to is not published. Equating keeps it comparable between exam versions.
-- Results arrive by email, usually **five to nine weeks** after your window closes. See [CFA exam results](blog-cfa-results.html).
+- Results arrive by email, usually **five to nine weeks** after your window closes. November 2026 Level I results come out on **12 January 2027**. See [CFA exam results](blog-cfa-results.html) and the [results dates for every window](blog-cfa-results-dates.html).
 
 ## A 300-hour study plan
 

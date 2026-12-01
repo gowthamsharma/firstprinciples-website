@@ -7,9 +7,9 @@ figure: review_loop
 caption: A retake is a loop, not a restart: diagnose, re-learn the gaps, practise mixed questions, test with mocks.
 tags: failed CFA level 1, failed CFA level 1 what next, CFA level 1 retake, CFA level 1 retake strategy, CFA level 1 score report, CFA retake rules, when can I retake CFA level 1, CFA level 1 second attempt, CFA level 1 failed twice
 group: Strategy: how to tackle the exams
-updated: 2026-11-23
+updated: 2026-12-01
 ---
-In November 2025, **57% of Level I candidates did not pass**. In every Level I session since 2022, between 54% and 65% of candidates failed. Failing Level I is the most common outcome of a first attempt, and it says much more about method and time than about ability. Here is how to turn it into a pass.
+In the August 2026 window, **57% of Level I candidates did not pass**. In every Level I session since 2022, between 54% and 65% of candidates failed. Failing Level I is the most common outcome of a first attempt, and it says much more about method and time than about ability. Here is how to turn it into a pass.
 
 [[figure]]
 
@@ -25,7 +25,7 @@ Your score report shows two things: your scale score and its confidence interval
 
 - You may take each level **up to six times** in total.
 - You may take an exam **at most twice in a calendar year**, and **not in consecutive windows or in windows less than six months apart**.
-- If you sat Level I in **November 2026**, February 2027 is out (the next window). In practice the earliest realistic retake is **May 2027** (standard registration closes on **10 February 2027**) or **August 2027**, where **early registration** at the lower fee is open until **20 January 2027**. The registration system shows only windows you are eligible for.
+- If you sat Level I in **November 2026**, your result arrives on **12 January 2027**. February 2027 is out (the next window). In practice the earliest realistic retake is **May 2027** (standard registration closes on **10 February 2027**) or **August 2027**, where **early registration** at the lower fee is open until **20 January 2027**. The registration system shows only windows you are eligible for.
 - From February 2027 the **paid deferral option ends**: miss your exam and you lose the fee. Pick a window you can really prepare for.
 
 Our [exam dates and fees page](cfa-dates-fees.html) lists every 2027 window and deadline.
@@ -86,7 +86,9 @@ Employers rarely ask about failed attempts. What they see is progress: "passed L
 
 ## Sources
 
+- [CFA Institute: Level I results, August 2026](https://www.cfainstitute.org/about/press-room/2026/cfa-institute-reports-results-cfa-program-level-i-testing-august-2026)
 - [CFA Institute: Level I results, November 2025](https://cfainstitute.org/about/press-room/2026/cfa-program-results-level-i-november-2025)
+- [CFA Institute: exam results page (November 2026 release dates)](https://www.cfainstitute.org/programs/cfa-program/candidate-resources/exam-results)
 - [CFA Institute: exam eligibility policy (attempt limits and spacing)](https://cfainstitute.org/about/governance/policies/cfa-exam-eligibility-policy)
 - [CFA Institute: dates and fees](https://www.cfainstitute.org/programs/cfa-program/dates-fees)
 - [CFA Institute: deferral policies update](https://www.cfainstitute.org/about/press-room/2026/deferral-policies-update)

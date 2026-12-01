@@ -8,7 +8,7 @@ summary: Every CFA exam result since the first one in 1963, from CFA Institute's
 tags: CFA pass rates, CFA Level 1 pass rate, CFA Level 2 pass rate, CFA Level 3 pass rate, CFA pass rate 2026, CFA pass rate history, CFA pass rate by year, CFA minimum passing score, CFA first time pass rate, lowest CFA pass rate, CFA exam pass rates, CFA pass rates 2026
 seo_title: CFA exam pass rates 2026 by level, and every session since 1963
 meta: CFA exam pass rates for Level I, II and III in every 2026 window, first-time pass rates, five- and ten-year averages and the full history since 1963.
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 CFA Institute publishes the result of every exam it has ever held: how many candidates sat each level, how many passed and how many did not. This page uses that file (updated in October 2026, covering 99 sittings from June 1963 to August 2026) to show not just the latest numbers but how they got there.
 
@@ -28,7 +28,7 @@ CFA Institute publishes the result of every exam it has ever held: how many cand
 | Level III | August 2026 | 47% | 13,940 |
 | Level III | February 2026 | 50% | 11,269 |
 
-Results for the November 2026 Level I and Level II windows are expected in mid-January 2027; for the November 2025 windows they came on 13 and 15 January 2026. See our [CFA results dates](blog-cfa-results-dates.html) page.
+Results for the November 2026 windows come out on 12 January 2027 (Level I) and 14 January 2027 (Level II), as confirmed by CFA Institute; for the November 2025 windows they came on 13 and 15 January 2026. We add the new pass rates here on the day they are published. See our [CFA results dates](blog-cfa-results-dates.html) page.
 
 ## Averages that put one session in context
 

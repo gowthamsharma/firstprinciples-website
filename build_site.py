@@ -264,6 +264,7 @@ MENU = [
     ("Most asked questions", "most-searched.html", [
         ("Flagship guides", [("BA II Plus calculator guide", "blog-ba-ii-plus-calculator-guide.html", ""),
                              ("CFA salary by country", "blog-cfa-salary.html", ""),
+                             ("CFA salary by level", "blog-cfa-salary-by-level.html", ""),
                              ("CFA jobs and salaries", "blog-cfa-jobs-salaries.html", ""),
                              ("Is the CFA worth the money?", "blog-cfa-roi.html", ""),
                              ("How long it takes to pass", "blog-cfa-time-to-pass.html", "")]),

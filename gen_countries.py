@@ -17,7 +17,7 @@ ACCESS = "https://www.cfainstitute.org/programs/cfa-program/scholarships/access"
 PAYSCALE = "https://www.payscale.com/research/{cc}/Certification=Chartered_Financial_Analyst_(CFA)/Salary"
 
 C = [
- dict(alias=["CFA USA", "CFA exam United States", "Series 65 waiver CFA"], code="us", cc="US", name="the United States", short="the US", adj="American", cur="USD", sym="$", rate=1.0, fmt="{:,.0f}",
+ dict(alias=["CFA USA", "CFA exam United States", "Series 65 waiver CFA"], code="us", updated="2026-11-30", cc="US", name="the United States", short="the US", adj="American", cur="USD", sym="$", rate=1.0, fmt="{:,.0f}",
       photo="wall-street", demonym="US",
       cities_n=183, cities="more than 180 cities, in every state, from New York, Chicago, Boston and San Francisco to smaller cities such as Boise, Billings and Anchorage",
       sal=("$110,000", 110000, "1,826", "July 2026"),
@@ -26,12 +26,13 @@ C = [
       emp_note="Six of the ten largest employers of charterholders worldwide are headquartered in the United States. Asset managers such as Vanguard, T. Rowe Price, Wellington and Capital Group also employ more than 380 each.",
       recog=["**Investment adviser licensing.** Charterholders receive a waiver from the Uniform Investment Adviser Law Examination (Series 65) in the states that require a licensing exam for investment adviser representatives (NASAA and CFA Institute).",
              "**Research analysts.** A research analyst who has passed Levels I and II may request an exemption from FINRA's Series 86 (the analysis part of the research analyst exam); Series 87 is still required.",
+             "**Accredited investor status (proposed).** On 1 October 2026 the US Securities and Exchange Commission proposed recognising the CFA charter as a professional designation that would make charterholders in good standing accredited investors, able to invest in private offerings without meeting the income or wealth tests. It is a proposal, not yet a rule; CFA Institute has welcomed it.",
              "**Employers.** There is no legal requirement to hold the charter, but many buy-side job adverts list it as preferred or required for senior research and portfolio roles."],
       society="The United States has dozens of local CFA societies, from CFA Society New York and CFA Society Chicago to CFA Society Los Angeles and CFA Society Boston. They run study groups, mock exams, networking events and the CFA Institute Research Challenge for university teams.",
       extra=("Taxes and employer support", "Many US employers reimburse exam fees and study materials, often after you pass. If you pay yourself, CFA exam fees may or may not be deductible depending on your situation and current tax law; ask a tax adviser before assuming either way."),
       faq=[("Does the CFA replace the Series 65?", "In the states that require the Series 65 exam for investment adviser representatives, charterholders can have it waived. You still need to register with your state, and broker-dealer roles still need the FINRA exams."),
            ("How many CFA test centres are there in the US?", "CFA Institute's planned list names more than 180 US cities. Seat availability varies by window, so book early if you need a particular centre.")],
-      srcs=[("NASAA: exam FAQ (professional designation waivers)", "https://www.nasaa.org/exams/exam-faqs/")]),
+      srcs=[("NASAA: exam FAQ (professional designation waivers)", "https://www.nasaa.org/exams/exam-faqs/"), ("CFA Institute: CFA Institute welcomes the SEC proposal to recognise charterholders as accredited investors (1 October 2026)", "https://www.cfainstitute.org/about/press-room/2026/cfa-institute-welcomes-sec-accredited-investor-proposal")]),
 
  dict(alias=["CFA London", "CFA UK salary", "CFA vs IMC"], code="uk", cc="UK", name="the United Kingdom", short="the UK", adj="British", cur="GBP", sym="£", rate=0.76192, fmt="{:,.0f}",
       photo="city-of-london", demonym="UK",
@@ -65,7 +66,7 @@ C = [
            ("Which Canadian employers hire the most charterholders?", "RBC, TD, BMO, CIBC and Scotiabank, then insurers such as Manulife and Sun Life, according to CFA Institute's 2025 employer list.")],
       srcs=[("AMF (Quebec): portfolio management proficiency requirements", "https://lautorite.qc.ca/en/becoming-a-professional/securities/portfolio-management")]),
 
- dict(alias=["CFA fees in rupees", "CFA course India", "CFA exam centres India", "CFA vs CA India"], code="india", cc="IN", name="India", short="India", adj="Indian", cur="INR", sym="₹", rate=92.68, fmt="{:,.0f}",
+ dict(alias=["CFA fees in rupees", "CFA course India", "CFA exam centres India", "CFA vs CA India"], code="india", cc="IN", updated="2026-12-01", name="India", short="India", adj="Indian", cur="INR", sym="₹", rate=92.68, fmt="{:,.0f}",
       photo=None, demonym="Indian",
       cities_n=30, cities="30 cities, from Mumbai, New Delhi, Bengaluru, Hyderabad, Chennai, Kolkata and Pune to Ahmedabad, Jaipur, Lucknow, Kochi, Indore, Guwahati, Surat and Visakhapatnam",
       sal=("₹10 lakh", 1000000, "394", "March 2026"),
@@ -240,6 +241,8 @@ def page(c, order):
     faqs = [(f"How much does the CFA cost in {short}?", f"At early registration Level I costs USD 1,140, about {money(c, 1140)}, and all three levels USD 3,520, about {money(c, e3)} at November 2026 exchange rates. Standard registration costs more: USD 4,570 in total. Study materials are extra.")] + c["faq"]
     if c["cur"] == "USD":
         faqs[0] = ("How much does the CFA cost in the US?", "USD 1,140 for Level I or II and USD 1,240 for Level III at early registration, USD 3,520 for all three. At the standard rate the total is USD 4,570. Study materials are extra.")
+    if c["cur"] == "INR":
+        faqs[0] = ("What are the CFA course fees in Indian rupees?", f"The exam fees are charged in US dollars. At early registration Level I or Level II costs USD 1,140, about {money(c, 1140)}, and Level III USD 1,240, about {money(c, 1240)}. At the standard rate Level I or II costs USD 1,490, about {money(c, 1490)}. All three levels cost USD 3,520 (about {money(c, e3)}) at early registration and USD 4,570 (about {money(c, 4570)}) at the standard rate, at November 2026 exchange rates. Paying by card in dollars can add a foreign-currency markup and bank charges, and study materials are extra.")
     faqs.append(("Can I get a scholarship for the CFA exams?", f"Yes. CFA Institute's Access Scholarship cuts the exam fee to USD 400 for candidates who need financial help. Applications open four times a year; the window for the November 2027 exams opens on 9 February 2027."))
     faq_md = "\n\n".join(f"### {q}\n\n{a}" for q, a in faqs)
     srcs = [("CFA Institute: dates and fees", FEESRC), ("CFA Institute: test centre locations by country (planned list)", CITIES),
@@ -320,7 +323,7 @@ CFA Institute's **Access Scholarship** reduces the exam fee to **USD 400** for c
     fm = {"title": title, "slug": f"cfa-in-{c['code']}", "order": str(order), "summary": summary,
           "figure": f"country_{c['code'].replace('-', '_')}",
           "caption": f"The exam fees in {c['cur']} at early and standard registration, at November 2026 exchange rates.",
-          "tags": ", ".join(tags), "updated": UPDATED}
+          "tags": ", ".join(tags), "updated": c.get("updated", UPDATED)}
     if c["photo"]:
         fm["photo"] = c["photo"]
     head = "\n".join(f"{k}: {v}" for k, v in fm.items())

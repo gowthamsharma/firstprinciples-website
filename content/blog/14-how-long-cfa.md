@@ -9,7 +9,7 @@ tags: how long does CFA take, CFA duration, how many months for CFA level 1, can
 group: Before you start: requirements, cost and careers
 seo_title: CFA course duration: how long does the CFA take?
 meta: CFA course duration: most candidates take two to four years to pass all three exams, about a year at the fastest, then 4,000 hours of work experience.
-updated: 2026-11-30
+updated: 2026-12-01
 ---
 "How long does the CFA take?" has two answers: how long the **exams** take, and how long until you can call yourself a **charterholder**. The second is always longer. (If you want the length of a single exam sitting, about five and a half hours at the screen, see [how long the CFA exam is](blog-how-long-is-cfa-exam.html).)
 
@@ -67,6 +67,10 @@ About five to six months at 12 to 15 hours a week, which adds up to the 300-plus
 ### What is the fastest you can finish all three levels?
 
 About a year at the very least (February, August, February), and more realistically around 18 months, assuming every level is passed first time.
+
+### Do I need work experience to finish the CFA?
+
+Yes, for the charter but not for the exams: 4,000 hours over at least 36 months, which you can build before, during or after the three levels. That rule, not the exams, often decides when you can use the letters. Details are in our guide to [CFA requirements](blog-cfa-requirements.html).
 
 ### How long is the CFA valid?
 

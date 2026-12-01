@@ -5,11 +5,11 @@ order: 22
 summary: The complete Level I formula sheet for 2026 and 2027: about 200 formulas across quantitative methods, economics, financial statement analysis, corporate issuers, equity, fixed income, derivatives, alternatives and portfolio management, each with a one-line note on what it means.
 figure: bond_reason
 caption: Behind most of these formulas is one idea: a value today is future cash discounted back.
-tags: CFA level 1 formulas, CFA formula sheet, CFA level 1 formula sheet, CFA formulas list, CFA level 1 formula sheet pdf, CFA level 1 important formulas, CFA quant formulas, CFA fixed income formulas, CFA financial ratios, CFA level 1 formulas 2027
+tags: CFA level 1 cheat sheet, CFA level 1 formulas, CFA formula sheet, CFA level 1 formula sheet, CFA formulas list, CFA level 1 formula sheet pdf, CFA level 1 important formulas, CFA quant formulas, CFA fixed income formulas, CFA financial ratios, CFA level 1 formulas 2027
 group: Tools: formulas, calculator and self-study
-updated: 2026-11-23
-seo_title: CFA Level I formula sheet 2026–2027: every formula by topic
-meta: The complete CFA Level I formula sheet: about 200 formulas for quant, economics, FSA, corporate issuers, equity, fixed income, derivatives, alternatives and portfolio management.
+updated: 2026-12-01
+seo_title: CFA Level 1 formula sheet and cheat sheet (2027): every formula by topic
+meta: The CFA Level 1 formula sheet and cheat sheet: about 200 formulas for quant, economics, FSA, corporate issuers, equity, fixed income, derivatives, alternatives and portfolio management.
 ---
 No formula sheet is given in the exam, so you must carry these in your head. The good news: most are short, and many follow from a few ideas. Learn **what each one says** and you will rebuild the ones you forget. This sheet is our own summary of the formulas used in Level I calculations, organised by topic in the order of the curriculum. Ethics has no formulas.
 
@@ -534,6 +534,10 @@ Reading a list of formulas doesn't make them stick. Recalling them does. So this
 ### Is a formula sheet provided in the CFA exam?
 
 No. You must know the formulas. Some questions give inputs you would otherwise derive, but you are never given a sheet.
+
+### Is there a CFA Level 1 cheat sheet?
+
+Not one you can take into the exam: notes, sheets and paper of your own are not allowed in the test centre, and you work only with the on-screen exam, the writing materials the test centre provides and an approved calculator. For study, this page works as a cheat sheet: every Level I formula on one page, grouped by topic, with a quiz mode that hides the formulas or their meanings so you can test yourself until you no longer need it.
 
 ### How many formulas are there in CFA Level I?
 
