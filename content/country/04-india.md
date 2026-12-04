@@ -6,7 +6,7 @@ summary: Where to sit the CFA exams in India, what they cost in INR, what people
 figure: country_india
 caption: The exam fees in INR at early and standard registration, at November 2026 exchange rates.
 tags: CFA in India, CFA India, CFA exam fees India, CFA fees in INR, CFA exam centres in India, CFA salary in India, is CFA recognised in India, CFA Society India, CFA fees in rupees, CFA course India, CFA exam centres India, CFA vs CA India
-updated: 2026-12-01
+updated: 2026-12-04
 ---
 India is one of the CFA Program's largest and fastest-growing markets. Candidates come from commerce, engineering and chartered accountancy, and many work in Mumbai's asset managers and brokers or in the research, valuation and analytics centres of global banks in Bengaluru, Hyderabad, Gurugram and Pune.
 
@@ -36,7 +36,7 @@ See [2027 exam dates and fees](cfa-dates-fees.html) for every window and deadlin
 
 ## What people with the CFA earn in India
 
-The average base salary reported to PayScale by people who list the CFA in India is **₹10 lakh** a year (about US$11,000), based on 394 profiles, last updated March 2026. That group mixes charterholders with candidates and juniors with seniors, so treat it as a typical figure, not a charterholder's ceiling. Bonuses come on top.
+The average base salary reported to PayScale by people who list the CFA in India is **₹10 lakh** a year (about US$11,000), based on 394 profiles, last updated March 2026 (PayScale has since retired its public salary pages, so the figure can no longer be checked online). That group mixes charterholders with candidates and juniors with seniors, so treat it as a typical figure, not a charterholder's ceiling. Bonuses come on top.
 
 Compare it with [CFA salaries in 19 countries](blog-cfa-salary.html) and [pay by job](blog-cfa-jobs-salaries.html).
 
@@ -92,7 +92,7 @@ Yes. CFA Institute's Access Scholarship cuts the exam fee to USD 400 for candida
 - [CFA Institute: regulator and program recognition](https://www.cfainstitute.org/programs/candidate-resources/regulator-program-recognition)
 - [CFA Institute: recognition fact card](https://www.cfainstitute.org/-/media/documents/factsheet/rpr-factsheet.pdf)
 - [CFA Institute: Access Scholarship](https://www.cfainstitute.org/programs/cfa-program/scholarships/access)
-- [PayScale: CFA salary, India (retrieved 16 November 2026)](https://www.payscale.com/research/IN/Certification=Chartered_Financial_Analyst_(CFA)/Salary)
+- PayScale: CFA salary, India, retrieved 16 November 2026 (PayScale has since retired its public salary pages, so this source is no longer online)
 - [European Central Bank reference rates via Frankfurter, 20 November 2026](https://api.frankfurter.dev/v1/latest?from=USD)
 - [CFA Institute: India talent report](https://www.cfainstitute.org/sites/default/files/india-talent-report.pdf)
 - [CFA Institute: impact study, India 2026](https://www.cfainstitute.org/programs/cfa-program/impact-assessment-india)

@@ -4,7 +4,7 @@ slug: cfa-level-3
 order: 4
 summary: Level III mixes item sets with written answers, adds a specialised pathway worth a third of the exam, and asks you to synthesise everything for a client.
 tags: CFA Level 3 exam format, CFA Level 3 topics, CFA Level 3 topic weights, CFA Level 3 syllabus, CFA Level 3 pathways, CFA Level 3 essay, CFA level 3 2027, CFA level 3 exam dates 2027, CFA level 3 registration deadline, what is CFA level 3
-updated: 2026-11-30
+updated: 2026-12-04
 seo_title: CFA Level 3 2027: exam dates, pathways, format and weights
 meta: CFA Level III in 2027: exam dates (Feb and Aug), fees, the item-set and constructed-response format, the three pathways and topic weights.
 ---
@@ -116,6 +116,10 @@ Plan for 300 hours or more, with a quarter of that time spent writing practice a
 ### Can I answer Level 3 essay questions in bullet points?
 
 Yes. Graders mark the content, not the style. Short phrases or bullet points that answer exactly what was asked score as well as full sentences and take less time.
+
+### Where can I find the CFA Level 3 errata?
+
+CFA Institute lists confirmed corrections to the curriculum in the 2027 Level III errata notice on its curriculum errata page; the online Learning Ecosystem is corrected every week. See [CFA Level 3 errata](blog-cfa-level-3-errata.html) for which notice applies to your exam and how to use it.
 
 ### When is CFA Level 3 in 2027, and what is the registration deadline?
 

@@ -7,7 +7,7 @@ figure: planner_phases
 caption: The last month is the mocks phase: test, review, repair, then rest.
 tags: CFA Level 3 last month, CFA Level 3 final weeks plan, CFA Level 3 February 2027, CFA Level 3 mock exam strategy, CFA Level 3 constructed response practice, CFA Level 3 revision plan, CFA level 3 exam tips
 group: Strategy: how to tackle the exams
-updated: 2026-11-22
+updated: 2026-12-04
 ---
 The February 2027 Level III window runs from **18 to 21 February**. Four weeks out, the curriculum should be behind you. What separates a pass from a near miss now is mostly **written-answer technique**, **time management** and **not leaving whole areas cold**. This is how to spend the last month.
 
@@ -18,6 +18,7 @@ The February 2027 Level III window runs from **18 to 21 February**. Four weeks o
 - Every core reading and your pathway covered at least once.
 - At least one full mock behind you, reviewed.
 - A short list of formulas and frameworks you still mix up.
+- The latest Level III errata checked, so that you revise from corrected examples (see [where to find the CFA Level 3 errata](blog-cfa-level-3-errata.html)).
 
 If you are not there, do not panic and do not start the curriculum again. Spend the first week covering the uncovered readings at summary level with questions, and make the rest of the plan below shorter.
 

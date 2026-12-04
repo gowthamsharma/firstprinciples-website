@@ -8,7 +8,7 @@ figure: jobs_ladder
 caption: United States base salary by role: the bar spans the middle 80% of reported salaries (10th to 90th percentile), the dot is the median. Bonuses come on top.
 tags: CFA jobs, CFA career paths, jobs after CFA, CFA job profiles, what jobs can you get with a CFA, CFA salary by job, portfolio manager salary, investment analyst salary, equity research analyst salary, credit analyst salary, risk manager salary, quantitative analyst salary, private banker salary, chief investment officer salary, CFA career options, CFA jobs for freshers, CFA level 1 jobs
 group: Most searched: the guides candidates look for most
-updated: 2026-12-01
+updated: 2026-12-04
 ---
 The CFA charter is not a job title. It is a signal, recognised in nearly every financial centre, that you can analyse investments and act ethically for clients. Employers in investment roles value that signal, so the charter opens doors; what you are then paid depends on **which door you walk through**, in which city, and how long you stay.
 
@@ -195,7 +195,7 @@ Yes, typically in analyst, research support, fund operations or risk support rol
 
 ## Sources
 
-- PayScale job salary pages (median, 10th and 90th percentile base salary, retrieved 16 November 2026), for example: [Portfolio manager, US](https://www.payscale.com/research/US/Job=Portfolio_Manager/Salary), [Investment analyst, US](https://www.payscale.com/research/US/Job=Investment_Analyst/Salary), [Credit analyst, US](https://www.payscale.com/research/US/Job=Credit_Analyst/Salary), [Risk manager, US](https://www.payscale.com/research/US/Job=Risk_Manager/Salary), [Quantitative analyst, US](https://www.payscale.com/research/US/Job=Quantitative_Analyst/Salary), [Private banker, US](https://www.payscale.com/research/US/Job=Private_Banker/Salary), [Chief investment officer, US](https://www.payscale.com/research/US/Job=Chief_Investment_Officer_(CIO)/Salary), [Equity research analyst, US](https://www.payscale.com/research/US/Job=Equity_Research_Analyst/Salary). The same pages exist for the UK, Germany, Switzerland, Canada, Australia, Singapore, Hong Kong, UAE and India.
+- PayScale job salary pages for portfolio managers, investment analysts, credit analysts, risk managers, quantitative analysts, private bankers, chief investment officers and equity research analysts in the US, with the same pages for the UK, Germany, Switzerland, Canada, Australia, Singapore, Hong Kong, the UAE and India (median, 10th and 90th percentile base salary, retrieved 16 November 2026). PayScale has since retired its public salary pages, so these sources are no longer online.
 - [CFA Institute: Impact study on compensation and career, India 2026](https://www.cfainstitute.org/programs/cfa-program/impact-assessment-india)
 - [36Kr: fee reform and fund manager pay in China, August 2025](https://eu.36kr.com/en/p/3412559859568008)
 - [Caproasia: CSRC guidance on fund manager pay, December 2025](https://www.caproasia.com/2025/12/10/china-securities-regulatory-commission-csrc-releases-guidelines-for-fund-managers-salary-including-recommending-up-to-80-of-annual-pay-should-be-tied-to-fund-performance-announced-424000-cny-3-m/)

@@ -6,7 +6,7 @@ summary: Where to sit the CFA exams in the United Arab Emirates, what they cost 
 figure: country_uae
 caption: The exam fees in AED at early and standard registration, at November 2026 exchange rates.
 tags: CFA in UAE, CFA UAE, CFA exam fees UAE, CFA fees in AED, CFA exam centres in UAE, CFA salary in UAE, is CFA recognised in UAE, CFA Society UAE, CFA Dubai, CFA Abu Dhabi, CFA UAE recognition
-updated: 2026-11-22
+updated: 2026-12-04
 ---
 The UAE has become one of the fastest-growing places to hold the charter. Sovereign wealth funds and government-related investors in Abu Dhabi, banks and family offices across the country, and the asset managers in the Dubai International Financial Centre (DIFC) and Abu Dhabi Global Market (ADGM) all hire for investment roles where the charter is valued.
 
@@ -36,7 +36,7 @@ See [2027 exam dates and fees](cfa-dates-fees.html) for every window and deadlin
 
 ## What people with the CFA earn in the United Arab Emirates
 
-The average base salary reported to PayScale by people who list the CFA in the UAE is **AED 175,000** a year (about US$48,000), based on 113 profiles, last updated September 2025. That group mixes charterholders with candidates and juniors with seniors, so treat it as a typical figure, not a charterholder's ceiling. Bonuses come on top.
+The average base salary reported to PayScale by people who list the CFA in the UAE is **AED 175,000** a year (about US$48,000), based on 113 profiles, last updated September 2025 (PayScale has since retired its public salary pages, so the figure can no longer be checked online). That group mixes charterholders with candidates and juniors with seniors, so treat it as a typical figure, not a charterholder's ceiling. Bonuses come on top.
 
 Compare it with [CFA salaries in 19 countries](blog-cfa-salary.html) and [pay by job](blog-cfa-jobs-salaries.html).
 
@@ -92,5 +92,5 @@ Yes. CFA Institute's Access Scholarship cuts the exam fee to USD 400 for candida
 - [CFA Institute: regulator and program recognition](https://www.cfainstitute.org/programs/candidate-resources/regulator-program-recognition)
 - [CFA Institute: recognition fact card](https://www.cfainstitute.org/-/media/documents/factsheet/rpr-factsheet.pdf)
 - [CFA Institute: Access Scholarship](https://www.cfainstitute.org/programs/cfa-program/scholarships/access)
-- [PayScale: CFA salary, the UAE (retrieved 16 November 2026)](https://www.payscale.com/research/AE/Certification=Chartered_Financial_Analyst_(CFA)/Salary)
+- PayScale: CFA salary, the UAE, retrieved 16 November 2026 (PayScale has since retired its public salary pages, so this source is no longer online)
 - [CFA Institute: UAE Capital Market Authority recognition](https://www.cfainstitute.org/programs/cfa-program/cfa-program-uae-cma-recognition)

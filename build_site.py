@@ -295,7 +295,7 @@ MENU = [
                       ("Level II formula sheet", "blog-cfa-level-2-formula-sheet.html", "")]),
         ("Level III", [("Level III: format and topics", "cfa-level-3.html", ""), ("Written (constructed response) answers", "blog-level-3-constructed-response.html", ""),
                        ("Choosing your pathway", "blog-level-3-pathways.html", ""), ("The last month before the exam", "blog-level-3-last-month.html", ""),
-                       ("Level III formula sheet", "blog-cfa-level-3-formula-sheet.html", "")]),
+                       ("Level III formula sheet", "blog-cfa-level-3-formula-sheet.html", ""), ("Curriculum errata", "blog-cfa-level-3-errata.html", "")]),
         ("All three levels", [("How the levels differ", "blog-cfa-level-differences.html", ""), ("Pass rates by level", "cfa-pass-rates.html", ""),
                               ("Exam dates 2027 and fees", "cfa-dates-fees.html", ""), ("Results dates", "blog-cfa-results-dates.html", ""), ("Analyse your result", "cfa-result-analyser.html", "")])]),
     ("Prerequisites courses", "prerequisites.html", None),       # filled from the two prerequisite courses at build time

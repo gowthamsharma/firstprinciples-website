@@ -6,7 +6,7 @@ summary: Where to sit the CFA exams in Nigeria, what they cost in NGN, what peop
 figure: country_nigeria
 caption: The exam fees in NGN at early and standard registration, at November 2026 exchange rates.
 tags: CFA in Nigeria, CFA Nigeria, CFA exam fees Nigeria, CFA fees in NGN, CFA exam centres in Nigeria, CFA salary in Nigeria, is CFA recognised in Nigeria, CFA Society Nigeria, CFA fees in naira, CFA Lagos, CFA Abuja
-updated: 2026-11-22
+updated: 2026-12-04
 ---
 Nigeria has one of the fastest-growing CFA communities in Africa. The exams were first held in the country in June 2018, when about 870 candidates sat them in Lagos, and computer-based testing now runs in Lagos and Abuja. Charterholders work in asset management, pension fund administration, banking, stockbroking and private equity.
 
@@ -36,7 +36,7 @@ See [2027 exam dates and fees](cfa-dates-fees.html) for every window and deadlin
 
 ## What people with the CFA earn in Nigeria
 
-The average base salary reported to PayScale by people who list the CFA in Nigeria is **₦6 million** a year (about US$4,000), based on 36 (a small sample) profiles, last updated October 2023. That group mixes charterholders with candidates and juniors with seniors, so treat it as a typical figure, not a charterholder's ceiling. Bonuses come on top.
+The average base salary reported to PayScale by people who list the CFA in Nigeria is **₦6 million** a year (about US$4,000), based on 36 (a small sample) profiles, last updated October 2023 (PayScale has since retired its public salary pages, so the figure can no longer be checked online). That group mixes charterholders with candidates and juniors with seniors, so treat it as a typical figure, not a charterholder's ceiling. Bonuses come on top.
 
 Compare it with [CFA salaries in 19 countries](blog-cfa-salary.html) and [pay by job](blog-cfa-jobs-salaries.html).
 
@@ -89,7 +89,7 @@ Yes. CFA Institute's Access Scholarship cuts the exam fee to USD 400 for candida
 - [CFA Institute: regulator and program recognition](https://www.cfainstitute.org/programs/candidate-resources/regulator-program-recognition)
 - [CFA Institute: recognition fact card](https://www.cfainstitute.org/-/media/documents/factsheet/rpr-factsheet.pdf)
 - [CFA Institute: Access Scholarship](https://www.cfainstitute.org/programs/cfa-program/scholarships/access)
-- [PayScale: CFA salary, Nigeria (retrieved 16 November 2026)](https://www.payscale.com/research/NG/Certification=Chartered_Financial_Analyst_(CFA)/Salary)
+- PayScale: CFA salary, Nigeria, retrieved 16 November 2026 (PayScale has since retired its public salary pages, so this source is no longer online)
 - [Nairametrics: about 900 sit the first CFA exams in Nigeria (2018)](https://nairametrics.com/2018/06/24/about-900-students-sit-for-first-ever-cfa-exams-in-nigeria/)
 - [CFA Society Nigeria: who we are](https://www.cfasociety.org/nigeria/who-we-are)
 - [Arise News: Access leads Nigeria's employers of CFA candidates (2026)](https://www.arise.tv/access-leads-nigerias-employers-of-cfa-candidates-ranks-second-for-charterholders/)

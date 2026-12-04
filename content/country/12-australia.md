@@ -6,7 +6,7 @@ summary: Where to sit the CFA exams in Australia, what they cost in AUD, what pe
 figure: country_australia
 caption: The exam fees in AUD at early and standard registration, at November 2026 exchange rates.
 tags: CFA in Australia, CFA Australia, CFA exam fees Australia, CFA fees in AUD, CFA exam centres in Australia, CFA salary in Australia, is CFA recognised in Australia, CFA Society Australia, CFA Sydney, CFA Melbourne
-updated: 2026-11-22
+updated: 2026-12-04
 ---
 Australia's compulsory superannuation system has built one of the world's largest pools of pension assets, and the funds and asset managers that invest it, mostly in Sydney and Melbourne, are the main employers of charterholders.
 
@@ -36,7 +36,7 @@ See [2027 exam dates and fees](cfa-dates-fees.html) for every window and deadlin
 
 ## What people with the CFA earn in Australia
 
-The average base salary reported to PayScale by people who list the CFA in Australia is **A$119,000** a year (about US$79,000), based on 116 profiles, last updated November 2025. That group mixes charterholders with candidates and juniors with seniors, so treat it as a typical figure, not a charterholder's ceiling. Bonuses come on top.
+The average base salary reported to PayScale by people who list the CFA in Australia is **A$119,000** a year (about US$79,000), based on 116 profiles, last updated November 2025 (PayScale has since retired its public salary pages, so the figure can no longer be checked online). That group mixes charterholders with candidates and juniors with seniors, so treat it as a typical figure, not a charterholder's ceiling. Bonuses come on top.
 
 Compare it with [CFA salaries in 19 countries](blog-cfa-salary.html) and [pay by job](blog-cfa-jobs-salaries.html).
 
@@ -93,5 +93,5 @@ Yes. CFA Institute's Access Scholarship cuts the exam fee to USD 400 for candida
 - [CFA Institute: regulator and program recognition](https://www.cfainstitute.org/programs/candidate-resources/regulator-program-recognition)
 - [CFA Institute: recognition fact card](https://www.cfainstitute.org/-/media/documents/factsheet/rpr-factsheet.pdf)
 - [CFA Institute: Access Scholarship](https://www.cfainstitute.org/programs/cfa-program/scholarships/access)
-- [PayScale: CFA salary, Australia (retrieved 16 November 2026)](https://www.payscale.com/research/AU/Certification=Chartered_Financial_Analyst_(CFA)/Salary)
+- PayScale: CFA salary, Australia, retrieved 16 November 2026 (PayScale has since retired its public salary pages, so this source is no longer online)
 - [European Central Bank reference rates via Frankfurter, 20 November 2026](https://api.frankfurter.dev/v1/latest?from=USD)

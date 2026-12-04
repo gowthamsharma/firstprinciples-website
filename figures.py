@@ -1682,6 +1682,23 @@ def frontier():
     return s.svg()
 
 
+def errata_flow():
+    s = S(680, 270, "How a curriculum error is fixed: a candidate reports it through CFA Institute's errata form, the curriculum team "
+                    "investigates it, confirmed corrections are made in the online Learning Ecosystem every week, and they are listed in "
+                    "the errata notice for each level, which is updated every month for PDF and eBook readers")
+    s.box(20, 40, 150, 56, "You spot an error", DIM, size=14, t=0.0, sub="report it online")
+    s.arrow(172, 68, 222, 68, DIM, 0.3)
+    s.box(226, 40, 170, 56, "Curriculum team", BLUE, size=14, t=0.5, sub="investigates it")
+    s.arrow(398, 60, 470, 40, DIM, 0.9)
+    s.arrow(398, 78, 470, 112, DIM, 0.9)
+    s.box(474, 14, 190, 52, "Learning Ecosystem", TEAL, size=14, t=1.2, sub="corrected every week")
+    s.box(474, 92, 190, 52, "Errata notice (PDF)", TEAL, size=14, t=1.4, sub="updated every month")
+    s.text("Studying from the online platform: corrections arrive on their own.", 20, 196, 14, SOFT, t=1.8)
+    s.text("Studying from a PDF or eBook: check the notice for your level, as these copies are not updated.", 20, 222, 14, SOFT, t=2.0)
+    s.text("Source: CFA Institute, curriculum errata page (checked 4 December 2026)", 20, 254, 12, DIM, italic=True, t=2.2)
+    return s.svg()
+
+
 # second diagrams for the prerequisite lessons
 from figures_pre import *  # noqa: E402,F401,F403
 

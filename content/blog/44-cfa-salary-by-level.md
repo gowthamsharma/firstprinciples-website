@@ -8,7 +8,7 @@ figure: jobs_ladder
 caption: United States base salary by role: the bar spans the middle 80% of reported salaries (10th to 90th percentile), the dot is the median. Level I and II candidates usually sit in the analyst roles at the top; charterholders move into the manager roles below.
 tags: CFA level 1 salary, CFA level 3 salary in US, CFA level 3 salary in UK, CFA salary by level by country, CFA level 2 salary, CFA level 3 salary, CFA level 3 salary in India, CFA level 1 salary in India, CFA salary in India per month, CFA starting salary, salary after CFA level 1, salary after CFA level 3, CFA level 1 salary in Dubai, CFA charterholder salary
 group: Most searched: the guides candidates look for most
-updated: 2026-12-01
+updated: 2026-12-04
 seo_title: CFA Level 1, 2 and 3 salary (2026) in the US, UK, Germany, Switzerland, Singapore, Dubai and India
 meta: CFA Level 1, 2 and 3 salaries country by country: the US, UK, Germany, Switzerland, Singapore, Dubai (UAE) and India, per year and, for India, per month.
 ---
@@ -147,7 +147,7 @@ Rarely on its own. Pay follows the role and experience. Passing a level helps yo
 
 ## Sources
 
-- PayScale job salary pages (median, 10th and 90th percentile base salary, retrieved 16 November 2026), for example: [Investment analyst, US](https://www.payscale.com/research/US/Job=Investment_Analyst/Salary), [Portfolio manager, US](https://www.payscale.com/research/US/Job=Portfolio_Manager/Salary), [Investment analyst, India](https://www.payscale.com/research/IN/Job=Investment_Analyst/Salary)
+- PayScale job salary pages for investment analysts and portfolio managers in the US and investment analysts in India (median, 10th and 90th percentile base salary, retrieved 16 November 2026). PayScale has since retired its public salary pages, so these sources are no longer online.
 - [CFA Institute: India impact study 2026 summary](https://www.cfainstitute.org/programs/cfa-program/impact-assessment-india)
 - [CFA Institute: Impact study on compensation and career, India 2026 (PDF)](https://www.cfainstitute.org/sites/default/files/impact-study-on-compensation-and-career.pdf)
 - [CFA Institute: How to become a CFA charterholder (work experience requirement)](https://www.cfainstitute.org/programs/cfa-program/charter)

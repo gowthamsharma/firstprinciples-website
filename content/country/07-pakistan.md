@@ -6,7 +6,7 @@ summary: Where to sit the CFA exams in Pakistan, what they cost in PKR, what peo
 figure: country_pakistan
 caption: The exam fees in PKR at early and standard registration, at November 2026 exchange rates.
 tags: CFA in Pakistan, CFA Pakistan, CFA exam fees Pakistan, CFA fees in PKR, CFA exam centres in Pakistan, CFA salary in Pakistan, is CFA recognised in Pakistan, CFA Society Pakistan, CFA Pakistan fees in PKR, CFA Karachi, CFA Lahore
-updated: 2026-11-22
+updated: 2026-12-04
 ---
 In Pakistan the charter is a strong signal precisely because it is still rare. Charterholders work in Karachi's asset management companies, brokerages and banks, at the Pakistan Stock Exchange and regulators, and increasingly for Gulf employers who recruit from Pakistan.
 
@@ -36,7 +36,7 @@ See [2027 exam dates and fees](cfa-dates-fees.html) for every window and deadlin
 
 ## What people with the CFA earn in Pakistan
 
-The average base salary reported to PayScale by people who list the CFA in Pakistan is **Rs 1.0 million** a year (about US$4,000), based on 42 (a small sample) profiles, last updated July 2026. That group mixes charterholders with candidates and juniors with seniors, so treat it as a typical figure, not a charterholder's ceiling. Bonuses come on top.
+The average base salary reported to PayScale by people who list the CFA in Pakistan is **Rs 1.0 million** a year (about US$4,000), based on 42 (a small sample) profiles, last updated July 2026 (PayScale has since retired its public salary pages, so the figure can no longer be checked online). That group mixes charterholders with candidates and juniors with seniors, so treat it as a typical figure, not a charterholder's ceiling. Bonuses come on top.
 
 Compare it with [CFA salaries in 19 countries](blog-cfa-salary.html) and [pay by job](blog-cfa-jobs-salaries.html).
 
@@ -87,6 +87,6 @@ Yes. CFA Institute's Access Scholarship cuts the exam fee to USD 400 for candida
 - [CFA Institute: regulator and program recognition](https://www.cfainstitute.org/programs/candidate-resources/regulator-program-recognition)
 - [CFA Institute: recognition fact card](https://www.cfainstitute.org/-/media/documents/factsheet/rpr-factsheet.pdf)
 - [CFA Institute: Access Scholarship](https://www.cfainstitute.org/programs/cfa-program/scholarships/access)
-- [PayScale: CFA salary, Pakistan (retrieved 16 November 2026)](https://www.payscale.com/research/PK/Certification=Chartered_Financial_Analyst_(CFA)/Salary)
+- PayScale: CFA salary, Pakistan, retrieved 16 November 2026 (PayScale has since retired its public salary pages, so this source is no longer online)
 - [CFA Society Pakistan: exemptions and waivers](https://cfasociety.org/pakistan/society-news-resources/advocacy/regulator-outreach)
 - [ARY News: US dollar closes at Rs 276.65 (November 2026)](https://arynews.tv/us-dollar-closes-at-rs276-65-as-sbp-issues-m2m-rates)

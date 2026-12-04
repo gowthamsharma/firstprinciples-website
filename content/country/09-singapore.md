@@ -6,7 +6,7 @@ summary: Where to sit the CFA exams in Singapore, what they cost in SGD, what pe
 figure: country_singapore
 caption: The exam fees in SGD at early and standard registration, at November 2026 exchange rates.
 tags: CFA in Singapore, CFA Singapore, CFA exam fees Singapore, CFA fees in SGD, CFA exam centres in Singapore, CFA salary in Singapore, is CFA recognised in Singapore, CFA Society Singapore, CFA Singapore CMFAS, CFA Singapore salary
-updated: 2026-11-22
+updated: 2026-12-04
 photo: marina-bay
 ---
 Singapore is one of Asia's two big asset-management centres, home to regional headquarters of global managers, two state investors (GIC and Temasek) and a fast-growing wealth management industry. The charter is common among its investment professionals and expected in many buy-side roles.
@@ -37,7 +37,7 @@ See [2027 exam dates and fees](cfa-dates-fees.html) for every window and deadlin
 
 ## What people with the CFA earn in Singapore
 
-The average base salary reported to PayScale by people who list the CFA in Singapore is **S$115,000** a year (about US$89,000), based on 131 profiles, last updated July 2025. That group mixes charterholders with candidates and juniors with seniors, so treat it as a typical figure, not a charterholder's ceiling. Bonuses come on top.
+The average base salary reported to PayScale by people who list the CFA in Singapore is **S$115,000** a year (about US$89,000), based on 131 profiles, last updated July 2025 (PayScale has since retired its public salary pages, so the figure can no longer be checked online). That group mixes charterholders with candidates and juniors with seniors, so treat it as a typical figure, not a charterholder's ceiling. Bonuses come on top.
 
 Compare it with [CFA salaries in 19 countries](blog-cfa-salary.html) and [pay by job](blog-cfa-jobs-salaries.html).
 
@@ -94,5 +94,5 @@ Yes. CFA Institute's Access Scholarship cuts the exam fee to USD 400 for candida
 - [CFA Institute: regulator and program recognition](https://www.cfainstitute.org/programs/candidate-resources/regulator-program-recognition)
 - [CFA Institute: recognition fact card](https://www.cfainstitute.org/-/media/documents/factsheet/rpr-factsheet.pdf)
 - [CFA Institute: Access Scholarship](https://www.cfainstitute.org/programs/cfa-program/scholarships/access)
-- [PayScale: CFA salary, Singapore (retrieved 16 November 2026)](https://www.payscale.com/research/SG/Certification=Chartered_Financial_Analyst_(CFA)/Salary)
+- PayScale: CFA salary, Singapore, retrieved 16 November 2026 (PayScale has since retired its public salary pages, so this source is no longer online)
 - [European Central Bank reference rates via Frankfurter, 20 November 2026](https://api.frankfurter.dev/v1/latest?from=USD)

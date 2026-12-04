@@ -138,3 +138,67 @@ def learn_20261130_c():
             s.rect(x0, y + k * 19, X(v) - x0, 16, cols[k], 0.85, t=0.2 + 0.1 * (i * 3 + k), cls="gx")
             s.text(f"{v:.3f}", X(v) + 6, y + k * 19 + 13, 12, INK, t=0.5 + 0.1 * (i * 3 + k))
     return s.svg()
+
+
+def learn_20261204_a():
+    s = S(680, 360, "CAPM alpha of the best minus the worst construction choices, before and after trading costs at the quoted half-spread, "
+                    "1994 to 2025, in percent a year: all construction choices 3.5 before and minus 1.6 after; holding choices 3.3 and "
+                    "minus 4.0; timing choices 2.2 and minus 0.1; timing choices for fast-changing characteristics 3.9 and minus 2.3; "
+                    "timing choices for slow-changing characteristics 0.8 and 0.6")
+    rows = [("All construction choices", 3.5, -1.6), ("Holding choices (stocks, weights)", 3.3, -4.0),
+            ("Timing choices (lag, rebalancing)", 2.2, -0.1), ("Timing, fast-changing signals", 3.9, -2.3),
+            ("Timing, slow-changing signals", 0.8, 0.6)]
+    x0, x1 = 260, 620
+    X = lambda v: x0 + (x1 - x0) * (v + 5) / 10
+    s.text("CAPM alpha, best minus worst (% a year)", x0, 24, 13, DIM, italic=True, cls="")
+    s.rect(x0, 34, 14, 10, BLUE, 0.85, cls="f"); s.text("before costs", x0 + 20, 44, 12, SOFT, cls="")
+    s.rect(x0 + 120, 34, 14, 10, RED, 0.85, cls="f"); s.text("after costs", x0 + 140, 44, 12, SOFT, cls="")
+    s.line([(X(0), 58), (X(0), 312)], DIM, 1.2, cls="f", opacity=0.7)
+    for v in (-4, -2, 0, 2, 4):
+        s.text(f"{v:g}", X(v), 330, 11, DIM, "middle", cls="")
+    for i, (lab, a, b) in enumerate(rows):
+        y = 64 + i * 50
+        s.text(lab, x0 - 10, y + 19, 13, SOFT, "end", t=0.1 * i)
+        for k, (v, col) in enumerate(((a, BLUE), (b, RED))):
+            lo, hi = sorted((X(0), X(v)))
+            yy = y + k * 19
+            s.rect(lo, yy, max(hi - lo, 1.5), 16, col, 0.85, t=0.2 + 0.12 * i + 0.06 * k, cls="gx")
+            lx, anc = (X(v) + 6, "start") if v >= 0 else (X(v) - 6, "end")
+            s.text(f"{v:+.1f}".replace("+", "") if v >= 0 else f"−{abs(v):.1f}", lx, yy + 13, 12, INK, anc, t=0.5 + 0.12 * i)
+    return s.svg()
+
+
+def learn_20261204_b():
+    s = S(680, 380, "Annualised high-minus-low return of the convolutional network, 2021 to 2025, before costs: candlestick prices alone 38%; "
+                    "volume alone 20%; trend 27%; momentum 26%; volatility 17%; prices plus volume 39%; plus trend 33%; plus momentum 32%; "
+                    "plus volatility 35%; all inputs 38%")
+    rows = [("Candlestick prices only", 38, TEAL, ""), ("Volume only", 20, DIM, ""), ("Trend indicators only", 27, DIM, ""),
+            ("Momentum indicators only", 26, DIM, ""), ("Volatility indicators only", 17, DIM, ""),
+            ("Prices plus volume", 39, BLUE, ""), ("Prices plus trend", 33, BLUE, ""), ("Prices plus momentum", 32, BLUE, ""),
+            ("Prices plus volatility", 35, BLUE, ""), ("Prices plus all inputs", 38, BLUE, "")]
+    s.text("High-minus-low return, % a year, before costs", 230, 24, 13, DIM, italic=True, cls="")
+    _hbars(s, rows, 230, 560, 42, 32, 45, lambda v: f"{v:.0f}%")
+    return s.svg()
+
+
+def learn_20261204_c():
+    s = S(680, 300, "Accuracy and balanced accuracy on the three-class market-impact label, both stocks pooled: always predicting neutral "
+                    "74.4% and 33.3%; headline sentiment sign rule 29.0% and 30.8%; logistic regression on technical inputs 40.3% and 35.5%; "
+                    "logistic regression with sentiment added 41.1% and 37.2%. Chance balanced accuracy is 33.3%")
+    rows = [("Always predict neutral", 74.4, 33.3), ("Sentiment sign rule", 29.0, 30.8),
+            ("Logistic, technical inputs", 40.3, 35.5), ("Logistic, plus sentiment", 41.1, 37.2)]
+    x0, x1 = 230, 600
+    X = lambda v: x0 + (x1 - x0) * v / 80
+    s.text("Share of test days classified correctly (%)", x0, 24, 13, DIM, italic=True, cls="")
+    s.rect(x0, 34, 14, 10, DIM, 0.85, cls="f"); s.text("accuracy", x0 + 20, 44, 12, SOFT, cls="")
+    s.rect(x0 + 100, 34, 14, 10, TEAL, 0.85, cls="f"); s.text("balanced accuracy (average across the three classes)", x0 + 120, 44, 12, SOFT, cls="")
+    s.line([(X(33.3), 58), (X(33.3), 268)], SOFT, 1.2, dash="4 4", cls="f", opacity=0.8)
+    s.text("chance for three classes", X(33.3) + 4, 284, 11, DIM, italic=True, cls="")
+    for i, (lab, a, b) in enumerate(rows):
+        y = 64 + i * 52
+        s.text(lab, x0 - 10, y + 20, 13, SOFT, "end", t=0.1 * i)
+        s.rect(x0, y, X(a) - x0, 17, DIM, 0.85, t=0.2 + 0.12 * i, cls="gx")
+        s.text(f"{a:.1f}", X(a) + 6, y + 13, 12, INK, t=0.5 + 0.12 * i)
+        s.rect(x0, y + 20, X(b) - x0, 17, TEAL, 0.85, t=0.3 + 0.12 * i, cls="gx")
+        s.text(f"{b:.1f}", X(b) + 6, y + 33, 12, INK, t=0.6 + 0.12 * i)
+    return s.svg()

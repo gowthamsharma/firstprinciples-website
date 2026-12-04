@@ -8,7 +8,7 @@ figure: roi_months
 caption: The three exam fees at early registration (USD 3,520), measured in months of base salary. Analyst medians from PayScale; the India charterholder figure is CFA Institute's 2026 India study average for recent charterholders.
 tags: is CFA worth the money, CFA return on investment, CFA ROI, CFA cost vs salary, CFA salary increase, does CFA increase salary, CFA worth it India, CFA payback, CFA pay rise after level 1, CFA employer sponsorship
 group: Most searched: the guides candidates look for most
-updated: 2026-11-22
+updated: 2026-12-04
 ---
 "Is the CFA worth it?" has a money part and a career part. This page does the money part with numbers: what you pay, what you can expect back, and how long it takes to earn the cost back in different countries. For the career part, see [is the CFA worth it](blog-is-cfa-worth-it.html).
 
@@ -94,4 +94,4 @@ Many investment firms do, usually for exam fees and study materials, and some on
 - [CFA Institute: Impact study on compensation and career, India 2026](https://www.cfainstitute.org/programs/cfa-program/impact-assessment-india)
 - [CFA Institute: Mapping India's finance workforce (2025, with Kantar)](https://www.cfainstitute.org/sites/default/files/india-talent-report.pdf)
 - [CFA Institute: CFA Program exam fees](https://www.cfainstitute.org/programs/cfa-program/dates-fees)
-- PayScale investment analyst salary pages, for example [US](https://www.payscale.com/research/US/Job=Investment_Analyst/Salary) and [India](https://www.payscale.com/research/IN/Job=Investment_Analyst/Salary) (retrieved 16 November 2026)
+- PayScale investment analyst salary pages for the US and India (retrieved 16 November 2026). PayScale has since retired its public salary pages, so these sources are no longer online.

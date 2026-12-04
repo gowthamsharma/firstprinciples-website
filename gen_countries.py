@@ -4,7 +4,7 @@ Facts were checked on 22 November 2026; sources are listed on each page."""
 import pathlib, json
 
 ROOT = pathlib.Path(__file__).resolve().parent
-UPDATED = "2026-11-22"
+UPDATED = "2026-12-04"
 FEES = {"I": (1140, 1490), "II": (1140, 1490), "III": (1240, 1590)}  # USD early, standard (CFA Institute, exams from Feb 2026)
 RATE_NOTE = "European Central Bank reference rates of 20 November 2026"
 
@@ -17,7 +17,7 @@ ACCESS = "https://www.cfainstitute.org/programs/cfa-program/scholarships/access"
 PAYSCALE = "https://www.payscale.com/research/{cc}/Certification=Chartered_Financial_Analyst_(CFA)/Salary"
 
 C = [
- dict(alias=["CFA USA", "CFA exam United States", "Series 65 waiver CFA"], code="us", updated="2026-11-30", cc="US", name="the United States", short="the US", adj="American", cur="USD", sym="$", rate=1.0, fmt="{:,.0f}",
+ dict(alias=["CFA USA", "CFA exam United States", "Series 65 waiver CFA"], code="us", updated="2026-12-04", cc="US", name="the United States", short="the US", adj="American", cur="USD", sym="$", rate=1.0, fmt="{:,.0f}",
       photo="wall-street", demonym="US",
       cities_n=183, cities="more than 180 cities, in every state, from New York, Chicago, Boston and San Francisco to smaller cities such as Boise, Billings and Anchorage",
       sal=("$110,000", 110000, "1,826", "July 2026"),
@@ -66,7 +66,7 @@ C = [
            ("Which Canadian employers hire the most charterholders?", "RBC, TD, BMO, CIBC and Scotiabank, then insurers such as Manulife and Sun Life, according to CFA Institute's 2025 employer list.")],
       srcs=[("AMF (Quebec): portfolio management proficiency requirements", "https://lautorite.qc.ca/en/becoming-a-professional/securities/portfolio-management")]),
 
- dict(alias=["CFA fees in rupees", "CFA course India", "CFA exam centres India", "CFA vs CA India"], code="india", cc="IN", updated="2026-12-01", name="India", short="India", adj="Indian", cur="INR", sym="₹", rate=92.68, fmt="{:,.0f}",
+ dict(alias=["CFA fees in rupees", "CFA course India", "CFA exam centres India", "CFA vs CA India"], code="india", cc="IN", updated="2026-12-04", name="India", short="India", adj="Indian", cur="INR", sym="₹", rate=92.68, fmt="{:,.0f}",
       photo=None, demonym="Indian",
       cities_n=30, cities="30 cities, from Mumbai, New Delhi, Bengaluru, Hyderabad, Chennai, Kolkata and Pune to Ahmedabad, Jaipur, Lucknow, Kochi, Indore, Guwahati, Surat and Visakhapatnam",
       sal=("₹10 lakh", 1000000, "394", "March 2026"),
@@ -248,11 +248,11 @@ def page(c, order):
     srcs = [("CFA Institute: dates and fees", FEESRC), ("CFA Institute: test centre locations by country (planned list)", CITIES),
             ("CFA Institute: top employers of charterholders (2025)", TOP_EMP), ("CFA Institute: regulator and program recognition", RPR),
             ("CFA Institute: recognition fact card", FACTCARD), ("CFA Institute: Access Scholarship", ACCESS),
-            (f"PayScale: CFA salary, {short} (retrieved 16 November 2026)", PAYSCALE.format(cc=c["cc"]))]
+            (f"PayScale: CFA salary, {short}, retrieved 16 November 2026 (PayScale has since retired its public salary pages, so this source is no longer online)", None)]
     if c["cur"] not in ("USD", "AED", "PKR", "NGN"):
         srcs.append(("European Central Bank reference rates via Frankfurter, 20 November 2026", "https://api.frankfurter.dev/v1/latest?from=USD"))
     srcs += c["srcs"]
-    src_md = "\n".join(f"- [{a}]({b})" for a, b in srcs)
+    src_md = "\n".join(f"- [{a}]({b})" if b else f"- {a}" for a, b in srcs)
     RD = {"AED": "the fixed peg of AED 3.6725 per US dollar", "PKR": "about Rs 276.6 per US dollar (interbank rate, November 2026)",
           "NGN": "about ₦1,363 per US dollar (official market rate, 19 November 2026)"}
     fx = "" if c["cur"] == "USD" else f"Local amounts use {RD.get(c['cur'], RATE_NOTE + f' (1 USD = {c[chr(114) + chr(97) + chr(116) + chr(101)]:g} {c[chr(99) + chr(117) + chr(114)]})')} and are rounded."
@@ -284,7 +284,7 @@ See [2027 exam dates and fees](cfa-dates-fees.html) for every window and deadlin
 
 ## What people with the CFA earn in {N}
 
-The average base salary reported to PayScale by people who list the CFA in {short} is **{sal_local}** a year (about US${usd_sal / 1000:,.0f},000), based on {sal_n} profiles, last updated {sal_date}. That group mixes charterholders with candidates and juniors with seniors, so treat it as a typical figure, not a charterholder's ceiling. Bonuses come on top.
+The average base salary reported to PayScale by people who list the CFA in {short} is **{sal_local}** a year (about US${usd_sal / 1000:,.0f},000), based on {sal_n} profiles, last updated {sal_date} (PayScale has since retired its public salary pages, so the figure can no longer be checked online). That group mixes charterholders with candidates and juniors with seniors, so treat it as a typical figure, not a charterholder's ceiling. Bonuses come on top.
 
 Compare it with [CFA salaries in 19 countries](blog-cfa-salary.html) and [pay by job](blog-cfa-jobs-salaries.html).
 

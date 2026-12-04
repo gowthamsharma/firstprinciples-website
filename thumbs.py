@@ -358,6 +358,8 @@ SPEC = {
                                                label="Level I on exam day: a 135-minute session, an optional 31-minute break, and a second 135-minute session."),
     "blog-cfa-salary-by-level": lambda: bars("United States, median base", [("Level I–II roles", 80, "$64k–80k", SKY), ("Level III roles", 107, "$102k–107k", GOLD), ("Senior charterholder", 119, "$119k+", GREEN)],
                                              note="PayScale, Nov 2026", label="US median base pay by CFA stage: 64,000 to 80,000 dollars in analyst roles, 102,000 to 107,000 in manager roles, 119,000 and more for investment managers."),
+    "blog-cfa-level-3-errata": lambda: checklist("LEVEL III ERRATA, 2027", ["Find the notice for your level", "Check new entries every month", "Rework corrected solutions", "Report an error you find"],
+                                               label="A checklist for the CFA Level III errata: find the notice for your level, check new entries every month, rework corrected solutions, and report an error you find."),
 }
 
 

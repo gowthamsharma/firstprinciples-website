@@ -7,7 +7,7 @@ figure: frontier
 caption: Level III is about building and defending a portfolio; the formulas size the positions and measure the results.
 tags: CFA level 3 formulas, CFA level 3 formula sheet, CFA level III formula sheet, CFA level 3 formulas list, CFA level 3 fixed income formulas, CFA level 3 derivatives formulas, CFA level 3 private wealth formulas, CFA level 3 performance attribution
 group: Tools: formulas, calculator and self-study
-updated: 2026-11-23
+updated: 2026-12-04
 seo_title: CFA Level III formula sheet: core and pathway formulas (2026–2027)
 meta: The complete CFA Level III formula sheet: capital market expectations, asset allocation, futures overlays, currency hedging, fixed income returns, after-tax wealth, attribution and private markets.
 ---
@@ -24,6 +24,7 @@ Reading a list of formulas doesn't make them stick. Recalling them does. So this
 1. **Start with the one idea.** Each topic opens with a short card: the single idea behind the topic, how the other formulas follow from it, a sanity check to catch a wrong answer, and the trap examiners set most often. If you understand the card, you can rebuild a formula you've forgotten.
 2. **Test yourself.** Switch on *Quiz me* below. The formulas are hidden behind their meanings (or the other way round); try to write each one down, then reveal it and mark *Knew it* or *Not yet*.
 3. **Come back to the gaps.** Your marks are saved in this browser. Tick *Only show the ones I'm still learning* and work just those, a few minutes a day, until every topic is complete.
+4. **Check the errata.** If a worked example or formula in the curriculum has been corrected, the correction is listed in CFA Institute's errata notice; see [CFA Level 3 errata](blog-cfa-level-3-errata.html).
 
 [[studymode]]
 
