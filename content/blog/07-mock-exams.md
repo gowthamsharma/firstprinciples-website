@@ -7,6 +7,7 @@ figure: review_loop
 caption: The loop that turns mocks into marks, and the score trend it should produce. Scores are illustrative.
 tags: CFA mock exams, CFA error log, how to review mock exams, CFA practice exams, CFA mock exam score
 group: Strategy: how to tackle the exams
+updated: 2026-12-07
 ---
 Reading builds understanding; practice converts it into marks. Prep providers agree that **full mock exams under timed conditions** are the most valuable hours of the last month.
 
@@ -85,7 +86,7 @@ Only after a gap, and only to check that the lessons stuck. A retake score overs
 
 ### Is there a CFA mock exam PDF?
 
-CFA Institute's official mock exams are taken online in its learning platform, which comes with registration; they are not distributed as PDFs. Mock exam PDFs found online are usually unofficial or out of date, and sharing them breaches copyright. Use the official mocks plus one reputable question bank.
+CFA Institute's official mock exams are taken online in its learning platform, which comes with registration; they are not distributed as PDFs. Mock exam PDFs found online are usually unofficial or out of date, and sharing them breaches copyright. Use the official mocks plus one reputable question bank. The one official PDF worth knowing is CFA Institute's sample Level II item set, which shows the format of a vignette (see our [Level II page](cfa-level-2.html)).
 
 ## Sources
 

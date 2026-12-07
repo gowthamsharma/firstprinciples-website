@@ -7,7 +7,7 @@ caption: The four-step routine for every vignette.
 summary: Level II questions come four to a case study. Read the questions first, read the vignette for the inputs, and never let one hard set eat the time of three easy ones.
 tags: CFA Level 2 item sets, CFA Level 2 vignettes, how to pass CFA Level 2, CFA Level 2 tips, CFA Level 2 case studies
 group: Strategy: how to tackle the exams
-updated: 2026-11-22
+updated: 2026-12-07
 ---
 At Level II every question belongs to a case study (a **vignette**) with four questions. You have about **12 minutes per set**. The skill is not reading faster; it is reading **with a purpose**.
 
@@ -103,6 +103,10 @@ The material is deeper, especially valuation and financial reporting, and each c
 Practise whole item sets under time, not single questions. Aim for about 12 minutes a set (264 minutes for 22 sets), and review why each wrong option was tempting.
 
 
+### Where can I find CFA Level 2 sample questions?
+
+Start with CFA Institute's own sample Level II item set (a PDF with one ethics vignette, its questions and the solutions), then move to the practice questions and mock exams in the Learning Ecosystem once you are registered. Our [Level II page](cfa-level-2.html) explains what each source covers.
+
 ### How long should one item set take?
 
 About 12 minutes, three per question. Long calculation sets may take 15; make up the time on shorter conceptual sets such as ethics.
@@ -114,3 +118,4 @@ Usually, yes. Each set focuses on one topic area, though a case may use tools fr
 ## Sources
 
 - [CFA Institute: Level II exam](https://www.cfainstitute.org/programs/cfa/exam/level-ii)
+- [CFA Institute: sample Level II item-set questions (PDF)](https://www.cfainstitute.org/sites/default/files/-/media/documents/support/programs/cfa/sample-level-II-itemset-questions.pdf)
