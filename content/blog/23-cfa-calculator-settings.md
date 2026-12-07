@@ -7,7 +7,9 @@ figure: calc_keys
 caption: The three BA II Plus settings worth making on day one, and checking again on exam morning.
 tags: CFA calculator, CFA calculator settings, BA II Plus CFA, BA II Plus settings, HP 12C CFA, CFA approved calculator, BA II Plus AOS, CFA calculator allowed
 group: Tools: formulas, calculator and self-study
-updated: 2026-11-22
+updated: 2026-12-07
+seo_title: CFA exam calculator: which calculators are allowed, and the BA II Plus settings
+meta: Which calculator is allowed in the CFA exam: the BA II Plus and HP 12C models in CFA Institute's policy, what happens with any other, and the settings to make.
 ---
 Your calculator is the one tool you take into the exam room, and it can cost you marks quietly. A wrong setting gives a confident wrong answer. Set it up once, practise with it every day, and you will not think about it on exam day.
 
@@ -19,9 +21,9 @@ Your calculator is the one tool you take into the exam room, and it can cost you
 Only two families are permitted:
 
 - **Texas Instruments BA II Plus**, including the BA II Plus Professional;
-- **Hewlett Packard 12C**, including the 12C Platinum and anniversary editions.
+- **Hewlett Packard 12C**, including the 12C Platinum, the Platinum 25th anniversary edition, the 30th anniversary edition and the 12C Prestige.
 
-Any other model is confiscated. Most candidates choose the BA II Plus for its simpler worksheets; the HP 12C uses reverse Polish notation, which some people prefer.
+The test centre does not lend calculators, and you may not share one with another candidate. Your calculator is inspected before the exam starts, and using or even having any other model in the exam voids your results, even if the proctors did not spot it beforehand. Calculator covers, keystroke cards and loose batteries are allowed in the testing room; the instruction manual is not. Most candidates choose the BA II Plus for its simpler worksheets; the HP 12C uses reverse Polish notation, which some people prefer.
 
 ## BA II Plus: the three settings to make
 
@@ -98,7 +100,11 @@ Our [BA II Plus calculator guide](blog-ba-ii-plus-calculator-guide.html) has an 
 
 ### What calculator is allowed in the CFA exam?
 
-Only the Texas Instruments BA II Plus (including the Professional) and the Hewlett Packard 12C (including the Platinum and anniversary editions).
+Only the Texas Instruments BA II Plus (including the Professional) and the Hewlett Packard 12C (including the Platinum, the anniversary editions and the Prestige). These are the only two models in CFA Institute's calculator policy, and the rule is the same at Level I, Level II and Level III.
+
+### Does the CFA exam have an on-screen calculator?
+
+Plan on your own approved calculator for every calculation. CFA Institute's calculator policy tells candidates to bring an approved model on exam day and says the test centre will not lend one, so practise every question on the calculator you will take in.
 
 ### Should I use the BA II Plus or the HP 12C?
 
@@ -106,7 +112,7 @@ Most candidates use the BA II Plus because its worksheets for time value, cash f
 
 ### Can I bring two calculators?
 
-Yes, a spare approved calculator is allowed. Check the current calculator policy before exam day.
+CFA Institute's personal belongings policy lists an approved calculator, calculator cases, keystroke cards and loose batteries among the items allowed on your desk, and it does not set a number. Spare batteries are the simplest safeguard; if you want to bring a second calculator, check the current policy before exam day.
 
 
 ### How do I reset the BA II Plus to factory settings?
@@ -120,3 +126,5 @@ Only if you want its extra functions (such as NFV, modified duration and payback
 ## Sources
 
 - [CFA Institute: CFA Program policies (calculator policy)](https://www.cfainstitute.org/programs/cfa-program/policies)
+- [CFA Institute: CFA exam calculator policy (updated 12 January 2026)](https://www.cfainstitute.org/about/governance/policies/cfa-calculator-policy)
+- [CFA Institute: personal belongings policy](https://www.cfainstitute.org/about/governance/policies/cfa-personal-belongings-policy)

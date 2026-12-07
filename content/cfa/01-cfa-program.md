@@ -6,7 +6,7 @@ summary: What the CFA Program is, how the three levels fit together, what it cos
 tags: what is the CFA charter, CFA program explained, CFA levels, CFA requirements, CFA work experience, is CFA worth it, what is CFA course, CFA course details, about CFA course, what is the CFA exam, CFA course duration, CFA course fees
 seo_title: What is the CFA course? Levels, duration, fees and eligibility
 meta: What the CFA course is: three exams, what each level tests, how long it takes, what it costs in 2027 and who can register for the charter.
-updated: 2026-12-04
+updated: 2026-12-07
 ---
 The CFA® Program is a three-exam, self-study qualification run by CFA Institute. Each level builds on the one before: Level I teaches the tools, Level II applies them to valuation, and Level III uses everything to manage a portfolio for a real client. Passing all three is necessary for the charter, but it is not sufficient on its own (see the last section).
 
@@ -42,7 +42,7 @@ Registering early saves USD 350 at every level. The full timetable with deadline
 
 ## A rule that changes in 2027
 
-From the **February 2027** exam cycle, CFA Institute is ending the paid deferral option. If you do not sit your booked exam, you forfeit the registration fee and must register again, at the standard rate, for a later window. Choose your window carefully.
+From the **February 2027** exam cycle, CFA Institute is ending the paid deferral option. If you do not sit your booked exam, you forfeit the registration fee and must register again for a later window, at whichever registration fee then applies. Choose your window carefully.
 
 ## Practical Skills Modules
 

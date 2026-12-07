@@ -202,3 +202,75 @@ def learn_20261204_c():
         s.rect(x0, y + 20, X(b) - x0, 17, TEAL, 0.85, t=0.3 + 0.12 * i, cls="gx")
         s.text(f"{b:.1f}", X(b) + 6, y + 33, 12, INK, t=0.6 + 0.12 * i)
     return s.svg()
+
+
+def learn_20261207_a():
+    s = S(680, 300, "Annualised information ratio net of costs, July 2018 to September 2026, 5% turnover cap: against the cap-weighted "
+                    "sector benchmark, reinforcement-learning agent 0.692 and mean-variance optimiser 0.204; against SPY, 0.587 and 0.078; "
+                    "against the equal-weighted sector benchmark, 0.686 and minus 0.098")
+    rows = [("Cap-weighted sector benchmark", 0.692, 0.204), ("SPY total return", 0.587, 0.078),
+            ("Equal-weighted sector benchmark", 0.686, -0.098)]
+    x0, x1 = 250, 600
+    X = lambda v: x0 + (x1 - x0) * (v + 0.2) / 1.0
+    s.text("Information ratio, net of costs (annualised)", x0, 24, 13, DIM, italic=True, cls="")
+    s.rect(x0, 34, 14, 10, TEAL, 0.85, cls="f"); s.text("reinforcement-learning agent", x0 + 20, 44, 12, SOFT, cls="")
+    s.rect(x0 + 200, 34, 14, 10, DIM, 0.85, cls="f"); s.text("mean-variance optimiser", x0 + 220, 44, 12, SOFT, cls="")
+    s.line([(X(0), 58), (X(0), 262)], SOFT, 1.2, cls="f", opacity=0.7)
+    for v in (-0.2, 0, 0.2, 0.4, 0.6, 0.8):
+        s.text(f"{v:.1f}".replace("-", "−"), X(v), 282, 11, DIM, "middle", cls="")
+    for i, (lab, a, b) in enumerate(rows):
+        y = 66 + i * 64
+        s.text(lab, x0 - 10, y + 22, 13, SOFT, "end", t=0.1 * i)
+        for k, (v, col) in enumerate(((a, TEAL), (b, DIM))):
+            lo, hi = sorted((X(0), X(v)))
+            yy = y + k * 21
+            s.rect(lo, yy, max(hi - lo, 1.5), 18, col, 0.85, t=0.2 + 0.12 * i + 0.06 * k, cls="gx")
+            lx = X(v) + 6 if v >= 0 else X(0) + 6
+            s.text(f"{v:.3f}" if v >= 0 else f"−{abs(v):.3f}", lx, yy + 14, 12, INK, t=0.5 + 0.12 * i)
+    return s.svg()
+
+
+def learn_20261207_b():
+    s = S(680, 330, "Annualised realised volatility of minimum-variance portfolios of the 1,000 largest US stocks, 2000 to 2025, "
+                    "by how the covariance network was trained, for long-short and long-only portfolios: trained without "
+                    "constraints 8.16% and 10.45%; trained long-only 9.31% and 10.50%; long-only then fine-tuned with up to 5% "
+                    "short exposure 8.74% and 10.55%; linear shrinkage, no network, 9.79% and 11.54%")
+    rows = [("Trained without constraints", 8.16, 10.45), ("Trained long-only", 9.31, 10.50),
+            ("Long-only, then 5% short allowed", 8.74, 10.55), ("Linear shrinkage (no network)", 9.79, 11.54)]
+    x0, x1 = 250, 590
+    X = lambda v: x0 + (x1 - x0) * v / 13
+    s.text("Realised volatility, % a year (lower is better)", x0, 24, 13, DIM, italic=True, cls="")
+    s.rect(x0, 34, 14, 10, BLUE, 0.85, cls="f"); s.text("long-short portfolio", x0 + 20, 44, 12, SOFT, cls="")
+    s.rect(x0 + 160, 34, 14, 10, TEAL, 0.85, cls="f"); s.text("long-only portfolio", x0 + 180, 44, 12, SOFT, cls="")
+    for i, (lab, a, b) in enumerate(rows):
+        y = 64 + i * 64
+        s.text(lab, x0 - 10, y + 22, 13, SOFT, "end", t=0.1 * i)
+        for k, (v, col) in enumerate(((a, BLUE), (b, TEAL))):
+            yy = y + k * 21
+            s.rect(x0, yy, X(v) - x0, 18, col, 0.85, t=0.2 + 0.12 * i + 0.06 * k, cls="gx")
+            s.text(f"{v:.2f}%", X(v) + 6, yy + 14, 12, INK, t=0.5 + 0.12 * i)
+    s.text("Equal weighting: 19.29% in both cases (not drawn)", x0, 318, 11, DIM, italic=True, cls="")
+    return s.svg()
+
+
+def learn_20261207_c():
+    s = S(680, 380, "Seven-asset portfolios, January 1990 to April 2026, net of costs: US equities compound growth 11.07% a year, "
+                    "maximum drawdown 50.95%, Sharpe 0.79; seven assets equal weight 6.01%, 24.49%, 0.93; regime model with "
+                    "anchored labels, low growth setting 5.94%, 7.26%, 1.25; medium 8.10%, 29.40%, 0.87; high 7.74%, 35.62%, 0.73")
+    rows = [("US equities, buy and hold", 11.07, 50.95, "Sharpe 0.79"), ("Seven assets, equal weight", 6.01, 24.49, "Sharpe 0.93"),
+            ("Regime model, low growth", 5.94, 7.26, "Sharpe 1.25"), ("Regime model, medium growth", 8.10, 29.40, "Sharpe 0.87"),
+            ("Regime model, high growth", 7.74, 35.62, "Sharpe 0.73")]
+    x0, x1 = 240, 540
+    X = lambda v: x0 + (x1 - x0) * v / 55
+    s.text("Per cent, January 1990 to April 2026", x0, 24, 13, DIM, italic=True, cls="")
+    s.rect(x0, 34, 14, 10, BLUE, 0.85, cls="f"); s.text("compound growth a year", x0 + 20, 44, 12, SOFT, cls="")
+    s.rect(x0 + 175, 34, 14, 10, RED, 0.85, cls="f"); s.text("maximum drawdown", x0 + 195, 44, 12, SOFT, cls="")
+    for i, (lab, g, d, side) in enumerate(rows):
+        y = 64 + i * 62
+        s.text(lab, x0 - 10, y + 22, 13, SOFT, "end", t=0.1 * i)
+        for k, (v, col) in enumerate(((g, BLUE), (d, RED))):
+            yy = y + k * 21
+            s.rect(x0, yy, X(v) - x0, 18, col, 0.85, t=0.2 + 0.12 * i + 0.06 * k, cls="gx")
+            s.text(f"{v:.2f}%", X(v) + 6, yy + 14, 12, INK, t=0.5 + 0.12 * i)
+        s.text(side, 668, y + 22, 12, DIM, "end", t=0.6 + 0.12 * i)
+    return s.svg()

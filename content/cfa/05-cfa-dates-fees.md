@@ -4,7 +4,7 @@ slug: cfa-dates-fees
 order: 5
 summary: Every CFA exam date for 2027, level by level, with each window's registration opening, early and final deadlines, scheduling and rescheduling deadlines, the fees, and which windows you can still book.
 tags: CFA exam dates 2027, CFA level 1 exam dates 2027, CFA level 2 exam dates 2027, CFA level 3 exam dates 2027, CFA level 1 2027, CFA exam registration, CFA registration deadline, CFA exam fees 2027, CFA level 1 fees, CFA exam cost, CFA exam dates 2026
-updated: 2026-12-04
+updated: 2026-12-07
 seo_title: CFA exam dates 2027 for Level I, II and III: deadlines and fees
 meta: All CFA exam dates for 2027 by level: Level I in Feb, May, Aug and Nov; Level II in May, Aug and Nov; Level III in Feb and Aug. Registration deadlines and fees.
 ---
@@ -118,7 +118,7 @@ Each level can be attempted at most six times in total.
 
 ## The deferral rule from February 2027
 
-For exams from **February 2027**, the paid deferral option ends. If you miss your exam you forfeit the fee and register again, at the standard rate, for a later window. Emergency deferrals still exist for genuine emergencies, but pregnancy alone no longer qualifies (CFA Institute offers accommodations instead). CFA Institute's stated reason: candidates who defer pass at much lower rates than first-time takers (for example 29% against 50% at Level I in August 2025).
+For exams from **February 2027**, the paid deferral option ends. If you miss your exam you forfeit the fee and register again for a later window, at whichever registration fee then applies (early or standard). Emergency deferrals still exist for genuine emergencies, but pregnancy alone no longer qualifies (CFA Institute offers accommodations instead). CFA Institute's stated reason: candidates who defer pass at much lower rates than first-time takers (for example 29% against 50% at Level I in August 2025).
 
 ## When the 2027 results come out
 

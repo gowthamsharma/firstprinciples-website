@@ -7,7 +7,7 @@ figure: pacing
 caption: Pacing a 90-question session: 30 questions every 45 minutes. A slow start (red) forces a rush at the end.
 tags: how to pass CFA Level 1, CFA Level 1 tips, CFA Level 1 strategy, CFA Level 1 time management, CFA Level 1 calculator
 group: Strategy: how to tackle the exams
-updated: 2026-11-22
+updated: 2026-12-07
 ---
 Level I is a test of **breadth under time pressure**: 180 standalone questions, about 90 seconds each, across ten topics. Most candidates who fail know enough. What lets them down is uneven coverage or slow, careless answering.
 
@@ -90,7 +90,7 @@ About 90 seconds each. In practice, many conceptual questions take 45 seconds, w
 
 ### Which calculator should I use?
 
-Only the approved models are allowed: the BA II Plus family or the HP 12C family. Pick one early and use it for every practice question, so the keystrokes become automatic.
+Only the approved models are allowed: the BA II Plus family or the HP 12C family (the full list is in our [CFA exam calculator guide](blog-cfa-calculator-settings.html)). Pick one early and use it for every practice question, so the keystrokes become automatic.
 
 ## Sources
 

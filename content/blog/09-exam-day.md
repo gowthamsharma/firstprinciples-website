@@ -9,7 +9,7 @@ tags: CFA exam day, what to bring to CFA exam, CFA exam rules, CFA test centre, 
 group: Strategy: how to tackle the exams
 seo_title: CFA exam day checklist: what to bring and what to expect
 meta: Your CFA exam day checklist: passport, approved calculator, what you can bring into the test centre, arrival times, breaks and security.
-updated: 2026-11-30
+updated: 2026-12-07
 ---
 The CFA exams are computer-based and taken at test centres. Nothing on the day should be a surprise.
 
@@ -78,7 +78,7 @@ A valid international travel passport in most countries, with a name that matche
 
 ### Can I bring my own calculator?
 
-Yes, if it is an approved model. Bring a spare or fresh batteries, and clear its memory if asked. Unapproved calculators are confiscated.
+Yes, and you must: the test centre does not lend calculators. Only the BA II Plus and HP 12C families are allowed, and having any other model in the exam voids your results. Bring fresh or loose batteries and clear its memory if asked. The full list of approved models is in our [CFA exam calculator guide](blog-cfa-calculator-settings.html).
 
 ### Is there a break during the exam?
 
