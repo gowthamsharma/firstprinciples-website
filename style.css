@@ -1996,3 +1996,21 @@ aside.outline summary { background: transparent !important; }
 .yt figcaption { margin-top: .6rem; color: var(--muted); font-size: .95rem; }
 @media (max-width: 760px) { .yt-row { grid-template-columns: 1fr; } }
 .yt-play { display: flex; flex-direction: column; justify-content: flex-start; align-items: flex-start; }
+/* v7 journal pages (9 Dec 2026): each run of text between headings, figures and tables is set in
+   one, two or three columns depending on its length (build_site.journalize), in a smaller serif. */
+article.post.journal { max-width: 70rem; }
+article.post.journal .body { max-width: none; padding-top: 1.4rem; }
+article.post.journal .body p, article.post.journal .body li, article.post.journal .body blockquote { font-size: .98rem !important; line-height: 1.55 !important; }
+article.post.journal .body p { margin: 0 0 .8em; hyphens: auto; -webkit-hyphens: auto; }
+article.post.journal .body > p:first-child { font-size: 1.12rem !important; max-width: 46rem; margin-bottom: 1.4rem; }
+article.post.journal .body h2 { font-size: 1.35rem; margin: 2rem 0 .8rem; padding-top: 1.2rem; }
+article.post.journal .body h3 { font-size: 1.02rem; margin: 0 0 .4rem; break-after: avoid; }
+article.post.journal .jc { column-gap: 2.4rem; column-rule: 1px solid var(--line); margin-bottom: .6rem; }
+article.post.journal .jc1 { max-width: 46rem; }
+article.post.journal .jc2 { column-count: 2; max-width: 56rem; }
+article.post.journal .jc3 { column-count: 3; }
+article.post.journal .jc li, article.post.journal .jc blockquote { break-inside: avoid; }
+article.post.journal .jc ul, article.post.journal .jc ol { margin: 0 0 .8em; }
+article.post.journal .jc > :last-child { margin-bottom: 0; }
+@media (max-width: 1000px) { article.post.journal .jc3 { column-count: 2; } }
+@media (max-width: 680px) { article.post.journal .jc2, article.post.journal .jc3 { column-count: 1; } article.post.journal .body p, article.post.journal .body li { font-size: 1.02rem !important; } }

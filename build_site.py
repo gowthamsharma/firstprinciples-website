@@ -499,7 +499,7 @@ def page(path, title, desc, main, active="", extra_head="", image="intro-poster.
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&amp;family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap">
-<link rel="stylesheet" href="style.css?v=38">
+<link rel="stylesheet" href="style.css?v=39">
 <script>try{{var fpm=JSON.parse(localStorage.getItem("fp-member")||"null");if(fpm&&fpm.e)document.documentElement.classList.add("fp-member")}}catch(e){{}}</script>
 {extra_head}
 {('<meta name="fp-clarity" content="' + CLARITY_ID + '">') if CLARITY_ID else ""}
@@ -764,6 +764,61 @@ def service_ld(p):
     return '<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False) + "</script>"
 
 
+
+from html.parser import HTMLParser as _HP
+_FLOW = {"p", "ul", "ol", "h3", "blockquote", "dl"}
+def _top_blocks(html):
+    """Split rendered article HTML into its top-level elements (start, end offsets, tag)."""
+    class P(_HP):
+        def __init__(s):
+            super().__init__(convert_charrefs=False); s.depth = 0; s.blocks = []; s.cur = None
+        def _off(s):
+            line, col = s.getpos(); return lines_start[line - 1] + col
+        def handle_starttag(s, tag, attrs):
+            if tag in ("br", "img", "hr", "input", "meta", "link", "source", "wbr", "col", "area", "base", "embed", "param", "track"):
+                if s.depth == 0: s.blocks.append([s._off(), None, tag])
+                return
+            if s.depth == 0: s.cur = [s._off(), None, tag]
+            s.depth += 1
+        def handle_startendtag(s, tag, attrs):
+            if s.depth == 0: s.blocks.append([s._off(), None, tag])
+        def handle_endtag(s, tag):
+            if tag in ("br", "img", "hr", "input"): return
+            s.depth -= 1
+            if s.depth == 0 and s.cur:
+                end = html.find(">", s._off()) + 1; s.cur[1] = end; s.blocks.append(s.cur); s.cur = None
+    lines_start = [0]
+    for ln in html.split("\n")[:-1]: lines_start.append(lines_start[-1] + len(ln) + 1)
+    p = P(); p.feed(html); p.close()
+    out = []
+    for b in p.blocks:
+        if b[1] is None: b[1] = html.find(">", b[0]) + 1
+        out.append(tuple(b))
+    return out
+
+def journalize(html):
+    """Group runs of paragraphs and lists into column blocks sized by their length."""
+    blocks = _top_blocks(html)
+    if not blocks: return html
+    res, run, pos = [], [], 0
+    def flush():
+        if not run: return
+        chunk = "".join(html[a:b] for a, b, _ in run)
+        n = len(re.sub(r"<[^>]+>", "", chunk))
+        cols = 1 if n < 300 else (2 if n < 700 else 3)
+        res.append(f'<div class="jc jc{cols}">{chunk}</div>')
+        run.clear()
+    first = True
+    for a, b, tag in blocks:
+        if first and tag == "p":
+            res.append(html[a:b]); first = False; continue
+        first = False
+        if tag in _FLOW: run.append((a, b, tag))
+        else:
+            flush(); res.append(html[a:b])
+    flush()
+    return "\n".join(res)
+
 def promo(kind):
     return ""  # Nov 2026: no promotional boxes at the end of articles
     t, x, h, b = PROMO[kind]
@@ -790,7 +845,8 @@ def article(p, back, cat, eyebrow, pager="", keep="", suffix="First Principles",
         head_extra += gate_head()
         extra_ld += '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@type": "WebPage", "url": url, "isAccessibleForFree": False,
                      "hasPart": {"@type": "WebPageElement", "isAccessibleForFree": False, "cssSelector": ".gated .body"}}) + "</script>"
-    inner = f'<article class="post{" gated" if gated else ""}"><div class="body">{render_md(p)}</div>{gate}{extra}{promo(kind) if not extra else ""}{chips}{cred}{pager}</article>'
+    journal = (not side) and (not gated) and ("practice-questions" not in str(p.get("slug", "")))
+    inner = f'<article class="post{" gated" if gated else ""}{" journal" if journal else ""}"><div class="body">{journalize(render_md(p)) if journal else render_md(p)}</div>{gate}{extra}{promo(kind) if not extra else ""}{chips}{cred}{pager}</article>'
     if p.get("layout") == "calc":
         dock = ('<aside id="ba2dock" aria-label="Calculator"><button type="button" class="dock-toggle" aria-expanded="false">Calculator</button>'
                 '<div class="ba2-host"></div><p class="dock-note">Click the keys or type on your keyboard. Every grey box on this page plays its keystrokes here. '
