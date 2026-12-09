@@ -1978,3 +1978,7 @@ aside.outline details { background: transparent !important; border: 0 !important
 aside.outline summary { background: transparent !important; }
 /* v6: on phones the hero video sits behind the text, so dim it for legibility */
 @media (max-width: 760px) { .hero video { opacity: .28 !important; } }
+/* home: the three-step method list in "What first-principles thinking is" */
+.fp-how { margin: .2rem 0 0; padding-left: 1.3rem; }
+.fp-how li { font-size: 1.1rem; margin: .35rem 0; }
+#thinking .split, #thinking.s5 .split { align-items: start; }

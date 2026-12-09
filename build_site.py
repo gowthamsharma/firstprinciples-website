@@ -499,7 +499,7 @@ def page(path, title, desc, main, active="", extra_head="", image="intro-poster.
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&amp;family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap">
-<link rel="stylesheet" href="style.css?v=35">
+<link rel="stylesheet" href="style.css?v=36">
 <script>try{{var fpm=JSON.parse(localStorage.getItem("fp-member")||"null");if(fpm&&fpm.e)document.documentElement.classList.add("fp-member")}}catch(e){{}}</script>
 {extra_head}
 {('<meta name="fp-clarity" content="' + CLARITY_ID + '">') if CLARITY_ID else ""}
@@ -1418,16 +1418,20 @@ def home(cfa, blog, pre):
 
 {library.section()}
 
-<section class="s5 asked-s"><div class="wrap">
-  <h2>Most asked questions</h2>
-  <div class="asked">
-    <a href="blog-ready-for-cfa-level-1.html"><b>Are you ready for Level I?</b><span>A short self-check with instant marking, by topic.</span></a>
-    <a href="blog-cfa-any-background.html"><b>CFA from any background</b><span>What to learn first if you did not study finance.</span></a>
-    <a href="blog-ba-ii-plus-calculator-guide.html"><b>BA II Plus calculator guide</b><span>Every key on a calculator you can press in your browser.</span></a>
-    <a href="blog-cfa-salary.html"><b>CFA salary by country</b><span>What charterholders earn in 19 countries.</span></a>
-    <a href="blog-cfa-total-cost.html"><b>Total cost of the CFA</b><span>Fees, materials and the hours behind them.</span></a>
-    <a href="cfa-by-country.html"><b>The CFA in your country</b><span>Test centres, fees and employers in 12 countries.</span></a>
+<section class="s5" id="thinking"><div class="wrap split">
+  <div>
+    <h2>What first-principles thinking is</h2>
+    <p>A first principle is a fact that does not rest on any other fact you are using. Aristotle described it as the first basis from which a thing is known. Thinking from first principles means taking a problem apart until only such facts remain, and then building the answer back up from them, instead of starting from a rule you were told or from what everyone usually does.</p>
+    <p>Most of the CFA Program rests on three such facts: money today is worth more than the same money later; assets equal liabilities plus equity; and two sets of identical cash flows must have the same price. Discounting, the financial statements, bond pricing, forwards, swaps and immunisation can all be rebuilt from them.</p>
+    <p>Put-call parity is a good example. A call option plus a risk-free bond that pays the strike price at expiry pays exactly what the share plus a put pays, in every outcome (for European options on a share with no dividends). Identical cash flows must have the same price, so the two cost the same today. A candidate who has seen this can rebuild the formula in a minute when memory fails in the exam room.</p>
+    <p>The method used in every lesson follows the same order.</p>
+    <ol class="fp-how">
+      <li>Write down what is asked and what is known.</li>
+      <li>For each rule involved, ask why it is true until the answer is one of the base facts.</li>
+      <li>Rebuild the result from those facts, one step at a time, and check it with a number.</li>
+    </ol>
   </div>
+  <figure class="figure" style="margin:0"><div class="stage" style="background:transparent">{stack}</div><figcaption>Three facts at the base carry the tools of Level I, the valuation of Level II and the portfolio decisions of Level III.</figcaption></figure>
 </div></section>
 
 <section class="s5" id="why"><div class="wrap split">
@@ -1437,18 +1441,6 @@ def home(cfa, blog, pre):
     <p>The lessons on this site work in three stages. A topic is first reduced to the ideas it rests on. It is then rebuilt with a diagram, one step at a time, checking that each step follows from the last. Finally it is tested with questions written in the style of the exam.</p>
   </div>
   <figure class="figure" style="margin:0" data-par><div class="stage">{figures.forgetting()}</div><figcaption>What you still know over the months between exams. The red line is relearned before each level; the blue line is built on.</figcaption></figure>
-</div></section>
-
-<section class="s5"><div class="wrap">
-  <h2>Start with the foundations</h2>
-  <p class="sub">Two courses cover the accounting and economics that all three levels assume.</p>
-  <div class="ccards">{course_card("Financial Statement Analysis", pre)}{course_card("Economics", pre)}</div>
-  <ul class="alsos">
-    <li><a href="cfa-level-1-practice-questions.html">Level I exam-like questions</a></li>
-    <li><a href="cfa-program.html">The three CFA levels</a></li>
-    <li><a href="blog.html">Blog</a></li>
-    <li><a href="cfa-tutor.html">1-to-1 sessions</a></li>
-  </ul>
 </div></section>
 
 <section class="s5 mist" id="about"><div class="wrap">
