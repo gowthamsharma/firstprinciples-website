@@ -92,7 +92,7 @@ CFA Institute recommends about 300 hours of study per level, and most people who
 | Formula load | About 200 | About 250, including Level I | About 120–150 |
 | Main skill | Recall and apply | Analyse a case | Recommend and justify |
 
-Our formula sheets for [Level I](blog-cfa-level-1-formula-sheet.html), [Level II](blog-cfa-level-2-formula-sheet.html) and [Level III](blog-cfa-level-3-formula-sheet.html) show how the toolkit grows.
+My formula sheets for [Level I](blog-cfa-level-1-formula-sheet.html), [Level II](blog-cfa-level-2-formula-sheet.html) and [Level III](blog-cfa-level-3-formula-sheet.html) show how the toolkit grows.
 
 ## Gaps between levels
 

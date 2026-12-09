@@ -66,7 +66,7 @@ Most candidates take two to four years to pass all three levels, then complete t
 
 ### Do I need a finance degree?
 
-No. You need a bachelor's degree, to be close to finishing one, or enough combined study and work experience; the exact cut-offs, including the 23-month rule for students and the 4,000-hour route, are in our guide to [CFA requirements and eligibility](blog-cfa-requirements.html). Candidates come from engineering, science and many other fields.
+No. You need a bachelor's degree, to be close to finishing one, or enough combined study and work experience; the exact cut-offs, including the 23-month rule for students and the 4,000-hour route, are in my guide to [CFA requirements and eligibility](blog-cfa-requirements.html). Candidates come from engineering, science and many other fields.
 
 ### Is the CFA charter worth it?
 

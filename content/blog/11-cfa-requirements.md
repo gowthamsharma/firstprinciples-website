@@ -24,7 +24,7 @@ You qualify for the exams through one of three routes:
 - **Still studying.** Undergraduates can register as long as their Level I window falls within 23 months of their graduation month. Level II then requires you to be within 11 months of graduating, and Level III requires the degree to be finished.
 - **Work and education combined.** No degree at all? You qualify with 4,000 hours of professional work, higher education, or a mix of both, built up over at least three consecutive years by the time you register.
 
-There is no minimum grade, no entrance test, and no requirement to have studied finance. Engineers, scientists and lawyers sit the exams every year; our guides for [engineers](blog-cfa-for-engineers.html) and for [any other background](blog-cfa-any-background.html) explain what to expect.
+There is no minimum grade, no entrance test, and no requirement to have studied finance. Engineers, scientists and lawyers sit the exams every year; my guides for [engineers](blog-cfa-for-engineers.html) and for [any other background](blog-cfa-any-background.html) explain what to expect.
 
 ## CFA eligibility criteria by level
 
@@ -50,7 +50,7 @@ A worked example. Priya is in the second year of a three-year degree in Mumbai a
 
 ## Limits on attempts
 
-You can take each level at most six times. You can sit the CFA exam at most twice in a calendar year, and never in consecutive windows or in windows less than six months apart. In practice a failed attempt costs you at least half a year; our page on [what to do after failing Level I](blog-failed-cfa-level-1.html) works through the options window by window.
+You can take each level at most six times. You can sit the CFA exam at most twice in a calendar year, and never in consecutive windows or in windows less than six months apart. In practice a failed attempt costs you at least half a year; my page on [what to do after failing Level I](blog-failed-cfa-level-1.html) works through the options window by window.
 
 ## Requirements for the charter itself
 

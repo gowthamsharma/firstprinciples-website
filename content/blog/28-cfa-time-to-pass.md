@@ -3,7 +3,7 @@ title: How long it really takes to pass all three CFA levels
 slug: blog-cfa-time-to-pass
 order: 28
 top: 5
-summary: We modelled 100,000 candidates through the real exam calendar and retake rules. At average pass rates, half finish all three exams within three years; well-prepared candidates usually finish in 18 months to two years.
+summary: I modelled 100,000 candidates through the real exam calendar and retake rules. At average pass rates, half finish all three exams within three years; well-prepared candidates usually finish in 18 months to two years.
 figure: time_to_pass
 caption: Share of candidates who have passed Level III within one to four years of their first Level I exam, for three levels of preparation. Simulation by First Principles using the 2026–27 exam windows and the six-month retake rule.
 tags: how long to pass CFA, CFA time to complete, how many attempts to pass CFA, CFA timeline, how many years to become a CFA charterholder, average time to complete CFA, CFA in 2 years, CFA level 1 study hours, how many hours to study for CFA

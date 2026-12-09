@@ -88,7 +88,7 @@ Most calculator errors in exams come from leftover values, not wrong formulas. T
 
 The BA II Plus has more than a dozen worksheets, and most of them never appear in a CFA question. This guide keeps only what the exams use: time value of money, amortisation, bond pricing, NPV and IRR, interest conversion, memory, and a little statistics and probability. Each example below shows the formula first, then a picture of the cash flows, then the keys. Press Play and watch each key light up on the calculator.
 
-What we left out, and why:
+What I left out, and why:
 
 - **Regression, correlation and beta (the LIN worksheet).** Level I does teach simple linear regression, but questions give you the regression output or the summary figures, not twenty pairs of raw data to type in. If you do get a handful of numbers, the formula is quicker than the worksheet.
 - **The BOND worksheet.** It works from calendar dates. CFA questions give you periods and fractions of a period instead, and the TVM keys plus one multiplication handle those (see *Bonds between coupon dates* below).
@@ -315,7 +315,7 @@ Both are permitted in the CFA exams, along with the HP 12C family. Everything on
 
 ### Is there an online BA II Plus calculator I can practise with?
 
-Yes, this page. The calculator here is our own replica of the BA II Plus key layout and logic, built for learning. It runs in your browser on desktop and mobile, with no download. For the exam itself you need a physical approved calculator.
+Yes, this page. The calculator here is my own replica of the BA II Plus key layout and logic, built for learning. It runs in your browser on desktop and mobile, with no download. For the exam itself you need a physical approved calculator.
 
 ### What are the best BA II Plus settings for the CFA exam?
 

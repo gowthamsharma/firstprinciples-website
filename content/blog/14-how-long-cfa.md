@@ -56,7 +56,7 @@ To use the charter you also need 4,000 hours of relevant work over at least 36 m
 
 ## What usually happens, not just what is possible
 
-We simulated 100,000 candidates through the exam windows and retake rules. With pass chances like the recent averages, about half finish all three exams within three years of their first Level I attempt, and fewer than one in ten pass all three first time. Well-prepared candidates typically finish in 18 months to two years. See [how long it really takes to pass](blog-cfa-time-to-pass.html) for the full model.
+I simulated 100,000 candidates through the exam windows and retake rules. With pass chances like the recent averages, about half finish all three exams within three years of their first Level I attempt, and fewer than one in ten pass all three first time. Well-prepared candidates typically finish in 18 months to two years. See [how long it really takes to pass](blog-cfa-time-to-pass.html) for the full model.
 
 ## Questions people ask
 
@@ -70,7 +70,7 @@ About a year at the very least (February, August, February), and more realistica
 
 ### Do I need work experience to finish the CFA?
 
-Yes, for the charter but not for the exams: 4,000 hours over at least 36 months, which you can build before, during or after the three levels. That rule, not the exams, often decides when you can use the letters. Details are in our guide to [CFA requirements](blog-cfa-requirements.html).
+Yes, for the charter but not for the exams: 4,000 hours over at least 36 months, which you can build before, during or after the three levels. That rule, not the exams, often decides when you can use the letters. Details are in my guide to [CFA requirements](blog-cfa-requirements.html).
 
 ### How long is the CFA valid?
 

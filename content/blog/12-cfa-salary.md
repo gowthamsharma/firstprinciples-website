@@ -137,7 +137,7 @@ About €76,000 base on average among people who list the CFA, mostly in Frankfu
 
 ### What is the salary after CFA Level 3?
 
-It depends on your role and experience more than on the exam. Passing Level III and receiving the charter (which also needs 4,000 hours of relevant experience) opens senior investment roles; the pay comes from those roles. Our guide to [CFA salary by level](blog-cfa-salary-by-level.html) sets out what candidates at each level and new charterholders typically earn.
+It depends on your role and experience more than on the exam. Passing Level III and receiving the charter (which also needs 4,000 hours of relevant experience) opens senior investment roles; the pay comes from those roles. My guide to [CFA salary by level](blog-cfa-salary-by-level.html) sets out what candidates at each level and new charterholders typically earn.
 
 ### Is the CFA worth it for the salary alone?
 

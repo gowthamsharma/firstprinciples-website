@@ -11,7 +11,7 @@ updated: 2026-12-01
 seo_title: CFA result date November 2026 and 2027: when Level 1, 2 and 3 results come out
 meta: CFA November 2026 results: Level 1 on 12 January 2027, Level 2 on 14 January. Every 2026 release date and the expected 2027 dates by level.
 ---
-CFA Institute emails results five to nine weeks after an exam window closes. Within that range, the order is always the same: Level I first, Level II a few days to a week later, and Level III last, because its written answers are graded by hand. This page lists the actual dates for every 2026 window and what to expect next. For what the result email and score report contain, see our guide to [CFA exam results](blog-cfa-results.html).
+CFA Institute emails results five to nine weeks after an exam window closes. Within that range, the order is always the same: Level I first, Level II a few days to a week later, and Level III last, because its written answers are graded by hand. This page lists the actual dates for every 2026 window and what to expect next. For what the result email and score report contain, see my guide to [CFA exam results](blog-cfa-results.html).
 
 [[figure]]
 
@@ -75,7 +75,7 @@ If you sat early in a window, your wait is longer than this, because results are
 
 - **Passed Level I in February?** Results in March leave time to register for Level II in August, but the study time is short. Most candidates choose November.
 - **Passed Level II in May or August?** Level III is offered only in February and August, so the next realistic window is usually February or August of the following year.
-- **Did not pass?** Check the retake rules: at most two attempts at a level in a year, with at least six months between them. Our guide to [what to do after failing Level I](blog-failed-cfa-level-1.html) explains the options.
+- **Did not pass?** Check the retake rules: at most two attempts at a level in a year, with at least six months between them. My guide to [what to do after failing Level I](blog-failed-cfa-level-1.html) explains the options.
 
 Registration deadlines for each window are on our [dates and fees page](cfa-dates-fees.html).
 

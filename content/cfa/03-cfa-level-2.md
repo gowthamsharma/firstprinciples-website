@@ -126,7 +126,7 @@ No sheet is given in the exam. Our [Level II formula sheet](blog-cfa-level-2-for
 
 ### Where can I find CFA Level 2 sample questions?
 
-CFA Institute publishes a sample Level II item set as a PDF on its Level II exam page: one ethics vignette with its multiple-choice questions and worked solutions, which shows the length and style of a real case. Registered candidates also get practice questions and mock exams in CFA Institute's Learning Ecosystem. Our guide to [Level II item sets](blog-level-2-item-sets.html) works through a full equity valuation vignette step by step.
+CFA Institute publishes a sample Level II item set as a PDF on its Level II exam page: one ethics vignette with its multiple-choice questions and worked solutions, which shows the length and style of a real case. Registered candidates also get practice questions and mock exams in CFA Institute's Learning Ecosystem. My guide to [Level II item sets](blog-level-2-item-sets.html) works through a full equity valuation vignette step by step.
 
 ### What is the CFA Level 2 exam pattern?
 

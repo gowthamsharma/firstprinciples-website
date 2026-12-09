@@ -64,7 +64,7 @@ If you'd like someone to read your score report with you and build the retake pl
 
 ## What failing does not mean
 
-It does not mean you are not suited to the work. Many candidates take more than one attempt at a level, and at average pass rates a typical candidate needs six or seven exam attempts to clear the three levels ([our simulation](blog-cfa-time-to-pass.html)). The charter is valued precisely because almost everyone who holds it failed or struggled somewhere on the way.
+It does not mean you are not suited to the work. Many candidates take more than one attempt at a level, and at average pass rates a typical candidate needs six or seven exam attempts to clear the three levels ([my simulation](blog-cfa-time-to-pass.html)). The charter is valued precisely because almost everyone who holds it failed or struggled somewhere on the way.
 
 ## Questions people ask
 

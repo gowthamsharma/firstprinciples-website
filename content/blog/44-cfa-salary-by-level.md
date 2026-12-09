@@ -14,7 +14,7 @@ meta: CFA Level 1, 2 and 3 salaries country by country: the US, UK, Germany, Swi
 ---
 People search for a "CFA Level 1 salary" or a "CFA Level 3 salary in India" as if each level came with a pay grade. It does not. Employers pay for the job and the experience behind it; the levels you have passed help you get shortlisted for that job. The useful question is therefore what the jobs held at each stage of the programme pay, and that question has good data.
 
-Every figure on this page names its country. We cover seven: the United States, the United Kingdom, Germany, Switzerland, Singapore, the United Arab Emirates (Dubai) and India. India gets extra sections because it is the only country where CFA Institute has published a recent pay survey of its own charterholders; for the other countries the figures are PayScale job medians.
+Every figure on this page names its country. I cover seven: the United States, the United Kingdom, Germany, Switzerland, Singapore, the United Arab Emirates (Dubai) and India. India gets extra sections because it is the only country where CFA Institute has published a recent pay survey of its own charterholders; for the other countries the figures are PayScale job medians.
 
 This page uses two sources that are already the basis of our [CFA salary by country](blog-cfa-salary.html) and [CFA jobs and salaries](blog-cfa-jobs-salaries.html) guides: PayScale's median base salaries by job (retrieved 16 November 2026) and CFA Institute's 2026 compensation study for India. All figures are base pay before tax; bonuses come on top.
 
@@ -69,7 +69,7 @@ Level I candidates are usually students or early-career analysts. The roles open
 
 Thousands of US dollars a year, PayScale medians converted at ECB rates of 16 November 2026. An asterisk marks a small sample.
 
-What Level I adds is access rather than pay. It shows an employer that you have covered accounting, valuation and ethics to a common standard, which matters most if your degree is not in finance. Our page on [how Level I helps your job](blog-cfa-level-1-job.html) covers the roles where it carries most weight.
+What Level I adds is access rather than pay. It shows an employer that you have covered accounting, valuation and ethics to a common standard, which matters most if your degree is not in finance. My page on [how Level I helps your job](blog-cfa-level-1-job.html) covers the roles where it carries most weight.
 
 In Dubai and the UAE, a financial or investment analyst earns a median base of about AED 95,000–103,000 a year (about AED 8,000–8,600 a month), before the housing and transport allowances that are common in Gulf packages.
 

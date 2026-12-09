@@ -43,7 +43,7 @@ All three pathways lead to the same charter. How to choose: [Choosing a Level II
 
 ## The prerequisite readings
 
-Financial statement analysis and economics run through all three levels, and Level III builds on them without teaching them again. We explain [the key prerequisite concepts](prerequisites.html) one page at a time.
+Financial statement analysis and economics run through all three levels, and Level III builds on them without teaching them again. I explain [the key prerequisite concepts](prerequisites.html) one page at a time.
 
 ## What this means for how you study
 
