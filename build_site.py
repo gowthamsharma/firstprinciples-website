@@ -1418,22 +1418,6 @@ def home(cfa, blog, pre):
 
 {library.section()}
 
-<section class="s5" id="thinking"><div class="wrap split">
-  <div>
-    <h2>What first-principles thinking is</h2>
-    <p>A first principle is a fact that does not rest on any other fact you are using. Aristotle described it as the first basis from which a thing is known. Thinking from first principles means taking a problem apart until only such facts remain, and then building the answer back up from them, instead of starting from a rule you were told or from what everyone usually does.</p>
-    <p>Most of the CFA Program rests on three such facts: money today is worth more than the same money later; assets equal liabilities plus equity; and two sets of identical cash flows must have the same price. Discounting, the financial statements, bond pricing, forwards, swaps and immunisation can all be rebuilt from them.</p>
-    <p>Put-call parity is a good example. A call option plus a risk-free bond that pays the strike price at expiry pays exactly what the share plus a put pays, in every outcome (for European options on a share with no dividends). Identical cash flows must have the same price, so the two cost the same today. A candidate who has seen this can rebuild the formula in a minute when memory fails in the exam room.</p>
-    <p>The method used in every lesson follows the same order.</p>
-    <ol class="fp-how">
-      <li>Write down what is asked and what is known.</li>
-      <li>For each rule involved, ask why it is true until the answer is one of the base facts.</li>
-      <li>Rebuild the result from those facts, one step at a time, and check it with a number.</li>
-    </ol>
-  </div>
-  <figure class="figure" style="margin:0"><div class="stage" style="background:transparent">{stack}</div><figcaption>Three facts at the base carry the tools of Level I, the valuation of Level II and the portfolio decisions of Level III.</figcaption></figure>
-</div></section>
-
 <section class="s5" id="why"><div class="wrap split">
   <div>
     <h2>Why understanding saves time</h2>
