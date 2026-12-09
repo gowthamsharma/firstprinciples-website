@@ -499,7 +499,7 @@ def page(path, title, desc, main, active="", extra_head="", image="intro-poster.
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&amp;family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap">
-<link rel="stylesheet" href="style.css?v=36">
+<link rel="stylesheet" href="style.css?v=38">
 <script>try{{var fpm=JSON.parse(localStorage.getItem("fp-member")||"null");if(fpm&&fpm.e)document.documentElement.classList.add("fp-member")}}catch(e){{}}</script>
 {extra_head}
 {('<meta name="fp-clarity" content="' + CLARITY_ID + '">') if CLARITY_ID else ""}
@@ -525,7 +525,7 @@ def page(path, title, desc, main, active="", extra_head="", image="intro-poster.
   <p class="legal"><span>© 2026 {NAME}. Set in Newsreader and Public Sans (SIL Open Font License).</span><a href="privacy.html">Privacy</a><a href="#" data-consent-open>Cookie settings</a><a href="sitemap.xml">Sitemap</a></p>
 </div></div>
 </footer>
-<script src="site.js?v=28" defer></script>{beacon}
+<script src="site.js?v=29" defer></script>{beacon}
 </body>
 </html>
 """
@@ -1201,6 +1201,8 @@ def privacy():
 <h2 id="sessions">1-to-1 session requests</h2>
 <p>If you add your CFA score report to <a href="cfa-result-analyser.html">Analyse your CFA result</a>, the PDF is read by a program that runs in your browser. It is not uploaded to us or to anyone else, nothing from it is stored, and your name and CFA Institute ID are not read. Closing or reloading the page clears it.</p>
 <p>If you request a <a href="cfa-tutor.html">1-to-1 session</a>, the details you enter (name, email, country, time zone, level, exam window, result, how you prepared and what you want from the session) and the time you pick are sent to a Google Sheet and by email to Gowtham Kumar through Google (Google Apps Script and Gmail). They are used only to arrange and run your session, are never shared or used for marketing, and are deleted within 12 months of the session. Payment is handled by the card provider or PayPal you choose; we never see your card details. To see or delete your details, email us.</p>
+<h2>Videos on the home page</h2>
+<p>The home page shows two YouTube videos. Nothing is loaded from YouTube until you press play. When you do, the video is played from youtube-nocookie.com, and YouTube’s own privacy policy applies to that video.</p>
 <h2>Contact</h2>
 <p>Questions about privacy: <a href="mailto:{obfuscate(EMAIL)}">email us</a>.</p>
 </div></article></div>
@@ -1408,13 +1410,19 @@ def home(cfa, blog, pre):
 <section class="hero" aria-label="Introduction">
   <video autoplay muted loop playsinline preload="metadata" poster="hero-poster.jpg" aria-hidden="true"><source src="hero.mp4" type="video/mp4"></video>
   <div class="wrap">
-    <h1>CFA Program notes, built from first principles</h1>
-    <p class="lead">Written by {NAME}, who works in fixed income indexing in Frankfurt. Each topic is reduced to the few facts it rests on, drawn as a diagram and rebuilt step by step, so that the formulas follow from ideas you already understand.</p>
+    <h1>Learning the CFA Program from first principles</h1>
     <div class="actions"><a class="btn" href="prerequisites.html">See the courses</a><a class="btn line" href="#method">How the method works</a></div>
   </div>
 </section>
 
 {scene.scene_html()}
+<section class="s5" id="videos"><div class="wrap">
+  <h2>First-principles thinking, in two short videos</h2>
+  <p class="sub">These videos by other creators explain the way of thinking that every page on this site follows. They load from YouTube only when you press play.</p>
+  <div class="yt-row"><figure class="yt"><button class="yt-play" type="button" data-yt="Au6rBwyuvI4" aria-label="Play the video Every Self-Learner Should Think in First Principles (here’s why)"><span class="yt-tri" aria-hidden="true"></span><span class="yt-t">Every Self-Learner Should Think in First Principles (here’s why)</span><span class="yt-c">Stephen Petro on YouTube</span></button><figcaption>Why learning from the base facts up makes new material easier to absorb and harder to forget. <a href="https://www.youtube.com/watch?v=Au6rBwyuvI4" rel="noopener" target="_blank">Watch on YouTube</a>.</figcaption></figure><figure class="yt"><button class="yt-play" type="button" data-yt="HZRDUZuIKg4" aria-label="Play the video The Most Powerful Way to Think | First Principles"><span class="yt-tri" aria-hidden="true"></span><span class="yt-t">The Most Powerful Way to Think | First Principles</span><span class="yt-c">Freedom in Thought on YouTube</span></button><figcaption>What a first principle is, and how to break an idea down into a hierarchy of facts you know are true. <a href="https://www.youtube.com/watch?v=HZRDUZuIKg4" rel="noopener" target="_blank">Watch on YouTube</a>.</figcaption></figure></div>
+</div></section>
+
+
 
 {library.section()}
 
