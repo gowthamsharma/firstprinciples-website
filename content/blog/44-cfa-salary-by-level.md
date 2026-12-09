@@ -12,9 +12,9 @@ updated: 2026-12-04
 seo_title: CFA Level 1, 2 and 3 salary (2026) in the US, UK, Germany, Switzerland, Singapore, Dubai and India
 meta: CFA Level 1, 2 and 3 salaries country by country: the US, UK, Germany, Switzerland, Singapore, Dubai (UAE) and India, per year and, for India, per month.
 ---
-People search for a "CFA Level 1 salary" or a "CFA Level 3 salary in India" as if each level came with a pay grade. It does not. Employers pay for the **job** and the **experience** behind it; the levels you have passed help you get shortlisted for that job. The useful question is therefore what the jobs held at each stage of the programme pay, and that question has good data.
+People search for a "CFA Level 1 salary" or a "CFA Level 3 salary in India" as if each level came with a pay grade. It does not. Employers pay for the job and the experience behind it; the levels you have passed help you get shortlisted for that job. The useful question is therefore what the jobs held at each stage of the programme pay, and that question has good data.
 
-Every figure on this page names its country. We cover seven: **the United States, the United Kingdom, Germany, Switzerland, Singapore, the United Arab Emirates (Dubai) and India**. India gets extra sections because it is the only country where CFA Institute has published a recent pay survey of its own charterholders; for the other countries the figures are PayScale job medians.
+Every figure on this page names its country. We cover seven: the United States, the United Kingdom, Germany, Switzerland, Singapore, the United Arab Emirates (Dubai) and India. India gets extra sections because it is the only country where CFA Institute has published a recent pay survey of its own charterholders; for the other countries the figures are PayScale job medians.
 
 This page uses two sources that are already the basis of our [CFA salary by country](blog-cfa-salary.html) and [CFA jobs and salaries](blog-cfa-jobs-salaries.html) guides: PayScale's median base salaries by job (retrieved 16 November 2026) and CFA Institute's 2026 compensation study for India. All figures are base pay before tax; bonuses come on top.
 
@@ -71,7 +71,7 @@ Thousands of US dollars a year, PayScale medians converted at ECB rates of 16 No
 
 What Level I adds is access rather than pay. It shows an employer that you have covered accounting, valuation and ethics to a common standard, which matters most if your degree is not in finance. Our page on [how Level I helps your job](blog-cfa-level-1-job.html) covers the roles where it carries most weight.
 
-**In Dubai and the UAE**, a financial or investment analyst earns a median base of about AED 95,000–103,000 a year (about AED 8,000–8,600 a month), before the housing and transport allowances that are common in Gulf packages.
+In Dubai and the UAE, a financial or investment analyst earns a median base of about AED 95,000–103,000 a year (about AED 8,000–8,600 a month), before the housing and transport allowances that are common in Gulf packages.
 
 ## CFA Level 2 salary
 
@@ -96,7 +96,7 @@ India is the one country where a large, recent survey of charterholders exists. 
 - **about ₹32 lakh a year** for charterholders awarded in 2024–2025, who had about six years' experience on average;
 - **about ₹67 lakh a year** for all charterholders, who averaged about ten years' experience;
 - **more than ₹40 lakh for over 70%** of charterholders with eight or more years' experience;
-- average pay across all respondents, including candidates and aspirants, of **₹22.1 lakh in 2026**, up from ₹19.3 lakh in 2022.
+- average pay across all respondents, including candidates and aspirants, of ₹22.1 lakh in 2026, up from ₹19.3 lakh in 2022.
 
 For a Level III candidate or new charterholder in India, the study's figure of about ₹32 lakh for recent charterholders is the best available benchmark, with wide variation by employer and city; most of these roles are in Mumbai, Bengaluru, Gurugram and other financial centres. PayScale's lower figures (about ₹13–15 lakh for portfolio and risk managers) include many smaller firms and people without the charter, which is why the two sources differ.
 

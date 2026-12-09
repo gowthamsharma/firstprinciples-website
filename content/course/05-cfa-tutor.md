@@ -11,7 +11,7 @@ service: 1
 seo_title: 1-to-1 retake session: CFA Level 1 and Level 2 tutor after a failed exam
 meta: Failed CFA Level 1 or Level 2? Pick a weekend time for a 30-minute 1-to-1 session (€25): we read your score report and build your retake plan.
 ---
-Not passing a CFA exam is common: in most recent Level I windows more than half of candidates failed. What matters is what you change before the next attempt. The **1-to-1 retake session** is a 30-minute video call for candidates who sat **Level I or Level II** and did not pass. You bring your score report; you leave with a clear picture of where the marks went and a plan you can follow up to your next exam window.
+Not passing a CFA exam is common: in most recent Level I windows more than half of candidates failed. What matters is what you change before the next attempt. The 1-to-1 retake session is a 30-minute video call for candidates who sat Level I or Level II and did not pass. You bring your score report; you leave with a clear picture of where the marks went and a plan you can follow up to your next exam window.
 
 [[book]]
 
@@ -19,7 +19,7 @@ Not passing a CFA exam is common: in most recent Level I windows more than half 
 
 ## Who the session is for
 
-- You sat **CFA Level I or Level II** and **did not pass**, in any window.
+- You sat CFA Level I or Level II and did not pass, in any window.
 - You plan to sit the same level again and want an outside view before you start.
 - You can share your score report, or at least your scale score, where its confidence interval sits against the minimum passing score, and the topic scores. [How to read the report](cfa-result-analyser.html).
 

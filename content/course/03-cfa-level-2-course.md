@@ -9,7 +9,7 @@ tags: CFA Level 2 course, CFA Level 2 online course, CFA Level 2 classes, CFA Le
 updated: 2026-11-22
 course: 2
 ---
-Level II asks you to **apply** the Level I tools, mostly to valuation, through 22 item sets of four questions each. One misunderstanding can cost a whole set, so the course concentrates on the reasoning behind each model: which one fits a case, and which assumption drives the answer.
+Level II asks you to apply the Level I tools, mostly to valuation, through 22 item sets of four questions each. One misunderstanding can cost a whole set, so the course concentrates on the reasoning behind each model: which one fits a case, and which assumption drives the answer.
 
 [[figure]]
 

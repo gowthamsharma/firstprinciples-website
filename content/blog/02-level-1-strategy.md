@@ -9,7 +9,7 @@ tags: how to pass CFA Level 1, CFA Level 1 tips, CFA Level 1 strategy, CFA Level
 group: Strategy: how to tackle the exams
 updated: 2026-12-07
 ---
-Level I is a test of **breadth under time pressure**: 180 standalone questions, about 90 seconds each, across ten topics. Most candidates who fail know enough. What lets them down is uneven coverage or slow, careless answering.
+Level I is a test of breadth under time pressure: 180 standalone questions, about 90 seconds each, across ten topics. Most candidates who fail know enough. What lets them down is uneven coverage or slow, careless answering.
 
 
 [[figure]]
@@ -20,7 +20,7 @@ Every topic is examined, and the weights are ranges, so you cannot predict where
 
 ## Master the calculator early
 
-Only the **Texas Instruments BA II Plus** (including the Professional) and the **HP 12C** family are allowed. Pick one in week one and use it for every practice question. Learn these until they are automatic:
+Only the Texas Instruments BA II Plus (including the Professional) and the HP 12C family are allowed. Pick one in week one and use it for every practice question. Learn these until they are automatic:
 
 - time value of money (N, I/Y, PV, PMT, FV) and the sign convention;
 - the cash flow worksheet for NPV and IRR;

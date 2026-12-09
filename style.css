@@ -1832,3 +1832,149 @@ html:not(.fp-member) .cmod li.locked .cn::after { content: ""; display: inline-b
   .body strong, .body b { color: #0E2240 !important; }
   .body em { color: #3A4757 !important; }
 }
+
+/* ==========================================================================
+   v6 "Paper" (9 Dec 2026): reading pages on warm off-white paper with dark ink, an editorial serif for
+   running text, flat lists instead of boxed cards, figures numbered like a publication. The header,
+   footer, home hero and the first-principles scene stay dark navy (the logo always sits on dark).
+   ========================================================================== */
+:root {
+  --bg: #FAF8F3; --bg-2: #F1EEE7; --panel: #FFFFFF; --panel-2: #F3F0EA; --paper-edge: #E4DED3;
+  --head: #15202D; --ink: #15202D; --text: #2C3642; --muted: #5F6873; --line: #DFD9CE; --mist: #F3F0EA;
+  --blue: #1F4E9C; --blue-2: #173B77; --link: #1F4E9C; --chipbg: #EEE9E0; --ok: #1E7A4C;
+  --read-serif: "Newsreader", Georgia, "Times New Roman", serif;
+}
+/* dark zones keep the dark palette */
+header.top, .mega, footer.foot, footer, .hero, .fps, .consent-box.dark {
+  --bg: #0F1D30; --bg-2: #14243A; --panel: #18283F; --panel-2: #1E2F48;
+  --head: #F1F4F8; --ink: #F1F4F8; --text: #C9D2DD; --muted: #95A3B4; --line: #2A3B53; --mist: #14243A;
+  --blue: #2F6FE0; --blue-2: #2559BC; --link: #8DB8F2; --chipbg: #1E2F48;
+}
+html, body { background-color: var(--bg); }
+body { background-image: none !important; color: var(--text); }
+.fps { background-color: #0F1D30 !important; }
+.hero, .fps { color: var(--text); }
+a { color: var(--link); text-underline-offset: .18em; }
+a:hover { color: var(--blue-2); }
+header.top a:hover, footer a:hover, .mega a:hover, .hero a:hover { color: #B7D2F7; }
+.eyebrow, .pagehead .eyebrow { color: var(--muted); letter-spacing: .02em; text-transform: none; font-weight: 600; }
+strong, b { color: var(--head); }
+
+/* page heads: no panels, a single rule */
+.pagehead, .ahead, .cohead { background: var(--bg) !important; border-bottom: 1px solid var(--line); }
+.pagehead h1, .acard h1, .cohead h1 { color: var(--head); letter-spacing: -.01em; }
+.pagehead .lead, .acard .lead { color: var(--text); }
+
+/* running text in articles: an editorial serif, comfortable measure */
+article.post .body p, article.post .body li, article.post .body blockquote, .acard .lead {
+  font-family: var(--read-serif); font-size: 1.16rem; line-height: 1.62; color: var(--text);
+}
+article.post .body h2 { font-size: 1.5rem; margin-top: 2.2rem; padding-top: 1.2rem; border-top: 1px solid var(--line); }
+article.post .body h3 { font-size: 1.18rem; }
+article.post .body li::marker { color: var(--muted); }
+
+/* figures: dark plates on paper, numbered like a publication */
+article.post .body { counter-reset: fig; }
+article.post .body figure.figure { counter-increment: fig; }
+article.post .body figure.figure figcaption::before { content: "Figure " counter(fig) ". "; font-weight: 700; color: var(--head); }
+.figure .stage { border-radius: 4px !important; box-shadow: none !important; }
+figcaption, .figure figcaption { color: var(--muted); font-size: .92rem; }
+
+/* cards become flat list entries: picture, label, title, one line of summary */
+.card, .card.feat, .ccard, .asked a { background: transparent !important; border: 0 !important; box-shadow: none !important; border-radius: 0 !important; }
+.card { padding: 0 !important; }
+.card .thumb { border-radius: 3px !important; border: 1px solid var(--paper-edge); background-color: #1E2B3A !important; }
+.card .cb { padding: .7rem 0 0 !important; }
+.card .cm { color: var(--muted) !important; font-size: .82rem; letter-spacing: 0; text-transform: none; }
+.card h4 { color: var(--head) !important; font-family: var(--serif); font-size: 1.16rem; font-weight: 600; line-height: 1.3; }
+.card:hover h4 { color: var(--blue) !important; text-decoration: underline; text-underline-offset: .15em; }
+.card p { color: var(--muted) !important; }
+.card .chip, .card .cf { display: none !important; }
+.card:hover, .asked a:hover, .ccard:hover { border-color: transparent !important; transform: none !important; }
+
+/* boxed widgets that stay boxed (quizzes, forms, tools): white sheet, hairline edge, small radius */
+.cdash, .cmod, details.cmod, .outline, .lq, .quiz, .pq, .tile, .dc, .planner, .cr, .ctest, .faq details, details, .box, .note, .callout, .promo,
+.rail, .bk, .feature .side, .steps > div, .try, .rd-q, .lq-score, .ct-score, .crecord, .pq-e, .ra, .ra-card, .gate, .lbox, .rd-q, .acct-menu,
+article.post .body blockquote.idea, .hfig, .paths a {
+  background: var(--panel) !important; border: 1px solid var(--line) !important; border-radius: 6px !important; box-shadow: none !important; color: var(--text);
+}
+.asked a { border-top: 1px solid var(--line) !important; padding: .9rem 0 !important; }
+.asked a b { color: var(--head); font-family: var(--serif); font-size: 1.05rem; }
+.asked a span { color: var(--muted); }
+.asked b::after { color: var(--muted) !important; }
+
+/* tables: ruled, no fills */
+th, thead th, .pq th, .pq-t th { background: transparent !important; color: var(--head) !important; border-bottom: 2px solid var(--head) !important; }
+td { border-color: var(--line) !important; }
+tr:nth-child(even) td { background: transparent; }
+tbody tr:hover td { background: var(--bg-2) !important; }
+
+/* buttons and inputs */
+.btn { background: var(--blue); border-color: var(--blue); color: #fff; border-radius: 4px; }
+.btn:hover { background: var(--blue-2); border-color: var(--blue-2); color: #fff; }
+.btn.line, .btn.ghost { background: transparent; color: var(--head); border-color: #B9B2A5; }
+.btn.line:hover, .btn.ghost:hover { background: var(--bg-2); color: var(--head); border-color: var(--head); }
+.hero .btn.line, .hero .btn.ghost { color: #F1F4F8; border-color: #5A7090; }
+input, select, textarea { background: #fff; color: var(--head); border-color: #CFC8BB; }
+input::placeholder, textarea::placeholder { color: #8A919B; }
+.lq-o button, .q-o button, .opts button, .pq-o button, button.opt, .ctest button.o, .ba2-tools button, .try-play, .rd-opts span,
+.fs-modes button, .fs-act button, .bk-months button, .bk-day button, .consent-b .btn.line {
+  background: #fff !important; color: var(--head) !important; border-color: #CFC8BB !important; }
+.lq-o button:hover, .q-o button:hover, .opts button:hover, button.opt:hover, .ba2-tools button:hover, .fs-modes button:hover, .bk-day button:hover { border-color: var(--head) !important; background: var(--bg-2) !important; color: var(--head) !important; }
+.lq-o button.sel { background: #E8EEF8 !important; }
+.lq-o button.right { background: #E3F2EA !important; border-color: #2F8A5F !important; }
+.lq-o button.wrong { background: #F8E5E5 !important; border-color: #B94848 !important; }
+.bk-day button:disabled { background: var(--bg-2) !important; color: #A7ADB5 !important; }
+.bk-form input:not([type=radio]):not([type=checkbox]), .bk-form select, .bk-form textarea { background: #fff !important; color: var(--head) !important; border-color: #CFC8BB !important; }
+.rd-opts input:checked + span { background: var(--blue) !important; color: #fff !important; border-color: var(--blue) !important; }
+
+/* chips and tags */
+.chip, .tags a, .tags span:not(:first-child) { background: var(--chipbg); color: var(--head); }
+.tags a:hover { background: #E2DBCE !important; }
+.lib-chip { background: #fff; color: var(--head); border-color: #CFC8BB; }
+.lib-chip[aria-pressed="true"] { background: var(--head); color: #fff; border-color: var(--head); }
+
+/* course pieces */
+.outline a { color: var(--text); }
+.outline li.on, .outline li.on > a { background: var(--bg-2) !important; color: var(--head) !important; font-weight: 600; }
+details.cmod > summary, .cmod summary, .cmh { background: var(--bg-2) !important; color: var(--head) !important; }
+.cmod li, .cmod ul { background: var(--panel) !important; border-color: var(--line) !important; }
+.cp-bar, .cprog .cp-bar, .rd-bar i, .cd-bar, .fs-bar, .cdash .cp-bar, .cdash .bar { background: #E4DED3 !important; }
+.cp-bar i, .cp-bar span, .cdash .bar i { background: var(--ok) !important; }
+.share, .share a, .share button { background: var(--bg) !important; border-color: var(--line) !important; color: var(--muted) !important; }
+.gl li:target { background: #FFF5D6 !important; }
+
+/* home: sections below the hero on paper; the scene keeps its dark band */
+.s5, .s5.mist, .mist, .asked-s, .lib { background: var(--bg) !important; border-color: var(--line) !important; }
+.s5 h2, .lib h2, .asked-s h2 { color: var(--head); }
+.fps h2, .fps h3, .fps p, .fps li { color: var(--text); }
+.fps h2 { color: var(--head); }
+
+/* menus inside the dark header keep light text */
+.mega, .mega * { --head: #F1F4F8; --text: #C9D2DD; --muted: #95A3B4; --link: #8DB8F2; }
+.mega a, .top nav a, .top nav .ml { color: #DCE4EE; }
+
+/* result analyser and research-brief bits that assumed a dark page */
+.ra-bar { background: var(--bg-2) !important; }
+.ra-l50, .ra-l70 { border-left-color: rgba(21,32,45,.45) !important; }
+.ra-drop { background: #fff !important; border-color: #B9B2A5 !important; }
+.ra-privacy { background: #EEF6F1 !important; border-color: #BFDCCB !important; }
+.ra-msg { color: var(--ok); }
+.acct-btn { color: #F1F4F8; }
+
+@media (max-width: 960px) {
+  .top nav { background: #0F1D30 !important; }
+  .top nav .ml, .top nav a { color: #DCE4EE !important; }
+}
+/* v6: quiz questions inside the self-check sit as ruled rows, not boxes within a box */
+.rd-q { background: transparent !important; border: 0 !important; border-top: 1px solid var(--line) !important; border-radius: 0 !important; }
+/* v6: the scene's step labels as plain text tabs, not pills */
+.fps-steps li { background: transparent !important; border: 0 !important; border-bottom: 2px solid transparent !important; border-radius: 0 !important; color: #95A3B4 !important; }
+.fps-steps li.on { background: transparent !important; color: #F1F4F8 !important; border-bottom-color: #8DB8F2 !important; }
+.fps-steps li .n, .fps-steps li i { background: transparent !important; color: inherit !important; border: 0 !important; }
+/* v6: course outline as a plain contents list */
+aside.outline { background: transparent !important; border: 0 !important; box-shadow: none !important; }
+aside.outline details { background: transparent !important; border: 0 !important; border-bottom: 1px solid var(--line) !important; border-radius: 0 !important; margin: 0 !important; }
+aside.outline summary { background: transparent !important; }
+/* v6: on phones the hero video sits behind the text, so dim it for legibility */
+@media (max-width: 760px) { .hero video { opacity: .28 !important; } }

@@ -10,7 +10,7 @@ tags: CFA jobs, CFA career paths, jobs after CFA, CFA job profiles, what jobs ca
 group: Most searched: the guides candidates look for most
 updated: 2026-12-04
 ---
-The CFA charter is not a job title. It is a signal, recognised in nearly every financial centre, that you can analyse investments and act ethically for clients. Employers in investment roles value that signal, so the charter opens doors; what you are then paid depends on **which door you walk through**, in which city, and how long you stay.
+The CFA charter is not a job title. It is a signal, recognised in nearly every financial centre, that you can analyse investments and act ethically for clients. Employers in investment roles value that signal, so the charter opens doors; what you are then paid depends on which door you walk through, in which city, and how long you stay.
 
 This guide covers the ten jobs charterholders most often hold, what each involves, how much the CFA curriculum matters in it, and the typical base salary in ten countries.
 
@@ -18,7 +18,7 @@ This guide covers the ten jobs charterholders most often hold, what each involve
 
 ## The pay table: median base salary by role and country
 
-All figures are **median base salaries** from PayScale's job pages, converted to US dollars at European Central Bank rates of 16 November 2026 (UAE dirham at its 3.6725 peg). They are for the job, not only for charterholders, and they exclude bonuses, which in investment roles can add a large share on top. An asterisk marks a small sample (fewer than 15 people); a dash means no data.
+All figures are median base salaries from PayScale's job pages, converted to US dollars at European Central Bank rates of 16 November 2026 (UAE dirham at its 3.6725 peg). They are for the job, not only for charterholders, and they exclude bonuses, which in investment roles can add a large share on top. An asterisk marks a small sample (fewer than 15 people); a dash means no data.
 
 | Role | US | UK | Germany | Switzerland | Canada | Australia | Singapore | Hong Kong | UAE | India |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -33,11 +33,11 @@ All figures are **median base salaries** from PayScale's job pages, converted to
 | Investment manager | 119k | 88k | 104k* | 177k* | 67k | 96k | 91k | 87k | 68k* | 13k |
 | Chief investment officer | 190k | 171k* | — | 238k* | 157k* | 172k | 205k* | 249k* | 131k* | 69k* |
 
-In US dollars, thousands per year, base salary only. Compare **down a column** (which roles pay more in one country) rather than across a row: a salary that looks small in dollars can be high against local wages and living costs. The [CFA salary by country](blog-cfa-salary.html) guide explains why the countries differ so much.
+In US dollars, thousands per year, base salary only. Compare down a column (which roles pay more in one country) rather than across a row: a salary that looks small in dollars can be high against local wages and living costs. The [CFA salary by country](blog-cfa-salary.html) guide explains why the countries differ so much.
 
 ## Add the bonus: base plus a typical bonus
 
-Base pay is only part of the package in investment roles. The table below adds the **median bonus reported by people who receive one** to the median base salary, in thousands of US dollars. It is a fairer picture of what a typical bonus-earning professional takes home before tax.
+Base pay is only part of the package in investment roles. The table below adds the median bonus reported by people who receive one to the median base salary, in thousands of US dollars. It is a fairer picture of what a typical bonus-earning professional takes home before tax.
 
 | Role | US | UK | Germany | Switzerland | Singapore | Hong Kong | UAE | India |
 |---|---|---|---|---|---|---|---|---|
@@ -54,7 +54,7 @@ Base pay is only part of the package in investment roles. The table below adds t
 
 ### How big are bonuses?
 
-In the US data, the typical bonus is about **5–10% of base for analysts**, **10–15% for portfolio, risk and investment managers**, and over **20% for private bankers**, whose pay is tied to client assets. The spread is wide: the top 10% of bonuses reach about **$35k for portfolio managers, $59k for investment managers and $120k for chief investment officers**, and US equity research analysts report a median bonus of about $20k (a quarter of base) with a top decile near $100k.
+In the US data, the typical bonus is about 5–10% of base for analysts, 10–15% for portfolio, risk and investment managers, and over 20% for private bankers, whose pay is tied to client assets. The spread is wide: the top 10% of bonuses reach about $35k for portfolio managers, $59k for investment managers and $120k for chief investment officers, and US equity research analysts report a median bonus of about $20k (a quarter of base) with a top decile near $100k.
 
 Three things to know about bonuses:
 
@@ -67,7 +67,7 @@ Three things to know about bonuses:
 The India column above looks low in dollars, and for two reasons it understates what CFA charterholders earn there today:
 
 1. **It counts everyone with the job title**, most of them early in their careers and without the charter.
-2. **Indian salaries have risen quickly.** In CFA Institute's 2026 India study, average pay across charterholders, candidates and aspirants rose from **₹19.3 lakh in 2022 to ₹22.1 lakh in 2026**, and **69% of respondents received raises of more than 20% in 2025**.
+2. **Indian salaries have risen quickly.** In CFA Institute's 2026 India study, average pay across charterholders, candidates and aspirants rose from ₹19.3 lakh in 2022 to ₹22.1 lakh in 2026, and 69% of respondents received raises of more than 20% in 2025.
 
 A better picture of India, combining the job data with the charterholder study:
 
@@ -80,59 +80,59 @@ A better picture of India, combining the job data with the charterholder study:
 | All charterholders (about 10 years' experience on average) | **about ₹67 lakh** on average | CFA Institute India study 2026 |
 | Chief investment officers | about ₹65 lakh median base, ₹80 lakh with bonus (small sample) | PayScale |
 
-The pattern is clear: Indian pay starts low in dollar terms but **rises steeply with the charter and experience**, and senior investment professionals at large fund houses and insurers earn well above these averages, usually with performance bonuses on top.
+The pattern is clear: Indian pay starts low in dollar terms but rises steeply with the charter and experience, and senior investment professionals at large fund houses and insurers earn well above these averages, usually with performance bonuses on top.
 
 For the same figures arranged by CFA level, from Level I candidates to experienced charterholders, see [CFA salary by level](blog-cfa-salary-by-level.html).
 
 ## China and other fast-growing markets
 
-**China.** Data for China is thin and pay is concentrated at the top. Entry-level analysts report base pay around **¥170,000–220,000** (small samples). Established fund managers at large firms have earned around **¥1 million a year**, with **¥3–4 million including bonuses** for well-performing managers during the 2019–21 boom and far more for star managers, according to industry reporting. Since 2024, large financial firms have reportedly capped annual pay at around **¥2.9–3 million**, and regulators are pushing fund managers' pay towards long-term fund performance, with deferral.
+China. Data for China is thin and pay is concentrated at the top. Entry-level analysts report base pay around ¥170,000–220,000 (small samples). Established fund managers at large firms have earned around ¥1 million a year, with ¥3–4 million including bonuses for well-performing managers during the 2019–21 boom and far more for star managers, according to industry reporting. Since 2024, large financial firms have reportedly capped annual pay at around ¥2.9–3 million, and regulators are pushing fund managers' pay towards long-term fund performance, with deferral.
 
-**The Gulf.** In the UAE, Saudi Arabia and Qatar, base salaries understate packages: housing, schooling and transport allowances and the absence of personal income tax can add a large share on top. Sovereign wealth funds and family offices are major employers of charterholders.
+The Gulf. In the UAE, Saudi Arabia and Qatar, base salaries understate packages: housing, schooling and transport allowances and the absence of personal income tax can add a large share on top. Sovereign wealth funds and family offices are major employers of charterholders.
 
-**Southeast Asia, Africa, South Asia and Latin America.** Dollar figures are lower, but investment industries are growing fast and charterholders are still rare, which is when the charter is most valuable. Compare pay with local wages and living costs, not with New York.
+Southeast Asia, Africa, South Asia and Latin America. Dollar figures are lower, but investment industries are growing fast and charterholders are still rare, which is when the charter is most valuable. Compare pay with local wages and living costs, not with New York.
 
 ## The ten jobs, one by one
 
 ### 1. Credit analyst
 
-Decides whether a borrower (a company, a bank, a government) will pay its debts, and on what terms. Works at banks, rating agencies, bond funds and private-credit funds. The CFA's financial statement analysis, fixed income and corporate issuers topics are the daily toolkit. A common entry point, especially in banking. **US median about $64k**, with the middle 80% between $48k and $87k.
+Decides whether a borrower (a company, a bank, a government) will pay its debts, and on what terms. Works at banks, rating agencies, bond funds and private-credit funds. The CFA's financial statement analysis, fixed income and corporate issuers topics are the daily toolkit. A common entry point, especially in banking. US median about $64k, with the middle 80% between $48k and $87k.
 
 ### 2. Financial analyst
 
-The broadest title: budgeting, forecasting and performance analysis inside companies (FP&A), as well as analyst roles in banks. The CFA helps most when you want to move from corporate finance into investment work; for staying in a company's finance team, an accounting qualification is often the stronger signal. **US median about $71k**.
+The broadest title: budgeting, forecasting and performance analysis inside companies (FP&A), as well as analyst roles in banks. The CFA helps most when you want to move from corporate finance into investment work; for staying in a company's finance team, an accounting qualification is often the stronger signal. US median about $71k.
 
 ### 3. Risk analyst
 
-Measures how much the firm or a portfolio could lose: market risk, credit risk, liquidity and model risk. Strong quantitative and derivatives skills matter, and the FRM is common alongside or instead of the CFA. **US median about $78k**; risk analysts usually move up to risk manager.
+Measures how much the firm or a portfolio could lose: market risk, credit risk, liquidity and model risk. Strong quantitative and derivatives skills matter, and the FRM is common alongside or instead of the CFA. US median about $78k; risk analysts usually move up to risk manager.
 
 ### 4. Investment analyst and equity research analyst
 
-The classic CFA job. On the **buy side** (asset managers, pension funds, insurers, hedge funds) you research companies or bonds and recommend what the portfolio should hold. On the **sell side** (brokers and investment banks), equity research analysts publish reports and ratings for clients. Valuation, financial statements, equities and ethics are used every day, and many employers list the CFA as preferred. **US median about $80k** for investment analysts; US equity research analysts report a similar median of about $78k, with a much wider top end.
+The classic CFA job. On the buy side (asset managers, pension funds, insurers, hedge funds) you research companies or bonds and recommend what the portfolio should hold. On the sell side (brokers and investment banks), equity research analysts publish reports and ratings for clients. Valuation, financial statements, equities and ethics are used every day, and many employers list the CFA as preferred. US median about $80k for investment analysts; US equity research analysts report a similar median of about $78k, with a much wider top end.
 
 ### 5. Private banker and wealth manager
 
-Advises wealthy individuals and families on their whole financial picture: portfolios, tax, estates and borrowing. Client relationships matter as much as analysis, and pay often includes a significant bonus linked to assets brought in. The CFA's private wealth pathway at Level III maps directly onto this job. Pay is highest in the big wealth centres: **Switzerland, Singapore, Hong Kong and the UAE**.
+Advises wealthy individuals and families on their whole financial picture: portfolios, tax, estates and borrowing. Client relationships matter as much as analysis, and pay often includes a significant bonus linked to assets brought in. The CFA's private wealth pathway at Level III maps directly onto this job. Pay is highest in the big wealth centres: Switzerland, Singapore, Hong Kong and the UAE.
 
 ### 6. Risk manager
 
-Runs a risk team or owns the risk framework for a fund or bank, and reports to senior management and regulators. **US median about $102k**, with Switzerland and Australia also high.
+Runs a risk team or owns the risk framework for a fund or bank, and reports to senior management and regulators. US median about $102k, with Switzerland and Australia also high.
 
 ### 7. Portfolio manager
 
-Makes the final investment decisions for a fund or a set of client portfolios, within a mandate and a risk budget, and is measured on performance. This is the job the CFA was originally designed for: Level III is built around it. Usually reached after five to ten years as an analyst. **US median about $107k base**, with bonuses that can exceed the base at good performance.
+Makes the final investment decisions for a fund or a set of client portfolios, within a mandate and a risk budget, and is measured on performance. This is the job the CFA was originally designed for: Level III is built around it. Usually reached after five to ten years as an analyst. US median about $107k base, with bonuses that can exceed the base at good performance.
 
 ### 8. Quantitative analyst
 
-Builds the models: factor strategies, risk models, pricing, portfolio optimisation and, increasingly, machine-learning signals. Programming (Python, SQL) and statistics are the core skills; the CFA adds the investment context that many pure quants lack. **US median about $110k**, among the highest early-career pay in the industry.
+Builds the models: factor strategies, risk models, pricing, portfolio optimisation and, increasingly, machine-learning signals. Programming (Python, SQL) and statistics are the core skills; the CFA adds the investment context that many pure quants lack. US median about $110k, among the highest early-career pay in the industry.
 
 ### 9. Investment manager and investment director
 
-A senior role that combines portfolio management with team leadership, client or committee reporting and product decisions. **US median about $119k**, Switzerland about $177k.
+A senior role that combines portfolio management with team leadership, client or committee reporting and product decisions. US median about $119k, Switzerland about $177k.
 
 ### 10. Chief investment officer (CIO)
 
-Sets the investment strategy for a whole firm, pension fund, endowment, insurer or family office, and is accountable for the results. Usually 15 years or more into a career. **US median about $190k base**; total pay is often far higher.
+Sets the investment strategy for a whole firm, pension fund, endowment, insurer or family office, and is accountable for the results. Usually 15 years or more into a career. US median about $190k base; total pay is often far higher.
 
 ## Other roles where the CFA helps
 
@@ -154,7 +154,7 @@ Most charterholders follow a version of the same path:
 
 ## Can you get a job with only Level I or Level II?
 
-Yes, but the level is rarely the reason you are hired. Passing Level I shows commitment and gives you the vocabulary for interviews; it helps most for entry roles such as analyst, research associate, fund accounting or operations at an asset manager. Employers still hire on skills, internships and how well you can talk about markets. Use the levels to **get into** an investment firm, then move toward the role you want.
+Yes, but the level is rarely the reason you are hired. Passing Level I shows commitment and gives you the vocabulary for interviews; it helps most for entry roles such as analyst, research associate, fund accounting or operations at an asset manager. Employers still hire on skills, internships and how well you can talk about markets. Use the levels to get into an investment firm, then move toward the role you want.
 
 ## How to choose your direction
 

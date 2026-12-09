@@ -9,7 +9,7 @@ tags: CFA Level 3 constructed response, CFA Level 3 essay, how to answer CFA Lev
 group: Strategy: how to tackle the exams
 updated: 2026-11-22
 ---
-Half of Level III is **constructed response**: you type answers into a box. CFA Institute's graders are consistent about what earns points: **correct, specific content that does what the question asks**. Style, grammar and length earn nothing.
+Half of Level III is constructed response: you type answers into a box. CFA Institute's graders are consistent about what earns points: correct, specific content that does what the question asks. Style, grammar and length earn nothing.
 
 [[figure]]
 
@@ -19,37 +19,37 @@ The bolded verb tells you what a full answer looks like. CFA Institute singles o
 
 - **List / identify:** name it. A few words are enough.
 - **Describe / explain:** what it is, then why. One or two sentences.
-- **Compare:** similarities *and* differences. **Contrast:** only differences.
+- **Compare:** similarities *and* differences. Contrast: only differences.
 - **Justify / recommend:** your choice, plus the reason taken from the case. A recommendation without a justification usually scores nothing.
 - **Calculate:** formula, inputs, answer. Show the steps for partial credit.
 
 ## Give exactly what is asked
 
-If the question asks for **two** reasons, give two. Graders do not choose the best two from a list of five; extra points can even suggest you are unsure. Mirror the question's structure: if it has parts i and ii, answer in parts i and ii.
+If the question asks for two reasons, give two. Graders do not choose the best two from a list of five; extra points can even suggest you are unsure. Mirror the question's structure: if it has parts i and ii, answer in parts i and ii.
 
 ## Short beats long
 
 CFA Institute's graders say a few short sentences usually earn full credit. Bullet points are fine. Use standard abbreviations (PV, IPS, ↑ and ↓). A good shape for most answers is:
 
-> **Answer** + **because** + **case fact**. For example: "Recommend Portfolio B, because the client's 5-year horizon allows more equity risk."
+> Answer + because + case fact. For example: "Recommend Portfolio B, because the client's 5-year horizon allows more equity risk."
 
 ## Never leave a box empty
 
-There is no penalty for a wrong answer. Write your best attempt, even a formula you think is the right one, and move on. Budget by points: roughly **one minute per point**.
+There is no penalty for a wrong answer. Write your best attempt, even a formula you think is the right one, and move on. Budget by points: roughly one minute per point.
 
 ## Practise with the rubric
 
-From 2026 the official Level III mock exams include **scoring rubrics**. Mark your own answers strictly: would a grader find the exact point the rubric lists? Then rewrite the answer in half the words. That habit matters more than any template.
+From 2026 the official Level III mock exams include scoring rubrics. Mark your own answers strictly: would a grader find the exact point the rubric lists? Then rewrite the answer in half the words. That habit matters more than any template.
 
 ## A worked example
 
 *Question: "Justify whether a 15% allocation to private equity is appropriate for the Lee family, who need 40% of the portfolio for a house purchase in two years."*
 
-**Weak answer (long, vague):** "Private equity can offer higher returns and diversification, but it also has risks such as illiquidity and high fees, so investors need to think carefully about whether it suits them…"
+Weak answer (long, vague): "Private equity can offer higher returns and diversification, but it also has risks such as illiquidity and high fees, so investors need to think carefully about whether it suits them…"
 
-**Strong answer (short, specific):** "Not appropriate. The family has a large liquidity need in two years (40% of assets), and private equity is illiquid with multi-year lock-ups. A 15% allocation could force sales of other assets at a bad time."
+Strong answer (short, specific): "Not appropriate. The family has a large liquidity need in two years (40% of assets), and private equity is illiquid with multi-year lock-ups. A 15% allocation could force sales of other assets at a bad time."
 
-The strong answer **states the decision**, gives **the client-specific reason**, and links it to **a property of the asset**. That is what graders look for.
+The strong answer states the decision, gives the client-specific reason, and links it to a property of the asset. That is what graders look for.
 
 ## Command words and what they want
 
@@ -65,7 +65,7 @@ The strong answer **states the decision**, gives **the client-specific reason**,
 
 ## How the points work, and how to pace them
 
-Each constructed-response set is worth 12 points, and each 132-minute session contains 11 sets. That is roughly **one minute per point**. Use the points shown next to each question as a guide:
+Each constructed-response set is worth 12 points, and each 132-minute session contains 11 sets. That is roughly one minute per point. Use the points shown next to each question as a guide:
 
 - **1–2 points:** one decision or one fact, plus a short reason.
 - **3–4 points:** usually two or three separate elements (for example, "identify two risks and explain how each affects the client").

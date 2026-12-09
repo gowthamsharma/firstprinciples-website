@@ -9,7 +9,7 @@ tags: CFA Level 3 course, CFA Level 3 online course, CFA Level 3 classes, CFA Le
 updated: 2026-11-22
 course: 3
 ---
-Level III is about **synthesis**: given a client, a market view and constraints, what portfolio would you build, and how would you judge whether it worked? Half the exam is written, so the course trains you to answer in short, exact sentences, and it explains each strategy from the trade-off it manages rather than as a list to remember.
+Level III is about synthesis: given a client, a market view and constraints, what portfolio would you build, and how would you judge whether it worked? Half the exam is written, so the course trains you to answer in short, exact sentences, and it explains each strategy from the trade-off it manages rather than as a list to remember.
 
 [[figure]]
 
@@ -26,7 +26,7 @@ Level III is about **synthesis**: given a client, a market view and constraints,
 
 ## The first lessons in production
 
-The first Level III lessons cover the Portfolio Management pathway's equity readings: **index-based equity strategies** (how index funds track, what drives tracking error, securities lending) and **active equity strategies** (fundamental and quantitative approaches, factor investing, activist strategies). They are animated from first principles, with Level III-style written questions at the end.
+The first Level III lessons cover the Portfolio Management pathway's equity readings: index-based equity strategies (how index funds track, what drives tracking error, securities lending) and active equity strategies (fundamental and quantitative approaches, factor investing, activist strategies). They are animated from first principles, with Level III-style written questions at the end.
 
 ## Written answers, practised properly
 
@@ -40,7 +40,7 @@ Constructed-response questions are marked against a short list of points. The co
 
 ## When it opens
 
-The first Level III lessons open in **2027**. Prices will be announced before anything goes on sale. To hear when they open:
+The first Level III lessons open in 2027. Prices will be announced before anything goes on sale. To hear when they open:
 
 [[waitlist]]
 

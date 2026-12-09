@@ -8,7 +8,7 @@ caption: Match the credential to the goal. In investment leadership, many people
 tags: CFA vs MBA, should I do CFA or MBA, CFA or MBA for finance, CFA before MBA, CFA after MBA, CFA vs MBA salary, MBA finance vs CFA
 group: The CFA compared
 ---
-"CFA or MBA?" is really a question about what you want next: **deeper investment skill** or **a broader career change**. The two are very different products.
+"CFA or MBA?" is really a question about what you want next: deeper investment skill or a broader career change. The two are very different products.
 
 
 [[figure]]
@@ -26,19 +26,19 @@ group: The CFA compared
 
 ## When the CFA is the better choice
 
-- You want to stay in or move into **investment work**: research, portfolio management, wealth management, investment risk.
-- You cannot or do not want to **stop working** or take on large debt.
-- You want proof of **technical skill** that employers in asset management recognise immediately.
+- You want to stay in or move into investment work: research, portfolio management, wealth management, investment risk.
+- You cannot or do not want to stop working or take on large debt.
+- You want proof of technical skill that employers in asset management recognise immediately.
 
 ## When an MBA is the better choice
 
-- You want to **change industry or function**, and need recruiting access to do it.
-- Your goal is **general management or leadership** beyond finance.
-- The **network and brand** of a particular school matter for the roles you want, as in consulting or some investment banking paths.
+- You want to change industry or function, and need recruiting access to do it.
+- Your goal is general management or leadership beyond finance.
+- The network and brand of a particular school matter for the roles you want, as in consulting or some investment banking paths.
 
 ## Doing both
 
-Plenty of people in senior investment roles hold both. A common order is **CFA first** while working, building skill and credibility cheaply, then an **MBA** later if a leadership or career change calls for it. The reverse also works: MBA graduates in asset management often add the charter for technical depth.
+Plenty of people in senior investment roles hold both. A common order is CFA first while working, building skill and credibility cheaply, then an MBA later if a leadership or career change calls for it. The reverse also works: MBA graduates in asset management often add the charter for technical depth.
 
 ## Side by side
 
@@ -54,7 +54,7 @@ Plenty of people in senior investment roles hold both. A common order is **CFA f
 
 ## Return on each
 
-The CFA's cost is mostly **your time**, and you keep earning while you study. A full-time MBA's cost is mostly **lost salary** plus tuition, but top programmes come with structured recruiting and an alumni network that can change your career in one step. If you want to stay in or enter investments, the CFA usually wins on cost per dollar of benefit. If you want to change industries completely or move into management consulting, the MBA usually wins.
+The CFA's cost is mostly your time, and you keep earning while you study. A full-time MBA's cost is mostly lost salary plus tuition, but top programmes come with structured recruiting and an alumni network that can change your career in one step. If you want to stay in or enter investments, the CFA usually wins on cost per dollar of benefit. If you want to change industries completely or move into management consulting, the MBA usually wins.
 
 See [the CFA's return on investment](blog-cfa-roi.html) for the numbers.
 

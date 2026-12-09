@@ -18,30 +18,30 @@ After months of study, the wait for a result feels long. Knowing exactly what yo
 
 ## When results arrive
 
-CFA Institute emails candidates **five to nine weeks after the close of the exam window**, not after your individual exam day. Candidates who sat early in a window wait a little longer than those who sat at the end. The exact release date for each window is published on the results page.
+CFA Institute emails candidates five to nine weeks after the close of the exam window, not after your individual exam day. Candidates who sat early in a window wait a little longer than those who sat at the end. The exact release date for each window is published on the results page.
 
 ### CFA results for November 2026: 12 and 14 January 2027
 
-CFA Institute has confirmed the release dates for the November 2026 exams. **Level I results will be emailed on 12 January 2027 and Level II results on 14 January 2027, after 9:00 am Eastern Time** (14:00 in London, 19:30 in India, 22:00 in Singapore). That is in line with the previous November window, whose results came on **13 January 2026** for Level I (43% passed) and **15 January 2026** for Level II (42% passed). There was no Level III exam in November. If you did not pass, read [what to do after failing Level I](blog-failed-cfa-level-1.html) before you register again; release dates for every level and window are on our [CFA results dates](blog-cfa-results-dates.html) page.
+CFA Institute has confirmed the release dates for the November 2026 exams. Level I results will be emailed on 12 January 2027 and Level II results on 14 January 2027, after 9:00 am Eastern Time (14:00 in London, 19:30 in India, 22:00 in Singapore). That is in line with the previous November window, whose results came on 13 January 2026 for Level I (43% passed) and 15 January 2026 for Level II (42% passed). There was no Level III exam in November. If you did not pass, read [what to do after failing Level I](blog-failed-cfa-level-1.html) before you register again; release dates for every level and window are on our [CFA results dates](blog-cfa-results-dates.html) page.
 
-One thing can hold your result back: you must complete a **Practical Skills Module** for that level. If it is not finished, your result is not released, however well you did.
+One thing can hold your result back: you must complete a Practical Skills Module for that level. If it is not finished, your result is not released, however well you did.
 
 ## What the result looks like
 
 You receive:
 
 - **Pass or fail**, the only thing that formally matters;
-- a **score report** for Levels I and II (and for Level III only if you did not pass), showing your performance by topic area and an overall scale score with its confidence interval, compared with the minimum passing score and the average of all candidates.
+- a score report for Levels I and II (and for Level III only if you did not pass), showing your performance by topic area and an overall scale score with its confidence interval, compared with the minimum passing score and the average of all candidates.
 
 At Level III a pass comes on its own, with no score breakdown.
 
 ## The minimum passing score
 
-The minimum passing score, often written **MPS**, is the level of performance needed to pass. Since February 2025 results are reported on a scale: **1600 for Level I** (scale 1000 to 1900), **2600 for Level II** and **3600 for Level III**. The percentage of questions it corresponds to is **not published**, and it may vary slightly between exam versions.
+The minimum passing score, often written MPS, is the level of performance needed to pass. Since February 2025 results are reported on a scale: 1600 for Level I (scale 1000 to 1900), 2600 for Level II and 3600 for Level III. The percentage of questions it corresponds to is not published, and it may vary slightly between exam versions.
 
-The standard is recommended by a panel of charterholders using a standard-setting method (CFA Institute uses the modified Angoff method), approved by the Board of Governors, and carried to later exams by **equating**, which adjusts for small differences in difficulty. It is reset only after a significant change to the curriculum, the candidates or the exam format, not after every window.
+The standard is recommended by a panel of charterholders using a standard-setting method (CFA Institute uses the modified Angoff method), approved by the Board of Governors, and carried to later exams by equating, which adjusts for small differences in difficulty. It is reset only after a significant change to the curriculum, the candidates or the exam format, not after every window.
 
-That is why forum guesses such as "you need 70%" are only rules of thumb. CFA Institute itself suggests aiming for **70% or more on practice problems**, as a study target rather than the official line. Our [result analyser](cfa-result-analyser.html) explains the report in full.
+That is why forum guesses such as "you need 70%" are only rules of thumb. CFA Institute itself suggests aiming for 70% or more on practice problems, as a study target rather than the official line. Our [result analyser](cfa-result-analyser.html) explains the report in full.
 
 ## Reading a failed score report
 
@@ -74,11 +74,11 @@ Within five to nine weeks after the Level I window closes. The exact date is ann
 
 ### When will the CFA Level 1 November 2026 results come out?
 
-On **12 January 2027**, after 9:00 am Eastern Time, by email and in your CFA Institute account. You must have finished the Practical Skills Module for Level I, or the result is held back.
+On 12 January 2027, after 9:00 am Eastern Time, by email and in your CFA Institute account. You must have finished the Practical Skills Module for Level I, or the result is held back.
 
 ### When will the CFA Level 2 November 2026 results come out?
 
-On **14 January 2027**, after 9:00 am Eastern Time, two days after Level I.
+On 14 January 2027, after 9:00 am Eastern Time, two days after Level I.
 
 ### What is the CFA minimum passing score?
 

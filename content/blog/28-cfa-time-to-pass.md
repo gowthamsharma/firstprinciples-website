@@ -18,7 +18,7 @@ Most answers to "how long does the CFA take?" give the fastest possible route. T
 
 - **Exam windows:** Level I four times a year (February, May, August, November), Level II three times (May, August, November), Level III twice (February and August).
 - **Retakes:** at most two attempts a year at the same level, at least six months apart.
-- **Study time:** most people who pass report about **300 hours per level**. At 12 to 15 hours a week, that is about **six months** before each exam, so we assume at least six months between consecutive exams.
+- **Study time:** most people who pass report about 300 hours per level. At 12 to 15 hours a week, that is about six months before each exam, so we assume at least six months between consecutive exams.
 
 ## The model
 
@@ -48,7 +48,7 @@ The model does not include people who stop, and real candidates are not identica
 
 ## Then the experience requirement
 
-Passing Level III is not the end. The charter also needs **4,000 hours of relevant work experience** (over at least three years), which you can build before, during or after the exams. Many people finish the exams and the experience at about the same time, which is why "three to four years to the charter" is common.
+Passing Level III is not the end. The charter also needs 4,000 hours of relevant work experience (over at least three years), which you can build before, during or after the exams. Many people finish the exams and the experience at about the same time, which is why "three to four years to the charter" is common.
 
 ## How to land in the faster group
 

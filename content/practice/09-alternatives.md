@@ -11,7 +11,7 @@ pkey: alternatives
 ---
 Alternative investments covers hedge funds, private equity, real estate, infrastructure, commodities and digital assets. The favourite calculation is a fee waterfall; the favourite concept is why reported returns of illiquid assets look smoother than they are.
 
-**Topic weight from 2027:** 6–9% of Level I, about 11 to 16 of the 180 questions.
+Topic weight from 2027: 6–9% of Level I, about 11 to 16 of the 180 questions.
 
 [[practice:alternatives]]
 

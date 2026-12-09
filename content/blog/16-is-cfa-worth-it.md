@@ -9,7 +9,7 @@ tags: is CFA worth it, is CFA still relevant, is CFA useless, does CFA help, why
 group: Before you start: requirements, cost and careers
 updated: 2026-11-22
 ---
-Search "CFA" and Google suggests both "why CFA is important" and "is CFA useless". Both camps have a point. Whether the charter is worth it depends on **what you want to do with it**.
+Search "CFA" and Google suggests both "why CFA is important" and "is CFA useless". Both camps have a point. Whether the charter is worth it depends on what you want to do with it.
 
 
 [[figure]]
@@ -29,13 +29,13 @@ Search "CFA" and Google suggests both "why CFA is important" and "is CFA useless
 
 ## When it is clearly worth it
 
-- You work, or want to work, in **equity or credit research, portfolio management, wealth management, risk or investment consulting**.
-- You are in finance but **outside the investment side** and want to move in.
-- You come from **another field** (engineering, science, law) and need a recognised way to show finance knowledge.
+- You work, or want to work, in equity or credit research, portfolio management, wealth management, risk or investment consulting.
+- You are in finance but outside the investment side and want to move in.
+- You come from another field (engineering, science, law) and need a recognised way to show finance knowledge.
 
 ## When it may not be
 
-- Your target role values a different credential: **audit or tax** (CPA, ACCA, CA), **US personal financial planning** (CFP), or **corporate leadership and career switches** (often an MBA).
+- Your target role values a different credential: audit or tax (CPA, ACCA, CA), US personal financial planning (CFP), or corporate leadership and career switches (often an MBA).
 - You need results in months, not years.
 - The work you want depends mostly on deals and networks, as in much of investment banking.
 

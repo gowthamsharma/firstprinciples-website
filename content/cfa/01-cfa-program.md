@@ -26,11 +26,11 @@ Each level has its own page: [Level I](cfa-level-1.html), [Level II](cfa-level-2
 
 ## How long it takes
 
-Candidates who pass usually put in **300-plus hours** per level. Spread over five or six months, that is roughly 12 to 15 hours a week. Most people take two to four years to finish all three levels, because there is a gap between results and the next sitting, and because Level III is only offered twice a year.
+Candidates who pass usually put in 300-plus hours per level. Spread over five or six months, that is roughly 12 to 15 hours a week. Most people take two to four years to finish all three levels, because there is a gap between results and the next sitting, and because Level III is only offered twice a year.
 
 ## What it costs
 
-Since 29 April 2025 there is **no one-time enrolment fee** (it used to be USD 350). For exams sat from February 2026 onwards, CFA Institute's registration fees are:
+Since 29 April 2025 there is no one-time enrolment fee (it used to be USD 350). For exams sat from February 2026 onwards, CFA Institute's registration fees are:
 
 | | Early registration | Standard registration |
 |---|---|---|
@@ -42,7 +42,7 @@ Registering early saves USD 350 at every level. The full timetable with deadline
 
 ## A rule that changes in 2027
 
-From the **February 2027** exam cycle, CFA Institute is ending the paid deferral option. If you do not sit your booked exam, you forfeit the registration fee and must register again for a later window, at whichever registration fee then applies. Choose your window carefully.
+From the February 2027 exam cycle, CFA Institute is ending the paid deferral option. If you do not sit your booked exam, you forfeit the registration fee and must register again for a later window, at whichever registration fee then applies. Choose your window carefully.
 
 ## Practical Skills Modules
 
@@ -53,7 +53,7 @@ At each level you must complete one Practical Skills Module (for example, Python
 To use the CFA designation you need to:
 
 - pass Levels I, II and III;
-- build up **4,000 hours** of qualifying investment work, spread across **36 months or more** (it can come before, during or after the exams, and part-time work counts);
+- build up 4,000 hours of qualifying investment work, spread across 36 months or more (it can come before, during or after the exams, and part-time work counts);
 - supply references from people who know your work, and join the institute as a member.
 
 Until then, the correct wording on a CV is that you are a Level II or Level III candidate in the CFA Program, or that you have passed a level. "CFA" is never a noun or a degree you hold before the charter is awarded.
@@ -78,7 +78,7 @@ No. Each level must be passed before the next one can be taken. How the three ex
 
 ### What is the full form of CFA?
 
-CFA stands for **Chartered Financial Analyst**. It is the charter awarded by CFA Institute to people who pass the three CFA Program exams, complete 4,000 hours of relevant work experience over at least 36 months and become members of CFA Institute. Charterholders write "CFA" after their name; candidates who are still taking the exams cannot use it as a designation.
+CFA stands for Chartered Financial Analyst. It is the charter awarded by CFA Institute to people who pass the three CFA Program exams, complete 4,000 hours of relevant work experience over at least 36 months and become members of CFA Institute. Charterholders write "CFA" after their name; candidates who are still taking the exams cannot use it as a designation.
 
 ### What is the CFA course?
 

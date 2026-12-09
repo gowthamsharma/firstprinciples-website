@@ -26,49 +26,49 @@ updated: 2026-12-04
 
 The fees include CFA Institute's own curriculum, practice questions and mock exams. The full breakdown is in [how much the CFA costs](blog-cfa-total-cost.html).
 
-The biggest cost is not money. It is **900 to 1,000 hours** of study across three levels, usually over two to four years, taken from evenings, weekends and holidays.
+The biggest cost is not money. It is 900 to 1,000 hours of study across three levels, usually over two to four years, taken from evenings, weekends and holidays.
 
 ## What you can expect back
 
 The evidence points the same way.
 
-**1. Pay rises as you progress.** In CFA Institute's 2026 India study, average pay across all respondents (mostly candidates) was **₹22.1 lakh**, up from ₹19.3 lakh in 2022, and **69% received raises of more than 20%** in 2025. Employers in its 2025 India talent report said the CFA designation gives early-career candidates an immediate credibility boost and often fast-tracks them into investment roles.
+1. Pay rises as you progress. In CFA Institute's 2026 India study, average pay across all respondents (mostly candidates) was ₹22.1 lakh, up from ₹19.3 lakh in 2022, and 69% received raises of more than 20% in 2025. Employers in its 2025 India talent report said the CFA designation gives early-career candidates an immediate credibility boost and often fast-tracks them into investment roles.
 
-**2. The pay gap with experience.** CFA Institute's 2026 study for India (2,770 respondents) found that recent charterholders, with about six years' experience, averaged **₹32 lakh** a year. All charterholders, averaging about ten years, averaged **₹67 lakh**. More than 70% of charterholders with eight or more years' experience earned **over ₹40 lakh**.
+2. The pay gap with experience. CFA Institute's 2026 study for India (2,770 respondents) found that recent charterholders, with about six years' experience, averaged ₹32 lakh a year. All charterholders, averaging about ten years, averaged ₹67 lakh. More than 70% of charterholders with eight or more years' experience earned over ₹40 lakh.
 
-**3. Employer support.** Many investment firms pay for exam fees or study materials, often after you pass. If yours will, your own cost falls close to zero, so ask before you register.
+3. Employer support. Many investment firms pay for exam fees or study materials, often after you pass. If yours will, your own cost falls close to zero, so ask before you register.
 
-Raises are not caused by the exam alone. People who pass are often also the people who were about to be promoted. Read these numbers as **what typically happens**, not a guarantee.
+Raises are not caused by the exam alone. People who pass are often also the people who were about to be promoted. Read these numbers as what typically happens, not a guarantee.
 
 ## The payback in each country
 
-The chart above shows the three exam fees (early registration) in **months of base salary** for a typical investment analyst:
+The chart above shows the three exam fees (early registration) in months of base salary for a typical investment analyst:
 
 - **US, Switzerland, Germany, UK, Singapore:** under one month. A 10–15% raise pays the fees back within a year.
 - **UAE and China:** about one and a half months.
 - **India:** about five and a half months of a typical analyst's base pay (PayScale median about ₹7.2 lakh), but only about one month of a recent charterholder's pay (₹32 lakh). The fees look large at the start of a career and small once the charter has done its work.
 
-A simple rule: **payback in months ≈ total cost ÷ monthly raise**. With USD 5,000 total spent and a 15% raise on a USD 60,000 salary (USD 750 a month), you are even in about seven months. On ₹8 lakh, a 15% raise is ₹10,000 a month, so ₹4.7 lakh of costs (about USD 5,000) takes about four years. If the charter moves you into a role that pays ₹30 lakh or more, it pays back within months.
+A simple rule: payback in months ≈ total cost ÷ monthly raise. With USD 5,000 total spent and a 15% raise on a USD 60,000 salary (USD 750 a month), you are even in about seven months. On ₹8 lakh, a 15% raise is ₹10,000 a month, so ₹4.7 lakh of costs (about USD 5,000) takes about four years. If the charter moves you into a role that pays ₹30 lakh or more, it pays back within months.
 
 ## When the money case is strong
 
-- You work in, or are moving into, **investment roles**: research, portfolio management, wealth management, risk.
-- Your employer **pays or reimburses** the fees.
+- You work in, or are moving into, investment roles: research, portfolio management, wealth management, risk.
+- Your employer pays or reimburses the fees.
 - You are early in your career, so the higher pay compounds for decades.
-- You are in a market where the charter is still **rare**, which includes much of Asia, the Middle East and Africa. Pay in these markets is rising fast: 69% of respondents in CFA Institute's India study received raises of more than 20% in 2025.
+- You are in a market where the charter is still rare, which includes much of Asia, the Middle East and Africa. Pay in these markets is rising fast: 69% of respondents in CFA Institute's India study received raises of more than 20% in 2025.
 
 ## When it is weaker
 
-- Your career is in **audit, tax or corporate accounting**, where CPA, ACCA or CA is the stronger signal.
-- You want **investment banking** deal work, where internships and networks matter more.
-- You cannot give it **300 hours per level**. Paying three exam fees and passing none is the worst outcome.
+- Your career is in audit, tax or corporate accounting, where CPA, ACCA or CA is the stronger signal.
+- You want investment banking deal work, where internships and networks matter more.
+- You cannot give it 300 hours per level. Paying three exam fees and passing none is the worst outcome.
 
 ## How to cut the cost
 
 - **Register early** for every level: USD 350 less each time.
-- Use the **free curriculum and question bank** included in the fee before buying extra materials.
-- Apply for a **CFA Institute scholarship** (Access, Student or Professor) if you qualify.
-- Ask your employer for **fee sponsorship and study leave** before you register.
+- Use the free curriculum and question bank included in the fee before buying extra materials.
+- Apply for a CFA Institute scholarship (Access, Student or Professor) if you qualify.
+- Ask your employer for fee sponsorship and study leave before you register.
 - **Pass first time**. A retake costs another fee and another six months.
 
 ## Questions people ask

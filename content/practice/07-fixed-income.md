@@ -11,7 +11,7 @@ pkey: fixed-income
 ---
 Fixed income is where many Level I candidates lose marks: bond pricing, yield measures, the term structure, duration and convexity, and credit. Almost every concept follows from one idea: a bond's price is the present value of its cash flows.
 
-**Topic weight from 2027:** 11–14% of Level I, about 20 to 25 of the 180 questions.
+Topic weight from 2027: 11–14% of Level I, about 20 to 25 of the 180 questions.
 
 [[practice:fixed-income]]
 

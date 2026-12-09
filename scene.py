@@ -183,7 +183,7 @@ def scene_html():
     rest = ",".join(f"{r:g}" for r in REST)
     return f"""<section class="fps" id="method" aria-labelledby="fps-h" data-rest="{rest}"><div class="fps-pin"><div class="wrap fps-in">
   <div class="fps-head">
-    <h2 id="fps-h"><span>First-principles learning</span> means breaking an idea down to what is certainly true, then rebuilding it yourself.</h2>
+    <h2 id="fps-h">First-principles learning means reducing an idea to facts that are certainly true, then rebuilding it yourself.</h2>
     <ol class="fps-steps">{steps}</ol>
   </div>
   <div class="fps-body">

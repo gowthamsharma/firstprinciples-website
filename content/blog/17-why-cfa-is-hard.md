@@ -16,15 +16,15 @@ Ask candidates why the CFA exams are hard and you rarely hear "the ideas are too
 
 ## 1. Volume
 
-Level I alone covers ten topic areas, from ethics and statistics to derivatives and portfolio management. Each level needs **300 hours or more** of study. The problem is not any single reading but keeping all of them fresh at once.
+Level I alone covers ten topic areas, from ethics and statistics to derivatives and portfolio management. Each level needs 300 hours or more of study. The problem is not any single reading but keeping all of them fresh at once.
 
 ## 2. Depth grows at every level
 
-Level I asks whether you know and can apply an idea. Level II puts several ideas into one case study and asks you to value something. Level III asks you to **judge and explain** a recommendation for a client, partly in writing. Each step needs a different skill, not just more knowledge.
+Level I asks whether you know and can apply an idea. Level II puts several ideas into one case study and asks you to value something. Level III asks you to judge and explain a recommendation for a client, partly in writing. Each step needs a different skill, not just more knowledge.
 
 ## 3. A high pass line
 
-The minimum passing score is a fixed standard of what a just-qualified candidate should know, kept comparable between exams by equating, and recent pass rates have been in the **low to high 40s percent**. There is no curve that rescues a weak session.
+The minimum passing score is a fixed standard of what a just-qualified candidate should know, kept comparable between exams by equating, and recent pass rates have been in the low to high 40s percent. There is no curve that rescues a weak session.
 
 ## 4. Life gets in the way
 
@@ -36,7 +36,7 @@ Formulas learned by rote fade within weeks, and the exams are good at changing o
 
 ## The hardest topics
 
-Candidates most often name **financial statement analysis** and **fixed income** at Level I, **valuation-heavy readings** at Level II, and **constructed-response answers** at Level III. Ethics is not hard to understand, but it is easy to lose marks on through careless reading.
+Candidates most often name financial statement analysis and fixed income at Level I, valuation-heavy readings at Level II, and constructed-response answers at Level III. Ethics is not hard to understand, but it is easy to lose marks on through careless reading.
 
 ## How to make it easier
 

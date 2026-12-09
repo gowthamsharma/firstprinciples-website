@@ -11,7 +11,7 @@ updated: 2026-12-04
 seo_title: CFA Level 3 errata 2027: where to find it and how to report an error
 meta: Where to find the CFA Level 3 errata for the 2027 exams (and Level 1 and 2), how often CFA Institute updates it, and how to report a curriculum error.
 ---
-**CFA Institute publishes the errata for every level on its curriculum errata page.** For candidates sitting Level III in **February or August 2027**, the relevant document is the **2027 Level III curriculum errata notice**, whose latest issue is dated December 2026. Corrections are made every week in the online Learning Ecosystem, while the PDF notices are updated every month for candidates who study from PDF or eBook copies.
+CFA Institute publishes the errata for every level on its curriculum errata page. For candidates sitting Level III in February or August 2027, the relevant document is the 2027 Level III curriculum errata notice, whose latest issue is dated December 2026. Corrections are made every week in the online Learning Ecosystem, while the PDF notices are updated every month for candidates who study from PDF or eBook copies.
 
 Errata are corrections to the official curriculum: wrong figures in a worked example, an explanation that does not match its exhibit, a mislabelled chart. They matter most at Level III, where a single misread case or calculation can change the answer you write in a constructed-response question.
 
@@ -19,7 +19,7 @@ Errata are corrections to the official curriculum: wrong figures in a worked exa
 
 ## Where to find the CFA Level 3 errata
 
-Go to CFA Institute's **curriculum errata page** (linked in the sources below). It lists the current notices by year and programme. On 4 December 2026 it offered:
+Go to CFA Institute's curriculum errata page (linked in the sources below). It lists the current notices by year and programme. On 4 December 2026 it offered:
 
 | Curriculum year | Notices listed |
 |---|---|
@@ -30,7 +30,7 @@ Each notice is a PDF. Open the one for your level and curriculum year; the curri
 
 ## Which errata notice applies to your exam?
 
-CFA Institute released the 2027 curriculum in May 2026 and stated that it applies to candidates sitting exams from **February 2027**. So for any 2027 window, use the **2027** notice for your level:
+CFA Institute released the 2027 curriculum in May 2026 and stated that it applies to candidates sitting exams from February 2027. So for any 2027 window, use the 2027 notice for your level:
 
 - **Level III, February or August 2027:** the 2027 Level III notice.
 - **Level II, May, August or November 2027:** the 2027 Level II notice.

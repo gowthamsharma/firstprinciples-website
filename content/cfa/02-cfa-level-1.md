@@ -8,18 +8,18 @@ updated: 2026-12-04
 seo_title: CFA Level 1 2027: exam dates, fees, format, topics and weights
 meta: CFA Level I in 2027: exam dates (Feb, May, Aug, Nov), fees, the 180-question format, topic weights from 2027 and how to study for it.
 ---
-Level I is about **breadth**. It introduces the whole toolkit of investment analysis: ethics, statistics, economics, accounting, corporate finance, and the main asset classes. No single topic is very deep, but nothing can be skipped.
+Level I is about breadth. It introduces the whole toolkit of investment analysis: ethics, statistics, economics, accounting, corporate finance, and the main asset classes. No single topic is very deep, but nothing can be skipped.
 
 ## Format
 
 - **180 multiple-choice questions**, each with three options.
-- Two sessions of **90 questions**, about **2 hours 15 minutes** each, with an optional break between them.
-- That gives you about **90 seconds per question**, so pace matters as much as knowledge.
-- Exam windows: **February, May, August and November**.
+- Two sessions of 90 questions, about 2 hours 15 minutes each, with an optional break between them.
+- That gives you about 90 seconds per question, so pace matters as much as knowledge.
+- Exam windows: February, May, August and November.
 
 ## Topic weights: 2026 against 2027
 
-CFA Institute publishes each topic's weight as a range. For exams from **February 2027** the ranges change: ethics shrinks, quantitative methods nearly doubles, and four topics are renamed.
+CFA Institute publishes each topic's weight as a range. For exams from February 2027 the ranges change: ethics shrinks, quantitative methods nearly doubles, and four topics are renamed.
 
 [[fig:weights_l1|Level I topic weight ranges. Grey is the 2026 outline; blue is the 2027 outline.]]
 
@@ -67,11 +67,11 @@ For practice in the exam format, try our [100 Level I practice questions](cfa-le
 
 - **Every question carries the same weight**, and there is no penalty for a wrong answer.
 - **The pass mark is a scale score, not a percentage.** The minimum passing score is 1600 on a scale of 1000 to 1900; the share of questions it corresponds to is not published. Equating keeps it comparable between exam versions.
-- Results arrive by email, usually **five to nine weeks** after your window closes. November 2026 Level I results come out on **12 January 2027**. See [CFA exam results](blog-cfa-results.html) and the [results dates for every window](blog-cfa-results-dates.html).
+- Results arrive by email, usually five to nine weeks after your window closes. November 2026 Level I results come out on 12 January 2027. See [CFA exam results](blog-cfa-results.html) and the [results dates for every window](blog-cfa-results-dates.html).
 
 ## A 300-hour study plan
 
-CFA Institute suggests around 300 hours per level. Spread over 16 weeks, that is roughly **19 hours a week**:
+CFA Institute suggests around 300 hours per level. Spread over 16 weeks, that is roughly 19 hours a week:
 
 | Weeks | Focus |
 |---|---|

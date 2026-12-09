@@ -9,7 +9,7 @@ tags: CFA Level 3 pathways, portfolio management pathway, private markets pathwa
 group: Strategy: how to tackle the exams
 updated: 2026-11-22
 ---
-Since 2025, Level III candidates choose a **specialised pathway** worth **30–35%** of the exam. The other 65–70% is a core shared by everyone: asset allocation, portfolio construction, performance measurement, derivatives and risk management, and ethics.
+Since 2025, Level III candidates choose a specialised pathway worth 30–35% of the exam. The other 65–70% is a core shared by everyone: asset allocation, portfolio construction, performance measurement, derivatives and risk management, and ethics.
 
 
 [[figure]]
@@ -39,11 +39,11 @@ Since 2025, Level III candidates choose a **specialised pathway** worth **30–3
 
 ## Why the choice matters for the exam
 
-The pathway is **30–35% of the Level III exam**, the largest single block, so it should be material you will enjoy and can use. The core (asset allocation, portfolio construction, derivatives and risk, performance measurement and ethics) is the same for everyone.
+The pathway is 30–35% of the Level III exam, the largest single block, so it should be material you will enjoy and can use. The core (asset allocation, portfolio construction, derivatives and risk, performance measurement and ethics) is the same for everyone.
 
 ## Why it matters less for your career
 
-All three pathways lead to the **same CFA charter**, with no pathway name attached. Employers hire on your experience and skills, not on which pathway you sat. Choose the one that helps you **now**: the material you will use at work, or the field you want to move into.
+All three pathways lead to the same CFA charter, with no pathway name attached. Employers hire on your experience and skills, not on which pathway you sat. Choose the one that helps you now: the material you will use at work, or the field you want to move into.
 
 ## Three quick examples
 
@@ -56,7 +56,7 @@ If you cannot decide, Portfolio Management is the broadest choice and closest to
 
 ## A closer look at what each pathway asks you to do
 
-The table above says what each pathway covers. What matters more for your choice is what the exam asks you to **do** with it, because Level III questions are cases about a client or a portfolio.
+The table above says what each pathway covers. What matters more for your choice is what the exam asks you to do with it, because Level III questions are cases about a client or a portfolio.
 
 ### Portfolio Management
 
@@ -94,7 +94,7 @@ You act as an adviser to an individual or a family. Typical tasks:
 
 ## How the pathway fits into your study hours
 
-Most candidates spend around 300 hours on Level III. With the pathway worth 30–35% of the exam, that is roughly **90 to 110 hours** of pathway study. A plan that works for most people:
+Most candidates spend around 300 hours on Level III. With the pathway worth 30–35% of the exam, that is roughly 90 to 110 hours of pathway study. A plan that works for most people:
 
 1. **Weeks 1–8: the core, in curriculum order.** Asset allocation and portfolio construction come first because the pathway readings assume them. Capital market expectations, the investment policy statement and asset allocation are the backbone of every Level III case.
 2. **Weeks 9–13: the pathway.** It builds on the core, so it sticks better once the core is in place.
@@ -107,13 +107,13 @@ Pathway readings use the same tools as the core (duration, the CAPM, options and
 
 Answer quickly; the pattern matters more than any single answer.
 
-1. Do you work, or want to work, on **public** portfolios (funds, mandates, indexes) or **private** assets (funds, deals, real estate)?
-2. Are your clients **institutions and funds**, or **individuals and families**?
-3. Which part of the Level II curriculum did you enjoy most: **equity and fixed income valuation**, **private equity and real estate**, or **tax, estate and behavioural material**?
-4. Which would you rather be good at in five years: **managing a portfolio**, **underwriting a deal**, or **advising a family**?
+1. Do you work, or want to work, on public portfolios (funds, mandates, indexes) or private assets (funds, deals, real estate)?
+2. Are your clients institutions and funds, or individuals and families?
+3. Which part of the Level II curriculum did you enjoy most: equity and fixed income valuation, private equity and real estate, or tax, estate and behavioural material?
+4. Which would you rather be good at in five years: managing a portfolio, underwriting a deal, or advising a family?
 5. Which material will you use at work in the next year?
 
-Mostly public markets and institutions points to **Portfolio Management**, deals and private funds to **Private Markets**, and individuals and families to **Private Wealth**. If your answers are mixed, choose by question 5: material you use at work is cheaper to learn and pays off sooner.
+Mostly public markets and institutions points to Portfolio Management, deals and private funds to Private Markets, and individuals and families to Private Wealth. If your answers are mixed, choose by question 5: material you use at work is cheaper to learn and pays off sooner.
 
 ## What the pathway does not change
 

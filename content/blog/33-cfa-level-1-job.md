@@ -18,9 +18,9 @@ Passing Level I does not make you a charterholder, and no employer treats it as 
 
 CFA Institute's 2025 study of more than 100 finance employers in India, run by Kantar, gives the clearest employer view:
 
-- the CFA Program is **highly valued for entry- and mid-level investment roles**, while senior positions put relevant experience first;
-- employers say the designation gives early-career candidates **an immediate credibility boost** and often **fast-tracks them into investment roles**;
-- the top reasons hiring managers give are **technical depth**, **global recognition** and **integrity**, and 47% describe CFA candidates as "plug-and-play" for roles such as credit analyst, equity researcher and risk associate;
+- the CFA Program is highly valued for entry- and mid-level investment roles, while senior positions put relevant experience first;
+- employers say the designation gives early-career candidates an immediate credibility boost and often fast-tracks them into investment roles;
+- the top reasons hiring managers give are technical depth, global recognition and integrity, and 47% describe CFA candidates as "plug-and-play" for roles such as credit analyst, equity researcher and risk associate;
 - 54% of employers look for candidates who combine an MBA with the CFA charter.
 
 Raises and promotions also depend on performance and timing, so read these as typical outcomes, not promises.
@@ -34,7 +34,7 @@ Raises and promotions also depend on performance and timing, so read these as ty
 
 ## Jobs that Level I opens
 
-Level I is most useful for **entry and early-career roles**, especially if you are switching into finance:
+Level I is most useful for entry and early-career roles, especially if you are switching into finance:
 
 - research associate or junior analyst (equity or credit research);
 - investment or portfolio analyst at an asset manager;

@@ -12,7 +12,7 @@ seo_title: CFA salary by country (2026): Switzerland, US, Dubai, UK, India and 1
 meta: CFA salaries in 19 countries, per year and per month: Switzerland, the US, Dubai, Singapore, the UK, Germany and India, in local currency and US dollars.
 updated: 2026-12-04
 ---
-"How much does a CFA earn?" is one of the most searched questions about the program in every country where people take it. The honest answer starts with a warning: **there is no single CFA salary**. Pay in investment work depends on the job, the city, the size of the firm and, above all, years of experience. The charter changes which jobs you can get and how quickly you are trusted with more. The market sets the price of those jobs.
+"How much does a CFA earn?" is one of the most searched questions about the program in every country where people take it. The honest answer starts with a warning: there is no single CFA salary. Pay in investment work depends on the job, the city, the size of the firm and, above all, years of experience. The charter changes which jobs you can get and how quickly you are trusted with more. The market sets the price of those jobs.
 
 With that in mind, comparing one consistent source across countries shows clearly where the money is and how far apart the markets are.
 
@@ -20,7 +20,7 @@ With that in mind, comparing one consistent source across countries shows clearl
 
 ## CFA salaries in 19 countries
 
-The table uses one source for every country: the average **base salary** reported to PayScale by people who list the CFA among their qualifications. That group mixes charterholders with candidates who have passed one or two levels, and new graduates with senior managers, so read the numbers as **typical**, not as what a charterholder with ten years' experience earns. Small samples are flagged; treat those as rough.
+The table uses one source for every country: the average base salary reported to PayScale by people who list the CFA among their qualifications. That group mixes charterholders with candidates who have passed one or two levels, and new graduates with senior managers, so read the numbers as typical, not as what a charterholder with ten years' experience earns. Small samples are flagged; treat those as rough.
 
 | Country | Average base salary (local) | About (US$) | People reporting | Last updated |
 |---|---|---|---|---|
@@ -55,7 +55,7 @@ These are base salaries. In investment roles a bonus usually comes on top: in Pa
 Four forces explain almost all of the gap between the top and the bottom of the table.
 
 1. **The size of the local investment industry.** Switzerland, the United States, Hong Kong, Singapore and London hold enormous pools of managed money. Where there is more money to manage, the people who manage and analyse it are paid more.
-2. **General wage levels.** A finance salary is high or low compared with other salaries **in the same country**. In dollars, an Indian or Pakistani figure looks small; against local graduate pay, it is high. Compare with local wages and the cost of living, not across borders.
+2. **General wage levels.** A finance salary is high or low compared with other salaries in the same country. In dollars, an Indian or Pakistani figure looks small; against local graduate pay, it is high. Compare with local wages and the cost of living, not across borders.
 3. **Base versus total pay.** The table shows base salary only. In asset management, research and wealth management a bonus often adds a meaningful share on top, and in senior roles it can exceed the base. In the Gulf, housing and schooling allowances, plus the absence of income tax, make the real package much larger than the base suggests.
 4. **Who answers.** Self-reported figures mix candidates with charterholders and juniors with seniors. A country where many respondents are early-career Level I candidates will show a lower average than one dominated by experienced fund managers.
 
@@ -63,35 +63,35 @@ Four forces explain almost all of the gap between the top and the bottom of the 
 
 ### North America
 
-The **United States** has the deepest market for charterholders and the largest sample: an average base around $110,000, with most respondents between roughly $65,000 and $190,000 depending on experience. Portfolio management, buy-side research and hedge funds pay most; regional banks and corporate finance roles less. **Canada** is lower in dollar terms (about C$89,000 base), but Toronto's pension funds and asset managers are among the most charter-heavy employers anywhere.
+The United States has the deepest market for charterholders and the largest sample: an average base around $110,000, with most respondents between roughly $65,000 and $190,000 depending on experience. Portfolio management, buy-side research and hedge funds pay most; regional banks and corporate finance roles less. Canada is lower in dollar terms (about C$89,000 base), but Toronto's pension funds and asset managers are among the most charter-heavy employers anywhere.
 
 ### Europe
 
-**Switzerland** tops the table, reflecting Zurich and Geneva private banks and asset managers and the country's high general wages. **Germany** (Frankfurt, Munich), the **Netherlands** (pension fund managers) and **Luxembourg** (the fund-administration hub) sit close together around €70,000–76,000 base. The **United Kingdom** average looks modest at £61,000 because it includes many junior roles across the country; London buy-side and research roles pay well above it, and bonuses are common. **France** and **Ireland** have small samples, so treat their figures as indicative.
+Switzerland tops the table, reflecting Zurich and Geneva private banks and asset managers and the country's high general wages. Germany (Frankfurt, Munich), the Netherlands (pension fund managers) and Luxembourg (the fund-administration hub) sit close together around €70,000–76,000 base. The United Kingdom average looks modest at £61,000 because it includes many junior roles across the country; London buy-side and research roles pay well above it, and bonuses are common. France and Ireland have small samples, so treat their figures as indicative.
 
 ### Middle East
 
-In the **UAE** the base salary (about AED 175,000) understates the package. Many employers add housing, transport and schooling allowances, and there is no personal income tax, so take-home pay compares well with Europe. Sovereign wealth funds and family offices in Abu Dhabi and Dubai are among the employers that value the charter most.
+In the UAE the base salary (about AED 175,000) understates the package. Many employers add housing, transport and schooling allowances, and there is no personal income tax, so take-home pay compares well with Europe. Sovereign wealth funds and family offices in Abu Dhabi and Dubai are among the employers that value the charter most.
 
 ### Asia-Pacific
 
-**Hong Kong** and **Singapore** are Asia's two big asset-management centres and pay accordingly; bonuses are a large part of total pay there. **Australia**'s superannuation industry makes it a strong market too. **China**'s figure comes from a very small sample and Shanghai or Beijing roles at large firms pay far more. In **India**, **Pakistan** and the **Philippines**, dollar figures are low but local purchasing power is high, and the charter is a strong signal because it is still relatively rare.
+Hong Kong and Singapore are Asia's two big asset-management centres and pay accordingly; bonuses are a large part of total pay there. Australia's superannuation industry makes it a strong market too. China's figure comes from a very small sample and Shanghai or Beijing roles at large firms pay far more. In India, Pakistan and the Philippines, dollar figures are low but local purchasing power is high, and the charter is a strong signal because it is still relatively rare.
 
 ### Africa
 
-**South Africa** has Africa's largest investment industry (Johannesburg and Cape Town asset managers), with an average base near R500,000. **Nigeria**'s sample is small and from 2023; Lagos asset managers, pension fund administrators and banks are the main employers of charterholders there.
+South Africa has Africa's largest investment industry (Johannesburg and Cape Town asset managers), with an average base near R500,000. Nigeria's sample is small and from 2023; Lagos asset managers, pension fund administrators and banks are the main employers of charterholders there.
 
 ## India in detail: why two sources disagree by a factor of three
 
-India shows how much the source matters. PayScale's average for people listing the CFA is about **₹10 lakh** a year. CFA Institute's own 2026 study for India, run by Kantar with about 2,770 respondents, found:
+India shows how much the source matters. PayScale's average for people listing the CFA is about ₹10 lakh a year. CFA Institute's own 2026 study for India, run by Kantar with about 2,770 respondents, found:
 
-- charterholders awarded in 2024–2025, with about six years' experience on average, reported income of about **₹32 lakh** a year;
-- all charterholders, averaging about ten years' experience, reported about **₹67 lakh**;
+- charterholders awarded in 2024–2025, with about six years' experience on average, reported income of about ₹32 lakh a year;
+- all charterholders, averaging about ten years' experience, reported about ₹67 lakh;
 - more than 70% of charterholders with eight or more years' experience earned over ₹40 lakh.
 
-The same study shows how fast Indian pay is moving: average pay across all respondents, including candidates and aspirants, rose from **₹19.3 lakh in 2022 to ₹22.1 lakh in 2026**, and **69% received raises of more than 20% in 2025**. Dollar comparisons made a few years ago now understate Indian investment salaries.
+The same study shows how fast Indian pay is moving: average pay across all respondents, including candidates and aspirants, rose from ₹19.3 lakh in 2022 to ₹22.1 lakh in 2026, and 69% received raises of more than 20% in 2025. Dollar comparisons made a few years ago now understate Indian investment salaries.
 
-Both sources are probably right. The first mixes candidates and early-career analysts; the second counts only charterholders, most of them experienced. The same gap would appear in any country if you could compare like with like: **experience and the charter together** are what move pay, not exams passed.
+Both sources are probably right. The first mixes candidates and early-career analysts; the second counts only charterholders, most of them experienced. The same gap would appear in any country if you could compare like with like: experience and the charter together are what move pay, not exams passed.
 
 ## What changes pay more than the country
 
@@ -103,11 +103,11 @@ Both sources are probably right. The first mixes candidates and early-career ana
 
 ## How to read any CFA salary figure
 
-1. Ask **what kind of pay** it is: base salary, base plus bonus, or total package with allowances.
-2. Ask **who was counted**: charterholders only, or anyone with CFA on their profile; one city or the whole country.
-3. Check **the year and the sample size**. A figure from 15 people in 2023 is a hint, not a fact.
-4. Compare **in local currency against local wages**, not in dollars across countries.
-5. Look for a **local CFA society survey**. Many societies survey their members; even a summary is more reliable than a job-site average.
+1. Ask what kind of pay it is: base salary, base plus bonus, or total package with allowances.
+2. Ask who was counted: charterholders only, or anyone with CFA on their profile; one city or the whole country.
+3. Check the year and the sample size. A figure from 15 people in 2023 is a hint, not a fact.
+4. Compare in local currency against local wages, not in dollars across countries.
+5. Look for a local CFA society survey. Many societies survey their members; even a summary is more reliable than a job-site average.
 
 ## Questions people ask
 
@@ -121,15 +121,15 @@ The reported average base is about AED 175,000 a year (about $48,000). Packages 
 
 ### What is the CFA Level 1 salary in Dubai?
 
-No published source reports pay by CFA level, so a "Level 1 salary" is really the pay of the junior roles that Level I candidates usually hold. In the UAE, PayScale's median base salary is about **$26,000 a year for a financial analyst** and about **$28,000 for an investment analyst**, roughly **AED 95,000–103,000**, or **AED 8,000–8,600 a month**, before housing and other allowances. Passing Level I helps you get shortlisted for these roles; it does not move the pay band on its own. Our [jobs and salaries guide](blog-cfa-jobs-salaries.html) has the figures for ten roles.
+No published source reports pay by CFA level, so a "Level 1 salary" is really the pay of the junior roles that Level I candidates usually hold. In the UAE, PayScale's median base salary is about $26,000 a year for a financial analyst and about $28,000 for an investment analyst, roughly AED 95,000–103,000, or AED 8,000–8,600 a month, before housing and other allowances. Passing Level I helps you get shortlisted for these roles; it does not move the pay band on its own. Our [jobs and salaries guide](blog-cfa-jobs-salaries.html) has the figures for ten roles.
 
 ### What is the CFA salary in Switzerland?
 
-The highest in this comparison: an average base of about **CHF 133,000 a year** (about $158,000), or roughly **CHF 11,000 a month** before bonus. Most of these roles are in Zurich and Geneva, in private banking and asset management, where living costs are also among the highest in the world.
+The highest in this comparison: an average base of about CHF 133,000 a year (about $158,000), or roughly CHF 11,000 a month before bonus. Most of these roles are in Zurich and Geneva, in private banking and asset management, where living costs are also among the highest in the world.
 
 ### What is a CFA salary per month abroad?
 
-Dividing the yearly averages in the table by twelve gives a rough monthly base: about **$9,200 in the United States**, **CHF 11,000 in Switzerland**, **S$9,600 in Singapore**, **£5,100 in the UK**, **€6,300 in Germany** and **AED 14,600 in the UAE**. Bonuses and allowances come on top, and taxes differ widely, so compare take-home pay rather than these gross figures when you weigh a move.
+Dividing the yearly averages in the table by twelve gives a rough monthly base: about $9,200 in the United States, CHF 11,000 in Switzerland, S$9,600 in Singapore, £5,100 in the UK, €6,300 in Germany and AED 14,600 in the UAE. Bonuses and allowances come on top, and taxes differ widely, so compare take-home pay rather than these gross figures when you weigh a move.
 
 ### What is the CFA salary in Germany?
 

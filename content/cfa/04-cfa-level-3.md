@@ -8,19 +8,19 @@ updated: 2026-12-04
 seo_title: CFA Level 3 2027: exam dates, pathways, format and weights
 meta: CFA Level III in 2027: exam dates (Feb and Aug), fees, the item-set and constructed-response format, the three pathways and topic weights.
 ---
-Level III is about **synthesis**: given a client, a market view and constraints, what portfolio would you build, how would you manage its risk, and how would you judge whether it worked? It is the only level with written answers.
+Level III is about synthesis: given a client, a market view and constraints, what portfolio would you build, how would you manage its risk, and how would you judge whether it worked? It is the only level with written answers.
 
 ## Format
 
-- **11 item sets and 11 constructed-response (essay) sets**, each worth **12 points**.
+- **11 item sets and 11 constructed-response (essay) sets**, each worth 12 points.
 - Two of the 22 sets (one of each kind) are trial questions that do not count; you will not know which.
-- Item sets have **4 multiple-choice questions** worth 3 points each.
-- **4 hours 24 minutes**, in two sessions of **132 minutes**, each mixing item sets and essay sets (6 and 5, or 5 and 6).
-- Exam windows: **February and August** only.
+- Item sets have 4 multiple-choice questions worth 3 points each.
+- **4 hours 24 minutes**, in two sessions of 132 minutes, each mixing item sets and essay sets (6 and 5, or 5 and 6).
+- Exam windows: February and August only.
 
 ## Core topics and your pathway
 
-About two thirds of the exam is a **core** that every candidate shares; the remaining 30–35% is the **pathway** you choose when you register.
+About two thirds of the exam is a core that every candidate shares; the remaining 30–35% is the pathway you choose when you register.
 
 [[fig:weights_l3|Level III topic weight ranges: five core topics plus the pathway.]]
 
@@ -70,11 +70,11 @@ Exam cases usually follow the same sequence, so learning the topics in this orde
 
 A case describes a client or a portfolio in a page or so. Two to four questions follow, each worth a few points. A typical question gives a command word and a scope, for example: *"Determine which of the three portfolios is most appropriate for the client. Justify your response."* The answer box is small on purpose: graders want the decision and one or two specific reasons, not an essay.
 
-Each set is worth 12 points and each session lasts 132 minutes with 11 sets, so you have roughly **one minute per point**. Use it as a pacing rule: a 4-point question deserves about four minutes.
+Each set is worth 12 points and each session lasts 132 minutes with 11 sets, so you have roughly one minute per point. Use it as a pacing rule: a 4-point question deserves about four minutes.
 
 ## A study plan for Level III
 
-Most candidates spend **300 hours or more** on Level III, but the mix is different from earlier levels:
+Most candidates spend 300 hours or more on Level III, but the mix is different from earlier levels:
 
 | Share of time | Activity |
 |---|---|

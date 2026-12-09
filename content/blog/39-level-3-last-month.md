@@ -9,7 +9,7 @@ tags: CFA Level 3 last month, CFA Level 3 final weeks plan, CFA Level 3 February
 group: Strategy: how to tackle the exams
 updated: 2026-12-04
 ---
-The February 2027 Level III window runs from **18 to 21 February**. Four weeks out, the curriculum should be behind you. What separates a pass from a near miss now is mostly **written-answer technique**, **time management** and **not leaving whole areas cold**. This is how to spend the last month.
+The February 2027 Level III window runs from 18 to 21 February. Four weeks out, the curriculum should be behind you. What separates a pass from a near miss now is mostly written-answer technique, time management and not leaving whole areas cold. This is how to spend the last month.
 
 [[figure]]
 
@@ -26,16 +26,16 @@ If you are not there, do not panic and do not start the curriculum again. Spend 
 
 - **Sit a full mock** under exam conditions: two sessions of 132 minutes, essay and item sets mixed.
 - **Review it for longer than it took to sit.** For every written answer, compare your wording with the guideline answer: did you give the number of points asked for, and did each one justify itself?
-- Make a **repair list** of the five weakest areas and spend the rest of the week on them, with questions.
+- Make a repair list of the five weakest areas and spend the rest of the week on them, with questions.
 
 ## Week 3: written answers every day
 
 Constructed-response sets are where most Level III marks are won and lost.
 
-- Do **two essay sets a day**, timed. The exam gives you about 12 minutes per 12-point set on average, so practise at that pace.
+- Do two essay sets a day, timed. The exam gives you about 12 minutes per 12-point set on average, so practise at that pace.
 - **Answer the command word.** "Justify" needs a reason; "discuss" needs both sides; "calculate" needs the working.
 - **Write short, complete sentences**, one point per line. Markers look for specific points; long paragraphs hide them.
-- Practise **the formats the exam uses**: recommend-and-justify tables, calculations with a one-line explanation, choosing between strategies.
+- Practise the formats the exam uses: recommend-and-justify tables, calculations with a one-line explanation, choosing between strategies.
 
 See [how to write Level III constructed responses](blog-level-3-constructed-response.html) for the marking logic.
 
@@ -48,8 +48,8 @@ See [how to write Level III constructed responses](blog-level-3-constructed-resp
 
 ## Week 1: light, sharp, rested
 
-- One **half mock** at most, early in the week. No new material after mid-week.
-- Re-read your **error log** and your list of frameworks (IPS constraints, risk tolerance factors, rebalancing ranges, hedge ratios).
+- One half mock at most, early in the week. No new material after mid-week.
+- Re-read your error log and your list of frameworks (IPS constraints, risk tolerance factors, rebalancing ranges, hedge ratios).
 - **Exam logistics:** passport matching your CFA account name exactly, approved calculator with a spare battery, the route to the test centre, your appointment time in local time. See [exam day](blog-exam-day.html).
 - Sleep. Tired candidates lose more marks to misreading than they gain from a last late night.
 

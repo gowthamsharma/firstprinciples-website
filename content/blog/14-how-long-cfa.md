@@ -11,24 +11,24 @@ seo_title: CFA course duration: how long does the CFA take?
 meta: CFA course duration: most candidates take two to four years to pass all three exams, about a year at the fastest, then 4,000 hours of work experience.
 updated: 2026-12-01
 ---
-"How long does the CFA take?" has two answers: how long the **exams** take, and how long until you can call yourself a **charterholder**. The second is always longer. (If you want the length of a single exam sitting, about five and a half hours at the screen, see [how long the CFA exam is](blog-how-long-is-cfa-exam.html).)
+"How long does the CFA take?" has two answers: how long the exams take, and how long until you can call yourself a charterholder. The second is always longer. (If you want the length of a single exam sitting, about five and a half hours at the screen, see [how long the CFA exam is](blog-how-long-is-cfa-exam.html).)
 
 
 [[figure]]
 
 ## How long each level takes to study for
 
-Candidates who pass typically report **300 hours or more per level**. At 12 to 15 hours a week, that is about **five to six months** of study before each exam. Some people with a strong finance background need less for Level I; Level II often needs more.
+Candidates who pass typically report 300 hours or more per level. At 12 to 15 hours a week, that is about five to six months of study before each exam. Some people with a strong finance background need less for Level I; Level II often needs more.
 
 ## How fast you can move through the exams
 
 The calendar limits how quickly you can go:
 
-- Level I is offered in **four** windows a year, Level II in **three**, and Level III in **two** (February and August).
-- You need your result before you can sensibly sit the next level, and results arrive **five to nine weeks** after a window closes.
-- If you fail, you must wait **at least six months** before retaking the same level.
+- Level I is offered in four windows a year, Level II in three, and Level III in two (February and August).
+- You need your result before you can sensibly sit the next level, and results arrive five to nine weeks after a window closes.
+- If you fail, you must wait at least six months before retaking the same level.
 
-The quickest possible sequence is Level I in February, Level II in August and Level III the next February, **about a year**, but only if each result arrives before the next registration deadline closes. A more comfortable fast track puts Level III the following August, **about 18 months**. Many candidates take **two to four years**, often because of one retake.
+The quickest possible sequence is Level I in February, Level II in August and Level III the next February, about a year, but only if each result arrives before the next registration deadline closes. A more comfortable fast track puts Level III the following August, about 18 months. Many candidates take two to four years, often because of one retake.
 
 ## Can you do the CFA in one year?
 
@@ -36,7 +36,7 @@ Only just, and rarely. It needs the February–August–February sequence, a pas
 
 ## Then the work experience
 
-To use the charter you also need **4,000 hours of relevant work over at least 36 months**. The good news: it can be built **before or during** the exams. Many candidates already have it by the time they pass Level III.
+To use the charter you also need 4,000 hours of relevant work over at least 36 months. That experience can be gained before or during the exams. Many candidates already have it by the time they pass Level III.
 
 ## How to keep the timeline short
 
@@ -56,7 +56,7 @@ To use the charter you also need **4,000 hours of relevant work over at least 36
 
 ## What usually happens, not just what is possible
 
-We simulated 100,000 candidates through the exam windows and retake rules. With pass chances like the recent averages, **about half finish all three exams within three years** of their first Level I attempt, and fewer than one in ten pass all three first time. Well-prepared candidates typically finish in **18 months to two years**. See [how long it really takes to pass](blog-cfa-time-to-pass.html) for the full model.
+We simulated 100,000 candidates through the exam windows and retake rules. With pass chances like the recent averages, about half finish all three exams within three years of their first Level I attempt, and fewer than one in ten pass all three first time. Well-prepared candidates typically finish in 18 months to two years. See [how long it really takes to pass](blog-cfa-time-to-pass.html) for the full model.
 
 ## Questions people ask
 

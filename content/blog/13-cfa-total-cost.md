@@ -11,14 +11,14 @@ seo_title: CFA course fees 2027: exam fees by level and the total cost
 meta: CFA course fees for 2027: USD 1,140–1,590 per exam, USD 3,520–4,570 for all three, plus prep materials, retakes and scholarships, in total.
 updated: 2026-11-22
 ---
-The cost of the CFA Program has three parts: **exam fees**, which are fixed; **study materials**, which are your choice; and **retakes**, which you hope to avoid. Here is how they add up.
+The cost of the CFA Program has three parts: exam fees, which are fixed; study materials, which are your choice; and retakes, which you hope to avoid. Here is how they add up.
 
 
 [[figure]]
 
 ## Exam fees
 
-Since 2025 there is **no one-time enrolment fee**; you pay per exam. From February 2026:
+Since 2025 there is no one-time enrolment fee; you pay per exam. From February 2026:
 
 | Level | Early registration | Standard registration |
 |---|---|---|
@@ -27,7 +27,7 @@ Since 2025 there is **no one-time enrolment fee**; you pay per exam. From Februa
 | Level III | USD 1,240 | USD 1,590 |
 | **All three** | **USD 3,520** | **USD 4,570** |
 
-Registering early saves **USD 350 per level**, more than USD 1,000 over the program. Rescheduling inside a window costs USD 250.
+Registering early saves USD 350 per level, more than USD 1,000 over the program. Rescheduling inside a window costs USD 250.
 
 ## Study materials
 
@@ -40,7 +40,7 @@ You do not need everything. Buy for the gap you have (see [choosing prep materia
 
 ## Retakes
 
-With fewer than half of candidates passing each level, budgeting for **one retake** is realistic. A retake costs a full exam fee again, plus months of time.
+With fewer than half of candidates passing each level, budgeting for one retake is realistic. A retake costs a full exam fee again, plus months of time.
 
 ## A realistic total
 

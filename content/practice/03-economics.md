@@ -11,7 +11,7 @@ pkey: economics
 ---
 Economics at Level I covers microeconomics (demand, costs, market structures), the business cycle, fiscal and monetary policy, trade and currencies. Calculations are short; most marks come from knowing which way something moves and why.
 
-**Topic weight from 2027:** 6–9% of Level I, about 11 to 16 of the 180 questions.
+Topic weight from 2027: 6–9% of Level I, about 11 to 16 of the 180 questions.
 
 [[practice:economics]]
 

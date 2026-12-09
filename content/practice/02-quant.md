@@ -11,7 +11,7 @@ pkey: quant
 ---
 Quantitative methods carries 11–14% of Level I from 2027, as much as fixed income or equities. Most questions are either a calculation you should do in under ninety seconds on the BA II Plus, or a definition you need to state exactly (a Type I error, a p-value, what R² measures).
 
-**Topic weight from 2027:** 11–14% of Level I, about 20 to 25 of the 180 questions.
+Topic weight from 2027: 11–14% of Level I, about 20 to 25 of the 180 questions.
 
 [[practice:quant]]
 

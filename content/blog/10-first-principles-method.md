@@ -37,7 +37,7 @@ First-principles study is slower per topic: maybe 20% more time on the first pas
 
 Memorised version: "a deferred tax liability arises when taxable income is lower than accounting profit." Few people remember which way round that goes.
 
-From first principles: companies keep **two sets of rules**, one for investors (accounting) and one for the tax authority. If the tax rules let a company depreciate a machine faster, it pays **less tax now** than its accounting profit suggests. That tax is not avoided, only postponed: it will be paid later when the tax depreciation runs out. A tax you will pay later is a **liability**. So faster tax depreciation creates a deferred tax liability, and you can now derive the rule instead of memorising it. Our [deferred tax lesson](prereq-deferred-tax.html) walks through it with a diagram.
+From first principles: companies keep two sets of rules, one for investors (accounting) and one for the tax authority. If the tax rules let a company depreciate a machine faster, it pays less tax now than its accounting profit suggests. That tax is not avoided, only postponed: it will be paid later when the tax depreciation runs out. A tax you will pay later is a liability. So faster tax depreciation creates a deferred tax liability, and you can now derive the rule instead of memorising it. Our [deferred tax lesson](prereq-deferred-tax.html) walks through it with a diagram.
 
 ## How to practise it
 

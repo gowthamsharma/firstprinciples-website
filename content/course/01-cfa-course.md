@@ -9,7 +9,7 @@ tags: CFA course, CFA course online, CFA course provider, best CFA course, CFA p
 updated: 2026-11-22
 course: all
 ---
-Most CFA courses teach you **what** to remember. This one teaches you **why** each result has to be true, so that you can rebuild it under exam pressure, apply it to an unfamiliar vignette and explain it in a Level III written answer. That is what the exams increasingly reward, and it is what "first principles" means.
+Most CFA courses teach you what to remember. This one teaches you why each result has to be true, so that you can rebuild it under exam pressure, apply it to an unfamiliar vignette and explain it in a Level III written answer. That is what the exams increasingly reward, and it is what "first principles" means.
 
 [[figure]]
 
@@ -49,7 +49,7 @@ Large prep providers are good at coverage: every reading summarised, a big quest
 
 ## When it opens, and what it will cost
 
-The first video lessons open in **2027**. Prices and the launch date will be announced on this page before anything goes on sale; the prerequisites course, practice questions and tools will stay free. If you would like to hear when the course opens, send an email:
+The first video lessons open in 2027. Prices and the launch date will be announced on this page before anything goes on sale; the prerequisites course, practice questions and tools will stay free. If you would like to hear when the course opens, send an email:
 
 [[waitlist]]
 

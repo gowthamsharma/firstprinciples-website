@@ -12,7 +12,7 @@ updated: 2026-12-01
 seo_title: CFA after engineering: can engineers do the CFA, and how to make it work
 meta: CFA after engineering (BTech, BE or any engineering degree): eligibility, what engineers find easy and hard, the jobs it opens, and CFA or FRM for engineers.
 ---
-Yes. An engineering degree meets the CFA Program's education requirement like any other bachelor's degree, and engineers are among the most common career-switchers into investment work. The question is not whether you can, but how to use your strengths and close your gaps quickly.
+Yes. An engineering degree meets the CFA Program's education requirement like any other bachelor's degree, and engineers are among the most common career-switchers into investment work. The practical question is how to use your strengths and close your gaps quickly.
 
 [[figure]]
 

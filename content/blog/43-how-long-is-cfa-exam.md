@@ -11,7 +11,7 @@ updated: 2026-11-30
 seo_title: How long is the CFA exam? Level 1, 2 and 3 exam length and breaks
 meta: How long is the CFA Level 1, 2 and 3 exam? Two sessions of 135 or 132 minutes, a 31-minute optional break, and about five and a half hours on screen.
 ---
-**Every CFA exam has two content sessions with an optional break between them.** At Level I each session lasts **135 minutes** (4 hours 30 minutes of questions in total); at Level II and Level III each lasts **132 minutes** (4 hours 24 minutes in total). With the pledge, the tutorial, the break and the closing survey, you spend about **five and a half hours** at the screen, and you should plan for about **six and a half hours** at the test centre.
+Every CFA exam has two content sessions with an optional break between them. At Level I each session lasts 135 minutes (4 hours 30 minutes of questions in total); at Level II and Level III each lasts 132 minutes (4 hours 24 minutes in total). With the pledge, the tutorial, the break and the closing survey, you spend about five and a half hours at the screen, and you should plan for about six and a half hours at the test centre.
 
 The figures below come from the typical time allocation in CFA Institute's exam day guide. For how long it takes to pass all three levels, which is a different question, see [how long the CFA takes](blog-how-long-cfa.html).
 
@@ -28,23 +28,23 @@ The figures below come from the typical time allocation in CFA Institute's exam 
 | Survey and finish | 10 min | 10 min | 10 min |
 | **Time on screen, about** | **5 h 31 min** | **5 h 25 min** | **5 h 25 min** |
 
-CFA Institute asks candidates to arrive **30 minutes before** the appointment time and says you can expect to be seated within 30 minutes of it; the exam clock starts only once you are seated and the exam is launched. Adding check-in to the time on screen gives the six and a half hours above.
+CFA Institute asks candidates to arrive 30 minutes before the appointment time and says you can expect to be seated within 30 minutes of it; the exam clock starts only once you are seated and the exam is launched. Adding check-in to the time on screen gives the six and a half hours above.
 
 ## How long is the CFA Level 1 exam?
 
-**4 hours 30 minutes of questions:** 180 multiple-choice questions in two sessions of 90 questions, each **135 minutes** long. That is **90 seconds per question**, the pace to hold from the first question. With the tutorial, break and survey, the appointment lasts about 5 hours 31 minutes. More on the format and topics: [CFA Level I](cfa-level-1.html).
+4 hours 30 minutes of questions: 180 multiple-choice questions in two sessions of 90 questions, each 135 minutes long. That is 90 seconds per question, the pace to hold from the first question. With the tutorial, break and survey, the appointment lasts about 5 hours 31 minutes. More on the format and topics: [CFA Level I](cfa-level-1.html).
 
 ## How long is the CFA Level 2 exam?
 
-**4 hours 24 minutes of questions:** 22 item sets of four questions each (88 questions), in two sessions of **132 minutes** with 11 item sets each. That is about **12 minutes per item set**, or 3 minutes per question including the time to read the vignette. The whole appointment is about 5 hours 25 minutes. Level II is the level whose structure most often surprises candidates: every question belongs to a case, so a slow first read costs time on all four questions. More: [CFA Level II](cfa-level-2.html) and [how to approach item sets](blog-level-2-item-sets.html).
+4 hours 24 minutes of questions: 22 item sets of four questions each (88 questions), in two sessions of 132 minutes with 11 item sets each. That is about 12 minutes per item set, or 3 minutes per question including the time to read the vignette. The whole appointment is about 5 hours 25 minutes. Level II is the level whose structure most often surprises candidates: every question belongs to a case, so a slow first read costs time on all four questions. More: [CFA Level II](cfa-level-2.html) and [how to approach item sets](blog-level-2-item-sets.html).
 
 ## How long is the CFA Level 3 exam?
 
-**4 hours 24 minutes of questions**, the same as Level II: two sessions of **132 minutes**, each mixing item sets and constructed-response (written answer) sets, 11 of each across the exam. Each set is worth 12 points, so a useful guide is about **12 minutes per set**. Written answers take longer to produce than they look, so short, direct answers protect your time. More: [CFA Level III](cfa-level-3.html) and [the constructed-response section](blog-level-3-constructed-response.html).
+4 hours 24 minutes of questions, the same as Level II: two sessions of 132 minutes, each mixing item sets and constructed-response (written answer) sets, 11 of each across the exam. Each set is worth 12 points, so a useful guide is about 12 minutes per set. Written answers take longer to produce than they look, so short, direct answers protect your time. More: [CFA Level III](cfa-level-3.html) and [the constructed-response section](blog-level-3-constructed-response.html).
 
 ## Is there a break in the CFA exam?
 
-Yes. Between the two sessions there is an **optional break**, shown as 31 minutes (including its introduction) in CFA Institute's typical allocation. Testing staff explain how to request it. Once you move on to the second session you cannot return to the first session's questions, so finish your review before the break. Food stays in your locker; water in a clear, unlabelled bottle is allowed. Our [exam day checklist](blog-exam-day.html) covers what to bring.
+Yes. Between the two sessions there is an optional break, shown as 31 minutes (including its introduction) in CFA Institute's typical allocation. Testing staff explain how to request it. Once you move on to the second session you cannot return to the first session's questions, so finish your review before the break. Food stays in your locker; water in a clear, unlabelled bottle is allowed. Our [exam day checklist](blog-exam-day.html) covers what to bring.
 
 ## How much time per question?
 

@@ -9,7 +9,7 @@ caption: The route to the charter. Ten-year average pass rates from CFA Institut
 tags: why is CFA prestigious, is CFA prestigious, CFA prestige, CFA gold standard, CFA respected, value of CFA charter, CFA recognition, CFA equivalent to masters, CFA charter employers, is CFA hard, CFA vs other finance certifications
 group: Most searched: the guides candidates look for most
 ---
-People in investment management often call the CFA charter the industry's gold standard. That reputation was not granted; it was earned over sixty years, and it rests on things you can check.
+People in investment management often call the CFA charter the industry's gold standard. The reputation was built over sixty years and rests on things that can be checked.
 
 [[figure]]
 
@@ -27,21 +27,21 @@ The curriculum covers ten topic areas, from ethics, statistics and economics to 
 
 ## 3. Ethics is part of the deal
 
-Ethics is examined at every level, and it is not a formality: in close results, it is often what separates a pass from a fail. After the exams, every charterholder completes a **Professional Conduct Statement** when joining and again **every year** on renewing membership, and can be disciplined, and lose the right to use the designation, for breaking the Code of Ethics and Standards of Professional Conduct. Clients and employers know the letters come with obligations.
+Ethics is examined at every level, and it is not a formality: in close results, it is often what separates a pass from a fail. After the exams, every charterholder completes a Professional Conduct Statement when joining and again every year on renewing membership, and can be disciplined, and lose the right to use the designation, for breaking the Code of Ethics and Standards of Professional Conduct. Clients and employers know the letters come with obligations.
 
 ## 4. Independent bodies rank it at master's level
 
-In 2022 **Ecctis**, the UK agency that compares qualifications internationally, found the CFA charter comparable to **master's-degree standard** in all twelve markets it studied: the US, Canada, Brazil, the UK, France, South Africa, India, China, Hong Kong, Singapore, Australia and Japan. In the UK framework the charter and Level III sit at Level 7 (master's), Level II at Level 6 and Level I at Level 5. Ecctis is careful to add that the charter is not an academic degree, but the comparison shows the depth of what is tested.
+In 2022 Ecctis, the UK agency that compares qualifications internationally, found the CFA charter comparable to master's-degree standard in all twelve markets it studied: the US, Canada, Brazil, the UK, France, South Africa, India, China, Hong Kong, Singapore, Australia and Japan. In the UK framework the charter and Level III sit at Level 7 (master's), Level II at Level 6 and Level I at Level 5. Ecctis is careful to add that the charter is not an academic degree, but the comparison shows the depth of what is tested.
 
 Several financial regulators also recognise the program, for example in Australia, South Africa and Malaysia, sometimes by waiving parts of their own licensing exams for charterholders.
 
 ## 5. The largest employers hire charterholders in thousands
 
-CFA Institute's 2025 list of the employers with the most charterholders is led by **JPMorgan Chase (2,582), RBC (2,532), UBS (2,159), Bank of America (1,680) and Morgan Stanley (1,640)**, followed by TD Bank, HSBC, BlackRock, Citigroup and Goldman Sachs. Many firms list the charter as preferred in job adverts for research, portfolio management and risk roles, and many pay for their employees' exams.
+CFA Institute's 2025 list of the employers with the most charterholders is led by JPMorgan Chase (2,582), RBC (2,532), UBS (2,159), Bank of America (1,680) and Morgan Stanley (1,640), followed by TD Bank, HSBC, BlackRock, Citigroup and Goldman Sachs. Many firms list the charter as preferred in job adverts for research, portfolio management and risk roles, and many pay for their employees' exams.
 
 ## 6. Sixty years of history and a global network
 
-The first charters were awarded in 1963, so the designation has a long track record ([the history of the CFA](blog-history-of-cfa.html)). Today there are more than **200,000 charterholders in over 160 markets** and 157 local CFA societies, which run events, job boards and continuing education. In many cities the local society is one of the best professional networks in finance.
+The first charters were awarded in 1963, so the designation has a long track record ([the history of the CFA](blog-history-of-cfa.html)). Today there are more than 200,000 charterholders in over 160 markets and 157 local CFA societies, which run events, job boards and continuing education. In many cities the local society is one of the best professional networks in finance.
 
 ## What the charter does not do
 

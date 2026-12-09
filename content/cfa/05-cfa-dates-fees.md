@@ -8,7 +8,7 @@ updated: 2026-12-07
 seo_title: CFA exam dates 2027 for Level I, II and III: deadlines and fees
 meta: All CFA exam dates for 2027 by level: Level I in Feb, May, Aug and Nov; Level II in May, Aug and Nov; Level III in Feb and Aug. Registration deadlines and fees.
 ---
-**The 2027 CFA exam dates are:** Level I on **22–28 February, 11–17 May, 15–22 August and 13–19 November**; Level II on **18–22 May, 23–27 August and 20–24 November**; and Level III on **18–21 February and 11–14 August**. You book a day and a test centre inside your window when you register.
+The 2027 CFA exam dates are: Level I on 22–28 February, 11–17 May, 15–22 August and 13–19 November; Level II on 18–22 May, 23–27 August and 20–24 November; and Level III on 18–21 February and 11–14 August. You book a day and a test centre inside your window when you register.
 
 Below are the full key dates for each level, taken from CFA Institute's dates and fees tool (last checked on 4 December 2026), followed by the fees and the rules that decide which window you can sit.
 
@@ -39,7 +39,7 @@ As of 4 December 2026:
 | August 2027 (Level I, II and III) | **Open at the early fee** | USD 1,140 (Level III: USD 1,240) | early fee until **20 Jan 2027**; registration closes **29 Apr 2027** |
 | November 2027 (Level I and II) | **Not open yet** (opens 9 Feb 2027) | USD 1,140 early, USD 1,490 standard | early fee until **13 Apr 2027**; registration closes **3 Aug 2027** |
 
-The cheapest open option is **early registration for August 2027, until 20 January 2027**. If you sat Level I or Level II in November 2026, your result arrives on 12 January (Level I) or 14 January 2027 (Level II), a week before that early deadline, so you can decide on August with your result in hand.
+The cheapest open option is early registration for August 2027, until 20 January 2027. If you sat Level I or Level II in November 2026, your result arrives on 12 January (Level I) or 14 January 2027 (Level II), a week before that early deadline, so you can decide on August with your result in hand.
 
 ## CFA Level 1 exam dates 2027
 
@@ -97,9 +97,9 @@ All registration windows open at 9:00 am US Eastern Time, and all deadlines clos
 | Level III | USD 1,240 | USD 1,590 |
 | All three levels | USD 3,520 | USD 4,570 |
 
-- The one-time **enrolment fee was abolished** on 29 April 2025 (it was USD 350).
+- The one-time enrolment fee was abolished on 29 April 2025 (it was USD 350).
 - Fees are in US dollars and exclude local taxes, which are added at checkout where they apply.
-- Moving your appointment **within** the same window costs **USD 250**.
+- Moving your appointment within the same window costs USD 250.
 - The fee includes the curriculum and practice materials in CFA Institute's learning platform. For the full budget, including prep materials and retakes, see [how much the CFA costs in total](blog-cfa-total-cost.html). Fees in local currencies are on our [country pages](cfa-by-country.html).
 
 ## How to register for a CFA exam
@@ -112,13 +112,13 @@ All registration windows open at 9:00 am US Eastern Time, and all deadlines clos
 
 ## How often you can sit the exams
 
-You can take CFA exams **at most twice in a calendar year**, and **not in consecutive windows or in windows within six months of each other**. That is why, for example, a candidate who sits Level I in February cannot sit Level II in May of the same year, but can sit it in August or November.
+You can take CFA exams at most twice in a calendar year, and not in consecutive windows or in windows within six months of each other. That is why, for example, a candidate who sits Level I in February cannot sit Level II in May of the same year, but can sit it in August or November.
 
 Each level can be attempted at most six times in total.
 
 ## The deferral rule from February 2027
 
-For exams from **February 2027**, the paid deferral option ends. If you miss your exam you forfeit the fee and register again for a later window, at whichever registration fee then applies (early or standard). Emergency deferrals still exist for genuine emergencies, but pregnancy alone no longer qualifies (CFA Institute offers accommodations instead). CFA Institute's stated reason: candidates who defer pass at much lower rates than first-time takers (for example 29% against 50% at Level I in August 2025).
+For exams from February 2027, the paid deferral option ends. If you miss your exam you forfeit the fee and register again for a later window, at whichever registration fee then applies (early or standard). Emergency deferrals still exist for genuine emergencies, but pregnancy alone no longer qualifies (CFA Institute offers accommodations instead). CFA Institute's stated reason: candidates who defer pass at much lower rates than first-time takers (for example 29% against 50% at Level I in August 2025).
 
 ## When the 2027 results come out
 

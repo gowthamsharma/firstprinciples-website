@@ -8,13 +8,13 @@ summary: Work backwards from exam day, protect the last six weeks for practice, 
 tags: CFA study plan, how many hours to study for CFA, CFA study schedule, studying CFA while working full time, CFA timetable
 group: Strategy: how to tackle the exams
 ---
-Candidates who pass typically log **300 hours or more** per level. Prep providers broadly agree, and Level II often takes more. The hours are not the hard part; consistency over five or six months is. A plan exists to make the next study session obvious, so you never spend energy deciding what to do.
+Candidates who pass typically log 300 hours or more per level. Prep providers broadly agree, and Level II often takes more. Finding the hours is usually less difficult than keeping them up for five or six months. A plan exists to make the next study session obvious, so you never spend energy deciding what to do.
 
 [[figure]]
 
 ## Work backwards from exam day
 
-1. **Fix the end.** Put your exam date in the calendar, then block the **final week as rest and light review**, and the **four weeks before it for full mock exams**.
+1. **Fix the end.** Put your exam date in the calendar, then block the final week as rest and light review, and the four weeks before it for full mock exams.
 2. **Reserve a practice block.** Before the mocks, set aside three to four weeks for topic-by-topic question practice.
 3. **What is left is for learning.** Divide it across the topics in proportion to their exam weights, not their page counts. For Level I in 2027, quantitative methods now deserves as much time as fixed income.
 
@@ -28,11 +28,11 @@ With about 22 weeks, that is roughly 13 weeks of learning, 4 of practice, 4 of m
 
 ## Plan for the bad week
 
-Something will go wrong: a deadline, an illness, a holiday. Decide now that a missed week is absorbed by the **practice block, never the mock block**. If you fall more than three weeks behind, cut depth in the topics with the smallest weights rather than skipping whole topics.
+Something will go wrong: a deadline, an illness, a holiday. Decide now that a missed week is absorbed by the practice block, never the mock block. If you fall more than three weeks behind, cut depth in the topics with the smallest weights rather than skipping whole topics.
 
 ## Track what matters
 
-Log two numbers each week: **hours studied** and **percentage correct** on practice questions. Hours show whether the plan is realistic; accuracy shows whether it is working. Mock scores in the final month are the best predictor you have, and many providers suggest aiming for 70% or more before exam day.
+Log two numbers each week: hours studied and percentage correct on practice questions. Hours show whether the plan is realistic; accuracy shows whether it is working. Mock scores in the final month are the best predictor you have, and many providers suggest aiming for 70% or more before exam day.
 
 ## The first-principles part
 
@@ -48,7 +48,7 @@ Most wasted hours come from re-learning things you memorised and forgot. When yo
 | Saturday morning (4 h) | The week's hardest material, then a mixed question set |
 | Sunday (3 h) | Review mistakes, flashcards, plan next week |
 
-About **13 hours a week**, so roughly 300 hours in 23 weeks. If a week is lost, do not try to double the next one; move one lower-weight topic into the revision phase instead.
+About 13 hours a week, so roughly 300 hours in 23 weeks. If a week is lost, do not try to double the next one; move one lower-weight topic into the revision phase instead.
 
 ## Questions people ask
 

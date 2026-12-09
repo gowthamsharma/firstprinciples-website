@@ -15,15 +15,15 @@ Today the CFA charter is held by more than 200,000 people in over 160 markets. I
 
 ## 1942–1947: the idea
 
-In 1942 a committee of the New York Society of Security Analysts proposed a professional title for security analysts. In January 1945 **Benjamin Graham**, the investor and teacher now known as the father of value investing, made the case for it in the first issue of the journal that became the *Financial Analysts Journal*. His arguments were practical: a title would reassure investors that they were dealing with qualified professionals, reward the analysts who earned it, and build a shared sense of professional responsibility.
+In 1942 a committee of the New York Society of Security Analysts proposed a professional title for security analysts. In January 1945 Benjamin Graham, the investor and teacher now known as the father of value investing, made the case for it in the first issue of the journal that became the *Financial Analysts Journal*. His arguments were practical: a title would reassure investors that they were dealing with qualified professionals, reward the analysts who earned it, and build a shared sense of professional responsibility.
 
-The idea needed an organisation behind it. On 11 June 1947, the analyst societies of **Boston, Chicago, New York and Philadelphia** formed the National Federation of Financial Analysts Societies, the forerunner of today's CFA Institute.
+The idea needed an organisation behind it. On 11 June 1947, the analyst societies of Boston, Chicago, New York and Philadelphia formed the National Federation of Financial Analysts Societies, the forerunner of today's CFA Institute.
 
 ## 1959–1963: the charter is born
 
-The federation's board approved a separate body to award the designation in 1959, and the **Institute of Chartered Financial Analysts** was incorporated in 1962, together with the CFA designation and a code of conduct.
+The federation's board approved a separate body to award the designation in 1959, and the Institute of Chartered Financial Analysts was incorporated in 1962, together with the CFA designation and a code of conduct.
 
-The first exam was held on **15 June 1963**. It was sat by **284** professional investors at 25 locations across the United States; one candidate took it on board the ocean liner *Queen Mary* on the way to England. Three months later, **268** of them became the first CFA charterholders. Charter number 1 went to George M. Hansen, a former president of the federation. Jane Ashby, one of only six women who sat, was among the first charterholders.
+The first exam was held on 15 June 1963. It was sat by 284 professional investors at 25 locations across the United States; one candidate took it on board the ocean liner *Queen Mary* on the way to England. Three months later, 268 of them became the first CFA charterholders. Charter number 1 went to George M. Hansen, a former president of the federation. Jane Ashby, one of only six women who sat, was among the first charterholders.
 
 That first exam focused on equity security analysis and on ethical and professional standards, two themes that have stayed at the heart of the program ever since. In 1964 all three levels were offered for the first time, to 1,732 candidates.
 
@@ -40,13 +40,13 @@ Candidate numbers rose from about 2,000 a year in 1980 to 45,000 in 1999.
 
 ## 2000–2019: a global standard
 
-In 2003 a December Level I exam was added to the June exam, and in 2004 AIMR renamed itself **CFA Institute**, after the credential that had become its best-known product. Growth came mostly from outside the United States, especially Asia. In **2019** a record **270,456** exams were sat across the June and December sessions.
+In 2003 a December Level I exam was added to the June exam, and in 2004 AIMR renamed itself CFA Institute, after the credential that had become its best-known product. Growth came mostly from outside the United States, especially Asia. In 2019 a record 270,456 exams were sat across the June and December sessions.
 
 ## 2020 onwards: pandemic, computers and pathways
 
-The June 2020 exams were cancelled during the COVID-19 pandemic. From 2021 every level moved from paper exams in large halls to **computer-based testing** in test centres, with several exam windows a year. The first year was hard: many candidates had deferred more than once, and Level I fell to a 22% pass rate in July 2021, the lowest in the program's history (see [pass rates, session by session](cfa-pass-rates.html)).
+The June 2020 exams were cancelled during the COVID-19 pandemic. From 2021 every level moved from paper exams in large halls to computer-based testing in test centres, with several exam windows a year. The first year was hard: many candidates had deferred more than once, and Level I fell to a 22% pass rate in July 2021, the lowest in the program's history (see [pass rates, session by session](cfa-pass-rates.html)).
 
-In 2023, the program's 60th year, CFA Institute announced a set of changes: **Practical Skills Modules** (for example in financial modelling and Python) that every candidate completes at each level, and three specialised **Level III pathways**: portfolio management, private wealth and private markets. The pathways have been examined since 2025.
+In 2023, the program's 60th year, CFA Institute announced a set of changes: Practical Skills Modules (for example in financial modelling and Python) that every candidate completes at each level, and three specialised Level III pathways: portfolio management, private wealth and private markets. The pathways have been examined since 2025.
 
 ## What has stayed the same
 

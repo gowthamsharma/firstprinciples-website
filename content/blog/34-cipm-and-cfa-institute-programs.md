@@ -18,9 +18,9 @@ CFA Institute runs several programs besides the CFA Program. Some are serious cr
 
 ## The CIPM: a credential for performance and manager evaluation
 
-The **Certificate in Investment Performance Measurement (CIPM)** is CFA Institute's second designation. It certifies the skills used to answer a question every investor asks: *how well did this portfolio or manager really do, and why?*
+The Certificate in Investment Performance Measurement (CIPM) is CFA Institute's second designation. It certifies the skills used to answer a question every investor asks: *how well did this portfolio or manager really do, and why?*
 
-**What it covers:**
+What it covers:
 
 - **Return measurement:** time-weighted and money-weighted returns and when each is appropriate.
 - **Performance attribution:** splitting returns into allocation, selection and other effects, so you know whether skill or luck produced them.
@@ -29,7 +29,7 @@ The **Certificate in Investment Performance Measurement (CIPM)** is CFA Institut
 - **The GIPS standards:** the Global Investment Performance Standards that firms follow when presenting results to clients. CFA Institute reports that more than 1,600 organisations use them.
 - **Ethics** for performance professionals.
 
-**How it works:**
+How it works:
 
 | | |
 |---|---|
@@ -43,16 +43,16 @@ The **Certificate in Investment Performance Measurement (CIPM)** is CFA Institut
 | Pass rates (March 2026) | 31% at Level I, 44% at Level II |
 | To use the designation | Relevant professional experience, CFA Institute membership and 15 hours of continuing education a year |
 
-**Who it is for:** performance analysts, investment consultants, manager-research and fund-selection teams, risk analysts, client reporting teams, compliance officers, and portfolio managers who present results to clients.
+Who it is for: performance analysts, investment consultants, manager-research and fund-selection teams, risk analysts, client reporting teams, compliance officers, and portfolio managers who present results to clients.
 
-**Why it helps your career:**
+Why it helps your career:
 
-- It is **specialist and rare**: far fewer people hold the CIPM than the CFA, so it differentiates you in performance and consulting teams.
-- It is **directly usable at work**: attribution and GIPS compliance are daily tasks in these teams.
-- It is **shorter** than the CFA Program, so it fits early in a career.
+- It is specialist and rare: far fewer people hold the CIPM than the CFA, so it differentiates you in performance and consulting teams.
+- It is directly usable at work: attribution and GIPS compliance are daily tasks in these teams.
+- It is shorter than the CFA Program, so it fits early in a career.
 - For charterholders, it is a quick add-on (one exam) for moving into consulting or manager selection.
 
-**CIPM vs CFA:** the CFA Program is broad and covers how to *make* investment decisions; the CIPM is narrow and covers how to *evaluate* them. They complement each other; they are not substitutes.
+CIPM vs CFA: the CFA Program is broad and covers how to *make* investment decisions; the CIPM is narrow and covers how to *evaluate* them. They complement each other; they are not substitutes.
 
 ## The shorter certificates
 
@@ -80,7 +80,7 @@ Prices change and discounts are common; check before you register.
 | Private equity or private credit | CFA Program (Private Markets pathway at Level III) + Private Markets or Private Equity certificate |
 | Risk management | CFA Program and/or FRM (from GARP; see [CFA vs FRM](blog-cfa-vs-frm.html)), plus CIPM for performance risk |
 
-A certificate will not replace the CFA charter for portfolio management or research roles. It is best used to **show focus** in a specific area, or to **bridge** the time before and between CFA levels.
+A certificate will not replace the CFA charter for portfolio management or research roles. It is best used to show focus in a specific area, or to bridge the time before and between CFA levels.
 
 ## Questions people ask
 

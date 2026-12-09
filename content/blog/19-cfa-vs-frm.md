@@ -40,7 +40,7 @@ The CFA (from CFA Institute) and the FRM (from GARP, the Global Association of R
 
 - **FRM Part I** (100 multiple-choice questions, four hours) covers foundations, quantitative analysis, markets and products, and valuation and risk models.
 - **FRM Part II** (80 questions, four hours) goes deep into market, credit, operational and liquidity risk, plus investment risk and current issues.
-- FRM exams are offered in **May, August and November**, and Part II must be passed within four years of Part I.
+- FRM exams are offered in May, August and November, and Part II must be passed within four years of Part I.
 
 The CFA covers far more ground (accounting, equity, fixed income, economics, ethics, portfolio management), while the FRM goes deeper and more quantitatively into risk.
 
@@ -56,7 +56,7 @@ The CFA is the bigger commitment: three exams, around 900 hours and usually seve
 
 ## Pay in the roles each one targets
 
-From PayScale's US data (median base salary): **risk analyst about $78k, risk manager about $102k**, the FRM's natural territory; **investment analyst about $80k, portfolio manager about $107k**, the CFA's. In both families, bonuses come on top. See [CFA jobs and salaries](blog-cfa-jobs-salaries.html) for ten countries.
+From PayScale's US data (median base salary): risk analyst about $78k, risk manager about $102k, the FRM's natural territory; investment analyst about $80k, portfolio manager about $107k, the CFA's. In both families, bonuses come on top. See [CFA jobs and salaries](blog-cfa-jobs-salaries.html) for ten countries.
 
 ## Doing both, and in which order
 

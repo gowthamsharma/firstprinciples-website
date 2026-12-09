@@ -9,7 +9,7 @@ tags: CFA Level 1 course, CFA Level 1 online course, CFA Level 1 classes, CFA Le
 updated: 2026-11-22
 course: 1
 ---
-Level I is about **breadth**: 180 multiple-choice questions across ten topics, about 90 seconds each. The course is built to make that breadth manageable by showing how few ideas sit underneath it: time value, the accounting equation, no-arbitrage, and the trade-off between risk and return.
+Level I is about breadth: 180 multiple-choice questions across ten topics, about 90 seconds each. The course is built to make that breadth manageable by showing how few ideas sit underneath it: time value, the accounting equation, no-arbitrage, and the trade-off between risk and return.
 
 [[figure]]
 
@@ -48,12 +48,12 @@ Quant and economics first, because they supply the tools; then financial stateme
 
 - **[Level I practice questions](cfa-level-1-practice-questions.html):** 100 original questions with worked answers, ten per topic.
 - **[The prerequisites course](prerequisites.html):** financial statements and economics from the basics, with a graded quiz after every lesson.
-- **[BA II Plus guide](blog-ba-ii-plus-calculator-guide.html)** and **[Level I formula sheet](blog-cfa-level-1-formula-sheet.html)**.
+- **[BA II Plus guide](blog-ba-ii-plus-calculator-guide.html)** and [Level I formula sheet](blog-cfa-level-1-formula-sheet.html).
 - **[Are you ready for Level I?](blog-ready-for-cfa-level-1.html)** A five-minute self-check.
 
 ## When the video lessons open
 
-Level I video lessons open in **2027**, starting with the heaviest topics. Prices will be announced before anything goes on sale. To hear when they open:
+Level I video lessons open in 2027, starting with the heaviest topics. Prices will be announced before anything goes on sale. To hear when they open:
 
 [[waitlist]]
 

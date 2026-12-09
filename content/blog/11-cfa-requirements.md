@@ -11,7 +11,7 @@ seo_title: CFA requirements: Level 1 eligibility criteria, work experience and c
 meta: CFA requirements in full: Level 1 eligibility (degree, final-year student or 4,000 hours), passport, the 4,000-hour work experience rule and the charter.
 updated: 2026-12-01
 ---
-The rules for starting the CFA Program are looser than most people expect, and the rules for finishing it are stricter. It helps to keep the two apart: **registering for the exams** and **earning the charter** are different gates.
+The rules for starting the CFA Program are looser than most people expect, and the rules for finishing it are stricter. It helps to keep the two apart: registering for the exams and earning the charter are different gates.
 
 
 [[figure]]
@@ -21,10 +21,10 @@ The rules for starting the CFA Program are looser than most people expect, and t
 You qualify for the exams through one of three routes:
 
 - **A finished bachelor's degree** (or an equivalent programme), in any subject.
-- **Still studying.** Undergraduates can register as long as their Level I window falls **within 23 months of their graduation month**. Level II then requires you to be within 11 months of graduating, and Level III requires the degree to be finished.
-- **Work and education combined.** No degree at all? You qualify with **4,000 hours** of professional work, higher education, or a mix of both, built up over at least three consecutive years by the time you register.
+- **Still studying.** Undergraduates can register as long as their Level I window falls within 23 months of their graduation month. Level II then requires you to be within 11 months of graduating, and Level III requires the degree to be finished.
+- **Work and education combined.** No degree at all? You qualify with 4,000 hours of professional work, higher education, or a mix of both, built up over at least three consecutive years by the time you register.
 
-There is no minimum grade, no entrance test, and **no requirement to have studied finance**. Engineers, scientists and lawyers sit the exams every year; our guides for [engineers](blog-cfa-for-engineers.html) and for [any other background](blog-cfa-any-background.html) explain what to expect.
+There is no minimum grade, no entrance test, and no requirement to have studied finance. Engineers, scientists and lawyers sit the exams every year; our guides for [engineers](blog-cfa-for-engineers.html) and for [any other background](blog-cfa-any-background.html) explain what to expect.
 
 ## CFA eligibility criteria by level
 
@@ -36,9 +36,9 @@ The degree rule tightens as you move up. For someone who qualifies through the s
 | Level II | the degree, **or** be within 11 months of graduating, **or** the 4,000 hours |
 | Level III | the degree completed, **or** 4,000 hours of professional work experience |
 
-Two details catch people out on the third route. The 4,000 hours must be complete **by the date you register for Level I**, not by exam day. And if you combine work with study, the periods **cannot overlap**: a year in which you studied full time and worked part time counts once, not twice.
+Two details catch people out on the third route. The 4,000 hours must be complete by the date you register for Level I, not by exam day. And if you combine work with study, the periods cannot overlap: a year in which you studied full time and worked part time counts once, not twice.
 
-A worked example. Priya is in the second year of a three-year degree in Mumbai and will graduate in June 2028. The 23-month rule lets her sit Level I in any window from **August 2026** onwards, so the May 2027 or August 2027 windows are open to her. For Level II she must be within 11 months of graduating, which means a window from **August 2027**. Level III must wait until her degree is awarded.
+A worked example. Priya is in the second year of a three-year degree in Mumbai and will graduate in June 2028. The 23-month rule lets her sit Level I in any window from August 2026 onwards, so the May 2027 or August 2027 windows are open to her. For Level II she must be within 11 months of graduating, which means a window from August 2027. Level III must wait until her degree is awarded.
 
 ## The practical requirements people forget
 
@@ -50,7 +50,7 @@ A worked example. Priya is in the second year of a three-year degree in Mumbai a
 
 ## Limits on attempts
 
-You can take each level **at most six times**. You can sit the CFA exam **at most twice in a calendar year**, and never in consecutive windows or in windows less than six months apart. In practice a failed attempt costs you at least half a year; our page on [what to do after failing Level I](blog-failed-cfa-level-1.html) works through the options window by window.
+You can take each level at most six times. You can sit the CFA exam at most twice in a calendar year, and never in consecutive windows or in windows less than six months apart. In practice a failed attempt costs you at least half a year; our page on [what to do after failing Level I](blog-failed-cfa-level-1.html) works through the options window by window.
 
 ## Requirements for the charter itself
 

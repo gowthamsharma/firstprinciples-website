@@ -10,25 +10,25 @@ tags: am I ready for CFA level 1, CFA level 1 readiness, should I take CFA level
 group: Most searched: the guides candidates look for most
 updated: 2026-11-22
 ---
-Registering for Level I is easy; being ready is not. Most people who fail Level I were not short of intelligence but of **time, foundations or a plan**. This check takes about five minutes. Part 1 asks about your situation; part 2 tests ten basics that Level I assumes you know, from the normal distribution to how a balance sheet balances, and explains each answer as you go.
+Registering for Level I takes a few minutes, but preparing for it takes months. Candidates who fail Level I usually run short of study time, of the accounting and statistics the exam assumes, or of a plan, rather than of ability. This check takes about five minutes. Part 1 asks about your situation; part 2 tests ten basics that Level I assumes you know, from the normal distribution to how a balance sheet balances, and explains each answer as you go.
 
 [[widget:readiness]]
 
 ## What the check looks at, and why
 
-**Time (the biggest factor).** People who pass typically report about 300 hours of study. That is 12 to 15 hours a week for five to six months. If you can only manage six hours a week, the same plan takes a year; register for a later window instead of rushing.
+Time (the biggest factor). People who pass typically report about 300 hours of study. That is 12 to 15 hours a week for five to six months. If you can only manage six hours a week, the same plan takes a year; register for a later window instead of rushing.
 
-**Maths.** Level I does not need advanced maths, but it needs fluent algebra, compounding (1.05 to the power of 5), percentages and basic statistics. The calculator does the arithmetic; you must know what to ask it.
+Maths. Level I does not need advanced maths, but it needs fluent algebra, compounding (1.05 to the power of 5), percentages and basic statistics. The calculator does the arithmetic; you must know what to ask it.
 
-**Accounting.** Financial statement analysis is one of the largest Level I topics and the foundation of Level II. If you have never read a balance sheet, budget extra weeks.
+Accounting. Financial statement analysis is one of the largest Level I topics and the foundation of Level II. If you have never read a balance sheet, budget extra weeks.
 
-**Economics.** A smaller topic, but supply and demand, inflation and exchange rates appear across the curriculum.
+Economics. A smaller topic, but supply and demand, inflation and exchange rates appear across the curriculum.
 
-**English.** The exam is in English only, with long questions and tricky wording ("least likely", "except"). Practise timed reading early.
+English. The exam is in English only, with long questions and tricky wording ("least likely", "except"). Practise timed reading early.
 
-**Purpose.** A clear reason, such as a target job, carries you through month four, when motivation usually dips.
+Purpose. A clear reason, such as a target job, carries you through month four, when motivation usually dips.
 
-**Eligibility.** You need a bachelor's degree, to be in the final year of one, or 4,000 hours of work experience and/or higher education (over at least three years), plus a valid passport. See [CFA requirements](blog-cfa-requirements.html).
+Eligibility. You need a bachelor's degree, to be in the final year of one, or 4,000 hours of work experience and/or higher education (over at least three years), plus a valid passport. See [CFA requirements](blog-cfa-requirements.html).
 
 ## If you scored low on…
 

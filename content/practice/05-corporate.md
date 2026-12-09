@@ -11,7 +11,7 @@ pkey: corporate
 ---
 Corporate issuers (formerly corporate finance) asks how companies choose investments, how they are financed and governed, and how they manage working capital. The calculations are capital budgeting and the cost of capital; the concepts are governance and stakeholder conflicts.
 
-**Topic weight from 2027:** 6–9% of Level I, about 11 to 16 of the 180 questions.
+Topic weight from 2027: 6–9% of Level I, about 11 to 16 of the 180 questions.
 
 [[practice:corporate]]
 

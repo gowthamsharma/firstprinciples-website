@@ -9,7 +9,7 @@ caption: The topic order sits inside the learning phase of your plan; practice a
 tags: CFA study order, CFA level 1 study order, CFA level 2 study order, CFA level 3 study order, which CFA topic to study first, CFA topic sequence, how to study for CFA, CFA study plan order
 group: Tools: formulas, calculator and self-study
 ---
-The CFA curriculum is written so that later topics use earlier ones. Study them in the right order and each topic is easier; study them in the wrong order and you keep meeting tools you have not learned yet. The rule is simple: **foundations first, applications next, synthesis last**, with ethics spread across the whole plan.
+The CFA curriculum is written so that later topics use earlier ones. Study them in the right order and each topic is easier; study them in the wrong order and you keep meeting tools you have not learned yet. The rule is simple: foundations first, applications next, synthesis last, with ethics spread across the whole plan.
 
 [[figure]]
 
@@ -55,7 +55,7 @@ The CFA curriculum is written so that later topics use earlier ones. Study them 
 | 5 | Your pathway | Builds on all of the above; the largest single block |
 | 6 | Ethics | Applied to portfolio management, practised throughout |
 
-At Level III, start practising **written answers** from the first topic, not only at the end; the format is the hardest part.
+At Level III, start practising written answers from the first topic, not only at the end; the format is the hardest part.
 
 ## Three rules that matter more than the exact order
 

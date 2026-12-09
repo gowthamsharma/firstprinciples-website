@@ -9,7 +9,7 @@ tags: CFA Level 2 item sets, CFA Level 2 vignettes, how to pass CFA Level 2, CFA
 group: Strategy: how to tackle the exams
 updated: 2026-12-07
 ---
-At Level II every question belongs to a case study (a **vignette**) with four questions. You have about **12 minutes per set**. The skill is not reading faster; it is reading **with a purpose**.
+At Level II every question belongs to a case study (a vignette) with four questions. You have about 12 minutes per set. The skill the format rewards is reading with a purpose, which matters more than reading speed.
 
 [[figure]]
 
@@ -33,11 +33,11 @@ The questions in a set are linked. Misread one assumption ("the analyst uses the
 
 ## The timing in numbers
 
-Level II gives you **4 hours 24 minutes for 88 questions**: exactly **3 minutes per question, or 12 minutes per item set**. A practical rule: if a set has taken 15 minutes and you still have a question left, make your best choice, flag it and move on. Twelve minutes lost on one set costs four easier questions elsewhere.
+Level II gives you 4 hours 24 minutes for 88 questions: exactly 3 minutes per question, or 12 minutes per item set. A practical rule: if a set has taken 15 minutes and you still have a question left, make your best choice, flag it and move on. Twelve minutes lost on one set costs four easier questions elsewhere.
 
 ## Which topics dominate
 
-The heaviest Level II topics (each 10–15%) are **financial statement analysis, equity valuation, fixed income, portfolio management and ethics**. Financial statements and equity are also the most connected: an accounting adjustment changes the cash flows you value. Study them close together.
+The heaviest Level II topics (each 10–15%) are financial statement analysis, equity valuation, fixed income, portfolio management and ethics. Financial statements and equity are also the most connected: an accounting adjustment changes the cash flows you value. Study them close together.
 
 ## A practice plan
 
@@ -68,10 +68,10 @@ Before reading, skim the four questions. Suppose they ask for (1) last year's FC
 
 The answers follow quickly once the inputs are marked:
 
-1. FCFE = 120 + 40 − 70 − 10 + 15 = **€95 million**.
-2. Value \(= \dfrac{FCFE_1}{r - g} = \dfrac{95 \times 1.04}{0.06}\) = €1,646.7 million, or **€32.93 per share**.
-3. With a 30% target debt ratio: \(FCFE = NI - (1 - DR)(FCInv - Dep) - (1 - DR)\,WCInv = 120 - 0.7 \times 30 - 0.7 \times 10\) = **€92 million**.
-4. The **tax rate** is a distractor. It would matter for FCFF (interest × (1 − t)) but not here.
+1. FCFE = 120 + 40 − 70 − 10 + 15 = €95 million.
+2. Value \(= \dfrac{FCFE_1}{r - g} = \dfrac{95 \times 1.04}{0.06}\) = €1,646.7 million, or €32.93 per share.
+3. With a 30% target debt ratio: \(FCFE = NI - (1 - DR)(FCInv - Dep) - (1 - DR)\,WCInv = 120 - 0.7 \times 30 - 0.7 \times 10\) = €92 million.
+4. The tax rate is a distractor. It would matter for FCFF (interest × (1 − t)) but not here.
 
 Two lessons from the example. First, a single misread input (using FCFF instead of FCFE, or forgetting to grow FCFE by one year) would have spoiled three of the four answers. Second, the vignette deliberately includes data you do not need; spotting it saves time and avoids traps.
 

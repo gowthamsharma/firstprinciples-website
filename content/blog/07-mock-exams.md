@@ -9,7 +9,7 @@ tags: CFA mock exams, CFA error log, how to review mock exams, CFA practice exam
 group: Strategy: how to tackle the exams
 updated: 2026-12-07
 ---
-Reading builds understanding; practice converts it into marks. Prep providers agree that **full mock exams under timed conditions** are the most valuable hours of the last month.
+Reading builds understanding, and practice under exam conditions turns that understanding into marks. Prep providers agree that full mock exams under timed conditions are the most valuable hours of the last month.
 
 
 [[figure]]
@@ -22,14 +22,14 @@ Reading builds understanding; practice converts it into marks. Prep providers ag
 
 ## Review takes longer than the mock
 
-For every wrong answer (and every right answer you guessed), write one line in an **error log**:
+For every wrong answer (and every right answer you guessed), write one line in an error log:
 
 | Topic | What I did | Why | Fix |
 |---|---|---|---|
 | FSA, deferred tax | picked DTA instead of DTL | reversed the comparison of book and tax values | rule: asset with book above tax base gives a DTL |
 | Fixed income | wrong price | used annual rate with semi-annual coupons | always check periods per year |
 
-After two or three mocks, patterns appear. Most errors are one of four kinds: **knowledge** (did not know it), **reading** (misread the question), **calculation** (calculator or arithmetic slip) and **time** (rushed or skipped). Each needs a different fix: knowledge needs study, reading needs slower reading, calculation needs drilling, and time needs pacing practice.
+After two or three mocks, patterns appear. Most errors are one of four kinds: knowledge (did not know it), reading (misread the question), calculation (calculator or arithmetic slip) and time (rushed or skipped). Each needs a different fix: knowledge needs study, reading needs slower reading, calculation needs drilling, and time needs pacing practice.
 
 ## Save the official mocks
 
@@ -52,7 +52,7 @@ There is no published pass mark, so treat mocks as a direction, not a verdict. M
 
 ## Keep an error log
 
-For every wrong answer, write one line: **topic, why you got it wrong, and the rule you will use next time.** Then group the reasons:
+For every wrong answer, write one line: topic, why you got it wrong, and the rule you will use next time. Then group the reasons:
 
 - **Knowledge gap:** you did not know it. Re-learn the reading.
 - **Misread:** you knew it but missed "except" or "least likely". Slow down on the stem.
@@ -63,7 +63,7 @@ After three mocks the pattern is usually obvious, and fixing the biggest group i
 
 ## What score to aim for
 
-There is no official pass mark, and mock difficulty varies by provider. Many candidates treat **scores consistently above about 70%** in good-quality mocks as a comfortable sign. A rising trend matters more than any single score.
+There is no official pass mark, and mock difficulty varies by provider. Many candidates treat scores consistently above about 70% in good-quality mocks as a comfortable sign. A rising trend matters more than any single score.
 
 
 ## Questions people ask

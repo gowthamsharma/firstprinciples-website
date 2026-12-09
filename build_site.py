@@ -499,7 +499,7 @@ def page(path, title, desc, main, active="", extra_head="", image="intro-poster.
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&amp;family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap">
-<link rel="stylesheet" href="style.css?v=34">
+<link rel="stylesheet" href="style.css?v=35">
 <script>try{{var fpm=JSON.parse(localStorage.getItem("fp-member")||"null");if(fpm&&fpm.e)document.documentElement.classList.add("fp-member")}}catch(e){{}}</script>
 {extra_head}
 {('<meta name="fp-clarity" content="' + CLARITY_ID + '">') if CLARITY_ID else ""}
@@ -640,13 +640,13 @@ def card(p, chip, foot, feat=False):
     k = photo_key(p["slug"], p)
     src = f"img/{k}-s.jpg" if k else f'thumb-{p["slug"]}.svg'
     return (f'<a class="card{" feat" if feat else ""}{" photo" if k else ""}" href="{p["slug"]}.html">'
-            f'<span class="thumb"><img src="{src}" alt="" loading="lazy" width="640" height="360"><span class="chip">{chip}</span></span>'
-            f'<span class="cb"><span class="cm">{minutes(p)} min read</span><h4>{p["title"]}</h4><p>{p.get("summary", "")}</p><span class="cf">{foot}<em>By {NAME}</em></span></span></a>')
+            f'<span class="thumb"><img src="{src}" alt="" loading="lazy" width="640" height="360"></span>'
+            f'<span class="cb"><span class="cm">{foot}{", " if foot else ""}{minutes(p)} min read</span><h4>{p["title"]}</h4><p>{p.get("summary", "")}</p></span></a>')
 
 
 PROMO = {
-    "default": ("Free CFA study planner", "An Excel planner that builds your weekly plan, tracks every topic and keeps your streak.", "free-resources.html#planner", "Get the planner"),
-    "prereq": ("50 prerequisite concepts, free", "Financial statements and economics, rebuilt from the basics, each with its own animated diagram.", "prerequisites.html", "Start reading"),
+    "default": ("CFA study planner", "An Excel planner that builds your weekly plan, tracks every topic and keeps your streak.", "free-resources.html#planner", "Get the planner"),
+    "prereq": ("The accounting and economics behind Level I", "Financial statements and economics, rebuilt from the basics, each with its own animated diagram.", "prerequisites.html", "Start reading"),
     "retake": ("Failed Level I or II? Talk it through 1-to-1", "A 30-minute video session on your score report: where the marks went, what to change, and a week-by-week plan to your retake. €25, weekend times.", "cfa-tutor.html", "Choose a time"),
     "calc": ("A BA II Plus in your browser", "Press every key, or watch worked exam examples play out, each with its formula and a picture.", "blog-ba-ii-plus-calculator-guide.html", "Open the calculator"),
 }
@@ -804,7 +804,7 @@ def article(p, back, cat, eyebrow, pager="", keep="", suffix="First Principles",
     head = f"""<header class="acard">
   <div class="ameta"><span class="rt">{minutes(p)} min read</span><span class="cat">{eyebrow}</span><span class="dt">Updated {show_date(upd(p))}</span></div>
   <h1>{p['title']}</h1>
-  <div class="aby"><span>By <a href="index.html#about">{NAME}</a></span><span>{cat}</span></div>
+  <div class="aby"><span>By <a href="index.html#about">{NAME}</a></span></div>
   <p class="lead">{p.get('summary', '')}</p>
 </header>"""
     if side and p.get("layout") != "calc":
@@ -1408,8 +1408,8 @@ def home(cfa, blog, pre):
 <section class="hero" aria-label="Introduction">
   <video autoplay muted loop playsinline preload="metadata" poster="hero-poster.jpg" aria-hidden="true"><source src="hero.mp4" type="video/mp4"></video>
   <div class="wrap">
-    <h1>Understand the CFA. Then the formulas remember themselves.</h1>
-    <p class="lead">Every topic is taken back to the few ideas it is built on, drawn as a picture, and rebuilt one step at a time.</p>
+    <h1>CFA Program notes, built from first principles</h1>
+    <p class="lead">Written by {NAME}, who works in fixed income indexing in Frankfurt. Each topic is reduced to the few facts it rests on, drawn as a diagram and rebuilt step by step, so that the formulas follow from ideas you already understand.</p>
     <div class="actions"><a class="btn" href="prerequisites.html">See the courses</a><a class="btn line" href="#method">How the method works</a></div>
   </div>
 </section>
@@ -1434,11 +1434,7 @@ def home(cfa, blog, pre):
   <div>
     <h2>Why understanding saves time</h2>
     <p>Each level of the CFA Program builds on the one before. A formula you memorised fades within weeks, and you learn it again before the next exam. An idea you understood stays, and the next level adds to it.</p>
-    <ol class="steps3">
-      <li><b>Take it apart.</b> Reduce a topic to the ideas it rests on.</li>
-      <li><b>Rebuild it with a picture.</b> Add one step at a time and check that each follows.</li>
-      <li><b>Test it like the exam.</b> Answer exam-style questions on what you have just built.</li>
-    </ol>
+    <p>The lessons on this site work in three stages. A topic is first reduced to the ideas it rests on. It is then rebuilt with a diagram, one step at a time, checking that each step follows from the last. Finally it is tested with questions written in the style of the exam.</p>
   </div>
   <figure class="figure" style="margin:0" data-par><div class="stage">{figures.forgetting()}</div><figcaption>What you still know over the months between exams. The red line is relearned before each level; the blue line is built on.</figcaption></figure>
 </div></section>
@@ -1457,7 +1453,9 @@ def home(cfa, blog, pre):
 
 <section class="s5 mist" id="about"><div class="wrap">
   <h2>Who writes First Principles</h2>
-  <p class="sub" style="margin-bottom:.4rem">{NAME} works in fixed income indexing in Frankfurt, after three years at Deutsche Börse, the German stock exchange. He holds an MSc in Quantitative Finance from the Frankfurt School of Finance &amp; Management. He writes the lessons, draws the diagrams and answers questions at <a href="mailto:{email}">{email}</a>.</p>
+  <p class="sub" style="margin-bottom:.8rem">{NAME} works in fixed income indexing in Frankfurt, after three years at Deutsche Börse, the German stock exchange. He holds an MSc in Quantitative Finance from the Frankfurt School of Finance &amp; Management, where his thesis was on factor investing in fixed income. He writes the lessons and draws the diagrams himself.</p>
+  <p class="sub" style="margin-bottom:.8rem">Facts about the exams (dates, fees, pass rates and rules) are checked against CFA Institute's own pages, and each page shows when it was last updated and lists its sources. The explanations are original and are not taken from the CFA Program curriculum. First Principles is independent and is not affiliated with CFA Institute.</p>
+  <p class="sub" style="margin-bottom:.4rem">Corrections and questions are welcome at <a href="mailto:{email}">{email}</a>.</p>
 </div></section>
 </main>"""
     org = {"@context": "https://schema.org", "@graph": [

@@ -10,33 +10,33 @@ caption: The rule behind every time-value answer: money you receive is positive,
 tags: BA II Plus, BA II Plus guide, how to use BA II Plus, BA II Plus calculator, BA II Plus online, BA II Plus emulator, BA II Plus simulator, BA II Plus CFA, BA II Plus settings, BA II Plus TVM, BA II Plus NPV, BA II Plus IRR, BA II Plus cash flow, BA II Plus bond worksheet, BA II Plus amortization, BA II Plus statistics, BA II Plus memory, BA II Plus standard deviation, BA II Plus error 5, BA II Plus reset, BA II Plus Professional, financial calculator for CFA, CFA calculator tutorial, TI BA II Plus tutorial
 group: Most searched: the guides candidates look for most
 ---
-Most calculator guides tell you which keys to press. This one gives you the calculator. The calculator next to this text (or behind the **Calculator** tab at the bottom of your phone screen) is our own working replica of the BA II Plus: the same keys, the same second functions, the same worksheets and the same habits, down to the little ◁ that appears when a value is entered. Click its keys, type on your keyboard, or press **Play** on any of the grey boxes and watch each keystroke happen.
+Most calculator guides tell you which keys to press. This one gives you the calculator. The calculator next to this text (or behind the Calculator tab at the bottom of your phone screen) is our own working replica of the BA II Plus: the same keys, the same second functions, the same worksheets and the same habits, down to the little ◁ that appears when a value is entered. Click its keys, type on your keyboard, or press Play on any of the grey boxes and watch each keystroke happen.
 
-The guide follows the order you need things in an exam: set the calculator up, learn to clear it, then work through the calculations the CFA exams actually test. Every example shows the formula first, then a picture of the cash flows, then the keys. Each section explains **why** the calculator behaves as it does, because once you see the logic you stop making the mistakes that cost marks.
+The guide follows the order you need things in an exam: set the calculator up, learn to clear it, then work through the calculations the CFA exams actually test. Every example shows the formula first, then a picture of the cash flows, then the keys. Each section explains why the calculator behaves as it does, because once you see the logic you stop making the mistakes that cost marks.
 
 [[figure]]
 
 ## How the calculator thinks: three layers
 
-Every key does up to two jobs, and many jobs open a **worksheet**:
+Every key does up to two jobs, and many jobs open a worksheet:
 
 - **The primary function** is printed on the key: digits, operations, the five time-value keys (N, I/Y, PV, PMT, FV), CPT and ENTER.
-- **The second function** is printed above the key, in yellow here. Press **2ND** first, then the key. The small *2nd* indicator lights up so you know the next key will use its second job. Pressing 2ND again cancels it.
-- **Worksheets** are small forms inside the calculator: cash flows, bonds, amortisation, statistics, depreciation, dates and more. You open one, move through its fields with **↑** and **↓**, type a number and press **ENTER** to store it, or press **CPT** to compute the field you are on. **2ND QUIT** always takes you back to the ordinary calculator.
+- **The second function** is printed above the key, in yellow here. Press 2ND first, then the key. The small *2nd* indicator lights up so you know the next key will use its second job. Pressing 2ND again cancels it.
+- **Worksheets** are small forms inside the calculator: cash flows, bonds, amortisation, statistics, depreciation, dates and more. You open one, move through its fields with ↑ and ↓, type a number and press ENTER to store it, or press CPT to compute the field you are on. 2ND QUIT always takes you back to the ordinary calculator.
 
-Press **Key map** under the calculator to colour the keys by job. Blue keys are time value of money, green are cash flows, yellow-rimmed number keys open worksheets with 2ND, orange keys are memory and purple keys are arithmetic.
+Press Key map under the calculator to colour the keys by job. Blue keys are time value of money, green are cash flows, yellow-rimmed number keys open worksheets with 2ND, orange keys are memory and purple keys are arithmetic.
 
 [[fig:lcd_anatomy|Read the display before you trust it: the label tells you which variable you are looking at, = means it holds this value, ◁ means you just entered it and * means the calculator computed it.]]
 
-The display tells you more than the number. The indicators along the top say what the next key will do: **COMPUTE** means CPT will solve the field on screen, **ENTER** means the field accepts a typed value, **SET** means 2ND SET will switch a setting, and **↑↓** means there are more fields above or below. **BGN** stays lit whenever payments are set to the start of each period, which is the single most common hidden cause of wrong answers.
+The display tells you more than the number. The indicators along the top say what the next key will do: COMPUTE means CPT will solve the field on screen, ENTER means the field accepts a typed value, SET means 2ND SET will switch a setting, and ↑↓ means there are more fields above or below. BGN stays lit whenever payments are set to the start of each period, which is the single most common hidden cause of wrong answers.
 
 ## The exam setup: four settings, two minutes
 
-A new or reset calculator shows two decimals, works in **chain** order (it calculates strictly left to right) and may assume 12 payments a year. None of that suits the exam. Make these changes once; the calculator remembers them when it is switched off.
+A new or reset calculator shows two decimals, works in chain order (it calculates strictly left to right) and may assume 12 payments a year. None of that suits the exam. Make these changes once; the calculator remembers them when it is switched off.
 
 ### 1. Show nine decimals (floating)
 
-Two decimals hide information. If you compute a rate of 6.4878% and the screen shows 6.49, then reuse 6.49, every later step is slightly off. Setting **DEC = 9** makes the display float: it shows as many decimals as fit, up to ten digits in total. The calculator keeps 13 digits internally either way.
+Two decimals hide information. If you compute a rate of 6.4878% and the screen shows 6.49, then reuse 6.49, every later step is slightly off. Setting DEC = 9 makes the display float: it shows as many decimals as fit, up to ten digits in total. The calculator keeps 13 digits internally either way.
 
 [[try:Set floating decimals|@fresh FORMAT 9 ENTER QUIT|You will see DEC = 9 while you are in the format worksheet, then 0. with no fixed decimals.]]
 
@@ -50,25 +50,25 @@ In chain mode, 3 + 2 × 4 = 20, because the calculator adds first. In AOS mode i
 
 ### 3. One payment per year (P/Y = 1)
 
-P/Y is the number of payments per year. When P/Y is 12, the calculator silently divides whatever you type into I/Y by 12. That is convenient for a mortgage and dangerous for everything else. With **P/Y = 1**, what you type is what you get: for monthly problems you divide the annual rate by 12 and multiply the years by 12 yourself, so you always see the per-period numbers. Setting P/Y also sets C/Y (compounding periods per year) to the same value.
+P/Y is the number of payments per year. When P/Y is 12, the calculator silently divides whatever you type into I/Y by 12. That is convenient for a mortgage and dangerous for everything else. With P/Y = 1, what you type is what you get: for monthly problems you divide the annual rate by 12 and multiply the years by 12 yourself, so you always see the per-period numbers. Setting P/Y also sets C/Y (compounding periods per year) to the same value.
 
 [[try:Set one payment per year|@fresh P/Y 1 ENTER QUIT]]
 
 ### 4. Check END mode
 
-The BGN worksheet shows **END** when payments happen at the end of each period (most loans, bonds and savings plans) and **BGN** for the beginning (leases, rent, insurance premiums, annuities due). It should normally read END. If the screen shows BGN, press 2ND SET to switch back.
+The BGN worksheet shows END when payments happen at the end of each period (most loans, bonds and savings plans) and BGN for the beginning (leases, rent, insurance premiums, annuities due). It should normally read END. If the screen shows BGN, press 2ND SET to switch back.
 
 [[try:Look at the payment timing|@exam BGN|The screen shows END. The BGN indicator in the top right is off.]]
 
 ### Reset: the clean slate
 
-**2ND RESET ENTER** restores the factory state: two decimals, chain mode, P/Y = 12 on older units, and all worksheets and memories cleared. Reset when the calculator behaves strangely and you cannot see why, then redo the four settings. In this replica, the **Exam settings** button under the calculator does the reset and all four settings in one go.
+2ND RESET ENTER restores the factory state: two decimals, chain mode, P/Y = 12 on older units, and all worksheets and memories cleared. Reset when the calculator behaves strangely and you cannot see why, then redo the four settings. In this replica, the Exam settings button under the calculator does the reset and all four settings in one go.
 
 [[try:Reset the calculator|@exam RESET ENTER|RST and 0 confirm the reset. The decimals and the order of operations are back to factory values, so redo your settings.]]
 
 ## Clearing: five different "clears" and what each one removes
 
-Most calculator errors in exams come from **leftover values**, not wrong formulas. The calculator remembers what you typed into worksheets until you clear them, even after it switches itself off (it powers down after about five minutes without a key press).
+Most calculator errors in exams come from leftover values, not wrong formulas. The calculator remembers what you typed into worksheets until you clear them, even after it switches itself off (it powers down after about five minutes without a key press).
 
 | Keys | What it clears | When to use it |
 |---|---|---|
@@ -86,7 +86,7 @@ Most calculator errors in exams come from **leftover values**, not wrong formula
 
 ## Which functions the CFA exams actually need
 
-The BA II Plus has more than a dozen worksheets, and most of them never appear in a CFA question. This guide keeps only what the exams use: **time value of money, amortisation, bond pricing, NPV and IRR, interest conversion, memory, and a little statistics and probability**. Each example below shows the formula first, then a picture of the cash flows, then the keys. Press **Play** and watch each key light up on the calculator.
+The BA II Plus has more than a dozen worksheets, and most of them never appear in a CFA question. This guide keeps only what the exams use: time value of money, amortisation, bond pricing, NPV and IRR, interest conversion, memory, and a little statistics and probability. Each example below shows the formula first, then a picture of the cash flows, then the keys. Press Play and watch each key light up on the calculator.
 
 What we left out, and why:
 
@@ -98,13 +98,13 @@ What we left out, and why:
 
 ### Powers and roots: the geometric mean return
 
-Compounding is raising a number to a power, and **yˣ** does it. A root is a power too: the cube root is the power 1/3, so you type 3 and press **1/x** before =. The geometric mean return turns several years of different returns into the one constant rate that ends in the same place.
+Compounding is raising a number to a power, and yˣ does it. A root is a power too: the cube root is the power 1/3, so you type 3 and press 1/x before =. The geometric mean return turns several years of different returns into the one constant rate that ends in the same place.
 
 [[try:Geometric mean of +10%, −5% and +20%|@exam 1.1 × 0.95 × 1.2 = Y^X 3 1/X - 1 =|0.0784: a constant 7.84% a year gives the same result as the three actual years.|f=R<sub>G</sub> = ((1 + R<sub>1</sub>)(1 + R<sub>2</sub>)(1 + R<sub>3</sub>))<sup>1/3</sup> − 1;;= (1.10 × 0.95 × 1.20)<sup>1/3</sup> − 1|v=geo]]
 
 ### Continuous compounding: eˣ and LN
 
-**eˣ** (2ND LN) gives the growth factor under continuous compounding. **LN** goes the other way: it turns a price change into a continuously compounded return.
+eˣ (2ND LN) gives the growth factor under continuous compounding. LN goes the other way: it turns a price change into a continuously compounded return.
 
 [[try:1 grows continuously at 5% for three years|@exam 0.05 × 3 = e^x|1.161834243.|f=Growth factor = e<sup>r × T</sup> = e<sup>0.05 × 3</sup>|v=cont]]
 
@@ -112,15 +112,15 @@ Compounding is raising a number to a power, and **yˣ** does it. A root is a pow
 
 ### Counting: combinations
 
-**nCr** (2ND +) counts the ways to choose r items from n when order does not matter. Level I probability uses it, for example to count portfolios or outcomes.
+nCr (2ND +) counts the ways to choose r items from n when order does not matter. Level I probability uses it, for example to count portfolios or outcomes.
 
 [[try:Ways to choose 3 stocks from 10|@exam 10 nCr 3 =|120.|f=<sub>n</sub>C<sub>r</sub> = {n!}/{(n − r)! × r!} = {10!}/{7! × 3!}|v=ncr]]
 
 ## Store a result, use it later: the ten memories
 
-Long questions build an answer out of pieces. Writing each piece on paper wastes time and invites rounding errors. The calculator has ten memories, **M0 to M9**, so you can keep every piece at full precision:
+Long questions build an answer out of pieces. Writing each piece on paper wastes time and invites rounding errors. The calculator has ten memories, M0 to M9, so you can keep every piece at full precision:
 
-- **STO 1** stores whatever is on screen in M1. **RCL 1** brings it back, and you can use it in the middle of a calculation.
+- **STO 1** stores whatever is on screen in M1. RCL 1 brings it back, and you can use it in the middle of a calculation.
 - **STO + 1** adds the screen to what M1 already holds (STO −, STO × and STO ÷ work the same way).
 - Use a different number for each piece, and note on your scrap paper which piece went where.
 - **2ND MEM** (2ND 0) shows all ten memories as a list; 2ND CLR WORK inside it clears them.
@@ -142,9 +142,9 @@ Effective duration measures how much a bond's price moves when yields move. You 
 
 ## Time value of money: the five keys
 
-Every time-value question has five numbers: **N** (number of periods), **I/Y** (interest rate per period, as a percentage), **PV** (present value), **PMT** (the level payment each period) and **FV** (future value). Give the calculator any four and it finds the fifth. To store a value, type it and press its key. To solve, press **CPT** and then the key you want.
+Every time-value question has five numbers: N (number of periods), I/Y (interest rate per period, as a percentage), PV (present value), PMT (the level payment each period) and FV (future value). Give the calculator any four and it finds the fifth. To store a value, type it and press its key. To solve, press CPT and then the key you want.
 
-The only real rule is the one in the diagram at the top: **cash you receive is positive, cash you pay is negative**. The calculator solves an equation that says all the cash flows, valued at the same moment, add up to zero. If every value has the same sign, no rate can balance them, and the calculator shows Error 5.
+The only real rule is the one in the diagram at the top: cash you receive is positive, cash you pay is negative. The calculator solves an equation that says all the cash flows, valued at the same moment, add up to zero. If every value has the same sign, no rate can balance them, and the calculator shows Error 5.
 
 ### Future value of a lump sum
 
@@ -178,7 +178,7 @@ How long does it take to double money at 7%? The rule of 72 says about ten years
 
 ### Annuity due: payments at the start (BGN)
 
-Rent, leases and insurance premiums are paid at the **beginning** of each period. Switching to BGN moves every payment one period earlier, so each one is discounted one period less and the present value rises by exactly (1 + r).
+Rent, leases and insurance premiums are paid at the beginning of each period. Switching to BGN moves every payment one period earlier, so each one is discounted one period less and the present value rises by exactly (1 + r).
 
 [[try:20 payments of 10,000 at 5%, end of each year|@exam 20 N 5 I/Y 10000 +/- PMT 0 FV CPT PV|PV = 124,622.1034.|f=PV = PMT × {1 − (1 + r)<sup>−N</sup>}/{r} = 10,000 × {1 − 1.05<sup>−20</sup>}/{0.05}|v=annuity_end]]
 
@@ -200,7 +200,7 @@ A perpetuity never ends, so you do not need the TVM keys: its value is the payme
 
 ## Amortisation: interest and principal, period by period
 
-Every level loan payment is part interest and part repayment. Early on the balance is large, so most of the payment is interest. The **AMORT** worksheet (2ND PV) splits the payments for any range you choose. Set up the loan in the TVM keys first, then open AMORT: **P1** and **P2** are the first and last payment of the range, **BAL** is the balance after P2, **PRN** is the principal repaid and **INT** the interest paid in the range.
+Every level loan payment is part interest and part repayment. Early on the balance is large, so most of the payment is interest. The AMORT worksheet (2ND PV) splits the payments for any range you choose. Set up the loan in the TVM keys first, then open AMORT: P1 and P2 are the first and last payment of the range, BAL is the balance after P2, PRN is the principal repaid and INT the interest paid in the range.
 
 [[try:Year 1 of the mortgage: balance left|@exam 360 N 5.5 / 12 = I/Y 300000 PV 0 FV CPT PMT AMORT 1 ENTER ↓ 12 ENTER ↓|BAL = 295,958.7316 after the first 12 payments.|f=Interest this month = balance × r;;Principal this month = PMT − interest|v=amort]]
 
@@ -222,13 +222,13 @@ Going the other way, if the price is 95, solve I/Y and double it to get the annu
 
 ### Bonds between coupon dates: full price, accrued interest, flat price
 
-Trades usually settle between coupon dates. The CFA method has three steps: price the bond on the last coupon date, grow that price forward for the fraction of the period that has passed (t/T) to get the **full price**, then subtract **accrued interest** (the same fraction of one coupon) to get the **flat price** that is quoted. Same bond, yield 8%, settled 60 days into a 180-day coupon period. Two memories keep both prices.
+Trades usually settle between coupon dates. The CFA method has three steps: price the bond on the last coupon date, grow that price forward for the fraction of the period that has passed (t/T) to get the full price, then subtract accrued interest (the same fraction of one coupon) to get the flat price that is quoted. Same bond, yield 8%, settled 60 days into a 180-day coupon period. Two memories keep both prices.
 
 [[try:Full price and flat price, 60 days after a coupon|@exam 10 N 4 I/Y 3 PMT 100 FV CPT PV +/- STO 1 × 1.04 Y^X ( 60 / 180 ) = STO 2 - 3 × 60 / 180 =|Flat price = 92.09831005. The full price, 93.09831005, is in M2.|f=Full price = PV × (1 + r)<sup>t/T</sup> = 91.889 × 1.04<sup>60/180</sup>;;Accrued interest = {t}/{T} × coupon = {60}/{180} × 3 = 1.00;;Flat price = full price − accrued interest|v=accrued|m=M1: price on the last coupon date = 91.889;;M2: full price = 93.098]]
 
 ## Cash flows: NPV and IRR for uneven flows
 
-The TVM keys need level payments. When cash flows differ from year to year, use the **CF** worksheet. **CFo** is the cash flow today. **C01, C02, ...** are the later cash flows, and each has a frequency **F01, F02, ...**: how many times in a row that amount repeats.
+The TVM keys need level payments. When cash flows differ from year to year, use the CF worksheet. CFo is the cash flow today. C01, C02, ... are the later cash flows, and each has a frequency F01, F02, ...: how many times in a row that amount repeats.
 
 Take a project that costs 50,000 today, returns 15,000 in year 1, 20,000 in each of years 2 to 4, and 25,000 in year 5. Open CF and clear it with 2ND CLR WORK first, or old flows from a previous question will still be there.
 
@@ -242,11 +242,11 @@ The money-weighted return in the Level I portfolio readings is the IRR of the in
 
 [[try:Money-weighted return with the CF worksheet|@exam CF CLR_WORK 100 +/- ENTER ↓ 108 +/- ENTER ↓ ↓ 244 ENTER IRR CPT|IRR = 11.27552753: a money-weighted return of about 11.28% a year.|f=0 = −100 + {−108}/{1 + r} + {244}/{(1 + r)<sup>2</sup>}|v=mwrr]]
 
-Two habits make the CF worksheet safe. **Check the count:** scroll down after entering, and the first C after your last flow should show 0. **Edit in place:** on any C or F field, 2ND DEL removes that flow and 2ND INS inserts one in front of it.
+Two habits make the CF worksheet safe. Check the count: scroll down after entering, and the first C after your last flow should show 0. Edit in place: on any C or F field, 2ND DEL removes that flow and 2ND INS inserts one in front of it.
 
 ## Interest rate conversion (ICONV)
 
-A rate of 12% "compounded monthly" is really more than 12% a year. The **ICONV** worksheet (2ND 2) converts a nominal annual rate (**NOM**) into the effective annual rate (**EFF**) for C/Y compounding periods a year, and back.
+A rate of 12% "compounded monthly" is really more than 12% a year. The ICONV worksheet (2ND 2) converts a nominal annual rate (NOM) into the effective annual rate (EFF) for C/Y compounding periods a year, and back.
 
 [[try:Effective rate of 12% compounded monthly|@exam ICONV 12 ENTER ↓ ↓ 12 ENTER ↑ CPT|EFF = 12.68250301.|f=EAR = (1 + {0.12}/{12})<sup>12</sup> − 1|v=ear]]
 
@@ -254,11 +254,11 @@ A rate of 12% "compounded monthly" is really more than 12% a year. The **ICONV**
 
 ## Statistics: mean and standard deviation
 
-Statistics live in two worksheets: **DATA** (2ND 7), where you type the numbers, and **STAT** (2ND 8), where you read the results. Clear DATA with 2ND CLR WORK before each new data set.
+Statistics live in two worksheets: DATA (2ND 7), where you type the numbers, and STAT (2ND 8), where you read the results. Clear DATA with 2ND CLR WORK before each new data set.
 
 ### Mean and sample standard deviation of returns
 
-Enter each value as an X and leave each Y at 1. In STAT, press 2ND SET until **1-V** appears, then scroll: **n**, **x̄** (mean), **Sx** (sample standard deviation, dividing by n − 1) and **σx** (population, dividing by n).
+Enter each value as an X and leave each Y at 1. In STAT, press 2ND SET until 1-V appears, then scroll: n, x̄ (mean), Sx (sample standard deviation, dividing by n − 1) and σx (population, dividing by n).
 
 [[try:Five annual returns: 12, −4, 9, 15, 3. Find the mean|@exam DATA 12 ENTER ↓ ↓ 4 +/- ENTER ↓ ↓ 9 ENTER ↓ ↓ 15 ENTER ↓ ↓ 3 ENTER STAT SET SET SET SET ↓ ↓|x̄ = 7.|f=x̄ = {12 + (−4) + 9 + 15 + 3}/{5}|v=mean]]
 
@@ -266,7 +266,7 @@ Enter each value as an X and leave each Y at 1. In STAT, press 2ND SET until **1
 
 ### Expected return and risk from probabilities
 
-Because Y is a frequency, you can type **probabilities × 100** into Y and the calculator weights each outcome. A stock returns 20% with probability 25%, 8% with probability 50% and −10% with probability 25%. Then x̄ is the expected return and **σx** (not Sx) is the standard deviation, because the probabilities describe every possible outcome.
+Because Y is a frequency, you can type probabilities × 100 into Y and the calculator weights each outcome. A stock returns 20% with probability 25%, 8% with probability 50% and −10% with probability 25%. Then x̄ is the expected return and σx (not Sx) is the standard deviation, because the probabilities describe every possible outcome.
 
 [[try:Expected return from three scenarios|@exam DATA 20 ENTER ↓ 25 ENTER ↓ 8 ENTER ↓ 50 ENTER ↓ 10 +/- ENTER ↓ 25 ENTER STAT SET SET SET SET ↓ ↓|x̄ = 6.5%.|f=E(R) = 0.25 × 20 + 0.50 × 8 + 0.25 × (−10)|v=er]]
 

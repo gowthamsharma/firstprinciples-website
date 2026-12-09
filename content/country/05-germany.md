@@ -28,16 +28,16 @@ CFA Institute charges the same US-dollar fees everywhere. Local amounts use Euro
 | Level III | USD 1,240 | €1,130 | USD 1,590 | €1,450 |
 | **All three levels** | **USD 3,520** | **€3,200** | **USD 4,570** | **€4,160** |
 
-- There is **no enrolment fee** any more; it was abolished in April 2025.
-- Rescheduling within your window costs **USD 250**. From February 2027 the paid deferral option ends: if you miss an exam you lose the fee.
+- There is no enrolment fee any more; it was abolished in April 2025.
+- Rescheduling within your window costs USD 250. From February 2027 the paid deferral option ends: if you miss an exam you lose the fee.
 - Study materials come on top: CFA Institute's own curriculum is included with registration, while third-party courses cost anywhere from a few hundred to a couple of thousand dollars per level.
-- At early registration, the three exams together cost about **2 weeks** of the average base salary reported by people with the CFA in Germany.
+- At early registration, the three exams together cost about 2 weeks of the average base salary reported by people with the CFA in Germany.
 
 See [2027 exam dates and fees](cfa-dates-fees.html) for every window and deadline, and [the total cost of the CFA](blog-cfa-total-cost.html) for materials and retakes.
 
 ## What people with the CFA earn in Germany
 
-The average base salary reported to PayScale by people who list the CFA in Germany is **€76,000** a year (about US$84,000), based on 52 profiles, last updated September 2025 (PayScale has since retired its public salary pages, so the figure can no longer be checked online). That group mixes charterholders with candidates and juniors with seniors, so treat it as a typical figure, not a charterholder's ceiling. Bonuses come on top.
+The average base salary reported to PayScale by people who list the CFA in Germany is €76,000 a year (about US$84,000), based on 52 profiles, last updated September 2025 (PayScale has since retired its public salary pages, so the figure can no longer be checked online). That group mixes charterholders with candidates and juniors with seniors, so treat it as a typical figure, not a charterholder's ceiling. Bonuses come on top.
 
 Compare it with [CFA salaries in 19 countries](blog-cfa-salary.html) and [pay by job](blog-cfa-jobs-salaries.html).
 
@@ -68,7 +68,7 @@ Most German candidates study alongside full-time work. Plan around the summer ho
 
 ## Scholarships
 
-CFA Institute's **Access Scholarship** reduces the exam fee to **USD 400** for candidates with financial need. It opens four times a year for about three weeks. The window for the **November 2027** exams opens on **9 February 2027** and closes on 2 March 2027. Universities that are CFA Institute affiliates also receive student scholarships to distribute.
+CFA Institute's Access Scholarship reduces the exam fee to USD 400 for candidates with financial need. It opens four times a year for about three weeks. The window for the November 2027 exams opens on 9 February 2027 and closes on 2 March 2027. Universities that are CFA Institute affiliates also receive student scholarships to distribute.
 
 ## Questions people ask
 

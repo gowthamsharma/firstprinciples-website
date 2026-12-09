@@ -35,7 +35,7 @@ The three CFA exams share a name and a curriculum style, but they test very diff
 ## Level III: portfolio management
 
 - **Format:** 11 item sets plus 11 constructed-response (written-answer) sets, in two sessions.
-- **Content:** asset allocation, portfolio construction, performance measurement, derivatives and risk, ethics, plus your chosen **pathway** (about a third of the exam).
+- **Content:** asset allocation, portfolio construction, performance measurement, derivatives and risk, ethics, plus your chosen pathway (about a third of the exam).
 - **Skill:** judge and recommend. You explain and justify decisions for a client.
 - **Typical trap:** writing too much or answering a different question. Command words matter.
 - **How to study:** write timed answers and compare them with official guideline answers.
@@ -59,11 +59,11 @@ Ideas build on each other. Financial statement analysis and economics run throug
 
 - **Level I:** cover everything once, then drill questions. Speed matters.
 - **Level II:** fewer topics, much deeper. Learn which model fits which situation. Practise full item sets, not single questions.
-- **Level III:** practise **writing**: short, exact answers to command words like *justify* and *recommend*, marked against official guideline answers.
+- **Level III:** practise writing: short, exact answers to command words like *justify* and *recommend*, marked against official guideline answers.
 
 ## How long each takes
 
-CFA Institute recommends about **300 hours of study per level**, and most people who pass report at least that much. Plan more time for Level II than you did for Level I: it is the level candidates most often describe as the biggest jump.
+CFA Institute recommends about 300 hours of study per level, and most people who pass report at least that much. Plan more time for Level II than you did for Level I: it is the level candidates most often describe as the biggest jump.
 
 
 ## What changes when you move up a level

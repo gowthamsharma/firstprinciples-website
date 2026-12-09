@@ -27,30 +27,30 @@ The test centre does not lend calculators, and you may not share one with anothe
 
 ## BA II Plus: the three settings to make
 
-1. **Show more decimals.** Press **2ND, FORMAT, 9, ENTER**. The display shows "DEC = 9" and the calculator shows as many decimals as it needs. Rounding too early causes small errors in multi-step questions.
-2. **One payment per year.** Press **2ND, P/Y, 1, ENTER**. Some units default to 12 payments a year; with P/Y = 1 you control periods and rates yourself (divide the rate and multiply the periods for monthly problems).
-3. **Normal order of operations.** Press **2ND, FORMAT**, scroll down until you see **CHN**, then press **2ND, ENTER** so the display shows **AOS**. In chain mode, 2 + 3 × 4 gives 20; in AOS mode it correctly gives 14.
+1. **Show more decimals.** Press 2ND, FORMAT, 9, ENTER. The display shows "DEC = 9" and the calculator shows as many decimals as it needs. Rounding too early causes small errors in multi-step questions.
+2. **One payment per year.** Press 2ND, P/Y, 1, ENTER. Some units default to 12 payments a year; with P/Y = 1 you control periods and rates yourself (divide the rate and multiply the periods for monthly problems).
+3. **Normal order of operations.** Press 2ND, FORMAT, scroll down until you see CHN, then press 2ND, ENTER so the display shows AOS. In chain mode, 2 + 3 × 4 gives 20; in AOS mode it correctly gives 14.
 
-Press **2ND, CPT** (QUIT) to leave the settings. They stay in memory when the calculator is turned off.
+Press 2ND, CPT (QUIT) to leave the settings. They stay in memory when the calculator is turned off.
 
 ## Habits that prevent mistakes
 
-- **Clear the TVM worksheet** before every time-value question: **2ND, FV** (CLR TVM).
-- **Clear the cash-flow worksheet** before NPV or IRR: **CF, 2ND, CE|C**.
-- **Check BGN or END.** "BGN" on the display means annuity-due mode. Toggle with **2ND, PMT, 2ND, ENTER**, then **2ND, CPT** to quit.
-- **Cash outflows are negative.** A present value paid out is entered with **+|−**.
-- **Reset if in doubt:** **2ND, +|−, ENTER** restores factory settings, after which you need to redo the three settings above.
+- **Clear the TVM worksheet** before every time-value question: 2ND, FV (CLR TVM).
+- **Clear the cash-flow worksheet** before NPV or IRR: CF, 2ND, CE|C.
+- **Check BGN or END.** "BGN" on the display means annuity-due mode. Toggle with 2ND, PMT, 2ND, ENTER, then 2ND, CPT to quit.
+- **Cash outflows are negative.** A present value paid out is entered with +|−.
+- **Reset if in doubt:** 2ND, +|−, ENTER restores factory settings, after which you need to redo the three settings above.
 
 ## HP 12C: quick setup
 
-- **Decimals:** press **f** then a digit (for example **f 4**) to show four decimals; internal precision is unaffected.
-- **Begin or end mode:** **g 7** (BEG) or **g 8** (END).
-- **Clear financial registers:** **f FIN** before each time-value question.
-- It uses **reverse Polish notation**: enter a number, press **ENTER**, then the second number and the operator.
+- **Decimals:** press f then a digit (for example f 4) to show four decimals; internal precision is unaffected.
+- **Begin or end mode:** g 7 (BEG) or g 8 (END).
+- **Clear financial registers:** f FIN before each time-value question.
+- It uses reverse Polish notation: enter a number, press ENTER, then the second number and the operator.
 
 ## On exam day
 
-- Bring **both** your calculator and a spare or fresh batteries.
+- Bring both your calculator and a spare or fresh batteries.
 - Re-check the three settings the morning of the exam.
 - Practise every calculation on the same calculator you will use; speed comes from muscle memory.
 

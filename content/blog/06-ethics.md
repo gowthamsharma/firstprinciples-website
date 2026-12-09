@@ -9,7 +9,7 @@ tags: CFA ethics, how to study CFA ethics, CFA Standards of Professional Conduct
 group: Strategy: how to tackle the exams
 updated: 2026-11-22
 ---
-Ethics carries **10–15%** at every level from 2027. It is also the part of the exam where candidates near the pass line are most often separated. The good news: it is the most learnable topic, because it rewards the same reasoning every time.
+Ethics carries 10–15% at every level from 2027. It is also the part of the exam where candidates near the pass line are most often separated. It is also among the most learnable topics, because it rewards the same reasoning every time.
 
 
 [[figure]]
@@ -32,7 +32,7 @@ Ethics questions turn on single words: *always*, *never*, *only*, *must*, *may*,
 ## Useful defaults (not rules)
 
 - **When unsure, disclosure is usually part of the right answer.**
-- The **stricter** of local law and the Standards applies.
+- The stricter of local law and the Standards applies.
 - Client interests come before the employer's, and the employer's before your own.
 
 ## Do not leave it to the end
@@ -64,7 +64,7 @@ Asking those questions in the same order every time is faster and more reliable 
 
 ## How much practice is enough
 
-Ethics rewards volume. Aim for **several hundred ethics questions** per level, spread across your plan, and review every wrong answer against the exact Standard it tests.
+Ethics rewards volume. Aim for several hundred ethics questions per level, spread across your plan, and review every wrong answer against the exact Standard it tests.
 
 
 ## The rules behind the most-tested Standards
@@ -87,20 +87,20 @@ Most ethics questions come down to a short list of rules. Each is easy to state 
 
 ## Four more short cases
 
-**1. The research report.** An analyst copies two paragraphs on industry trends from a trade journal into her report without citing it. *Violation of I(C), Misrepresentation (plagiarism).* She must cite the source or write her own analysis.
+1. The research report. An analyst copies two paragraphs on industry trends from a trade journal into her report without citing it. *Violation of I(C), Misrepresentation (plagiarism).* She must cite the source or write her own analysis.
 
-**2. The departing manager.** Before resigning, a portfolio manager downloads his client list to a personal drive to contact them from his new firm. *Violation of IV(A), Loyalty.* The client list belongs to the employer. After leaving, he may contact former clients using public information or his memory, unless he signed a non-solicitation agreement.
+2. The departing manager. Before resigning, a portfolio manager downloads his client list to a personal drive to contact them from his new firm. *Violation of IV(A), Loyalty.* The client list belongs to the employer. After leaving, he may contact former clients using public information or his memory, unless he signed a non-solicitation agreement.
 
-**3. The proxy vote.** A manager votes all client proxies with the management of each company, to save time. *Likely violation of III(A), Loyalty, Prudence and Care.* Proxies are client assets, and votes should reflect clients' interests. A cost-benefit approach that skips routine votes can be acceptable; automatic voting with management is not.
+3. The proxy vote. A manager votes all client proxies with the management of each company, to save time. *Likely violation of III(A), Loyalty, Prudence and Care.* Proxies are client assets, and votes should reflect clients' interests. A cost-benefit approach that skips routine votes can be acceptable; automatic voting with management is not.
 
-**4. The verbal report.** An analyst gives a client a verbal buy recommendation without mentioning the main risks to her forecast. *Violation of V(B), Communication with clients.* Recommendations must include the basic process, the significant limitations and risks, and the distinction between fact and opinion.
+4. The verbal report. An analyst gives a client a verbal buy recommendation without mentioning the main risks to her forecast. *Violation of V(B), Communication with clients.* Recommendations must include the basic process, the significant limitations and risks, and the distinction between fact and opinion.
 
 ## GIPS in brief
 
 The Global Investment Performance Standards also appear in the ethics section. The essentials are:
 
-- They are **voluntary**, apply to **firms** (not individuals) and require firms to comply firm-wide.
-- Firms must group portfolios with similar strategies into **composites** and present the results of all of them, including closed or terminated accounts.
+- They are voluntary, apply to firms (not individuals) and require firms to comply firm-wide.
+- Firms must group portfolios with similar strategies into composites and present the results of all of them, including closed or terminated accounts.
 - A firm may only claim compliance once it meets all the requirements; there is no "partial" compliance.
 - **Verification** by an independent third party is recommended, not required.
 

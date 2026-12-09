@@ -11,7 +11,7 @@ pkey: equity
 ---
 Equity investments covers how markets work (orders, margin, indexes), market efficiency, industry and company analysis, and valuation with dividend discount models and multiples. Expect several margin and index calculations and at least one Gordon growth model.
 
-**Topic weight from 2027:** 11–14% of Level I, about 20 to 25 of the 180 questions.
+Topic weight from 2027: 11–14% of Level I, about 20 to 25 of the 180 questions.
 
 [[practice:equity]]
 

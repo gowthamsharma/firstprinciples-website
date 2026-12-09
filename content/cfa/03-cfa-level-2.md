@@ -8,16 +8,16 @@ updated: 2026-12-07
 seo_title: CFA Level 2 2027: exam pattern, topic weights, passing score and dates
 meta: CFA Level 2 exam structure: 22 item sets in two 132-minute sessions, topic weightings, exam dates for 2027 (May, Aug, Nov) and how Level II is scored.
 ---
-Level II takes the Level I tools and asks you to **apply** them, mostly to valuation: what is this share, bond, derivative or company worth, which model fits, and which assumption drives the answer?
+Level II takes the Level I tools and asks you to apply them, mostly to valuation: what is this share, bond, derivative or company worth, which model fits, and which assumption drives the answer?
 
 ## Format: the item set
 
-Every question belongs to an **item set**: a one- or two-page case study (the *vignette*) followed by four multiple-choice questions that can only be answered from it.
+Every question belongs to an item set: a one- or two-page case study (the *vignette*) followed by four multiple-choice questions that can only be answered from it.
 
 - **22 item sets, 88 questions** in total; 20 sets are scored and 2 are unscored trial sets.
-- **4 hours 24 minutes**, in two sessions of **2 hours 12 minutes** with 11 sets each.
-- About **12 minutes per set**, or 3 minutes per question, including reading time.
-- Exam windows: **May, August and November**.
+- **4 hours 24 minutes**, in two sessions of 2 hours 12 minutes with 11 sets each.
+- About 12 minutes per set, or 3 minutes per question, including reading time.
+- Exam windows: May, August and November.
 
 Because the four questions share one vignette, one misunderstanding can cost all four. That is the main reason Level II feels harder than Level I even though the content is related.
 
@@ -74,7 +74,7 @@ Our [Level II formula sheet](blog-cfa-level-2-formula-sheet.html) lists the form
 
 ## A 300-hour study plan
 
-Most successful candidates study **300 hours or more** for Level II, about **20 hours a week for 15–16 weeks**.
+Most successful candidates study 300 hours or more for Level II, about 20 hours a week for 15–16 weeks.
 
 | Phase | Weeks | What to do |
 |---|---|---|
@@ -138,7 +138,7 @@ The minimum passing score is 2600 on CFA Institute's Level II scale. It is a sca
 
 ### When do CFA Level 2 results come out?
 
-About five to six weeks after the window closes, a few days after Level I. November 2026 Level II results come out on **14 January 2027**, after 9:00 am Eastern Time. Every past and expected date is on our [CFA results dates](blog-cfa-results-dates.html) page.
+About five to six weeks after the window closes, a few days after Level I. November 2026 Level II results come out on 14 January 2027, after 9:00 am Eastern Time. Every past and expected date is on our [CFA results dates](blog-cfa-results-dates.html) page.
 
 ### When is CFA Level 2 in 2027?
 

@@ -11,7 +11,7 @@ pkey: portfolio
 ---
 Portfolio management ties the curriculum together: risk and return, diversification, the CAPM and security market line, performance measures, the investment policy statement and risk management. Several questions need the two-asset portfolio variance formula.
 
-**Topic weight from 2027:** 8–12% of Level I, about 14 to 22 of the 180 questions.
+Topic weight from 2027: 8–12% of Level I, about 14 to 22 of the 180 questions.
 
 [[practice:portfolio]]
 

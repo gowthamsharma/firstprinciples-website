@@ -11,7 +11,7 @@ pkey: ethics
 ---
 Ethics is the topic candidates most often leave too late. The questions are short cases: someone does something, and you decide which Standard applies and whether it was broken. The trick is to read for the duty involved (to clients, to employers, to the market) before you look at the answers.
 
-**Topic weight from 2027:** 10–15% of Level I, about 18 to 27 of the 180 questions.
+Topic weight from 2027: 10–15% of Level I, about 18 to 27 of the 180 questions.
 
 [[practice:ethics]]
 

@@ -42,13 +42,13 @@ Across every level and every session since 1963, 4.2 million exams have been sat
 
 ## Sixty years in four eras
 
-**1963–1979: a small club of experienced analysts.** The first exam, on 15 June 1963, was sat by 284 working investment professionals at 25 locations in the United States; 268 passed. Through the 1960s and 1970s fewer than 2,500 people sat in a year, and pass rates averaged about 70% at Level I, 77% at Level II and 80% at Level III. These were senior practitioners formalising what they already did.
+1963–1979: a small club of experienced analysts. The first exam, on 15 June 1963, was sat by 284 working investment professionals at 25 locations in the United States; 268 passed. Through the 1960s and 1970s fewer than 2,500 people sat in a year, and pass rates averaged about 70% at Level I, 77% at Level II and 80% at Level III. These were senior practitioners formalising what they already did.
 
-**1980–1999: growth and a rising bar.** Candidate numbers grew from about 2,000 in 1980 to 45,000 in 1999, as the charter spread outside North America (Singapore formed the first society outside North America in 1987). Average pass rates fell to about 57% at Level I, 59% at Level II and 67% at Level III.
+1980–1999: growth and a rising bar. Candidate numbers grew from about 2,000 in 1980 to 45,000 in 1999, as the charter spread outside North America (Singapore formed the first society outside North America in 1987). Average pass rates fell to about 57% at Level I, 59% at Level II and 67% at Level III.
 
-**2000–2019: the global boom.** Candidates passed 100,000 a year in 2007 and peaked at **270,456 in 2019**, across a June exam for all levels and a December Level I exam (added in 2003). With far more early-career candidates, pass rates settled at today's levels: about 41% at Level I, 45% at Level II and 56% at Level III.
+2000–2019: the global boom. Candidates passed 100,000 a year in 2007 and peaked at 270,456 in 2019, across a June exam for all levels and a December Level I exam (added in 2003). With far more early-career candidates, pass rates settled at today's levels: about 41% at Level I, 45% at Level II and 56% at Level III.
 
-**2020 onwards: pandemic, computers and recovery.** The June 2020 exams were cancelled. In 2021 the exams moved from paper in exam halls to computers in test centres, with several smaller windows a year. Many candidates had deferred more than once, and results dropped sharply: **Level I fell to 22% in July 2021**, the lowest in the program's history, and Level II to 29% in August 2021. Since 2022 pass rates have recovered to 36–46% at Level I, 39–59% at Level II and 47–50% at Level III.
+2020 onwards: pandemic, computers and recovery. The June 2020 exams were cancelled. In 2021 the exams moved from paper in exam halls to computers in test centres, with several smaller windows a year. Many candidates had deferred more than once, and results dropped sharply: Level I fell to 22% in July 2021, the lowest in the program's history, and Level II to 29% in August 2021. Since 2022 pass rates have recovered to 36–46% at Level I, 39–59% at Level II and 47–50% at Level III.
 
 [[fig:pass_volume|Candidates who sat each year. The yellow bar is the 2019 peak; 2020 is low because the June exams were cancelled.]]
 

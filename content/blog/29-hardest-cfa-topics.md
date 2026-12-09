@@ -9,7 +9,7 @@ caption: Level I topic weights for 2027. The four heavy topics where candidates 
 tags: hardest CFA topics, most difficult CFA topic, hardest topic CFA level 1, hardest topic CFA level 2, hardest topic CFA level 3, CFA FSA difficult, CFA fixed income difficult, CFA derivatives difficult, CFA level 2 pensions, CFA level 3 constructed response
 group: Most searched: the guides candidates look for most
 ---
-"Which topic is the hardest?" depends on you, but some topics trip up far more candidates than others. A useful way to rank them is **weight × trouble**: how many marks a topic carries, multiplied by how often candidates lose those marks. A hard topic worth 5% matters less than a tricky topic worth 15%.
+"Which topic is the hardest?" depends on you, but some topics trip up far more candidates than others. A useful way to rank them is weight × trouble: how many marks a topic carries, multiplied by how often candidates lose those marks. A hard topic worth 5% matters less than a tricky topic worth 15%.
 
 [[figure]]
 
@@ -23,7 +23,7 @@ group: Most searched: the guides candidates look for most
 | Ethics | 10–15% | Feels like common sense but is not: the right answer follows the Standards, not instinct. |
 | Derivatives | 6–9% | Abstract payoffs; easy to memorise and still misread. |
 
-**How to beat them:** learn financial statements from the logic of double entry rather than as a list of rules; do bond price and duration questions by hand once, then on the calculator; practise ethics through many cases rather than by rereading the Standards.
+How to beat them: learn financial statements from the logic of double entry rather than as a list of rules; do bond price and duration questions by hand once, then on the calculator; practise ethics through many cases rather than by rereading the Standards.
 
 ## Level II: valuation under a case study
 
@@ -37,11 +37,11 @@ Level II is commonly described as the hardest exam by volume and depth. Every qu
 | Derivatives | 5–10% | Pricing and valuation of forwards, futures, swaps and options, with formulas that look alike. |
 | Quantitative methods | 5–10% | Regression output tables you must interpret quickly. |
 
-**How to beat them:** know which model fits which situation, not just how to compute it. Practise reading the vignette first and the questions second, and do full item sets under time from the middle of your plan. See [Level II item sets](blog-level-2-item-sets.html).
+How to beat them: know which model fits which situation, not just how to compute it. Practise reading the vignette first and the questions second, and do full item sets under time from the middle of your plan. See [Level II item sets](blog-level-2-item-sets.html).
 
 ## Level III: judgement, in writing
 
-Half of Level III is **constructed response**: you write short answers and justify recommendations.
+Half of Level III is constructed response: you write short answers and justify recommendations.
 
 | Topic | Weight | Why it hurts |
 |---|---|---|
@@ -51,7 +51,7 @@ Half of Level III is **constructed response**: you write short answers and justi
 | Derivatives and risk management | 10–15% | Hedging with options, futures and swaps in a portfolio context, often with calculations in written form. |
 | Ethics | 10–15% | The same Code and Standards, applied to portfolio managers and their clients. |
 
-**How to beat them:** answer in short, exact sentences that use the command word (*calculate*, *justify*, *recommend*). Mark your own answers against official guideline answers. See [Level III written answers](blog-level-3-constructed-response.html).
+How to beat them: answer in short, exact sentences that use the command word (*calculate*, *justify*, *recommend*). Mark your own answers against official guideline answers. See [Level III written answers](blog-level-3-constructed-response.html).
 
 ## The hidden challenges
 

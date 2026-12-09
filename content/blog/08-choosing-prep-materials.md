@@ -9,7 +9,7 @@ tags: best CFA prep provider, CFA study materials, CFA question bank, is the CFA
 group: Strategy: how to tackle the exams
 updated: 2026-11-22
 ---
-Every candidate has access to the **official curriculum** through CFA Institute. Prep providers sell condensed notes, video lectures, question banks and mock exams on top of it. The question is not which provider is "best", but which gap you need to fill.
+Every candidate has access to the official curriculum through CFA Institute. Prep providers sell condensed notes, video lectures, question banks and mock exams on top of it. The useful question is which gap in your preparation a product fills, rather than which provider is "best".
 
 
 [[figure]]
@@ -53,7 +53,7 @@ There are many providers, large and small. Most offer free trials or sample less
 
 ## What it costs
 
-Question banks and mock packs usually cost **a few hundred dollars per level**; full video courses with notes roughly **USD 500–1,500 per level**. Everything you need to pass is in the curriculum included with your exam fee; extra materials buy speed and structure, not a pass.
+Question banks and mock packs usually cost a few hundred dollars per level; full video courses with notes roughly USD 500–1,500 per level. Everything you need to pass is in the curriculum included with your exam fee; extra materials buy speed and structure, not a pass.
 
 ## Free help before you spend
 

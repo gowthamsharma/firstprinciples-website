@@ -8,7 +8,7 @@ caption: The shape of a self-study plan: learn everything once, practise by topi
 tags: CFA self study, can you prepare for CFA on your own, CFA without coaching, how to pass CFA in first attempt, how to pass CFA level 1, CFA without finance background, CFA online preparation, how to study for CFA
 group: Tools: formulas, calculator and self-study
 ---
-Classroom coaching is popular in many countries, from New York and London to Mumbai, Karachi and Lagos, but it is not required. The CFA Program was designed for working professionals who study **in their own time**, and many candidates pass every level without a class. What matters is how you study.
+Classroom coaching is popular in many countries, from New York and London to Mumbai, Karachi and Lagos, but it is not required. The CFA Program was designed for working professionals who study in their own time, and many candidates pass every level without a class. What matters is how you study.
 
 
 [[figure]]
@@ -23,7 +23,7 @@ Classroom coaching is popular in many countries, from New York and London to Mum
 
 ## Self-study without a finance background
 
-Engineers, scientists and other non-finance candidates pass every year. Expect to spend **extra hours at Level I** on financial statement analysis, economics and fixed income. Build those foundations first; understanding them properly pays off at every later level.
+Engineers, scientists and other non-finance candidates pass every year. Expect to spend extra hours at Level I on financial statement analysis, economics and fixed income. Build those foundations first; understanding them properly pays off at every later level.
 
 ## How to pass first time
 
@@ -36,7 +36,7 @@ Engineers, scientists and other non-finance candidates pass every year. Expect t
 
 ## When coaching helps
 
-A class can help if you need **external deadlines** to stay on track, if you learn better by **asking questions live**, or if you have **failed before** and need a structured reset. Choose it for the gap it fills, not by default.
+A class can help if you need external deadlines to stay on track, if you learn better by asking questions live, or if you have failed before and need a structured reset. Choose it for the gap it fills, not by default.
 
 ## A weekly self-study rhythm
 
@@ -50,11 +50,11 @@ A class can help if you need **external deadlines** to stay on track, if you lea
 | Saturday | Longer block: new reading and a mixed question set | 4 h |
 | Sunday | Review mistakes from the week, flashcards, plan next week | 3 h |
 
-That is about **12–13 hours**, enough for 300 hours in six months. Adjust the days, not the total.
+That is about 12–13 hours, enough for 300 hours in six months. Adjust the days, not the total.
 
 ## Free resources that are enough to start
 
-- The **CFA Institute curriculum, practice questions and mock exams**, included in your exam fee.
+- The CFA Institute curriculum, practice questions and mock exams, included in your exam fee.
 
 ## Self-study vs coaching, honestly
 

@@ -9,7 +9,7 @@ caption: An illustration of where different backgrounds usually start. Nobody st
 tags: CFA non finance background, can I do CFA without finance degree, CFA after BCom, CFA after BBA, CFA after BSc, CFA after BA, CFA for doctors, CFA for lawyers, CFA for arts students, CFA eligibility without degree, CFA career switch
 group: Most searched: the guides candidates look for most
 ---
-The CFA Program does not require a finance or business degree. You can register if you have a **bachelor's degree**, are in the **final year** of one, or have **4,000 hours of work experience and/or higher education** over at least three years. You also need a valid passport, and the exams are in English. Everything else is preparation.
+The CFA Program does not require a finance or business degree. You can register if you have a bachelor's degree, are in the final year of one, or have 4,000 hours of work experience and/or higher education over at least three years. You also need a valid passport, and the exams are in English. Everything else is preparation.
 
 [[figure]]
 
@@ -17,49 +17,49 @@ The CFA Program does not require a finance or business degree. You can register 
 
 ### Commerce, business and economics (BCom, BBA, BA Economics)
 
-**Head start:** accounting, economics and corporate finance basics.
-**Gaps:** statistics and calculator fluency; derivatives.
-**Extra time:** little; often less than 300 hours at Level I.
-**Good fits:** research, corporate finance, wealth management, credit.
+Head start: accounting, economics and corporate finance basics.
+Gaps: statistics and calculator fluency; derivatives.
+Extra time: little; often less than 300 hours at Level I.
+Good fits: research, corporate finance, wealth management, credit.
 
 ### Engineering and IT
 
-**Head start:** maths, statistics, programming.
-**Gaps:** accounting, economics, finance vocabulary.
-**Extra time:** 4–6 weeks of foundations before the main plan.
-**Good fits:** quant, risk, data, fintech, sector research. See our [guide for engineers](blog-cfa-for-engineers.html).
+Head start: maths, statistics, programming.
+Gaps: accounting, economics, finance vocabulary.
+Extra time: 4–6 weeks of foundations before the main plan.
+Good fits: quant, risk, data, fintech, sector research. See our [guide for engineers](blog-cfa-for-engineers.html).
 
 ### Science (physics, chemistry, biology, mathematics)
 
-**Head start:** quantitative reasoning; for mathematicians, statistics and probability.
-**Gaps:** accounting, economics, markets.
-**Extra time:** 4–6 weeks.
-**Good fits:** quant research, risk, and research on healthcare, chemicals, energy or materials companies.
+Head start: quantitative reasoning; for mathematicians, statistics and probability.
+Gaps: accounting, economics, markets.
+Extra time: 4–6 weeks.
+Good fits: quant research, risk, and research on healthcare, chemicals, energy or materials companies.
 
 ### Medicine, pharmacy and healthcare
 
-**Head start:** analytical discipline, study stamina, and sector knowledge that investors value.
-**Gaps:** almost all finance topics; maths may need a refresher.
-**Extra time:** 6–8 weeks of foundations; plan 350+ hours for Level I.
-**Good fits:** healthcare and biotech equity research, healthcare investing in private equity or venture capital, life-science fund analysis.
+Head start: analytical discipline, study stamina, and sector knowledge that investors value.
+Gaps: almost all finance topics; maths may need a refresher.
+Extra time: 6–8 weeks of foundations; plan 350+ hours for Level I.
+Good fits: healthcare and biotech equity research, healthcare investing in private equity or venture capital, life-science fund analysis.
 
 ### Law
 
-**Head start:** reading dense text precisely, which helps with ethics and with tricky question wording.
-**Gaps:** quantitative methods, accounting, fixed income.
-**Extra time:** 6–8 weeks, with extra calculator practice.
-**Good fits:** compliance, regulation, fund structuring, private markets and restructuring roles where legal and financial skills overlap.
+Head start: reading dense text precisely, which helps with ethics and with tricky question wording.
+Gaps: quantitative methods, accounting, fixed income.
+Extra time: 6–8 weeks, with extra calculator practice.
+Good fits: compliance, regulation, fund structuring, private markets and restructuring roles where legal and financial skills overlap.
 
 ### Arts, humanities and social sciences
 
-**Head start:** writing and communication, an advantage in Level III's written answers and in client roles.
-**Gaps:** maths, accounting, economics.
-**Extra time:** 6–10 weeks of foundations; be generous with the plan.
-**Good fits:** wealth management, investor relations, research with strong written output, ESG and stewardship roles.
+Head start: writing and communication, an advantage in Level III's written answers and in client roles.
+Gaps: maths, accounting, economics.
+Extra time: 6–10 weeks of foundations; be generous with the plan.
+Good fits: wealth management, investor relations, research with strong written output, ESG and stewardship roles.
 
 ### No degree, with work experience
 
-You qualify with 4,000 hours of work experience and/or higher education over at least three sequential years. The work does not have to be in finance for registration, although the **charter** later needs 4,000 hours of relevant investment experience.
+You qualify with 4,000 hours of work experience and/or higher education over at least three sequential years. The work does not have to be in finance for registration, although the charter later needs 4,000 hours of relevant investment experience.
 
 ## The common plan for any non-finance candidate
 

@@ -11,7 +11,7 @@ pkey: fsa
 ---
 Financial statement analysis is one of the four heavyweights at Level I. Questions test whether you can follow a transaction through the three statements, compare IFRS with US GAAP, and compute ratios without mixing up averages and year-end figures.
 
-**Topic weight from 2027:** 11–14% of Level I, about 20 to 25 of the 180 questions.
+Topic weight from 2027: 11–14% of Level I, about 20 to 25 of the 180 questions.
 
 [[practice:fsa]]
 

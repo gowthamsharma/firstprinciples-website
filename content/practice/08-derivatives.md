@@ -11,7 +11,7 @@ pkey: derivatives
 ---
 Derivatives at Level I is about payoffs and no-arbitrage pricing: forwards and futures, swaps, options, put-call parity and the one-period binomial model. Draw the payoff before you calculate and most questions become simple.
 
-**Topic weight from 2027:** 6–9% of Level I, about 11 to 16 of the 180 questions.
+Topic weight from 2027: 6–9% of Level I, about 11 to 16 of the 180 questions.
 
 [[practice:derivatives]]
 

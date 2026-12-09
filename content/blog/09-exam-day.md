@@ -18,8 +18,8 @@ The CFA exams are computer-based and taken at test centres. Nothing on the day s
 
 ## Bring
 
-- A valid, original **passport**, unexpired and machine-readable, with the name matching your CFA account. Some countries allow alternatives, but they need approval well in advance.
-- An **approved calculator**: Texas Instruments BA II Plus (including the Professional), or the HP 12C family (Platinum, Platinum 25th anniversary, 30th anniversary, Prestige). Spare batteries help.
+- A valid, original passport, unexpired and machine-readable, with the name matching your CFA account. Some countries allow alternatives, but they need approval well in advance.
+- An approved calculator: Texas Instruments BA II Plus (including the Professional), or the HP 12C family (Platinum, Platinum 25th anniversary, 30th anniversary, Prestige). Spare batteries help.
 - Glasses (without a case), if you need them.
 
 ## Leave at home or in the locker
@@ -28,12 +28,12 @@ Phones, smartwatches and other watches, bags, wallets and notes. Food stays in y
 
 ## Timing
 
-- Arrive about **30 minutes early**. Security checks take time, and late arrival can mean you are not admitted.
+- Arrive about 30 minutes early. Security checks take time, and late arrival can mean you are not admitted.
 - Each exam is two sessions with an optional break between them. The clock keeps running if you step out during a session.
 
 ## On the screen
 
-- Use the **flag** feature to mark questions to revisit, and leave a few minutes at the end of each session to review them.
+- Use the flag feature to mark questions to revisit, and leave a few minutes at the end of each session to review them.
 - Never leave a question unanswered; there is no penalty for wrong answers.
 - At Level III, type short answers. The answer box does not reward length.
 
@@ -60,11 +60,11 @@ The clock does not stop for the optional break once you start it, and you cannot
 - **Check-in:** identity check, photo, lockers for personal items, and a security check of your calculator.
 - **During the exam:** keep an eye on the time per question (about 90 seconds at Level I, 3 minutes at Level II); flag hard questions and come back.
 - **At the break:** water, a snack, a short walk if allowed.
-- **After the exam:** complete the **Practical Skills Module** for your level if you have not already: your result is not released without it.
+- **After the exam:** complete the Practical Skills Module for your level if you have not already: your result is not released without it.
 
 ## If something goes wrong
 
-If your screen freezes, the calculator fails or there is a disturbance, **raise your hand and tell the proctor at once**, and report it to CFA Institute before you leave. Issues reported on the day can be investigated; issues raised later usually cannot.
+If your screen freezes, the calculator fails or there is a disturbance, raise your hand and tell the proctor at once, and report it to CFA Institute before you leave. Issues reported on the day can be investigated; issues raised later usually cannot.
 
 ## Questions people ask
 
