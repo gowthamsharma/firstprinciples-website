@@ -457,7 +457,7 @@ def mathify(out):
             found.append((tex.strip(), m.group(1) is not None))
     if not found:
         return out
-    css = f'<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@{KATEX_VER}/dist/katex.min.css" crossorigin="anonymous">'
+    css = f'<link rel="stylesheet" href="vendor/katex/katex.min.css">'
     if _render_math(found):
         def sub(m):
             tex = html.unescape(m.group(1) if m.group(1) is not None else m.group(2)).strip()
@@ -466,13 +466,14 @@ def mathify(out):
             parts[i] = _MATH_RE.sub(sub, parts[i])
         out = "".join(parts)
         return out.replace("</head>", css + "\n</head>", 1)
-    js = (f'<script defer src="https://cdn.jsdelivr.net/npm/katex@{KATEX_VER}/dist/katex.min.js" crossorigin="anonymous"></script>'
-          f'<script defer src="https://cdn.jsdelivr.net/npm/katex@{KATEX_VER}/dist/contrib/auto-render.min.js" crossorigin="anonymous" '
+    js = (f'<script defer src="vendor/katex/katex.min.js"></script>'
+          f'<script defer src="vendor/katex/contrib/auto-render.min.js" '
           'onload="renderMathInElement(document.body,{delimiters:[{left:\'\\\\[\',right:\'\\\\]\',display:true},{left:\'\\\\(\',right:\'\\\\)\',display:false}]})"></script>')
     return out.replace("</head>", css + js + "\n</head>", 1)
 
 
 def page(path, title, desc, main, active="", extra_head="", image="intro-poster.jpg"):
+    main = re.sub(r"<main(?![^>]*\bid=)", '<main id="main"', main, count=1)
     beacon = (f"\n<script type=\"module\" src=\"https://static.cloudflareinsights.com/beacon.min.js\" data-cf-beacon='{{\"token\": \"{CF_BEACON}\"}}'></script>") if CF_BEACON else ""
     nav = menu_html(active)
     OBF = obfuscate(EMAIL)
@@ -498,14 +499,17 @@ def page(path, title, desc, main, active="", extra_head="", image="intro-poster.
 <meta property="og:title" content="{html.escape(title)}"><meta property="og:description" content="{html.escape(desc)}">
 <meta property="og:image" content="{SITE}/{image}">{(chr(10) + '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">') if image.startswith("og/") else ""}
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&amp;family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap">
-<link rel="stylesheet" href="style.css?v=40">
+<link rel="preload" href="fonts/public-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" href="favicon-48.png" sizes="48x48" type="image/png"><link rel="manifest" href="site.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="First Principles: blog and research briefs" href="feed.xml">
+<link rel="stylesheet" href="style.css?v=42">
 <script>try{{var fpm=JSON.parse(localStorage.getItem("fp-member")||"null");if(fpm&&fpm.e)document.documentElement.classList.add("fp-member")}}catch(e){{}}</script>
 {extra_head}
 {('<meta name="fp-clarity" content="' + CLARITY_ID + '">') if CLARITY_ID else ""}
 </head>
 <body>
+<a class="skip" href="#main">Skip to the content</a>
 <header class="top"><div class="wrap">
   <a class="brand" href="index.html"><img src="logo.svg?v=8" alt="First Principles" width="160" height="70"></a>
   <button type="button" class="burger" aria-expanded="false" aria-controls="mainnav" aria-label="Menu"><span></span></button>
@@ -1183,6 +1187,21 @@ def build():
 
     newest = max(LASTMOD.values()) if LASTMOD else DEFAULT_UPDATED
     urls = "".join(f"  <url><loc>{SITE}/{'' if b == 'index.html' else b}</loc><lastmod>{LASTMOD.get(b, newest)}</lastmod></url>\n" for b in sorted(set(built)))
+    # ---- RSS feed: blog posts and research briefs, newest update first
+    import email.utils as _eu
+    items = []
+    for p in blog + load("learning"):
+        d = p.get("updated") or p.get("date") or "2026-11-16"
+        try:
+            dt = datetime.datetime.strptime(d[:10], "%Y-%m-%d").replace(tzinfo=datetime.timezone.utc)
+        except ValueError:
+            continue
+        items.append((dt, p))
+    items.sort(key=lambda x: x[0], reverse=True)
+    rss = "".join(f"<item><title>{html.escape(p['title'])}</title><link>{SITE}/{p['slug']}.html</link><guid>{SITE}/{p['slug']}.html</guid>"
+                  f"<pubDate>{_eu.format_datetime(dt)}</pubDate><description>{html.escape(p.get('summary', ''))}</description></item>\n" for dt, p in items[:40])
+    (ROOT / "feed.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>First Principles</title>'
+                                   f'<link>{SITE}/</link><description>CFA Program notes and weekly research briefs by {NAME}.</description><language>en-gb</language>\n{rss}</channel></rss>\n', encoding="utf-8")
     (ROOT / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n', encoding="utf-8")
     print(f"built {len(set(built))} pages + 404 + sitemap + {len(cfa + blog + pre)} thumbnails")
 
