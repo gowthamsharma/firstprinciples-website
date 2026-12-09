@@ -12,25 +12,29 @@ updated: 2026-12-01
 seo_title: CFA after engineering: can engineers do the CFA, and how to make it work
 meta: CFA after engineering (BTech, BE or any engineering degree): eligibility, what engineers find easy and hard, the jobs it opens, and CFA or FRM for engineers.
 ---
-Yes. An engineering degree meets the CFA Program's education requirement like any other bachelor's degree, and engineers are among the most common career-switchers into investment work. The practical question is how to use your strengths and close your gaps quickly.
+Yes. An engineering degree meets the CFA Program's education requirement like any other bachelor's degree. I came to finance from a telecommunications engineering degree myself, and engineers are among the most common career-switchers into investment work. The useful question is not whether you can, but how to use what you already have and close the gaps quickly.
 
 [[figure]]
 
 ## What engineers bring
 
-- **Quantitative fluency.** Algebra, calculus, statistics and modelling are already familiar. Quantitative methods, the time value of money and much of fixed income will feel natural.
-- **Programming.** Python, SQL and data skills are now valued in research, risk, quant and data roles. Few finance graduates have them at your level.
-- **Structured problem solving.** Breaking a problem into parts, checking units and testing assumptions are exactly how good analysts work.
-- **Sector knowledge.** An engineer who understands semiconductors, energy, telecom, autos or infrastructure has an edge as an equity or credit analyst covering those industries.
+You already have the parts that are hardest to teach. Algebra, calculus, statistics and modelling are familiar, so quantitative methods, the time value of money and much of fixed income will feel natural rather than new.
+
+Programming is the second advantage. Python, SQL and data skills are now valued in research, risk, quant and data roles, and few finance graduates have them at your level.
+
+The habit of breaking a problem into parts, checking units and testing assumptions is exactly how good analysts work. And if you know an industry from the inside (semiconductors, energy, telecom, autos or infrastructure), you have an edge as an equity or credit analyst covering it.
 
 ## What engineers usually lack
 
-- **Accounting.** Financial statement analysis is one of the largest Level I topics and the base of Level II. Most engineers have never studied it.
-- **Economics.** Microeconomics, macroeconomics and exchange rates are new to many.
-- **Finance vocabulary.** Terms like accrual, working capital, yield to maturity or covered interest parity take time to become second nature.
-- **Writing for clients.** At Level III you justify recommendations in words, which rewards practice more than talent.
+Accounting is the big one. Financial statement analysis is one of the largest Level I topics and the base of Level II, and most engineers have never studied it.
+
+Economics is often new as well: microeconomics, macroeconomics and exchange rates. So is the vocabulary. Terms like accrual, working capital, yield to maturity or covered interest parity take a while to become second nature.
+
+At Level III you also justify recommendations in words. That rewards practice far more than talent, so start writing early.
 
 ## A plan for the first three months
+
+This is the order I would follow.
 
 | Weeks | Focus | Why |
 |---|---|---|
@@ -41,22 +45,23 @@ Yes. An engineering degree meets the CFA Program's education requirement like an
 
 ## Roles where an engineer with a CFA stands out
 
-- **Quantitative analyst / researcher:** factor models, risk models, systematic strategies. See [CFA jobs and salaries](blog-cfa-jobs-salaries.html): quant analysts have some of the highest early-career pay.
-- **Risk analyst / manager:** market and credit risk modelling; often paired with the FRM.
-- **Equity or credit research** on technical sectors: technology, energy, industrials, healthcare devices.
-- **Data and fintech roles:** product, analytics and engineering roles at asset managers, index providers, data vendors and investment platforms.
-- **Index and product development:** designing rules-based indexes and ETFs, where both maths and markets matter.
+The roles that suit you best combine maths with markets. Quantitative analysts and researchers build factor models, risk models and systematic strategies, and they have some of the highest early-career pay (see [CFA jobs and salaries](blog-cfa-jobs-salaries.html)). Risk analysts and managers model market and credit risk, often with the FRM alongside the CFA.
+
+Equity and credit research on technical sectors (technology, energy, industrials, healthcare devices) is a natural fit for sector knowledge. Data and fintech roles at asset managers, index providers, data vendors and investment platforms suit programmers.
+
+Index and product development is the area I work in: designing rules-based indexes and ETFs, where both the maths and the markets matter.
 
 ## Do you need an MBA as well?
 
-Not usually. For investment roles, the CFA plus your technical skills is a strong, cheaper combination. An MBA helps more if you want to switch into general management, consulting or investment banking, where networks and recruiting cycles matter. See [CFA vs MBA](blog-cfa-vs-mba.html).
+Not usually. For investment roles, the CFA plus your technical skills is a strong and cheaper combination. An MBA helps more if you want to move into general management, consulting or investment banking, where networks and recruiting cycles matter. See [CFA vs MBA](blog-cfa-vs-mba.html).
 
 ## Common mistakes engineers make
 
-- **Skipping accounting** because it feels like memorising. It is the logic of double entry; once you see it, it becomes easy.
-- **Over-studying the maths** and under-practising questions on the qualitative topics, including ethics.
-- **Treating the exam as a test of intelligence.** It is a test of preparation and coverage.
-- **Not building finance experience.** The charter needs 4,000 hours of relevant work experience; look for analytical roles inside your current company (pricing, investment, treasury) or internships.
+The most common one is skipping accounting because it feels like memorising. It is really the logic of double entry, and once you see that logic it becomes easy.
+
+The second is over-studying the maths and under-practising questions on the qualitative topics, ethics included. The third is treating the exam as a test of intelligence. It is a test of preparation and coverage.
+
+Finally, do not leave work experience to the end. The charter needs 4,000 hours of relevant experience, so look for analytical roles inside your current company (pricing, investment, treasury) or for internships.
 
 ## Questions people ask
 
