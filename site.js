@@ -887,15 +887,3 @@
   });
 })();
 
-/* Home page videos: load the YouTube player only after the visitor presses play */
-document.querySelectorAll('.yt-play').forEach(function (b) {
-  b.addEventListener('click', function () {
-    var f = document.createElement('iframe');
-    f.src = 'https://www.youtube-nocookie.com/embed/' + b.dataset.yt + '?autoplay=1&rel=0';
-    f.title = b.querySelector('.yt-t').textContent;
-    f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
-    f.allowFullscreen = true;
-    f.className = 'yt-frame';
-    b.replaceWith(f);
-  });
-});

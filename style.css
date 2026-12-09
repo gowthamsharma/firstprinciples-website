@@ -1982,20 +1982,6 @@ aside.outline summary { background: transparent !important; }
 .fp-how { margin: .2rem 0 0; padding-left: 1.3rem; }
 .fp-how li { font-size: 1.1rem; margin: .35rem 0; }
 #thinking .split, #thinking.s5 .split { align-items: start; }
-/* home: two click-to-play YouTube videos (no thumbnails: every picture on the site is our own) */
-.yt-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.6rem; margin-top: 1.4rem; }
-.yt { margin: 0; }
-.yt-play, .yt-frame { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 6px; }
-.yt-play { position: relative; background: #1E2B3A; color: #E9EDF2; cursor: pointer; text-align: left; padding: 1.2rem 1.3rem; font: inherit; }
-.yt-play:hover { background: #24344A; }
-.yt-play:focus-visible { outline: 3px solid #8DB8F2; outline-offset: 3px; }
-.yt-tri { position: absolute; left: 50%; top: 50%; width: 64px; height: 64px; margin: -32px 0 0 -32px; border-radius: 50%; background: rgba(255,255,255,.12); }
-.yt-tri::after { content: ""; position: absolute; left: 25px; top: 19px; border-left: 20px solid #E9EDF2; border-top: 13px solid transparent; border-bottom: 13px solid transparent; }
-.yt-t { display: block; font-family: var(--read-serif); font-size: 1.15rem; line-height: 1.3; max-width: 26em; }
-.yt-c { position: absolute; left: 1.3rem; bottom: 1rem; font-size: .85rem; color: #BAC4CF; }
-.yt figcaption { margin-top: .6rem; color: var(--muted); font-size: .95rem; }
-@media (max-width: 760px) { .yt-row { grid-template-columns: 1fr; } }
-.yt-play { display: flex; flex-direction: column; justify-content: flex-start; align-items: flex-start; }
 /* v7 journal pages (9 Dec 2026): each run of text between headings, figures and tables is set in
    one, two or three columns depending on its length (build_site.journalize), in a smaller serif. */
 article.post.journal { max-width: 70rem; }
@@ -2014,3 +2000,8 @@ article.post.journal .jc ul, article.post.journal .jc ol { margin: 0 0 .8em; }
 article.post.journal .jc > :last-child { margin-bottom: 0; }
 @media (max-width: 1000px) { article.post.journal .jc3 { column-count: 2; } }
 @media (max-width: 680px) { article.post.journal .jc2, article.post.journal .jc3 { column-count: 1; } article.post.journal .body p, article.post.journal .body li { font-size: 1.02rem !important; } }
+/* level hubs: tools as a plain list */
+.lv-tools { margin: 1rem 0 0; padding-left: 1.2rem; }
+.lv-tools li { margin: .35rem 0; font-size: 1.05rem; }
+.mh a { color: inherit; text-decoration: none; }
+.mh a:hover { text-decoration: underline; }

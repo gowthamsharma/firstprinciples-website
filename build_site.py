@@ -42,7 +42,7 @@ CF_BEACON = "a9877ea4bed648d990739f9b34199681"  # Cloudflare Web Analytics token
 CHECKED = "16 November 2026"
 DEFAULT_UPDATED = "2026-11-17"   # pages without an `updated:` field were last changed on this date
 LASTMOD = {}                     # page -> ISO date, for the sitemap
-AUTHOR = {"@type": "Person", "name": NAME, "url": "https://firstprinciples.courses/index.html#about",
+AUTHOR = {"@type": "Person", "name": NAME, "url": "https://firstprinciples.courses/about.html",
           "jobTitle": "Fixed income indexing professional, Frankfurt",
           "alumniOf": "Frankfurt School of Finance & Management"}
 PUBLISHER = {"@type": "Organization", "name": "First Principles", "url": "https://firstprinciples.courses/",
@@ -266,6 +266,7 @@ def _latest_brief():
 
 
 LATEST_BRIEF = _latest_brief()
+LEVEL_HUB = {"Level I": "cfa-level-1-all.html", "Level II": "cfa-level-2-all.html", "Level III": "cfa-level-3-all.html"}
 MENU = [
     ("Most asked questions", "most-searched.html", [
         ("Flagship guides", [("BA II Plus calculator guide", "blog-ba-ii-plus-calculator-guide.html", ""),
@@ -290,12 +291,12 @@ MENU = [
         ("Level I", [("Are you ready for Level I?", "blog-ready-for-cfa-level-1.html", ""), ("Level I: format and topics", "cfa-level-1.html", ""),
                      ("Level I strategy", "blog-level-1-strategy.html", ""), ("Level I exam-like questions", "cfa-level-1-practice-questions.html", ""),
                      ("Level I formula sheet", "blog-cfa-level-1-formula-sheet.html", ""), ("BA II Plus calculator guide", "blog-ba-ii-plus-calculator-guide.html", ""),
-                     ("Failed Level I? What next", "blog-failed-cfa-level-1.html", ""), ("Analyse your result", "cfa-result-analyser.html", ""), ("Level I course", "cfa-level-1-course.html", "")]),
+                     ("Failed Level I? What next", "blog-failed-cfa-level-1.html", ""), ("Analyse your result", "cfa-result-analyser.html", ""), ("Level I course", "cfa-level-1-course.html", ""), ("Everything on Level I", "cfa-level-1-all.html", "")]),
         ("Level II", [("Level II: format and topics", "cfa-level-2.html", ""), ("Item sets (vignettes)", "blog-level-2-item-sets.html", ""),
-                      ("Level II formula sheet", "blog-cfa-level-2-formula-sheet.html", "")]),
+                      ("Level II formula sheet", "blog-cfa-level-2-formula-sheet.html", ""), ("Everything on Level II", "cfa-level-2-all.html", "")]),
         ("Level III", [("Level III: format and topics", "cfa-level-3.html", ""), ("Written (constructed response) answers", "blog-level-3-constructed-response.html", ""),
                        ("Choosing your pathway", "blog-level-3-pathways.html", ""), ("The last month before the exam", "blog-level-3-last-month.html", ""),
-                       ("Level III formula sheet", "blog-cfa-level-3-formula-sheet.html", ""), ("Curriculum errata", "blog-cfa-level-3-errata.html", "")]),
+                       ("Level III formula sheet", "blog-cfa-level-3-formula-sheet.html", ""), ("Curriculum errata", "blog-cfa-level-3-errata.html", ""), ("Everything on Level III", "cfa-level-3-all.html", "")]),
         ("All three levels", [("How the levels differ", "blog-cfa-level-differences.html", ""), ("Pass rates by level", "cfa-pass-rates.html", ""),
                               ("Exam dates 2027 and fees", "cfa-dates-fees.html", ""), ("Results dates", "blog-cfa-results-dates.html", ""), ("Analyse your result", "cfa-result-analyser.html", "")])]),
     ("Prerequisites courses", "prerequisites.html", None),       # filled from the two prerequisite courses at build time
@@ -341,7 +342,7 @@ def menu_html(active):
             hl = " hl" if hub == "cfa-tutor.html" else ""
             out += f'<div class="mi{hl}"><a class="ml" href="{hub}"{cur}>{nav_label(label)}</a></div>'
             continue
-        body = "".join(f'<div class="mc">' + (f'<p class="mh">{head}</p>' if head else '<p class="mh" aria-hidden="true">&nbsp;</p>') + '<ul>' + "".join(f'<li><a href="{h}">{t}</a></li>' for t, h, _ in items) + "</ul></div>"
+        body = "".join(f'<div class="mc">' + (f'<p class="mh"><a href="{LEVEL_HUB[head]}">{head}</a></p>' if head in LEVEL_HUB else f'<p class="mh">{head}</p>' if head else '<p class="mh" aria-hidden="true">&nbsp;</p>') + '<ul>' + "".join(f'<li><a href="{h}">{t}</a></li>' for t, h, _ in items) + "</ul></div>"
                        for head, items in cols)
         tiles = "".join(f'<a class="mt mt{k}" href="{h}"><b>{t}</b><span>{x}</span><i aria-hidden="true"></i></a>'
                         for k, (t, x, h) in enumerate(PROMOS.get(label, [])))
@@ -499,7 +500,7 @@ def page(path, title, desc, main, active="", extra_head="", image="intro-poster.
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&amp;family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap">
-<link rel="stylesheet" href="style.css?v=39">
+<link rel="stylesheet" href="style.css?v=40">
 <script>try{{var fpm=JSON.parse(localStorage.getItem("fp-member")||"null");if(fpm&&fpm.e)document.documentElement.classList.add("fp-member")}}catch(e){{}}</script>
 {extra_head}
 {('<meta name="fp-clarity" content="' + CLARITY_ID + '">') if CLARITY_ID else ""}
@@ -515,9 +516,9 @@ def page(path, title, desc, main, active="", extra_head="", image="intro-poster.
 <div class="wrap flogo"><img src="logo.svg?v=8" alt="First Principles" width="160" height="70"></div>
 <div class="wrap fcols">
   <div><p class="fh">Courses</p><a href="prerequisites.html">All courses</a><a href="course-financial-statement-analysis.html">Financial statement analysis</a><a href="course-economics.html">Economics</a><a href="cfa-level-1-practice-questions.html">Level I exam-like questions</a></div>
-  <div><p class="fh">CFA Program</p><a href="cfa-level-1.html">Level I</a><a href="cfa-level-2.html">Level II</a><a href="cfa-level-3.html">Level III</a><a href="cfa-dates-fees.html">Dates and fees for 2027</a><a href="cfa-pass-rates.html">Pass rates</a><a href="cfa-by-country.html">The CFA in your country</a></div>
+  <div><p class="fh">CFA Program</p><a href="cfa-level-1-all.html">Level I</a><a href="cfa-level-2-all.html">Level II</a><a href="cfa-level-3-all.html">Level III</a><a href="cfa-dates-fees.html">Dates and fees for 2027</a><a href="cfa-pass-rates.html">Pass rates</a><a href="cfa-by-country.html">The CFA in your country</a></div>
   <div><p class="fh">Blog</p><a href="blog.html">All blog posts</a><a href="most-searched.html">Most asked questions</a><a href="blog-study-plan.html">A study plan</a><a href="blog-ba-ii-plus-calculator-guide.html">BA II Plus calculator guide</a><a href="free-resources.html#planner">Study planner (Excel)</a><a href="continued-learning.html">Continued learning</a><a href="cfa-tutor.html">1-to-1 sessions</a></div>
-  <div><p class="fh">First Principles</p><a href="index.html#about">About</a><a href="mailto:{OBF}">Contact by email</a><a href="privacy.html">Privacy</a></div>
+  <div><p class="fh">First Principles</p><a href="about.html">About</a><a href="mailto:{OBF}">Contact by email</a><a href="privacy.html">Privacy</a></div>
 </div>
 <div class="fbar"><div class="wrap">
   <p>{DISCLAIMER}</p>
@@ -525,7 +526,7 @@ def page(path, title, desc, main, active="", extra_head="", image="intro-poster.
   <p class="legal"><span>© 2026 {NAME}. Set in Newsreader and Public Sans (SIL Open Font License).</span><a href="privacy.html">Privacy</a><a href="#" data-consent-open>Cookie settings</a><a href="sitemap.xml">Sitemap</a></p>
 </div></div>
 </footer>
-<script src="site.js?v=29" defer></script>{beacon}
+<script src="site.js?v=30" defer></script>{beacon}
 </body>
 </html>
 """
@@ -860,7 +861,7 @@ def article(p, back, cat, eyebrow, pager="", keep="", suffix="First Principles",
     head = f"""<header class="acard">
   <div class="ameta"><span class="rt">{minutes(p)} min read</span><span class="cat">{eyebrow}</span><span class="dt">Updated {show_date(upd(p))}</span></div>
   <h1>{p['title']}</h1>
-  <div class="aby"><span>By <a href="index.html#about">{NAME}</a></span></div>
+  <div class="aby"><span>By <a href="about.html">{NAME}</a></span></div>
   <p class="lead">{p.get('summary', '')}</p>
 </header>"""
     if side and p.get("layout") != "calc":
@@ -1168,11 +1169,13 @@ def build():
     built += learning_pages()
     built.append(most_searched(blog))
     built.append(how_to_prepare(cfa, blog))
+    built += level_hubs(cfa, blog)
     built.append(free_resources(blog, pre))
     (ROOT / "glossary.html").write_text('<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="https://firstprinciples.courses/blog.html"><meta http-equiv="refresh" content="0; url=blog.html"><title>Moved</title><a href="blog.html">This page has moved to the study blog.</a>', encoding="utf-8")
     built.append(result_page())
     (ROOT / "photo-credits.html").write_text('<!doctype html><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="https://firstprinciples.courses/"><meta http-equiv="refresh" content="0; url=./"><title>Moved</title><a href="./">This page has been retired: every picture on First Principles is now our own.</a>', encoding="utf-8")
     built.append(privacy())
+    built.append(about_page())
     home(cfa, blog, pre)
 
     page("404.html", "Page not found | First Principles", "This page does not exist.",
@@ -1257,8 +1260,6 @@ def privacy():
 <h2 id="sessions">1-to-1 session requests</h2>
 <p>If you add your CFA score report to <a href="cfa-result-analyser.html">Analyse your CFA result</a>, the PDF is read by a program that runs in your browser. It is not uploaded to us or to anyone else, nothing from it is stored, and your name and CFA Institute ID are not read. Closing or reloading the page clears it.</p>
 <p>If you request a <a href="cfa-tutor.html">1-to-1 session</a>, the details you enter (name, email, country, time zone, level, exam window, result, how you prepared and what you want from the session) and the time you pick are sent to a Google Sheet and by email to Gowtham Kumar through Google (Google Apps Script and Gmail). They are used only to arrange and run your session, are never shared or used for marketing, and are deleted within 12 months of the session. Payment is handled by the card provider or PayPal you choose; we never see your card details. To see or delete your details, email us.</p>
-<h2>Videos on the home page</h2>
-<p>The home page shows two YouTube videos. Nothing is loaded from YouTube until you press play. When you do, the video is played from youtube-nocookie.com, and YouTube’s own privacy policy applies to that video.</p>
 <h2>Contact</h2>
 <p>Questions about privacy: <a href="mailto:{obfuscate(EMAIL)}">email us</a>.</p>
 </div></article></div>
@@ -1315,6 +1316,66 @@ PLANNER_BOX = """<section class="planner" id="planner"><div class="pl-text">
 <p><a class="btn" href="cfa-study-planner.xlsx" download data-track="planner_download">Download the planner (.xlsx)</a></p>
 <p class="small">Works in Microsoft Excel, Google Sheets (File, Import) and LibreOffice. Levels I, II and III.</p>
 </div><figure class="pl-fig"><div class="stage">{fig}</div></figure></section>"""
+
+
+LEVEL_PAT = {1: r"level (1|i)\b", 2: r"level (2|ii)\b", 3: r"level (3|iii)\b"}
+ROMAN = {1: "I", 2: "II", 3: "III"}
+
+
+def level_hubs(cfa, blog):
+    """One page per level listing everything on the site that concerns it (all Level I/II/III links point here)."""
+    import library
+    pages = cfa + blog
+    out = []
+    for n in (1, 2, 3):
+        guide = [p for p in cfa if p["slug"] == f"cfa-level-{n}"]
+        own_slugs = {1: ["blog-ready-for-cfa-level-1", "blog-level-1-strategy", "blog-cfa-level-1-formula-sheet", "blog-ba-ii-plus-calculator-guide",
+                         "blog-cfa-calculator-settings", "blog-failed-cfa-level-1", "blog-cfa-level-1-job"],
+                     2: ["blog-level-2-item-sets", "blog-cfa-level-2-formula-sheet"],
+                     3: ["blog-level-3-constructed-response", "blog-level-3-pathways", "blog-level-3-last-month", "blog-cfa-level-3-formula-sheet",
+                         "blog-cfa-level-3-errata"]}[n]
+        bys = {p["slug"]: p for p in pages}
+        own = [bys[x] for x in own_slugs if x in bys]
+        shared = []
+        for p in pages:
+            sl = p["slug"]
+            if sl == f"cfa-level-{n}" or sl in own_slugs:
+                continue
+            if any((f"level-{m}" in sl) for m in (1, 2, 3) if m != n):
+                continue
+            head = " ".join(str(p.get(k, "")) for k in ("title", "slug", "tags", "summary", "meta", "seo_title")).lower()
+            body = p.get("body_md", "").lower()
+            listed = any(code == f"l{n}" and sl in slugs for code, _, slugs in library.TOPICS)
+            if listed or re.search(LEVEL_PAT[n], head) or len(re.findall(LEVEL_PAT[n], body)) >= 3:
+                shared.append(p)
+        tools = {1: [("Level I exam-like questions with worked answers", "cfa-level-1-practice-questions.html"),
+                     ("Prerequisites courses: financial statement analysis and economics", "prerequisites.html"),
+                     ("Analyse your CFA result", "cfa-result-analyser.html")],
+                 2: [("Analyse your CFA result", "cfa-result-analyser.html")],
+                 3: []}[n]
+        r = ROMAN[n]
+        sections = ""
+        if guide:
+            sections += f'<section class="group"><h2>The Level {r} guide</h2><div class="grid" style="margin-top:1.4rem">{card(guide[0], "CFA guide", "CFA Program guide")}</div></section>'
+        if own:
+            sections += f'<section class="group"><h2>Written for Level {r}</h2><div class="grid" style="margin-top:1.4rem">' + "".join(card(p, "Blog", f"Level {r}") for p in own) + "</div></section>"
+        if tools:
+            sections += f'<section class="group"><h2>Practice and tools</h2><ul class="lv-tools">' + "".join(f'<li><a href="{h}">{t}</a></li>' for t, h in tools) + "</ul></section>"
+        if shared:
+            sections += f'<section class="group"><h2>Also useful at Level {r}</h2><div class="grid" style="margin-top:1.4rem">' + "".join(card(p, "Blog", "Every level") for p in shared) + "</div></section>"
+        main = f"""<main>
+<section class="pagehead"><div class="wrap solo"><div>
+  <p class="crumbs"><a href="index.html">Home</a> › CFA Level {r}</p>
+  <h1>Everything on CFA Level {r}</h1>
+  <p class="lead">Every page on this site about Level {r}: the guide to the exam, the posts written for it, and the general ones that apply to it as well.</p>
+</div></div></section>
+<div class="wrap" style="padding-bottom:4rem">{sections}</div>
+</main>"""
+        path = f"cfa-level-{n}-all.html"
+        out.append(page(path, f"Everything on CFA Level {r}: guide, strategy, formulas and practice | First Principles",
+                        f"All First Principles pages about CFA Level {r}: the exam guide, study strategy, formula sheet, practice and results, in one list.",
+                        main, active="cfa-levels"))
+    return out
 
 
 def how_to_prepare(cfa, blog):
@@ -1472,12 +1533,6 @@ def home(cfa, blog, pre):
 </section>
 
 {scene.scene_html()}
-<section class="s5" id="videos"><div class="wrap">
-  <h2>First-principles thinking, in two short videos</h2>
-  <p class="sub">These videos by other creators explain the way of thinking that every page on this site follows. They load from YouTube only when you press play.</p>
-  <div class="yt-row"><figure class="yt"><button class="yt-play" type="button" data-yt="Au6rBwyuvI4" aria-label="Play the video Every Self-Learner Should Think in First Principles (here’s why)"><span class="yt-tri" aria-hidden="true"></span><span class="yt-t">Every Self-Learner Should Think in First Principles (here’s why)</span><span class="yt-c">Stephen Petro on YouTube</span></button><figcaption>Why learning from the base facts up makes new material easier to absorb and harder to forget. <a href="https://www.youtube.com/watch?v=Au6rBwyuvI4" rel="noopener" target="_blank">Watch on YouTube</a>.</figcaption></figure><figure class="yt"><button class="yt-play" type="button" data-yt="HZRDUZuIKg4" aria-label="Play the video The Most Powerful Way to Think | First Principles"><span class="yt-tri" aria-hidden="true"></span><span class="yt-t">The Most Powerful Way to Think | First Principles</span><span class="yt-c">Freedom in Thought on YouTube</span></button><figcaption>What a first principle is, and how to break an idea down into a hierarchy of facts you know are true. <a href="https://www.youtube.com/watch?v=HZRDUZuIKg4" rel="noopener" target="_blank">Watch on YouTube</a>.</figcaption></figure></div>
-</div></section>
-
 
 
 {library.section()}
@@ -1491,12 +1546,6 @@ def home(cfa, blog, pre):
   <figure class="figure" style="margin:0" data-par><div class="stage">{figures.forgetting()}</div><figcaption>What you still know over the months between exams. The red line is relearned before each level; the blue line is built on.</figcaption></figure>
 </div></section>
 
-<section class="s5 mist" id="about"><div class="wrap">
-  <h2>Who writes First Principles</h2>
-  <p class="sub" style="margin-bottom:.8rem">{NAME} works in fixed income indexing in Frankfurt, after three years at Deutsche Börse, the German stock exchange. He holds an MSc in Quantitative Finance from the Frankfurt School of Finance &amp; Management, where his thesis was on factor investing in fixed income. He writes the lessons and draws the diagrams himself.</p>
-  <p class="sub" style="margin-bottom:.8rem">Facts about the exams (dates, fees, pass rates and rules) are checked against CFA Institute's own pages, and each page shows when it was last updated and lists its sources. The explanations are original and are not taken from the CFA Program curriculum. First Principles is independent and is not affiliated with CFA Institute.</p>
-  <p class="sub" style="margin-bottom:.4rem">Corrections and questions are welcome at <a href="mailto:{email}">{email}</a>.</p>
-</div></section>
 </main>"""
     org = {"@context": "https://schema.org", "@graph": [
         {**PUBLISHER, "@id": f"{SITE}/#org", "founder": AUTHOR,
@@ -1505,6 +1554,23 @@ def home(cfa, blog, pre):
     page("index.html", "First Principles: the CFA Program taught from first principles",
          "CFA Level I, II and III taught from the few ideas each topic is built on: courses in financial statement analysis and economics, exam-like questions and guides to every level.",
          main, active="index.html", image="hero-poster.jpg", extra_head='<script type="application/ld+json">' + json.dumps(org) + '</script><script src="course.js?v=20" defer></script><script src="library.js?v=3" defer></script>')
+
+
+def about_page():
+    email = obfuscate(EMAIL)
+    main = f"""<main>
+<section class="pagehead"><div class="wrap solo"><div>
+  <p class="crumbs"><a href="index.html">Home</a> › About</p>
+  <h1>Who writes First Principles</h1>
+  <p class="lead" style="margin-bottom:1rem">{NAME} works in fixed income indexing in Frankfurt, after three years at Deutsche Börse, the German stock exchange. He holds an MSc in Quantitative Finance from the Frankfurt School of Finance &amp; Management, where his thesis was on factor investing in fixed income. He writes the lessons and draws the diagrams himself.</p>
+  <p class="lead" style="margin-bottom:1rem">Facts about the exams (dates, fees, pass rates and rules) are checked against CFA Institute's own pages, and each page shows when it was last updated and lists its sources. The explanations are original and are not taken from the CFA Program curriculum. First Principles is independent and is not affiliated with CFA Institute.</p>
+  <p class="lead">Corrections and questions are welcome at <a href="mailto:{email}">{email}</a>.</p>
+</div></div></section>
+
+</main>"""
+    return page("about.html", "About First Principles and its author | First Principles",
+                "Who writes First Principles: Gowtham Kumar, who works in fixed income indexing in Frankfurt, and how the pages are checked against CFA Institute's own sources.",
+                main, active="about.html")
 
 
 if __name__ == "__main__":

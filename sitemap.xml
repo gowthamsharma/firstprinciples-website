@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://firstprinciples.courses/about.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://firstprinciples.courses/blog-ba-ii-plus-calculator-guide.html</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://firstprinciples.courses/blog-cfa-any-background.html</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://firstprinciples.courses/blog-cfa-calculator-settings.html</loc><lastmod>2026-12-07</lastmod></url>
@@ -61,6 +62,7 @@
   <url><loc>https://firstprinciples.courses/cfa-in-uae.html</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://firstprinciples.courses/cfa-in-uk.html</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://firstprinciples.courses/cfa-in-us.html</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://firstprinciples.courses/cfa-level-1-all.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://firstprinciples.courses/cfa-level-1-course.html</loc><lastmod>2026-11-22</lastmod></url>
   <url><loc>https://firstprinciples.courses/cfa-level-1-practice-questions-alternatives.html</loc><lastmod>2026-11-22</lastmod></url>
   <url><loc>https://firstprinciples.courses/cfa-level-1-practice-questions-corporate.html</loc><lastmod>2026-11-22</lastmod></url>
@@ -74,8 +76,10 @@
   <url><loc>https://firstprinciples.courses/cfa-level-1-practice-questions-quant.html</loc><lastmod>2026-11-22</lastmod></url>
   <url><loc>https://firstprinciples.courses/cfa-level-1-practice-questions.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://firstprinciples.courses/cfa-level-1.html</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://firstprinciples.courses/cfa-level-2-all.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://firstprinciples.courses/cfa-level-2-course.html</loc><lastmod>2026-11-22</lastmod></url>
   <url><loc>https://firstprinciples.courses/cfa-level-2.html</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://firstprinciples.courses/cfa-level-3-all.html</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://firstprinciples.courses/cfa-level-3-course.html</loc><lastmod>2026-11-22</lastmod></url>
   <url><loc>https://firstprinciples.courses/cfa-level-3.html</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://firstprinciples.courses/cfa-pass-rates.html</loc><lastmod>2026-12-01</lastmod></url>
