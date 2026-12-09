@@ -499,7 +499,7 @@ def page(path, title, desc, main, active="", extra_head="", image="intro-poster.
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&amp;family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap">
-<link rel="stylesheet" href="style.css?v=36">
+<link rel="stylesheet" href="style.css?v=37">
 <script>try{{var fpm=JSON.parse(localStorage.getItem("fp-member")||"null");if(fpm&&fpm.e)document.documentElement.classList.add("fp-member")}}catch(e){{}}</script>
 {extra_head}
 {('<meta name="fp-clarity" content="' + CLARITY_ID + '">') if CLARITY_ID else ""}
@@ -1405,15 +1405,6 @@ def home(cfa, blog, pre):
     look_steps = "".join(f'<li class="sy-step{" on" if i == 0 else ""}" data-i="{i}"><b>{lv}: {name}</b><span>{cap}</span></li>' for i, (lv, name, svg, cap) in enumerate(looks))
     look_figs = "".join(f'<figure class="sy-fig{" on" if i == 0 else ""}" data-i="{i}"><div class="stage">{svg}</div></figure>' for i, (lv, name, svg, cap) in enumerate(looks))
     main = f"""<main>
-<section class="hero" aria-label="Introduction">
-  <video autoplay muted loop playsinline preload="metadata" poster="hero-poster.jpg" aria-hidden="true"><source src="hero.mp4" type="video/mp4"></video>
-  <div class="wrap">
-    <h1>CFA Program notes, built from first principles</h1>
-    <p class="lead">Written by {NAME}, who works in fixed income indexing in Frankfurt. Each topic is reduced to the few facts it rests on, drawn as a diagram and rebuilt step by step, so that the formulas follow from ideas you already understand.</p>
-    <div class="actions"><a class="btn" href="prerequisites.html">See the courses</a><a class="btn line" href="#method">How the method works</a></div>
-  </div>
-</section>
-
 {scene.scene_html()}
 
 {library.section()}
