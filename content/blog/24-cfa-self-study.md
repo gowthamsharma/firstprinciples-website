@@ -15,11 +15,11 @@ Classroom coaching is popular in many countries, from New York and London to Mum
 
 ## What you need to self-study well
 
-1. **A structured plan.** Around 300 hours per level, spread over five to six months, with learning, practice and mock phases (see the [study plan](blog-study-plan.html)).
-2. **The curriculum or a good summary.** CFA Institute's curriculum comes with your exam fee. Many self-studiers add condensed notes to save time.
-3. **Lots of practice questions.** Questions turn reading into marks. Use the official question bank, and add a third-party bank if you run out.
-4. **Full mock exams under timed conditions**, at least three to five in the final six weeks, each followed by careful review.
-5. **A way to get unstuck**: video explanations, a study group or online forums for the topics you cannot crack alone.
+The first thing is a structured plan: around 300 hours per level, spread over five to six months, with phases for learning, practice and mocks (my [study plan](blog-study-plan.html) sets one out). The second is the material itself. CFA Institute's curriculum comes with your exam fee, and many self-studiers add condensed notes to save time.
+
+Then you need a lot of practice questions, because questions are what turn reading into marks. Use the official question bank and add a third-party bank if you run out. In the final six weeks, sit at least three to five full mock exams under timed conditions and review each one carefully.
+
+Last, have a way to get unstuck. Video explanations, a study group or an online forum will get you past the topics you cannot crack alone.
 
 ## Self-study without a finance background
 
@@ -27,12 +27,9 @@ Engineers, scientists and other non-finance candidates pass every year. Expect t
 
 ## How to pass first time
 
-- **Start early** and keep a buffer of two or three weeks.
-- **Rotate topics** so nothing goes stale.
-- **Do questions every week**, not only at the end.
-- **Keep an error log** and look for patterns: knowledge gaps, misreading or timing.
-- **Take ethics seriously** throughout.
-- **Rehearse exam day** with timed mocks, the approved calculator and realistic breaks.
+Start early and keep a buffer of two or three weeks. Rotate topics so nothing goes stale, and do questions every week rather than saving them for the end. Keep an error log and look for the pattern behind your mistakes: a knowledge gap, misreading or timing.
+
+Take ethics seriously throughout, not just in the last fortnight. And rehearse exam day itself, with timed mocks, the approved calculator and realistic breaks.
 
 ## When coaching helps
 
@@ -54,7 +51,7 @@ That is about 12–13 hours, enough for 300 hours in six months. Adjust the days
 
 ## Free resources that are enough to start
 
-- The CFA Institute curriculum, practice questions and mock exams, included in your exam fee.
+The CFA Institute curriculum, practice questions and mock exams are included in your exam fee, and they are enough to start with.
 
 ## Self-study vs coaching, honestly
 

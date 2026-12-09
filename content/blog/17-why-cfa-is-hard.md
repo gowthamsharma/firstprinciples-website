@@ -40,36 +40,34 @@ Candidates most often name financial statement analysis and fixed income at Leve
 
 ## How to make it easier
 
-- **Start early** and protect a weekly rhythm of study (see the [study plan](blog-study-plan.html)).
-- **Learn from first principles** so ideas stay with you across all three levels.
-- **Practise under time** with full mock exams and keep an error log.
-- **Give ethics more time** than its size suggests.
+None of this is solved by working harder in the last month. What helps is starting early and protecting a weekly rhythm (my [study plan](blog-study-plan.html) shows one way). Learn each idea from first principles, so it stays with you across all three levels instead of being relearned. Practise under time with full mock exams and keep an error log. And give ethics more time than its size suggests.
 
 ## The numbers behind "hard"
 
-- **Pass rates** have been below 50% at every level in most recent sessions (about 43% at Level I, 45% at Level II and 47% at Level III). See [pass rates](cfa-pass-rates.html).
-- **Study time:** CFA Institute recommends about 300 hours of study per level, and Level II candidates often need more.
-- **Attempts:** at average pass rates, a candidate needs about six to seven exam attempts to clear all three levels, and fewer than one in ten pass every level first time ([our simulation](blog-cfa-time-to-pass.html)).
+Pass rates have been below 50% at every level in most recent sessions: about 43% at Level I, 45% at Level II and 47% at Level III (see [pass rates](cfa-pass-rates.html)). CFA Institute recommends about 300 hours of study per level, and Level II candidates often need more.
+
+Put those together and the arithmetic is sobering. At average pass rates, a candidate needs about six to seven exam attempts to clear all three levels, and fewer than one in ten pass every level at the first attempt ([my simulation](blog-cfa-time-to-pass.html)).
 
 For a topic-by-topic view, see [the most challenging CFA topics](blog-hardest-cfa-topics.html).
 
 
 ## Where candidates actually lose marks
 
-Score reports, which show performance by topic, and candidates' own accounts suggest the same pattern at every level:
+Score reports show performance by topic, and together with candidates' own accounts they point to the same pattern at every level.
 
-- **Running out of time.** The last 10–15 questions of a session are often guessed. Pacing practice in full mocks fixes most of this.
-- **Misreading.** Words such as "least likely", "except" or "before tax" turn a known answer into a wrong one.
-- **Weak heavyweight topics.** A poor result in financial statement analysis or fixed income at Level I, or in equity valuation at Level II, is hard to make up elsewhere.
-- **Ethics left too late.** It looks like common sense and then is not, because the questions turn on precise rules.
-- **At Level III, writing:** knowing the answer but not stating the decision and the reason the grader is looking for.
+The first is time. The last 10 to 15 questions of a session are often guessed, and pacing practice in full mocks fixes most of this. The second is misreading: words such as "least likely", "except" or "before tax" turn a known answer into a wrong one.
+
+The third is a weak heavyweight topic. A poor result in financial statement analysis or fixed income at Level I, or in equity valuation at Level II, is hard to make up elsewhere. The fourth is ethics left too late. It looks like common sense until the questions turn on precise rules.
+
+At Level III there is a fifth: writing. Candidates often know the answer but do not state the decision and the reason the grader is looking for.
 
 ## What the difficulty means for planning
 
-- **Treat 300 hours as a minimum, not a target.** Candidates without a finance or accounting background often need 350 to 400 hours at Level I.
-- **Build in a buffer.** Plan for six months per level, not four, so that a busy month at work does not end the attempt.
-- **Expect to repeat at least one level.** At average pass rates, most candidates fail at least once. Planning for that possibility makes it less of a shock. Our guide to [what to do after failing Level I](blog-failed-cfa-level-1.html) covers the retake rules.
-- **Practise under exam conditions:** a written [study plan](blog-study-plan.html), timed questions in the exam format and full [mock exams](blog-mock-exams.html).
+I would treat 300 hours as a minimum, not a target. Candidates without a finance or accounting background often need 350 to 400 hours at Level I.
+
+Build in a buffer as well. Plan for six months per level rather than four, so that a busy month at work does not end the attempt. It also helps to expect to repeat at least one level: at average pass rates most candidates fail at least once, and planning for that makes it less of a shock. My guide to [what to do after failing Level I](blog-failed-cfa-level-1.html) covers the retake rules.
+
+Finally, practise under exam conditions, with a written [study plan](blog-study-plan.html), timed questions in the exam format and full [mock exams](blog-mock-exams.html).
 
 ## Is it getting harder?
 

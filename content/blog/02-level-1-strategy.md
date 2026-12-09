@@ -20,7 +20,7 @@ Every topic is examined, and the weights are ranges, so you cannot predict where
 
 ## Master the calculator early
 
-Only the Texas Instruments BA II Plus (including the Professional) and the HP 12C family are allowed. Pick one in week one and use it for every practice question. Learn these until they are automatic:
+Only the Texas Instruments BA II Plus (including the Professional) and the HP 12C family are allowed. Pick one in week one and use it for every practice question. I would learn these until they are automatic:
 
 - time value of money (N, I/Y, PV, PMT, FV) and the sign convention;
 - the cash flow worksheet for NPV and IRR;
@@ -29,11 +29,9 @@ Only the Texas Instruments BA II Plus (including the Professional) and the HP 12
 
 ## Answer like the exam asks
 
-- **Read the last line first.** Know what is being asked before you read the setup.
-- **Three options, so eliminate.** Discarding one wrong option raises a blind guess from 33% to 50%.
-- **Never leave a blank.** There is no penalty for wrong answers.
-- **Bank time on easy questions.** If you are not getting anywhere after two minutes, guess, flag it and move on.
-- **Watch for "except", "least likely" and "most appropriate".** Many wrong answers are correct statements that answer a different question.
+Read the last line of each question first, so you know what is being asked before you read the setup. With three options, elimination pays: discarding one wrong option raises a blind guess from 33% to 50%. There is no penalty for wrong answers, so never leave a blank.
+
+Bank time on the easy questions. If you are not getting anywhere after two minutes, guess, flag it and move on. And watch for "except", "least likely" and "most appropriate", because many wrong answers are correct statements that answer a different question.
 
 ## Practise in the exam's rhythm
 
@@ -90,7 +88,7 @@ About 90 seconds each. In practice, many conceptual questions take 45 seconds, w
 
 ### Which calculator should I use?
 
-Only the approved models are allowed: the BA II Plus family or the HP 12C family (the full list is in our [CFA exam calculator guide](blog-cfa-calculator-settings.html)). Pick one early and use it for every practice question, so the keystrokes become automatic.
+Only the approved models are allowed: the BA II Plus family or the HP 12C family (the full list is in my [CFA exam calculator guide](blog-cfa-calculator-settings.html)). Pick one early and use it for every practice question, so the keystrokes become automatic.
 
 ## Sources
 

@@ -16,28 +16,21 @@ Search "CFA" and Google suggests both "why CFA is important" and "is CFA useless
 
 ## What it costs you
 
-- **Time:** around 900 hours over two to four years, usually alongside a full-time job.
-- **Money:** USD 3,520 to 4,570 in exam fees, plus materials and perhaps a retake.
-- **Opportunity:** evenings and weekends you could spend on other skills, a side project or rest.
+The cost is mostly time: around 900 hours over two to four years, usually alongside a full-time job. In money, the exam fees come to USD 3,520 to 4,570, plus materials and perhaps a retake. The cost people underestimate is the evenings and weekends you could have spent on other skills, a side project or simply rest.
 
 ## What you get
 
-- **Breadth and depth in investments**: accounting, valuation, fixed income, derivatives, portfolio management and ethics, taught to a consistent standard.
-- **A signal employers recognise worldwide.** In research, asset management and wealth management, many job adverts list the charter as preferred or required.
-- **Discipline proof.** Passing three hard exams while working tells an employer something about you beyond the content.
-- **A professional network** through CFA societies in many cities.
+You get breadth and depth in investments (accounting, valuation, fixed income, derivatives, portfolio management and ethics), taught to one consistent standard. You also get a signal that employers recognise worldwide: in research, asset management and wealth management, many job adverts list the charter as preferred or required.
+
+There is a quieter benefit too. Passing three hard exams while working tells an employer something about your discipline beyond the content itself. And CFA societies in many cities give you a professional network.
 
 ## When it is clearly worth it
 
-- You work, or want to work, in equity or credit research, portfolio management, wealth management, risk or investment consulting.
-- You are in finance but outside the investment side and want to move in.
-- You come from another field (engineering, science, law) and need a recognised way to show finance knowledge.
+In my view it is clearly worth it if you work, or want to work, in equity or credit research, portfolio management, wealth management, risk or investment consulting. It is also worth it if you are in finance but outside the investment side and want to move in, or if you come from another field such as engineering, science or law and need a recognised way to show finance knowledge.
 
 ## When it may not be
 
-- Your target role values a different credential: audit or tax (CPA, ACCA, CA), US personal financial planning (CFP), or corporate leadership and career switches (often an MBA).
-- You need results in months, not years.
-- The work you want depends mostly on deals and networks, as in much of investment banking.
+It may not be the right choice if your target role values a different credential: audit or tax (CPA, ACCA, CA), US personal financial planning (CFP), or corporate leadership and broad career switches, where an MBA is more common. It is also a poor fit if you need results in months rather than years, or if the work you want depends mostly on deals and networks, as in much of investment banking.
 
 ## "Is the CFA still relevant?"
 
@@ -45,19 +38,13 @@ Tools change, with more data, automation and AI in research, but the core questi
 
 ## Alternatives to consider
 
-- **FRM** for risk management careers.
-- **CPA, ACCA or CA** for accounting and audit.
-- **CFP** for financial planning in the US.
-- **An MBA** for a broad career switch or leadership track.
-- **Smaller certificates** (such as the CFA Institute Investment Foundations certificate or ESG certificates) for a lighter introduction.
+For risk management careers, look at the FRM. For accounting and audit, the CPA, ACCA or CA. For financial planning in the US, the CFP. For a broad career switch or a leadership track, an MBA. If you want a lighter introduction first, smaller certificates such as CFA Institute's Investment Foundations certificate or an ESG certificate are an option.
 
 ## The money, in brief
 
-- **Cost:** USD 3,520–4,570 in exam fees for all three levels; about USD 4,000–8,000 with materials and a retake.
-- **Payback:** in the US or Western Europe, the fees are less than a month of an analyst's base pay. In India they are about five months of a junior analyst's pay, but about one month of a recent charterholder's.
-- **Pay after passing:** in CFA Institute's 2026 India study, recent charterholders earned about ₹32 lakh a year against ₹22.1 lakh for all respondents, most of them candidates, and 69% of respondents received raises of more than 20% in 2025.
+All three levels cost USD 3,520 to 4,570 in exam fees, or about USD 4,000 to 8,000 with materials and a retake. In the US or Western Europe that is less than a month of an analyst's base pay. In India it is about five months of a junior analyst's pay, but about one month of a recent charterholder's.
 
-Full details: [is the CFA worth the money](blog-cfa-roi.html).
+In CFA Institute's 2026 India study, recent charterholders earned about ₹32 lakh a year, against ₹22.1 lakh for all respondents (most of them candidates), and 69% of respondents received raises of more than 20% in 2025. Full details are in [is the CFA worth the money](blog-cfa-roi.html).
 
 ## Questions people ask
 

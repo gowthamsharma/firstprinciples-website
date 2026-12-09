@@ -16,17 +16,13 @@ Most answers to "how long does the CFA take?" give the fastest possible route. T
 
 ## The rules that set the pace
 
-- **Exam windows:** Level I four times a year (February, May, August, November), Level II three times (May, August, November), Level III twice (February and August).
-- **Retakes:** at most two attempts a year at the same level, at least six months apart.
-- **Study time:** most people who pass report about 300 hours per level. At 12 to 15 hours a week, that is about six months before each exam, so we assume at least six months between consecutive exams.
+Three rules set the pace. Level I is offered four times a year (February, May, August, November), Level II three times (May, August, November) and Level III twice (February and August). You can take the same level at most twice a year, at least six months apart. And most people who pass report about 300 hours of study per level, which at 12 to 15 hours a week is about six months before each exam, so I assume at least six months between consecutive exams.
 
 ## The model
 
-We sent 100,000 simulated candidates through those rules. Each candidate sits Level I in a window, then the next level at the first window at least six months later. A failed level is retaken at the first allowed window. We ran three versions:
+I sent 100,000 simulated candidates through those rules. Each candidate sits Level I in a window, then the next level at the first window at least six months later. A failed level is retaken at the first allowed window.
 
-- **Average:** pass chances like the recent pass rates, about 43% at Level I, 45% at Level II and 47% at Level III.
-- **Stronger:** 60% at each level, roughly a well-organised candidate who follows a plan.
-- **Well prepared:** 75% at each level, a candidate with a strong background who completes 300+ hours and several mocks every time.
+I ran three versions. The average candidate has pass chances like the recent pass rates: about 43% at Level I, 45% at Level II and 47% at Level III. The stronger candidate has 60% at each level, roughly someone well organised who follows a plan. The well-prepared candidate has 75% at each level: a strong background, 300 or more hours and several mocks every time.
 
 ## What it shows
 
@@ -38,11 +34,11 @@ We sent 100,000 simulated candidates through those rules. Each candidate sits Le
 | Finished within 3 years | 58% | 84% | 97% |
 | Average number of exam attempts | 6.7 | 5.0 | 4.0 |
 
-Three things stand out:
+Three things stand out to me. First, preparation changes the timeline more than ambition does: going from a 43% to a 60% pass chance cuts a year off the typical journey and saves almost two exam fees.
 
-1. **Preparation changes the timeline more than ambition does.** Going from a 43% to a 60% pass chance cuts a year off the typical journey and saves almost two exam fees.
-2. **One failure costs six months or more.** With only two Level III windows a year, a fail at Level III often costs a full year.
-3. **A one-year finish is rare.** It needs three first-time passes in a row and the right windows. The realistic fast track is 18 months to two years.
+Second, one failure costs six months or more. With only two Level III windows a year, a fail at Level III often costs a full year.
+
+Third, a one-year finish is rare. It needs three first-time passes in a row and the right windows. The realistic fast track is 18 months to two years.
 
 The model does not include people who stop, and real candidates are not identical, so read the numbers as a guide to how the calendar and pass rates interact, not as a forecast for you.
 
@@ -52,18 +48,16 @@ Passing Level III is not the end. The charter also needs 4,000 hours of relevant
 
 ## How to land in the faster group
 
-- **Plan 300+ hours per level** and protect them in your calendar.
-- **Pick your windows backwards** from when you want to finish, leaving a six-month gap each time.
-- **Book Level III with a buffer**: with only two windows, a retake is expensive in time.
-- **Take full mock exams** in the last six weeks; they are the best predictor of a pass.
-- **Avoid long breaks** between levels. Knowledge from Level I fades, and Level II builds directly on it.
+Plan for 300 or more hours per level and protect them in your calendar. Pick your windows backwards from when you want to finish, leaving a six-month gap each time, and book Level III with a buffer, because with only two windows a retake is expensive in time.
+
+In the last six weeks, take full mock exams; they are the best predictor of a pass I know of. And avoid long breaks between levels. Knowledge from Level I fades, and Level II builds directly on it.
 
 
 ## Questions people ask
 
 ### How many years does it take to pass the CFA?
 
-In our model, half of candidates with average pass chances finish all three exams within about three years of their first attempt; well-prepared candidates typically finish in 18 months to two years. The charter also requires 4,000 hours of experience.
+In my model, half of candidates with average pass chances finish all three exams within about three years of their first attempt; well-prepared candidates typically finish in 18 months to two years. The charter also requires 4,000 hours of experience.
 
 ### How many attempts does it take to pass the CFA?
 
@@ -81,4 +75,4 @@ Only with first-time passes at all three levels and well-timed windows (for exam
 
 - [CFA Institute: CFA Program exam dates and policies](https://www.cfainstitute.org/programs/cfa-program/dates-fees)
 - [CFA Institute: CFA Program (recommended study time of 300 hours per level)](https://www.cfainstitute.org/programs/cfa-program)
-- Pass rates: see our [CFA pass rates](cfa-pass-rates.html) page.
+- Pass rates: see the [CFA pass rates](cfa-pass-rates.html) page.
