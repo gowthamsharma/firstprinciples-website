@@ -2071,3 +2071,29 @@ footer.foot{background:#0b1c29}
 @media(max-width:600px){.hero h1{font-size:clamp(2.5rem,10vw,3.5rem)}.hero .wrap{padding-block:2.5rem}.hero::before{background:linear-gradient(90deg,#091825d9,#09182570),linear-gradient(0deg,#091825,transparent 55%)}.s5,.section,.lib{padding-block:2.8rem}.pagehead h1,.acard h1,.cohead h1{font-size:clamp(2rem,8vw,2.7rem)}.asked{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.card,.ccard,.mcard,.btn{transition:none !important}}
 }
+
+
+/* v9: Apple-inspired journal presentation. Keep article markup, column counts, charts and printing. */
+@media screen {
+body:has(article.post.journal),body:has(.acard .ameta .cat) {
+ --bg:#fff;--bg-2:#f5f5f7;--panel:#fff;--panel-2:#f5f5f7;--head:#1d1d1f;--ink:#1d1d1f;--text:#424245;--muted:#6e6e73;--line:#d2d2d7;--paper-edge:#d2d2d7;--mist:#f5f5f7;--link:#286849;--blue:#286849;--blue-2:#174c34;
+ background:#fff;color:var(--text)
+}
+body:has(article.post.journal) .top,body:has(.acard .ameta .cat) .top {background:#101010;border-color:#303034}
+body:has(article.post.journal) .top nav .mi.hl .ml .ll,body:has(article.post.journal) .top nav .mi.hl .ml .ls,body:has(.acard .ameta .cat) .top nav .mi.hl .ml .ll,body:has(.acard .ameta .cat) .top nav .mi.hl .ml .ls{background:#f5f5f7;color:#111}
+body:has(article.post.journal) .foot,body:has(.acard .ameta .cat) .foot{background:#101010}
+body:has(article.post.journal) .ahead,body:has(.acard .ameta .cat) .ahead{border-bottom:0;background:#fff !important}
+body:has(article.post.journal) .acard,body:has(.acard .ameta .cat) .acard{max-width:70rem;margin-inline:auto;padding:clamp(2rem,5vw,4rem) 0 2.5rem;border-bottom:1px solid #d2d2d7}
+body:has(article.post.journal) .acard h1,body:has(.acard .ameta .cat) .acard h1{font-family:var(--sans,"Public Sans",Arial);font-size:clamp(2.4rem,5vw,4.7rem);font-weight:700;letter-spacing:-.06em;line-height:1.04;max-width:23ch;color:#1d1d1f}
+body:has(article.post.journal) .acard .lead,body:has(.acard .ameta .cat) .acard .lead{font-family:var(--sans,"Public Sans",Arial);font-size:clamp(1.05rem,2vw,1.3rem);line-height:1.6;color:#525257;max-width:50rem}
+body:has(article.post.journal) .ameta,body:has(.acard .ameta .cat) .ameta{font-size:.82rem;gap:.45rem 1.2rem;margin-bottom:1.5rem}
+body:has(article.post.journal) .ameta .cat,body:has(.acard .ameta .cat) .ameta .cat{color:#286849;font-weight:650}
+article.post.journal .body h2{font-family:var(--sans,"Public Sans",Arial);font-size:clamp(1.45rem,2.4vw,2rem);font-weight:650;letter-spacing:-.035em;margin-top:2.5rem}
+article.post.journal .body h3{font-weight:650}
+article.post.journal .body p,article.post.journal .body li,article.post.journal .body blockquote{font-size:1.04rem !important;line-height:1.62 !important}
+article.post.journal .body > p:first-child{font-size:1.2rem !important;line-height:1.65 !important}
+article.post.journal .jc{column-gap:2.2rem;column-rule-color:#e1e1e5}
+article.post.journal .figure .stage{border-radius:18px !important}
+@media(max-width:960px){body:has(article.post.journal) .top nav,body:has(.acard .ameta .cat) .top nav{background:#101010 !important}}
+@media(max-width:680px){article.post.journal .body p,article.post.journal .body li{font-size:1.12rem !important}body:has(article.post.journal) .acard,body:has(.acard .ameta .cat) .acard{padding-top:1.7rem}}
+}
