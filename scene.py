@@ -183,11 +183,11 @@ def scene_html():
     rest = ",".join(f"{r:g}" for r in REST)
     return f"""<section class="fps" id="method" aria-labelledby="fps-h" data-rest="{rest}"><div class="fps-pin"><div class="wrap fps-in">
   <div class="fps-head">
-    <h2 id="fps-h">First-principles learning means reducing an idea to facts that are certainly true, then rebuilding it yourself.</h2>
+    <h2 id="fps-h">See first-principles learning in action.</h2>
     <ol class="fps-steps">{steps}</ol>
   </div>
   <div class="fps-body">
     <div class="fps-caps">{caps}</div>
     <div class="fps-stage">{scene_svg("wide")}{scene_svg("narrow")}</div>
   </div>
-</div></div></section>"""
+</div></div><div class="fps-explain"><h3>From a formula to an idea.</h3><p>Macaulay duration is the weighted-average time until a bond's cash flows arrive. The weights are their present values divided by the bond price. Instead of memorising the formula, understand these three building blocks and reconstruct it yourself.</p><div class="method-steps"><div><strong>01 — Cash flows</strong><span>Identify what the bond pays and when.</span></div><div><strong>02 — Present value</strong><span>Discount each payment to today.</span></div><div><strong>03 — Weighted time</strong><span>Weight each payment date by its share of the bond's price.</span></div></div></div></section>"""
