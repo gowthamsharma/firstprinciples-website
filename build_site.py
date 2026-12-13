@@ -511,13 +511,13 @@ def page(path, title, desc, main, active="", extra_head="", image="intro-poster.
 <body{' class="ap-preview"' if path == "index.html" else ""}>
 <a class="skip" href="#main">Skip to the content</a>
 <header class="top"><div class="wrap">
-  <a class="brand" href="index.html"><img src="logo.svg?v=8" alt="First Principles" width="160" height="70"></a>
+  <a class="brand" href="index.html"><span class="fp-wordmark">First Principles<span aria-hidden="true">.</span></span></a>
   <button type="button" class="burger" aria-expanded="false" aria-controls="mainnav" aria-label="Menu"><span></span></button>
   <nav aria-label="Main" id="mainnav">{nav}</nav>
 </div></header>
 {main}
 <footer class="foot">
-<div class="wrap flogo"><img src="logo.svg?v=8" alt="First Principles" width="160" height="70"></div>
+<div class="wrap flogo"><a href="./" class="fp-wordmark" aria-label="First Principles home">First Principles<span aria-hidden="true">.</span></a></div>
 <div class="wrap fcols">
   <div><p class="fh">Courses</p><a href="prerequisites.html">All courses</a><a href="course-financial-statement-analysis.html">Financial statement analysis</a><a href="course-economics.html">Economics</a><a href="cfa-level-1-practice-questions.html">Level I exam-like questions</a></div>
   <div><p class="fh">CFA Program</p><a href="cfa-level-1-all.html">Level I</a><a href="cfa-level-2-all.html">Level II</a><a href="cfa-level-3-all.html">Level III</a><a href="cfa-dates-fees.html">Dates and fees for 2027</a><a href="cfa-pass-rates.html">Pass rates</a><a href="cfa-by-country.html">The CFA in your country</a></div>
@@ -527,7 +527,7 @@ def page(path, title, desc, main, active="", extra_head="", image="intro-poster.
 <div class="fbar"><div class="wrap">
   <p>{DISCLAIMER}</p>
   <p>Exam facts on this site were checked against CFA Institute's published pages on {CHECKED}. Dates, fees and policies change: always confirm on cfainstitute.org before you register. Explanations are original and are not taken from the CFA Program curriculum.</p>
-  <p class="legal"><span>© 2026 {NAME}. Set in Newsreader and Public Sans (SIL Open Font License).</span><a href="privacy.html">Privacy</a><a href="#" data-consent-open>Cookie settings</a><a href="sitemap.xml">Sitemap</a></p>
+  <p class="legal"><span>© 2026 {NAME}. Set in Public Sans (SIL Open Font License).</span><a href="privacy.html">Privacy</a><a href="#" data-consent-open>Cookie settings</a><a href="sitemap.xml">Sitemap</a></p>
 </div></div>
 </footer>
 <script src="site.js?v=34" defer></script>{beacon}
