@@ -119,7 +119,7 @@
   function goLive(f) { if (still) return; build(f); f.classList.add("live"); running.add(f); kick(); }
   function stopLive(f) { running.delete(f); f.classList.remove("live"); }
   /* loop: draw, hold (with live effects), reset, draw again. Click a diagram to pause or resume it. */
-  var HOLD = 6500;
+  var HOLD = 4200;
   function clearT(f) { clearTimeout(f._tm); clearTimeout(f._tm2); clearTimeout(f._tm3); }
   function resetDraw(f) {
     stopLive(f); f.classList.add("rs"); f.classList.remove("on"); void f.getBoundingClientRect(); f.classList.remove("rs");
@@ -138,7 +138,7 @@
         f._tm2 = setTimeout(function () {
           goLive(f);
           f._tm3 = setTimeout(function () { cycle(f); }, HOLD);
-        }, (lastT(f) + 2.8) * 1000);
+        }, (lastT(f) + 1.9) * 1000);
       }, 120);
     }
     if (wasDrawn) {
@@ -848,13 +848,10 @@
   if (still) { sec.classList.add("static"); draw(1); return; }
   sec.classList.add("auto");
   var stage=sec.querySelector(".fps-stage"), capsBox=sec.querySelector(".fps-caps");
-  var elapsed=0, previous=0, raf2=0, visible=false, paused=false;
-  var times=[0,4500,14500,28000,38500], points=[0,.05,.31,.71,1];
-  var end=times[4], hold=5000, fade=1100, total=end+hold+fade*2;
-  var controls=document.createElement("div"); controls.className="fps-film-controls";
-  var play=document.createElement("button"), replay=document.createElement("button"), progress=document.createElement("progress");
-  play.type=replay.type="button"; play.textContent="Pause"; replay.textContent="Replay"; progress.max=end; progress.value=0; progress.setAttribute("aria-label","Animation progress");
-  controls.append(play,replay,progress); stage.after(controls);
+  var elapsed=0, previous=0, raf2=0, visible=false;
+  // 4.1 seconds of mathematical motion, 0.9 seconds of hold and seamless reset.
+  var times=[0,450,1500,3000,4100], points=[0,.05,.31,.71,1];
+  var end=4100, hold=450, fade=225, total=5000;
   function frameAt(t){
     if(t>=end)return 1;
     for(var i=1;i<times.length;i++)if(t<=times[i])return points[i-1]+(points[i]-points[i-1])*(t-times[i-1])/(times[i]-times[i-1]);
@@ -862,23 +859,20 @@
   }
   function paint(){
     var t=elapsed, alpha=1;
-    if(t>end+hold+fade){alpha=sm((t-end-hold-fade)/fade);t=0;}
-    else if(t>end+hold)alpha=1-sm((t-end-hold)/fade);
-    stage.style.opacity=capsBox.style.opacity=String(alpha);
-    draw(frameAt(t));progress.value=Math.min(t,end);
+    if(t>=end+hold+fade){alpha=sm((t-end-hold-fade)/fade);t=0;}
+    else if(t>=end+hold)alpha=1-sm((t-end-hold)/fade);
+    stage.style.opacity=String(alpha);
+    draw(frameAt(t));
   }
   function loop(now){
-    raf2=0;if(!visible||paused||document.hidden){previous=0;return;}
+    raf2=0;if(!visible||document.hidden){previous=0;return;}
     var dt=previous?Math.min(50,now-previous):0;previous=now;elapsed=(elapsed+dt)%total;paint();raf2=requestAnimationFrame(loop);
   }
-  function start(){if(!raf2&&visible&&!paused&&!document.hidden){previous=0;raf2=requestAnimationFrame(loop);}}
+  function start(){if(!raf2&&visible&&!document.hidden){previous=0;raf2=requestAnimationFrame(loop);}}
   function stop(){if(raf2)cancelAnimationFrame(raf2);raf2=0;previous=0;}
   function restart(){elapsed=0;last=-1;paint();}
-  play.addEventListener("click",function(){paused=!paused;play.textContent=paused?"Play":"Pause";if(paused)stop();else start();});
-  replay.addEventListener("click",function(){restart();paused=false;play.textContent="Pause";start();});
-  steps.forEach(function(s,i){s.addEventListener("click",function(){elapsed=times[i];last=-1;paint();start();});});
   if("IntersectionObserver" in window){
-    new IntersectionObserver(function(es){var next=es[0].isIntersecting;if(next&&!visible){visible=true;restart();start();}else if(!next){visible=false;stop();}},{threshold:0}).observe(stage);
+    new IntersectionObserver(function(es){var next=es[0].isIntersecting;if(next&&!visible){visible=true;restart();start();}else if(!next){visible=false;stop();}},{threshold:.15}).observe(stage);
   }else{visible=true;start();}
   document.addEventListener("visibilitychange",function(){if(document.hidden)stop();else start();});
   restart();
@@ -926,7 +920,6 @@
 
 
 (function(){
- document.querySelectorAll(".fps-steps li").forEach(function(s){var b=document.createElement("button");b.type="button";b.textContent=s.textContent;s.textContent="";s.appendChild(b);});
  if(window.matchMedia("(prefers-reduced-motion: reduce)").matches||!("IntersectionObserver" in window)||!Element.prototype.animate)return;
  var observer=new IntersectionObserver(function(entries){entries.forEach(function(e){if(!e.isIntersecting)return;observer.unobserve(e.target);e.target.animate([{opacity:.25,transform:"translateY(22px)"},{opacity:1,transform:"none"}],{duration:1050,easing:"cubic-bezier(.22,1,.36,1)",fill:"none"});});},{threshold:.15});
  document.querySelectorAll(".ap-path h2,.ap-levels a,.fps-head,.lib h2,.ap-philosophy h2,.ap-philosophy-copy,.ap-principles>div,.acard h1,.acard .lead,.post .figure,.post .jc,.post .body > h2").forEach(function(e){observer.observe(e);});
