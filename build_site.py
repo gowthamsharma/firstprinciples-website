@@ -503,7 +503,7 @@ def page(path, title, desc, main, active="", extra_head="", image="intro-poster.
 <link rel="preload" href="fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" href="favicon-48.png" sizes="48x48" type="image/png"><link rel="manifest" href="site.webmanifest">
 <link rel="alternate" type="application/rss+xml" title="First Principles: blog and research briefs" href="feed.xml">
-<link rel="stylesheet" href="style.css?v=47">
+<link rel="stylesheet" href="style.css?v=48">
 <script>try{{var fpm=JSON.parse(localStorage.getItem("fp-member")||"null");if(fpm&&fpm.e)document.documentElement.classList.add("fp-member")}}catch(e){{}}</script>
 {extra_head}
 {('<meta name="fp-clarity" content="' + CLARITY_ID + '">') if CLARITY_ID else ""}
@@ -530,7 +530,7 @@ def page(path, title, desc, main, active="", extra_head="", image="intro-poster.
   <p class="legal"><span>© 2026 {NAME}. Set in Newsreader and Public Sans (SIL Open Font License).</span><a href="privacy.html">Privacy</a><a href="#" data-consent-open>Cookie settings</a><a href="sitemap.xml">Sitemap</a></p>
 </div></div>
 </footer>
-<script src="site.js?v=33" defer></script>{beacon}
+<script src="site.js?v=34" defer></script>{beacon}
 </body>
 </html>
 """
@@ -1543,7 +1543,7 @@ def home(cfa, blog, pre):
     look_steps = "".join(f'<li class="sy-step{" on" if i == 0 else ""}" data-i="{i}"><b>{lv}: {name}</b><span>{cap}</span></li>' for i, (lv, name, svg, cap) in enumerate(looks))
     look_figs = "".join(f'<figure class="sy-fig{" on" if i == 0 else ""}" data-i="{i}"><div class="stage">{svg}</div></figure>' for i, (lv, name, svg, cap) in enumerate(looks))
     main = f"""<main>
-<section class="ap-hero" aria-label="Introduction"><div class="ap-inner"><p class="ap-brand">First Principles</p><h1>Understand more.<br><span>Remember longer.</span></h1><p class="ap-lead">Learning the CFA Program from first principles.</p><div class="ap-actions"><a class="ap-btn" href="prerequisites.html">See the courses</a><a href="#method">How the method works ↓</a></div><a class="ap-scroll" href="#method" aria-label="Explore the learning method">↓</a></div></section><section class="ap-path"><div class="ap-inner"><p class="ap-label">THE CFA PROGRAM</p><h2>One foundation.<br>Three levels.</h2><div class="ap-levels"><a href="cfa-level-1-all.html"><small>01</small><strong>Level I</strong><span>Explore Level I ↗</span></a><a href="cfa-level-2-all.html"><small>02</small><strong>Level II</strong><span>Explore Level II ↗</span></a><a href="cfa-level-3-all.html"><small>03</small><strong>Level III</strong><span>Explore Level III ↗</span></a></div></div></section>
+<section class="ap-hero" aria-label="Introduction"><div class="ap-inner"><p class="ap-brand">A different way to learn finance</p><h1>First Principles.</h1><p class="ap-tagline">Understand more. Remember longer.</p><p class="ap-lead">Learn the CFA Program by understanding the ideas behind every formula.</p><div class="ap-actions"><a class="ap-btn" href="prerequisites.html">See the courses</a><a href="#method">How the method works ↓</a></div><a class="ap-scroll" href="#method" aria-label="Explore the learning method">↓</a></div></section><section class="ap-path"><div class="ap-inner"><p class="ap-label">THE CFA PROGRAM</p><h2>One foundation.<br>Three levels.</h2><div class="ap-levels"><a href="cfa-level-1-all.html"><small>01</small><strong>Level I</strong><span>Explore Level I ↗</span></a><a href="cfa-level-2-all.html"><small>02</small><strong>Level II</strong><span>Explore Level II ↗</span></a><a href="cfa-level-3-all.html"><small>03</small><strong>Level III</strong><span>Explore Level III ↗</span></a></div></div></section>
 
 {scene.scene_html()}
 
