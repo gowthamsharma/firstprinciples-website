@@ -503,7 +503,7 @@ def page(path, title, desc, main, active="", extra_head="", image="intro-poster.
 <link rel="preload" href="fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" href="favicon-48.png" sizes="48x48" type="image/png"><link rel="manifest" href="site.webmanifest">
 <link rel="alternate" type="application/rss+xml" title="First Principles: blog and research briefs" href="feed.xml">
-<link rel="stylesheet" href="style.css?v=45">
+<link rel="stylesheet" href="style.css?v=46">
 <script>try{{var fpm=JSON.parse(localStorage.getItem("fp-member")||"null");if(fpm&&fpm.e)document.documentElement.classList.add("fp-member")}}catch(e){{}}</script>
 {extra_head}
 {('<meta name="fp-clarity" content="' + CLARITY_ID + '">') if CLARITY_ID else ""}
@@ -530,7 +530,7 @@ def page(path, title, desc, main, active="", extra_head="", image="intro-poster.
   <p class="legal"><span>© 2026 {NAME}. Set in Newsreader and Public Sans (SIL Open Font License).</span><a href="privacy.html">Privacy</a><a href="#" data-consent-open>Cookie settings</a><a href="sitemap.xml">Sitemap</a></p>
 </div></div>
 </footer>
-<script src="site.js?v=31" defer></script>{beacon}
+<script src="site.js?v=32" defer></script>{beacon}
 </body>
 </html>
 """
