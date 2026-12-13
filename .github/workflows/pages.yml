@@ -25,6 +25,24 @@ jobs:
           curl -fsSL -o cmu-serif-500-italic.woff2 $base/fonts/cmu-serif-500-italic.woff2
           curl -fsSL -o OFL.txt $base/OFL.txt
           mkdir -p _site && rsync -a --exclude '.git*' --exclude '_site' --exclude '*.py' --exclude 'content' --exclude 'README.md' --exclude 'node_modules' --exclude 'package*.json' --exclude 'render_math.js' --exclude 'tools' ./ _site/ && touch _site/.nojekyll
+      - name: Refresh cached shared assets for all published HTML
+        run: |
+          python3 - <<'PY'
+          import hashlib
+          import pathlib
+          import re
+          root = pathlib.Path("_site")
+          for asset in ("style.css", "site.js"):
+              version = hashlib.sha256((root / asset).read_bytes()).hexdigest()[:12]
+              pattern = re.compile(re.escape(asset) + r"\?v=[A-Za-z0-9._-]+")
+              for page in root.rglob("*.html"):
+                  old = page.read_text(encoding="utf-8")
+                  new = pattern.sub(asset + "?v=" + version, old)
+                  if new != old:
+                      page.write_text(new, encoding="utf-8")
+          PY
+      - name: Check shared JavaScript syntax
+        run: node --check _site/site.js
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
