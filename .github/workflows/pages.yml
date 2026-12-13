@@ -32,6 +32,28 @@ jobs:
           import pathlib
           import re
           root = pathlib.Path("_site")
+          # Normalize branding in already-generated pages, without rebuilding article content.
+          old_logo = '<img src="logo.svg?v=8" alt="First Principles" width="160" height="70">'
+          wordmark = '<span class="fp-wordmark">First Principles<span aria-hidden="true">.</span></span>'
+          footer_wordmark = '<a href="./" class="fp-wordmark" aria-label="First Principles home">First Principles<span aria-hidden="true">.</span></a>'
+          pages = list(root.rglob("*.html"))
+          checked = 0
+          for page in pages:
+              old = page.read_text(encoding="utf-8")
+              new = old.replace('<div class="wrap flogo">' + old_logo + '</div>', '<div class="wrap flogo">' + footer_wordmark + '</div>')
+              new = new.replace(old_logo, wordmark).replace('Set in Newsreader and Public Sans (SIL Open Font License).', 'Set in Public Sans (SIL Open Font License).')
+              if '<footer class="foot">' in new:
+                  footer = new.split('<footer class="foot">', 1)[1].split('</footer>', 1)[0]
+                  assert 'class="fp-wordmark"' in footer, f"Missing footer wordmark: {page}"
+                  assert 'logo.svg' not in footer, f"Legacy footer logo: {page}"
+                  checked += 1
+              if '<header class="top">' in new:
+                  header = new.split('<header class="top">', 1)[1].split('</header>', 1)[0]
+                  assert 'class="fp-wordmark"' in header, f"Missing header wordmark: {page}"
+                  assert 'logo.svg' not in header, f"Legacy header logo: {page}"
+              if new != old:
+                  page.write_text(new, encoding="utf-8")
+          print(f"Branding audit: {checked} shared footers checked across {len(pages)} HTML pages")
           for asset in ("style.css", "site.js"):
               version = hashlib.sha256((root / asset).read_bytes()).hexdigest()[:12]
               pattern = re.compile(re.escape(asset) + r"\?v=[A-Za-z0-9._-]+")
