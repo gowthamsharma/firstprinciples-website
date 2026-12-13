@@ -849,9 +849,9 @@
   sec.classList.add("auto");
   var stage=sec.querySelector(".fps-stage"), capsBox=sec.querySelector(".fps-caps");
   var elapsed=0, previous=0, raf2=0, visible=false;
-  // 4.1 seconds of mathematical motion, 0.9 seconds of hold and seamless reset.
-  var times=[0,450,1500,3000,4100], points=[0,.05,.31,.71,1];
-  var end=4100, hold=450, fade=225, total=5000;
+  // 12 seconds of teaching motion, 2 seconds of hold and 1 second of gentle reset.
+  var times=[0,1800,5000,9700,12000], points=[0,.05,.31,.71,1];
+  var end=12000, hold=2000, fade=500, total=15000;
   function frameAt(t){
     if(t>=end)return 1;
     for(var i=1;i<times.length;i++)if(t<=times[i])return points[i-1]+(points[i]-points[i-1])*(t-times[i-1])/(times[i]-times[i-1]);
@@ -862,6 +862,7 @@
     if(t>=end+hold+fade){alpha=sm((t-end-hold-fade)/fade);t=0;}
     else if(t>=end+hold)alpha=1-sm((t-end-hold)/fade);
     stage.style.opacity=String(alpha);
+    capsBox.style.opacity=String(alpha);
     draw(frameAt(t));
   }
   function loop(now){
