@@ -2322,3 +2322,13 @@ footer.foot .legal a+a::before{border-color:#45454a}
 header.top nav .mi.has>.ml::after{border-color:#a7e8ba}
 @media(max-width:680px){footer.foot .fcols{gap:1.5rem;padding-block:2rem}footer.foot .flogo{padding-top:2rem}}
 }
+
+
+/* Performance: keep research diagrams visible even before JavaScript is ready. */
+@media screen {
+ article.post .fx,article.post .fx.motion-fade{opacity:1!important;transition:none!important}
+ .js article.post .fx .d{stroke-dashoffset:0!important;transition:none!important}
+ .js article.post .fx .g,.js article.post .fx .gx{transform:none!important;transition:none!important}
+ .js article.post .fx .f{opacity:1!important;transition:none!important}
+ article.post .loopable::after{display:none!important}
+}
