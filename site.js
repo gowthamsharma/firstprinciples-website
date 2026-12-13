@@ -109,7 +109,7 @@
       L.tr.forEach(function (t) {
         var u = ((now - L.t0) / t.sp + t.off) % 1, x = ease(u) * t.N, k = Math.floor(x), r = x - k, k2 = Math.min(k + 1, t.N);
         t.g.setAttribute("transform", "translate(" + (t.xs[k] + (t.xs[k2] - t.xs[k]) * r).toFixed(2) + "," + (t.ys[k] + (t.ys[k2] - t.ys[k]) * r).toFixed(2) + ")");
-        var vis = u > 0.04 && u < 0.96; if (vis !== t.shown) { t.g.classList.toggle("vis", vis); t.shown = vis; }
+        var edge = Math.min(1, u / .13, (1-u) / .13); t.g.style.opacity = (edge*edge*(3-2*edge)).toFixed(3);
       });
     });
     raf = running.size && !document.hidden ? requestAnimationFrame(tick) : 0;
@@ -119,7 +119,7 @@
   function goLive(f) { if (still) return; build(f); f.classList.add("live"); running.add(f); kick(); }
   function stopLive(f) { running.delete(f); f.classList.remove("live"); }
   /* loop: draw, hold (with live effects), reset, draw again. Click a diagram to pause or resume it. */
-  var HOLD = 3600;
+  var HOLD = 6500;
   function clearT(f) { clearTimeout(f._tm); clearTimeout(f._tm2); clearTimeout(f._tm3); }
   function resetDraw(f) {
     stopLive(f); f.classList.add("rs"); f.classList.remove("on"); void f.getBoundingClientRect(); f.classList.remove("rs");
@@ -127,22 +127,31 @@
   function cycle(f) {
     clearT(f);
     if (f._paused || f._vis === false) return;
-    resetDraw(f);
-    if (f._live) f._live.t0 = 0;
-    f._tm = setTimeout(function () {
-      f.classList.add("on");
-      f._tm2 = setTimeout(function () {
-        goLive(f);
-        f._tm3 = setTimeout(function () { cycle(f); }, HOLD);
-      }, (lastT(f) + 1.7) * 1000);
-    }, 350);
+    var wasDrawn = f.classList.contains("on");
+    function begin() {
+      if (f._paused || f._vis === false) return;
+      resetDraw(f);
+      if (f._live) f._live.t0 = 0;
+      f.classList.remove("motion-fade");
+      f._tm = setTimeout(function () {
+        f.classList.add("on");
+        f._tm2 = setTimeout(function () {
+          goLive(f);
+          f._tm3 = setTimeout(function () { cycle(f); }, HOLD);
+        }, (lastT(f) + 2.8) * 1000);
+      }, 120);
+    }
+    if (wasDrawn) {
+      f.classList.add("motion-fade");
+      f._tm = setTimeout(begin, 650);
+    } else begin();
   }
   function setPaused(f, p) {
     f._paused = p;
     var host = f.closest(".stage") || f.parentNode;
     host.classList.toggle("paused", p);
     host.setAttribute("aria-pressed", p ? "true" : "false");
-    if (p) { clearT(f); running.delete(f); f.classList.add("frozen"); }
+    if (p) { clearT(f); running.delete(f); f.classList.remove("motion-fade"); f.classList.add("frozen"); }
     else { f.classList.remove("frozen"); cycle(f); }
   }
   figs.forEach(function (f) {
@@ -161,7 +170,7 @@
       es.forEach(function (e) {
         var f = e.target, was = f._vis; f._vis = e.isIntersecting;
         if (e.isIntersecting) { if (was !== true && !f._paused) cycle(f); }
-        else { clearT(f); stopLive(f); }
+        else { clearT(f); f.classList.remove("motion-fade"); stopLive(f); }
       });
     }, { threshold: 0.25 });
     figs.forEach(function (f) { io.observe(f); });
@@ -811,28 +820,51 @@
   }
   var last = -1;
   function draw(u) {
-    if (Math.abs(u - last) < 0.0005) return; last = u;
+    if (Math.abs(u - last) < 0.000015 && u !== 0 && u !== 1) return; last = u;
     els.forEach(function (o) {
       var v = at(o.k, u);
-      o.e.setAttribute("transform", "translate(" + v[1].toFixed(1) + " " + v[2].toFixed(1) + ") scale(" + v[3].toFixed(3) + " " + (v[3] * v[5]).toFixed(4) + ")");
+      o.e.setAttribute("transform", "translate(" + v[1].toFixed(3) + " " + v[2].toFixed(3) + ") scale(" + v[3].toFixed(3) + " " + (v[3] * v[5]).toFixed(4) + ")");
       o.e.style.opacity = v[4].toFixed(3);
     });
     var cur = 0; caps.forEach(function (c, i) { if (u >= +c.getAttribute("data-u")) cur = i; });
-    caps.forEach(function (c, i) { c.classList.toggle("on", i === cur); });
+    caps.forEach(function (c, i) {
+      c.classList.toggle("on", i === cur);
+      if (still) return;
+      var start = Number(c.getAttribute("data-u"));
+      var next = i + 1 < caps.length ? Number(caps[i+1].getAttribute("data-u")) : 1;
+      var widthIn = i > 0 ? Math.min(.055, (start - Number(caps[i-1].getAttribute("data-u"))) * .7) : .03;
+      var widthOut = i + 1 < caps.length ? Math.min(.055, (next - start) * .7) : .03;
+      var enter = i === 0 ? 1 : sm(Math.max(0, Math.min(1,(u-start+widthIn/2)/widthIn)));
+      var exit = i === caps.length-1 ? 1 : 1-sm(Math.max(0,Math.min(1,(u-next+widthOut/2)/widthOut)));
+      var alpha = enter * exit;
+      c.style.opacity = alpha.toFixed(4);
+      c.style.transform = "translate3d(0," + ((1-enter)*12-(1-exit)*8).toFixed(2) + "px,0)";
+      c.style.pointerEvents = alpha > .5 ? "auto" : "none";
+      c.setAttribute("aria-hidden",i === cur ? "false" : "true");
+    });
     steps.forEach(function (s, i) { s.classList.toggle("on", i === cur); s.classList.toggle("past", i < cur); });
     sec.style.setProperty("--u", u.toFixed(3));
   }
   if (still) { sec.classList.add("static"); draw(1); return; }
   if (document.body.classList.contains("ap-preview") && window.matchMedia("(min-width:1000px) and (min-height:760px)").matches) {
     sec.classList.add("ap-scroll-scene");
-    var pending = false;
-    function scrollDraw() {
-      pending = false;
-      var rect = sec.getBoundingClientRect(), pin = sec.querySelector(".fps-pin"), top = parseFloat(getComputedStyle(pin).top) || 0;
+    var pending = false, target = 0, position = 0, previous = 0;
+    var pin = sec.querySelector(".fps-pin");
+    function measure() {
+      var rect = sec.getBoundingClientRect(), top = parseFloat(getComputedStyle(pin).top) || 0;
       var range = Math.max(1, sec.offsetHeight - pin.offsetHeight);
-      draw(Math.max(0, Math.min(1, (top - rect.top) / range)));
+      target = Math.max(0, Math.min(1, (top - rect.top) / range));
     }
-    function queueDraw() { if (!pending) { pending = true; requestAnimationFrame(scrollDraw); } }
+    function scrollDraw(now) {
+      var dt = previous ? Math.min(50, now - previous) : 16.67;
+      previous = now;
+      position += (target - position) * (1 - Math.exp(-dt / 145));
+      if (Math.abs(target - position) < .00008) position = target;
+      draw(position);
+      if (position !== target) requestAnimationFrame(scrollDraw);
+      else { pending = false; previous = 0; }
+    }
+    function queueDraw() { measure(); if (!pending) { pending = true; requestAnimationFrame(scrollDraw); } }
     window.addEventListener("scroll", queueDraw, {passive:true});
     window.addEventListener("resize", queueDraw);
     steps.forEach(function(s) { s.addEventListener("click", function() {
@@ -844,7 +876,7 @@
   sec.classList.add("auto");
   /* Plays like a short film while on screen: progress runs from 0 to 1 at a steady pace (the keyframes ease
      each movement), holds briefly on the finished picture, fades and loops. A step chip jumps there. */
-  var DUR = 11000, END_HOLD = 2500, cur = 0, raf2 = 0, prev = 0, onScreen = false, holdUntil = 0, fading = false;
+  var DUR = 20000, END_HOLD = 4500, cur = 0, raf2 = 0, prev = 0, onScreen = false, holdUntil = 0, fading = false;
   var svgs = sec.querySelectorAll(".fps-svg");
   function loop(now) {
     raf2 = 0;
@@ -853,7 +885,7 @@
     if (cur < 1) { cur = Math.min(1, cur + dt / DUR); draw(cur); if (cur >= 1) holdUntil = now + END_HOLD; }
     else if (!fading && now > holdUntil) {
       fading = true; svgs.forEach(function (s) { s.style.opacity = 0; });
-      setTimeout(function () { cur = 0; draw(0); svgs.forEach(function (s) { s.style.opacity = 1; }); fading = false; }, 550);
+      setTimeout(function () { cur = 0; draw(0); svgs.forEach(function (s) { s.style.opacity = 1; }); fading = false; }, 950);
     }
     raf2 = requestAnimationFrame(loop);
   }
