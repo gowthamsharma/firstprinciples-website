@@ -846,55 +846,42 @@
     sec.style.setProperty("--u", u.toFixed(3));
   }
   if (still) { sec.classList.add("static"); draw(1); return; }
-  if (document.body.classList.contains("ap-preview") && window.matchMedia("(min-width:1000px) and (min-height:760px)").matches) {
-    sec.classList.add("ap-scroll-scene");
-    var pending = false, target = 0, position = 0, previous = 0;
-    var pin = sec.querySelector(".fps-pin");
-    function measure() {
-      var rect = sec.getBoundingClientRect(), top = parseFloat(getComputedStyle(pin).top) || 0;
-      var range = Math.max(1, sec.offsetHeight - pin.offsetHeight);
-      target = Math.max(0, Math.min(1, (top - rect.top) / range));
-    }
-    function scrollDraw(now) {
-      var dt = previous ? Math.min(50, now - previous) : 16.67;
-      previous = now;
-      position += (target - position) * (1 - Math.exp(-dt / 145));
-      if (Math.abs(target - position) < .00008) position = target;
-      draw(position);
-      if (position !== target) requestAnimationFrame(scrollDraw);
-      else { pending = false; previous = 0; }
-    }
-    function queueDraw() { measure(); if (!pending) { pending = true; requestAnimationFrame(scrollDraw); } }
-    window.addEventListener("scroll", queueDraw, {passive:true});
-    window.addEventListener("resize", queueDraw);
-    steps.forEach(function(s) { s.addEventListener("click", function() {
-      var pin=sec.querySelector(".fps-pin"), top=parseFloat(getComputedStyle(pin).top)||0;
-      window.scrollTo({top:window.scrollY+sec.getBoundingClientRect().top-top+(sec.offsetHeight-pin.offsetHeight)*Number(s.getAttribute("data-u")),behavior:"smooth"});
-    }); });
-    draw(0); queueDraw(); return;
-  }
   sec.classList.add("auto");
-  /* Plays like a short film while on screen: progress runs from 0 to 1 at a steady pace (the keyframes ease
-     each movement), holds briefly on the finished picture, fades and loops. A step chip jumps there. */
-  var DUR = 20000, END_HOLD = 4500, cur = 0, raf2 = 0, prev = 0, onScreen = false, holdUntil = 0, fading = false;
-  var svgs = sec.querySelectorAll(".fps-svg");
-  function loop(now) {
-    raf2 = 0;
-    if (!onScreen) { prev = 0; return; }
-    var dt = prev ? Math.min(64, now - prev) : 0; prev = now;
-    if (cur < 1) { cur = Math.min(1, cur + dt / DUR); draw(cur); if (cur >= 1) holdUntil = now + END_HOLD; }
-    else if (!fading && now > holdUntil) {
-      fading = true; svgs.forEach(function (s) { s.style.opacity = 0; });
-      setTimeout(function () { cur = 0; draw(0); svgs.forEach(function (s) { s.style.opacity = 1; }); fading = false; }, 950);
-    }
-    raf2 = requestAnimationFrame(loop);
+  var stage=sec.querySelector(".fps-stage"), capsBox=sec.querySelector(".fps-caps");
+  var elapsed=0, previous=0, raf2=0, visible=false, paused=false;
+  var times=[0,4500,14500,28000,38500], points=[0,.05,.31,.71,1];
+  var end=times[4], hold=5000, fade=1100, total=end+hold+fade*2;
+  var controls=document.createElement("div"); controls.className="fps-film-controls";
+  var play=document.createElement("button"), replay=document.createElement("button"), progress=document.createElement("progress");
+  play.type=replay.type="button"; play.textContent="Pause"; replay.textContent="Replay"; progress.max=end; progress.value=0; progress.setAttribute("aria-label","Animation progress");
+  controls.append(play,replay,progress); stage.after(controls);
+  function frameAt(t){
+    if(t>=end)return 1;
+    for(var i=1;i<times.length;i++)if(t<=times[i])return points[i-1]+(points[i]-points[i-1])*(t-times[i-1])/(times[i]-times[i-1]);
+    return 1;
   }
-  function start() { if (!raf2) { prev = 0; raf2 = requestAnimationFrame(loop); } }
-  if ("IntersectionObserver" in window) {
-    new IntersectionObserver(function (es) { onScreen = es[0].isIntersecting; if (onScreen) start(); }, { threshold: 0.3 }).observe(sec);
-  } else { onScreen = true; start(); }
-  steps.forEach(function (s) { s.addEventListener("click", function () { cur = Math.max(0, +s.getAttribute("data-u")); draw(cur); start(); }); });
-  draw(0);
+  function paint(){
+    var t=elapsed, alpha=1;
+    if(t>end+hold+fade){alpha=sm((t-end-hold-fade)/fade);t=0;}
+    else if(t>end+hold)alpha=1-sm((t-end-hold)/fade);
+    stage.style.opacity=capsBox.style.opacity=String(alpha);
+    draw(frameAt(t));progress.value=Math.min(t,end);
+  }
+  function loop(now){
+    raf2=0;if(!visible||paused||document.hidden){previous=0;return;}
+    var dt=previous?Math.min(50,now-previous):0;previous=now;elapsed=(elapsed+dt)%total;paint();raf2=requestAnimationFrame(loop);
+  }
+  function start(){if(!raf2&&visible&&!paused&&!document.hidden){previous=0;raf2=requestAnimationFrame(loop);}}
+  function stop(){if(raf2)cancelAnimationFrame(raf2);raf2=0;previous=0;}
+  function restart(){elapsed=0;last=-1;paint();}
+  play.addEventListener("click",function(){paused=!paused;play.textContent=paused?"Play":"Pause";if(paused)stop();else start();});
+  replay.addEventListener("click",function(){restart();paused=false;play.textContent="Pause";start();});
+  steps.forEach(function(s,i){s.addEventListener("click",function(){elapsed=times[i];last=-1;paint();start();});});
+  if("IntersectionObserver" in window){
+    new IntersectionObserver(function(es){var next=es[0].isIntersecting;if(next&&!visible){visible=true;restart();start();}else if(!next){visible=false;stop();}},{threshold:0}).observe(stage);
+  }else{visible=true;start();}
+  document.addEventListener("visibilitychange",function(){if(document.hidden)stop();else start();});
+  restart();
 })();
 
 /* ---- "what each level looks like": one level at a time, advancing on its own while in view ---- */
@@ -939,9 +926,11 @@
 
 
 (function(){
- if(!document.body.classList.contains("ap-preview"))return;
  document.querySelectorAll(".fps-steps li").forEach(function(s){var b=document.createElement("button");b.type="button";b.textContent=s.textContent;s.textContent="";s.appendChild(b);});
  if(window.matchMedia("(prefers-reduced-motion: reduce)").matches||!("IntersectionObserver" in window)||!Element.prototype.animate)return;
- var observer=new IntersectionObserver(function(entries){entries.forEach(function(e){if(!e.isIntersecting)return;observer.unobserve(e.target);e.target.animate([{opacity:.25,transform:"translateY(22px)"},{opacity:1,transform:"none"}],{duration:720,easing:"cubic-bezier(.2,.7,.2,1)",fill:"none"});});},{threshold:.15});
- document.querySelectorAll(".ap-path h2,.ap-levels a,.fps-head,.lib h2,.ap-philosophy h2,.ap-philosophy-copy,.ap-principles>div").forEach(function(e){observer.observe(e);});
+ var observer=new IntersectionObserver(function(entries){entries.forEach(function(e){if(!e.isIntersecting)return;observer.unobserve(e.target);e.target.animate([{opacity:.25,transform:"translateY(22px)"},{opacity:1,transform:"none"}],{duration:1050,easing:"cubic-bezier(.22,1,.36,1)",fill:"none"});});},{threshold:.15});
+ document.querySelectorAll(".ap-path h2,.ap-levels a,.fps-head,.lib h2,.ap-philosophy h2,.ap-philosophy-copy,.ap-principles>div,.acard h1,.acard .lead,.post .figure,.post .jc,.post .body > h2").forEach(function(e){observer.observe(e);});
 })();
+
+/* Consistent compact wordmark, retaining the existing link and accessible name. */
+(function(){var b=document.querySelector("header.top .brand");if(b){b.innerHTML='<span class="fp-wordmark">First Principles<span aria-hidden="true">.</span></span>';b.setAttribute("aria-label","First Principles home");}})();
