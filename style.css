@@ -2181,3 +2181,25 @@ body.ap-preview{background:#000;color:#f5f5f7;--page:76rem}
  .card:is([href^="blog-"],[href^="learning-"],[href^="cfa-"]) h4,.mcard:is([href^="blog-"],[href^="learning-"],[href^="cfa-"]) b{color:#1d1d1f!important;font-family:var(--sans,Arial);font-size:1.17rem;font-weight:650;letter-spacing:-.035em}
  .card:is([href^="blog-"],[href^="learning-"],[href^="cfa-"]) p,.card:is([href^="blog-"],[href^="learning-"],[href^="cfa-"]) .cm,.card:is([href^="blog-"],[href^="learning-"],[href^="cfa-"]) .cf,.mcard:is([href^="blog-"],[href^="learning-"],[href^="cfa-"]) .mc-b span{color:#525257!important}
 }
+
+
+/* v10 — continuous motion, readable holds, gentle crossfades. */
+@media screen and (prefers-reduced-motion:no-preference){
+ .ap-preview .fps:not(.static) .fps-cap{transition:none;will-change:opacity,transform}
+ .ap-preview .fps-svg{transition:opacity .95s cubic-bezier(.45,0,.25,1)}
+ .js .fx{transition:opacity .65s cubic-bezier(.4,0,.2,1)}
+ .js .fx.motion-fade{opacity:0}
+ .js .fx .d{transition:stroke-dashoffset 2.7s cubic-bezier(.45,0,.25,1) var(--t,0s)}
+ .js .fx .g,.js .fx .gx{transition:transform 2.1s cubic-bezier(.22,.61,.36,1) var(--t,0s)}
+ .js .fx .f{transition:opacity 1.45s cubic-bezier(.4,0,.2,1) var(--t,0s)}
+ .fx .live>g{transition:none}
+ .fx .flow{animation-duration:4.2s}
+ .ap-preview .fps-steps li{transition:color .45s,border-color .45s}
+ .card,.mcard,.ccard{transition:transform .55s cubic-bezier(.2,.7,.2,1),box-shadow .55s,border-color .4s}
+}
+@media screen and (min-width:1000px) and (min-height:760px) and (prefers-reduced-motion:no-preference){
+ .ap-preview .fps.ap-scroll-scene{height:240vh}
+}
+@media (prefers-reduced-motion:reduce){
+ .js .fx.motion-fade{opacity:1}
+}
