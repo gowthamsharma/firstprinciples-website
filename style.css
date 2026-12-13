@@ -2298,3 +2298,27 @@ article.post.journal .body>p:first-child{font-size:1.12rem!important}
  .ap-preview .fps.auto .fps-small{font-size:clamp(.88rem,1.4vw,1rem);line-height:1.55}
  @media(max-width:760px){.ap-preview .fps.auto .fps-caps{min-height:9rem}}
 }
+
+
+/* Unified brand chrome: shared by every page, including legacy generated HTML. */
+@media screen {
+footer.foot,body.ap-preview footer.foot,body:has(article.post.journal) footer.foot{
+ --head:#f5f5f7;--text:#b8b8bf;--muted:#a1a1a6;--line:#303033;--link:#a7e8ba;
+ background:#111113!important;color:#b8b8bf;border-top:1px solid #303033;
+ font-family:"Public Sans",Arial,sans-serif;
+}
+footer.foot .wrap{max-width:84rem}
+footer.foot .flogo{display:block;padding-top:3rem;padding-bottom:0}
+footer.foot .flogo .fp-wordmark{display:inline-block;font-size:clamp(1.65rem,3vw,2.4rem);font-weight:700;letter-spacing:-.06em;line-height:1.15;color:#f5f5f7;text-decoration:none}
+footer.foot .flogo .fp-wordmark span{color:#a7e8ba}
+footer.foot .fcols{padding-top:2.4rem;padding-bottom:3rem;gap:2rem}
+footer.foot .fh{font-size:.95rem;font-weight:650;color:#f5f5f7;letter-spacing:-.015em}
+footer.foot .fcols a{font-size:.9rem;color:#b8b8bf;line-height:1.55}
+footer.foot .fcols a:hover,footer.foot .legal a:hover{color:#a7e8ba}
+footer.foot .fbar{background:#111113!important;border-top:1px solid #303033;color:#a1a1a6;padding:1.8rem 0 2rem}
+footer.foot .fbar p{color:#a1a1a6;font-size:.8rem;line-height:1.65}
+footer.foot .legal a{color:#a7e8ba}
+footer.foot .legal a+a::before{border-color:#45454a}
+header.top nav .mi.has>.ml::after{border-color:#a7e8ba}
+@media(max-width:680px){footer.foot .fcols{gap:1.5rem;padding-block:2rem}footer.foot .flogo{padding-top:2rem}}
+}
