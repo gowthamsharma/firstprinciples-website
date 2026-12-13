@@ -823,6 +823,24 @@
     sec.style.setProperty("--u", u.toFixed(3));
   }
   if (still) { sec.classList.add("static"); draw(1); return; }
+  if (document.body.classList.contains("ap-preview") && window.matchMedia("(min-width:1000px) and (min-height:760px)").matches) {
+    sec.classList.add("ap-scroll-scene");
+    var pending = false;
+    function scrollDraw() {
+      pending = false;
+      var rect = sec.getBoundingClientRect(), pin = sec.querySelector(".fps-pin"), top = parseFloat(getComputedStyle(pin).top) || 0;
+      var range = Math.max(1, sec.offsetHeight - pin.offsetHeight);
+      draw(Math.max(0, Math.min(1, (top - rect.top) / range)));
+    }
+    function queueDraw() { if (!pending) { pending = true; requestAnimationFrame(scrollDraw); } }
+    window.addEventListener("scroll", queueDraw, {passive:true});
+    window.addEventListener("resize", queueDraw);
+    steps.forEach(function(s) { s.addEventListener("click", function() {
+      var pin=sec.querySelector(".fps-pin"), top=parseFloat(getComputedStyle(pin).top)||0;
+      window.scrollTo({top:window.scrollY+sec.getBoundingClientRect().top-top+(sec.offsetHeight-pin.offsetHeight)*Number(s.getAttribute("data-u")),behavior:"smooth"});
+    }); });
+    draw(0); queueDraw(); return;
+  }
   sec.classList.add("auto");
   /* Plays like a short film while on screen: progress runs from 0 to 1 at a steady pace (the keyframes ease
      each movement), holds briefly on the finished picture, fades and loops. A step chip jumps there. */
@@ -887,3 +905,11 @@
   });
 })();
 
+
+(function(){
+ if(!document.body.classList.contains("ap-preview"))return;
+ document.querySelectorAll(".fps-steps li").forEach(function(s){var b=document.createElement("button");b.type="button";b.textContent=s.textContent;s.textContent="";s.appendChild(b);});
+ if(window.matchMedia("(prefers-reduced-motion: reduce)").matches||!("IntersectionObserver" in window)||!Element.prototype.animate)return;
+ var observer=new IntersectionObserver(function(entries){entries.forEach(function(e){if(!e.isIntersecting)return;observer.unobserve(e.target);e.target.animate([{opacity:.25,transform:"translateY(22px)"},{opacity:1,transform:"none"}],{duration:720,easing:"cubic-bezier(.2,.7,.2,1)",fill:"none"});});},{threshold:.15});
+ document.querySelectorAll(".ap-path h2,.ap-levels a,.fps-head,.lib h2,.ap-philosophy h2,.ap-philosophy-copy,.ap-principles>div").forEach(function(e){observer.observe(e);});
+})();
