@@ -42,6 +42,10 @@ jobs:
               old = page.read_text(encoding="utf-8")
               new = old.replace('<div class="wrap flogo">' + old_logo + '</div>', '<div class="wrap flogo">' + footer_wordmark + '</div>')
               new = new.replace(old_logo, wordmark).replace('Set in Newsreader and Public Sans (SIL Open Font License).', 'Set in Public Sans (SIL Open Font License).')
+              # Remove unused decorative images before the browser can request them.
+              new = re.sub(r'<link\b[^>]*rel="preload"[^>]*href="fonts/newsreader[^"]*"[^>]*>\s*', '', new)
+              new = re.sub(r'<img\b(?=[^>]*class="hart")(?=[^>]*src="thumb-)[^>]*>', '', new)
+              new = re.sub(r'<span class="thumb">\s*<img\b[^>]*src="thumb-[^"]*"[^>]*>\s*</span>', '', new)
               if '<footer class="foot">' in new:
                   footer = new.split('<footer class="foot">', 1)[1].split('</footer>', 1)[0]
                   assert 'class="fp-wordmark"' in footer, f"Missing footer wordmark: {page}"
