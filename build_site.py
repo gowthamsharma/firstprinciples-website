@@ -503,12 +503,12 @@ def page(path, title, desc, main, active="", extra_head="", image="intro-poster.
 <link rel="preload" href="fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" href="favicon-48.png" sizes="48x48" type="image/png"><link rel="manifest" href="site.webmanifest">
 <link rel="alternate" type="application/rss+xml" title="First Principles: blog and research briefs" href="feed.xml">
-<link rel="stylesheet" href="style.css?v=43">
+<link rel="stylesheet" href="style.css?v=45">
 <script>try{{var fpm=JSON.parse(localStorage.getItem("fp-member")||"null");if(fpm&&fpm.e)document.documentElement.classList.add("fp-member")}}catch(e){{}}</script>
 {extra_head}
 {('<meta name="fp-clarity" content="' + CLARITY_ID + '">') if CLARITY_ID else ""}
 </head>
-<body>
+<body{' class="ap-preview"' if path == "index.html" else ""}>
 <a class="skip" href="#main">Skip to the content</a>
 <header class="top"><div class="wrap">
   <a class="brand" href="index.html"><img src="logo.svg?v=8" alt="First Principles" width="160" height="70"></a>
@@ -530,7 +530,7 @@ def page(path, title, desc, main, active="", extra_head="", image="intro-poster.
   <p class="legal"><span>© 2026 {NAME}. Set in Newsreader and Public Sans (SIL Open Font License).</span><a href="privacy.html">Privacy</a><a href="#" data-consent-open>Cookie settings</a><a href="sitemap.xml">Sitemap</a></p>
 </div></div>
 </footer>
-<script src="site.js?v=30" defer></script>{beacon}
+<script src="site.js?v=31" defer></script>{beacon}
 </body>
 </html>
 """
@@ -1543,27 +1543,14 @@ def home(cfa, blog, pre):
     look_steps = "".join(f'<li class="sy-step{" on" if i == 0 else ""}" data-i="{i}"><b>{lv}: {name}</b><span>{cap}</span></li>' for i, (lv, name, svg, cap) in enumerate(looks))
     look_figs = "".join(f'<figure class="sy-fig{" on" if i == 0 else ""}" data-i="{i}"><div class="stage">{svg}</div></figure>' for i, (lv, name, svg, cap) in enumerate(looks))
     main = f"""<main>
-<section class="hero" aria-label="Introduction">
-  <video autoplay muted loop playsinline preload="metadata" poster="hero-poster.jpg" aria-hidden="true"><source src="hero.mp4" type="video/mp4"></video>
-  <div class="wrap">
-    <h1>Learning the CFA Program from first principles</h1>
-    <div class="actions"><a class="btn" href="prerequisites.html">See the courses</a><a class="btn line" href="#method">How the method works</a></div>
-  </div>
-</section>
+<section class="ap-hero" aria-label="Introduction"><div class="ap-inner"><p class="ap-brand">First Principles</p><h1>Understand more.<br><span>Remember longer.</span></h1><p class="ap-lead">Learning the CFA Program from first principles.</p><div class="ap-actions"><a class="ap-btn" href="prerequisites.html">See the courses</a><a href="#method">How the method works ↓</a></div><a class="ap-scroll" href="#method" aria-label="Explore the learning method">↓</a></div></section><section class="ap-path"><div class="ap-inner"><p class="ap-label">THE CFA PROGRAM</p><h2>One foundation.<br>Three levels.</h2><div class="ap-levels"><a href="cfa-level-1-all.html"><small>01</small><strong>Level I</strong><span>Explore Level I ↗</span></a><a href="cfa-level-2-all.html"><small>02</small><strong>Level II</strong><span>Explore Level II ↗</span></a><a href="cfa-level-3-all.html"><small>03</small><strong>Level III</strong><span>Explore Level III ↗</span></a></div></div></section>
 
 {scene.scene_html()}
 
 
 {library.section()}
 
-<section class="s5" id="why"><div class="wrap split">
-  <div>
-    <h2>Why understanding saves time</h2>
-    <p>Each level of the CFA Program builds on the one before. A formula you memorised fades within weeks, and you learn it again before the next exam. An idea you understood stays, and the next level adds to it.</p>
-    <p>The lessons on this site work in three stages. A topic is first reduced to the ideas it rests on. It is then rebuilt with a diagram, one step at a time, checking that each step follows from the last. Finally it is tested with questions written in the style of the exam.</p>
-  </div>
-  <figure class="figure" style="margin:0" data-par><div class="stage">{figures.forgetting()}</div><figcaption>What you still know over the months between exams. The red line is relearned before each level; the blue line is built on.</figcaption></figure>
-</div></section>
+<section class="ap-philosophy" id="why" aria-labelledby="ap-why-title"><div class="ap-inner"><p class="ap-label">A DIFFERENT WAY TO LEARN</p><h2 id="ap-why-title">Even if you forget the formula,<br><span>you know where to begin.</span></h2><p class="ap-philosophy-copy">First-principles learning begins with a simple question: what must be true for this idea to work? Instead of treating a formula as a rule to memorise, you break it into basic facts, connect them through reasoning, and rebuild the result yourself. You then practise recalling that reasoning and applying it to unfamiliar problems. Over time, you build a network of connected ideas rather than a collection of isolated answers.</p><div class="ap-principles"><div><small>01 / QUESTION</small><h3>Find the foundations.</h3><p>Identify what you already know and what you still need to understand.</p></div><div><small>02 / REBUILD</small><h3>Make the connection.</h3><p>Follow the logic until you can explain the result in your own words.</p></div><div><small>03 / APPLY</small><h3>Make it yours.</h3><p>Recall it without notes, revisit it later and use it in a different problem.</p></div></div><a class="ap-btn" href="prerequisites.html">Start with the foundations ↗</a></div></section>
 
 </main>"""
     org = {"@context": "https://schema.org", "@graph": [
