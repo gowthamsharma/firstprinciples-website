@@ -119,32 +119,15 @@
   function goLive(f) { if (still) return; build(f); f.classList.add("live"); running.add(f); kick(); }
   function stopLive(f) { running.delete(f); f.classList.remove("live"); }
   /* loop: draw, hold (with live effects), reset, draw again. Click a diagram to pause or resume it. */
-  var HOLD = 4200;
   function clearT(f) { clearTimeout(f._tm); clearTimeout(f._tm2); clearTimeout(f._tm3); }
-  function resetDraw(f) {
-    stopLive(f); f.classList.add("rs"); f.classList.remove("on"); void f.getBoundingClientRect(); f.classList.remove("rs");
-  }
   function cycle(f) {
     clearT(f);
-    if (f._paused || f._vis === false) return;
-    var wasDrawn = f.classList.contains("on");
-    function begin() {
-      if (f._paused || f._vis === false) return;
-      resetDraw(f);
-      if (f._live) f._live.t0 = 0;
-      f.classList.remove("motion-fade");
-      f._tm = setTimeout(function () {
-        f.classList.add("on");
-        f._tm2 = setTimeout(function () {
-          goLive(f);
-          f._tm3 = setTimeout(function () { cycle(f); }, HOLD);
-        }, (lastT(f) + 1.9) * 1000);
-      }, 120);
-    }
-    if (wasDrawn) {
-      f.classList.add("motion-fade");
-      f._tm = setTimeout(begin, 650);
-    } else begin();
+    if(f._paused || f._vis === false) return;
+    f.classList.remove("motion-fade");
+    f.classList.add("on");
+    // Keep the entire educational diagram readable; no destructive reset loops.
+    // Avoid the expensive SVG path sampling and continuous decorative motion on articles.
+    if(!art) f._tm = setTimeout(function(){if(!f._paused && f._vis !== false) goLive(f);},900);
   }
   function setPaused(f, p) {
     f._paused = p;
@@ -173,7 +156,7 @@
         else { clearT(f); f.classList.remove("motion-fade"); stopLive(f); }
       });
     }, { threshold: 0.25 });
-    figs.forEach(function (f) { io.observe(f); });
+    figs.forEach(function (f) { f.classList.add("on"); io.observe(f); });
   }
 
   /* ---- helpers for widgets ---- */
@@ -921,10 +904,25 @@
 
 
 (function(){
- if(window.matchMedia("(prefers-reduced-motion: reduce)").matches||!("IntersectionObserver" in window)||!Element.prototype.animate)return;
- var observer=new IntersectionObserver(function(entries){entries.forEach(function(e){if(!e.isIntersecting)return;observer.unobserve(e.target);e.target.animate([{opacity:.25,transform:"translateY(22px)"},{opacity:1,transform:"none"}],{duration:1050,easing:"cubic-bezier(.22,1,.36,1)",fill:"none"});});},{threshold:.15});
+ if(document.querySelector("article.post")||window.matchMedia("(prefers-reduced-motion: reduce)").matches||!("IntersectionObserver" in window)||!Element.prototype.animate)return;
+ var observer=new IntersectionObserver(function(entries){entries.forEach(function(e){if(!e.isIntersecting)return;observer.unobserve(e.target);e.target.animate([{opacity:.75,transform:"translateY(10px)"},{opacity:1,transform:"none"}],{duration:450,easing:"cubic-bezier(.22,1,.36,1)",fill:"none"});});},{threshold:.15});
  document.querySelectorAll(".ap-path h2,.ap-levels a,.fps-head,.lib h2,.ap-philosophy h2,.ap-philosophy-copy,.ap-principles>div,.acard h1,.acard .lead,.post .figure,.post .jc,.post .body > h2").forEach(function(e){observer.observe(e);});
 })();
 
 /* Consistent compact wordmark, retaining the existing link and accessible name. */
 (function(){var b=document.querySelector("header.top .brand");if(b){b.innerHTML='<span class="fp-wordmark">First Principles<span aria-hidden="true">.</span></span>';b.setAttribute("aria-label","First Principles home");}})();
+
+/* Intent-based navigation prefetch: bounded, same-origin public documents only. */
+(function(){
+ var conn=navigator.connection;
+ if(conn&&(conn.saveData||/^(slow-)?2g$/.test(conn.effectiveType)))return;
+ var seen=new Set(),timer=0;
+ function eligible(a){
+   if(!a||a.hasAttribute("download")||a.target||a.closest(".mi.has > .ml"))return null;
+   try{var u=new URL(a.href,location.href);if(u.origin!==location.origin||u.search||u.hash||!/(?:\.html|\/$)/.test(u.pathname)||u.pathname===location.pathname)return null;return u.href;}catch(e){return null;}
+ }
+ function queue(e){var url=eligible(e.target.closest&&e.target.closest("a[href]"));if(!url||seen.has(url)||seen.size>=4)return;clearTimeout(timer);timer=setTimeout(function(){if(seen.has(url)||seen.size>=4)return;seen.add(url);var link=document.createElement("link");link.rel="prefetch";link.href=url;document.head.appendChild(link);},120);}
+ document.addEventListener("pointerover",queue,{passive:true});
+ document.addEventListener("focusin",queue);
+ document.addEventListener("pointerout",function(){clearTimeout(timer);},{passive:true});
+})();
