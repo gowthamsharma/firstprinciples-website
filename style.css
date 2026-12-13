@@ -2239,3 +2239,52 @@ header.top .mega li a:hover,header.top nav .ml:hover{color:#a7e8ba!important}
  .js .fx .g,.js .fx .gx{transition-timing-function:cubic-bezier(.22,1,.36,1)}
  .js .fx .f{transition-duration:1.7s}
 }
+
+
+/* v12 — unified Apple / Linear / Brilliant design system */
+@media screen {
+:root{--hh:5rem;--sans:"Public Sans",Arial,sans-serif;--serif:var(--sans);--read-serif:var(--sans)}
+body,button,input,select,textarea{font-family:var(--sans)}
+h1,h2,h3,h4,.acard h1,.acard .lead,article.post .body p,article.post .body li,article.post .body blockquote,article.post .body h2,article.post .body h3,.card h4,.ccard h3,.asked a b{font-family:var(--sans)!important}
+header.top .brand{flex-shrink:0}
+header.top .fp-wordmark{font-size:clamp(1.25rem,1.9vw,1.65rem);letter-spacing:-.06em}
+header.top .wrap{gap:clamp(.65rem,1.6vw,1.5rem)}
+header.top nav .ml{font-size:.92rem}
+header.top nav .mi.hl .ml .ll,header.top nav .mi.hl .ml .ls{font-size:.88rem;padding:.65rem .95rem}
+.ap-preview .ap-hero{min-height:clamp(31rem,76svh,51rem);background:radial-gradient(ellipse at 50% 115%,#1b3927 0%,#080d09 33%,#000 70%)}
+.ap-preview .ap-hero h1{font-size:clamp(3.1rem,9vw,9rem);line-height:1;letter-spacing:-.075em;font-weight:700}
+.ap-preview .ap-brand{font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:#a7e8ba;font-weight:600}
+.ap-preview .ap-tagline{font-size:clamp(1.55rem,3vw,2.9rem);letter-spacing:-.045em;line-height:1.16;font-weight:600;color:#a7e8ba;margin:1.25rem 0 .75rem}
+.ap-preview .ap-lead{margin:1rem auto 1.8rem;max-width:39rem}
+.ap-preview .ap-path h2{font-size:clamp(2.5rem,5vw,4.7rem)}
+.ap-preview .ap-levels a{border:1px solid #e4e4e8;min-height:185px;border-radius:20px}
+.ap-preview .fps.auto .fps-in{grid-template-rows:auto auto auto;gap:1.25rem}
+.ap-preview .fps-steps li{cursor:default}
+.ap-preview .fps-caps{display:none}
+.ap-preview .fps.static .fps-caps{display:grid}
+.ap-preview .fps-explain{max-width:76rem;margin:0 auto;padding:0 1.5rem 3.5rem;color:#424245}
+.ap-preview .fps-explain h3{font-size:clamp(1.4rem,2.5vw,2rem);font-weight:650;letter-spacing:-.045em;margin:0 0 .7rem}
+.ap-preview .fps-explain p{max-width:65ch;line-height:1.7;margin:0}
+.ap-preview .fps-explain .method-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1.6rem}
+.method-steps>div{background:#f5f5f7;border-radius:16px;padding:1.15rem}
+.method-steps strong{display:block;color:#1d1d1f;font-size:1.05rem;margin-bottom:.3rem}
+.method-steps span{font-size:.92rem;line-height:1.5;color:#525257}
+body:has(.acard) .ahead{background:#fff!important;height:auto!important;min-height:0}
+body:has(.acard) .ahead .hart,body:has(.acard) .ahead::before{display:none!important}
+.card .thumb,.mcard .mc-img{display:none!important}
+.card,.card.feat,.mcard{background:#fff!important;border:1px solid #e1e1e5!important;border-radius:16px!important;min-height:0}
+.card .cb,.card.feat .cb,.mcard .mc-b{background:none!important;padding:1.35rem!important;position:static!important}
+.card h4,.card.feat h4,.mcard b{color:#1d1d1f!important;font-weight:650;font-size:1.15rem;letter-spacing:-.035em}
+.card p,.card.feat p,.card .cm,.card.feat .cm,.mcard .mc-b span{color:#525257!important}
+.card .cm{font-size:.8rem;color:#286849!important;font-weight:600}
+article.post.journal .body p,article.post.journal .body li,article.post.journal .body blockquote{font-size:.98rem!important;line-height:1.7!important}
+article.post.journal .body>p:first-child{font-size:1.12rem!important}
+@media(max-width:1100px){header.top .fp-wordmark{font-size:1.2rem}header.top nav .ml{font-size:.83rem;padding-inline:.4rem}}
+@media(max-width:760px){.ap-preview .ap-hero h1{font-size:clamp(3rem,12vw,5.5rem)}.ap-preview .fps-explain .method-steps{grid-template-columns:1fr}.ap-preview .ap-hero{min-height:32rem}article.post.journal .body p,article.post.journal .body li{font-size:1.05rem!important}}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+ .ap-preview .ap-tagline{animation:ap-enter .85s .22s cubic-bezier(.2,.7,.2,1) both}
+ .ap-preview .fps-stage{transition:box-shadow .65s}
+ .fp-wordmark{transition:color .3s}
+ .card:hover,.mcard:hover{transform:translateY(-3px)}
+}
