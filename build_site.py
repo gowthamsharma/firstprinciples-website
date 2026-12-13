@@ -503,7 +503,7 @@ def page(path, title, desc, main, active="", extra_head="", image="intro-poster.
 <link rel="preload" href="fonts/newsreader-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="apple-touch-icon" href="apple-touch-icon.png"><link rel="icon" href="favicon-48.png" sizes="48x48" type="image/png"><link rel="manifest" href="site.webmanifest">
 <link rel="alternate" type="application/rss+xml" title="First Principles: blog and research briefs" href="feed.xml">
-<link rel="stylesheet" href="style.css?v=42">
+<link rel="stylesheet" href="style.css?v=43">
 <script>try{{var fpm=JSON.parse(localStorage.getItem("fp-member")||"null");if(fpm&&fpm.e)document.documentElement.classList.add("fp-member")}}catch(e){{}}</script>
 {extra_head}
 {('<meta name="fp-clarity" content="' + CLARITY_ID + '">') if CLARITY_ID else ""}
