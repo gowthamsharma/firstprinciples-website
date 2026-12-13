@@ -234,9 +234,8 @@ pre.code { background: #1d2b2f; color: #e5efe9; padding: 1em; border-radius: 10p
 .paper { background: #dcd6cb; padding: 18px; border-radius: 12px; min-height: 0; max-height: calc(100vh - 150px); overflow: auto; }
 .paper .orig { position: sticky; float: right; bottom: 8px; }
 @media (min-width: 1001px) { .check { grid-template-columns: 250px minmax(0, 1fr); } }
-.split { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); }
 .queue { top: 70px; }
-.split { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+@media (min-width: 1251px) { .split { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
 .split .paper .sheet, .doc-modal .paper .sheet { zoom: .68; }
 .doc-modal .paper .sheet { zoom: .8; }
 .fields td:first-child { font-size: .86rem; } .fields th:nth-child(2) { width: 34%; }
