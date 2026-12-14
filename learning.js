@@ -235,29 +235,83 @@
       +(entry.url==='cfa-level-'+(level||q.level)+'-all.html'?40:0)
       +(entry.url==='index.html#method'&&words.includes('duration')?60:0);
   }
-  // Small editorial illustrations. Keep the same artwork wherever a guide appears.
-  const motifs=[
-    [/calendar|study-plan|dates|deadline|window/, '<rect x="11" y="15" width="42" height="38" rx="6" fill="white"/><path d="M12 25H52M21 11V19M43 11V19M19 33H23M30 33H34M41 33H45M19 42H23"/><circle cx="40" cy="43" r="7" fill="currentColor"/>'],
-    [/how-long|time|hours|length|month|history/, '<circle cx="32" cy="34" r="21" fill="white"/><path d="M27 8H37M32 13V8M32 20V34L42 40"/><circle cx="32" cy="34" r="3" fill="currentColor"/>'],
-    [/cost|fee|salary|salaries|pay|worth|roi|money|scholar/, '<path fill="white" d="M10 24V46C10 55 38 55 38 46V24Z"/><ellipse cx="24" cy="24" rx="14" ry="6" fill="currentColor"/><path d="M10 31C10 40 38 40 38 31M10 39C10 48 38 48 38 39"/><circle cx="43" cy="36" r="13" fill="currentColor"/><circle cx="43" cy="36" r="8" stroke="white"/>'],
-    [/calculator|formula|ba-ii|math/, '<rect x="15" y="8" width="34" height="48" rx="6" fill="white"/><path fill="currentColor" d="M21 15H43V25H21Z"/><path d="M22 33H24M31 33H33M40 33H42M22 40H24M31 40H33M41 40V47M22 47H24M31 47H33"/>'],
-    [/job|career|work|charterholder/, '<rect x="10" y="20" width="44" height="32" rx="5" fill="white"/><path d="M24 20V13H40V20M10 29Q32 44 54 29"/><rect x="28" y="33" width="8" height="8" rx="2" fill="currentColor"/>'],
-    [/ready|item-sets|errata|check|bring|exam-day|mock|practice|requirement|register/, '<rect x="14" y="12" width="36" height="44" rx="5" fill="white"/><rect x="24" y="8" width="16" height="9" rx="3" fill="currentColor"/><path d="M21 28L24 31L29 25M34 29H43M21 41L24 44L29 38M34 42H43"/>'],
-    [/result|rates|invest|portfolio|performance|weight|analysis/, '<circle cx="31" cy="34" r="21" fill="white"/><path d="M31 13V34L48 46M36 8V29H57A21 21 0 0 0 36 8Z" fill="currentColor"/>'],
-    [/fail|retake|difficult|hard|strategy|tackle|pass/, '<circle cx="46" cy="17" r="7" fill="currentColor"/><path d="M6 50L23 22L40 50Z" fill="white"/><path d="M22 50L39 26L57 50Z" fill="currentColor"/><path d="M33 35L39 26L45 35L39 33Z" fill="white"/>'],
-    [/compare|differences|ethics|versus|-vs-|acca|frm|mba/, '<path d="M32 12V51M21 51H43M12 22L52 16M16 22L8 38H24ZM48 17L40 33H56Z"/><path d="M8 38A8 8 0 0 0 24 38ZM40 33A8 8 0 0 0 56 33Z" fill="currentColor"/>'],
-    [/./, '<path d="M9 16Q21 12 32 19Q43 12 55 16V49Q43 45 32 52Q21 45 9 49Z" fill="white"/><path d="M32 19V52M16 25L25 27M16 32L25 34M16 39L25 41M40 16V33L44 29L48 32V15Z" fill="currentColor"/>']
-  ];
+  // Pexels photo IDs. Crops are served locally. See photos/SOURCES.md.
+  const coverPhotos = {
+    'blog-ba-ii-plus-calculator-guide':11874074,
+    'blog-cfa-any-background':3183150,
+    'blog-cfa-calculator-settings':12174065,
+    'blog-cfa-for-engineers':19895868,
+    'blog-cfa-jobs-salaries':40676714,
+    'blog-cfa-level-1-formula-sheet':6238297,
+    'blog-cfa-level-1-job':3184465,
+    'blog-cfa-level-2-formula-sheet':8296992,
+    'blog-cfa-level-3-errata':7967596,
+    'blog-cfa-level-3-formula-sheet':9052479,
+    'blog-cfa-level-differences':36967062,
+    'blog-cfa-requirements':4144224,
+    'blog-cfa-results-dates':9036980,
+    'blog-cfa-results':590022,
+    'blog-cfa-roi':6802042,
+    'blog-cfa-salary-by-level':4386431,
+    'blog-cfa-salary':36392985,
+    'blog-cfa-self-study':4050315,
+    'blog-cfa-study-order':4144923,
+    'blog-cfa-time-to-pass':7439132,
+    'blog-cfa-total-cost':4386339,
+    'blog-cfa-vs-cpa-cfp-acca':6863330,
+    'blog-cfa-vs-frm':7567443,
+    'blog-cfa-vs-mba':267885,
+    'blog-choosing-prep-materials':590493,
+    'blog-cipm-and-cfa-institute-programs':3184292,
+    'blog-ethics':5669619,
+    'blog-exam-day':356065,
+    'blog-failed-cfa-level-1':4778611,
+    'blog-first-principles-method':4145153,
+    'blog-hardest-cfa-topics':6256065,
+    'blog-history-of-cfa':34086617,
+    'blog-how-long-cfa':707582,
+    'blog-how-long-is-cfa-exam':5386754,
+    'blog-is-cfa-worth-it':4386366,
+    'blog-level-1-strategy':4144097,
+    'blog-level-2-item-sets':8052171,
+    'blog-level-3-constructed-response':6684265,
+    'blog-level-3-last-month':6172482,
+    'blog-level-3-pathways':31747091,
+    'blog-mock-exams':7596910,
+    'blog-ready-for-cfa-level-1':4144221,
+    'blog-study-plan':12911169,
+    'blog-why-cfa-is-hard':4144927,
+    'blog-why-cfa-is-prestigious':36920205,
+    'cfa-level-1':301920,
+    'cfa-level-2':5716001,
+    'cfa-level-3':4778660,
+    'cfa-program':30675872,
+    'cfa-dates-fees':9036980,
+    'course-financial-statement-analysis':590016,
+    'course-economics':6802042,
+    'prerequisites':590493,
+    'cfa-level-1-practice-questions':7596910,
+    'cfa-result-analyser':669615,
+  };
   function illustrate(a){
-    const slug=a.getAttribute('href');
-    const index=motifs.findIndex(([pattern])=>pattern.test(slug));
-    const hash=Array.from(slug).reduce((n,c)=>(n*31+c.charCodeAt(0))>>>0,0);
-    const [paper,accent,ink]=[['#e3f2eb','#74ba98','#154c41'],['#ffefd8','#f3b657','#644425'],['#e6effc','#89b2e2','#254664'],['#fbe7df','#ed9476','#733f37'],['#efeafa','#ae99dd','#453663']][hash%5];
-    const art=el('span');
-    art.className='gx-art';
-    art.setAttribute('aria-hidden','true');
-    art.innerHTML='<svg viewBox="0 0 64 64" fill="none" stroke="'+ink+'" color="'+accent+'" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"><rect width="64" height="64" rx="12" fill="'+paper+'" stroke="none"/><g transform="rotate('+(hash%2?5:-5)+' 32 32)">'+motifs[index][1]+'</g></svg>';
-    a.prepend(art);
+    const slug=a.getAttribute('href').split(/[.#?]/)[0];
+    const id=coverPhotos[slug] || (
+      /practice|quiz|exam/.test(slug) ? 7596910 :
+      /bond|fixed-income|derivative|portfolio|equity/.test(slug) ? 6802042 :
+      /financial|accounting|corporate/.test(slug) ? 590016 :
+      /ethics/.test(slug) ? 5669619 :
+      /economic|research|risk|quant/.test(slug) ? 6801648 :
+      /calculator|tool/.test(slug) ? 11874074 :
+      /career|country|salary/.test(slug) ? 36392985 : 590493);
+    const photo=el('img');
+    photo.className='gx-photo';
+    photo.alt='';
+    photo.width=500;
+    photo.height=300;
+    photo.loading='lazy';
+    photo.decoding='async';
+    photo.src='photos/'+id+'.webp';
+    a.prepend(photo);
     a.classList.add('gx-story');
   }
   all('.fp-directory .fp-list a,.grid a.card[href^="blog-"]:not(.feat),.fp-paths a[href]').forEach(illustrate);
