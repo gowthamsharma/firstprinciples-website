@@ -25,6 +25,10 @@ jobs:
           curl -fsSL -o cmu-serif-500-italic.woff2 $base/fonts/cmu-serif-500-italic.woff2
           curl -fsSL -o OFL.txt $base/OFL.txt
           mkdir -p _site && rsync -a --exclude '.git*' --exclude '_site' --exclude '*.py' --exclude 'content' --exclude 'README.md' --exclude 'node_modules' --exclude 'package*.json' --exclude 'render_math.js' --exclude 'tools' ./ _site/ && touch _site/.nojekyll
+      - name: Build learning pages and local resource index
+        run: |
+          python3 tools/learning.py _site
+          node --check _site/learning.js
       - name: Refresh cached shared assets for all published HTML
         run: |
           python3 - <<'PY'
