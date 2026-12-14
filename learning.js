@@ -235,6 +235,33 @@
       +(entry.url==='cfa-level-'+(level||q.level)+'-all.html'?40:0)
       +(entry.url==='index.html#method'&&words.includes('duration')?60:0);
   }
+  // Small editorial illustrations. Keep the same artwork wherever a guide appears.
+  const motifs=[
+    [/calendar|study-plan|dates|deadline|window/, '<rect x="11" y="15" width="42" height="38" rx="6" fill="white"/><path d="M12 25H52M21 11V19M43 11V19M19 33H23M30 33H34M41 33H45M19 42H23"/><circle cx="40" cy="43" r="7" fill="currentColor"/>'],
+    [/how-long|time|hours|length|month|history/, '<circle cx="32" cy="34" r="21" fill="white"/><path d="M27 8H37M32 13V8M32 20V34L42 40"/><circle cx="32" cy="34" r="3" fill="currentColor"/>'],
+    [/cost|fee|salary|salaries|pay|worth|roi|money|scholar/, '<path fill="white" d="M10 24V46C10 55 38 55 38 46V24Z"/><ellipse cx="24" cy="24" rx="14" ry="6" fill="currentColor"/><path d="M10 31C10 40 38 40 38 31M10 39C10 48 38 48 38 39"/><circle cx="43" cy="36" r="13" fill="currentColor"/><circle cx="43" cy="36" r="8" stroke="white"/>'],
+    [/calculator|formula|ba-ii|math/, '<rect x="15" y="8" width="34" height="48" rx="6" fill="white"/><path fill="currentColor" d="M21 15H43V25H21Z"/><path d="M22 33H24M31 33H33M40 33H42M22 40H24M31 40H33M41 40V47M22 47H24M31 47H33"/>'],
+    [/job|career|work|charterholder/, '<rect x="10" y="20" width="44" height="32" rx="5" fill="white"/><path d="M24 20V13H40V20M10 29Q32 44 54 29"/><rect x="28" y="33" width="8" height="8" rx="2" fill="currentColor"/>'],
+    [/ready|item-sets|errata|check|bring|exam-day|mock|practice|requirement|register/, '<rect x="14" y="12" width="36" height="44" rx="5" fill="white"/><rect x="24" y="8" width="16" height="9" rx="3" fill="currentColor"/><path d="M21 28L24 31L29 25M34 29H43M21 41L24 44L29 38M34 42H43"/>'],
+    [/result|rates|invest|portfolio|performance|weight|analysis/, '<circle cx="31" cy="34" r="21" fill="white"/><path d="M31 13V34L48 46M36 8V29H57A21 21 0 0 0 36 8Z" fill="currentColor"/>'],
+    [/fail|retake|difficult|hard|strategy|tackle|pass/, '<circle cx="46" cy="17" r="7" fill="currentColor"/><path d="M6 50L23 22L40 50Z" fill="white"/><path d="M22 50L39 26L57 50Z" fill="currentColor"/><path d="M33 35L39 26L45 35L39 33Z" fill="white"/>'],
+    [/compare|differences|ethics|versus|-vs-|acca|frm|mba/, '<path d="M32 12V51M21 51H43M12 22L52 16M16 22L8 38H24ZM48 17L40 33H56Z"/><path d="M8 38A8 8 0 0 0 24 38ZM40 33A8 8 0 0 0 56 33Z" fill="currentColor"/>'],
+    [/./, '<path d="M9 16Q21 12 32 19Q43 12 55 16V49Q43 45 32 52Q21 45 9 49Z" fill="white"/><path d="M32 19V52M16 25L25 27M16 32L25 34M16 39L25 41M40 16V33L44 29L48 32V15Z" fill="currentColor"/>']
+  ];
+  function illustrate(a){
+    const slug=a.getAttribute('href');
+    const index=motifs.findIndex(([pattern])=>pattern.test(slug));
+    const hash=Array.from(slug).reduce((n,c)=>(n*31+c.charCodeAt(0))>>>0,0);
+    const [paper,accent,ink]=[['#e3f2eb','#74ba98','#154c41'],['#ffefd8','#f3b657','#644425'],['#e6effc','#89b2e2','#254664'],['#fbe7df','#ed9476','#733f37'],['#efeafa','#ae99dd','#453663']][hash%5];
+    const art=el('span');
+    art.className='gx-art';
+    art.setAttribute('aria-hidden','true');
+    art.innerHTML='<svg viewBox="0 0 64 64" fill="none" stroke="'+ink+'" color="'+accent+'" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"><rect width="64" height="64" rx="12" fill="'+paper+'" stroke="none"/><g transform="rotate('+(hash%2?5:-5)+' 32 32)">'+motifs[index][1]+'</g></svg>';
+    a.prepend(art);
+    a.classList.add('gx-story');
+  }
+  all('.fp-directory .fp-list a,.grid a.card[href^="blog-"]:not(.feat),.fp-paths a[href]').forEach(illustrate);
+  all('.fp-paths small,.lp-topics a span').forEach(n=>{if(n.textContent.endsWith(' →'))n.textContent=n.textContent.slice(0,-2);});
   function library(box) {
     const data=JSON.parse(one('#lp-data').textContent), filters=all('input,select',box);
     const [input,level,subject,kind]=filters;
@@ -257,7 +284,7 @@
         const a=el('a');a.href=e.url;
         a.appendChild(el('strong',e.name));
         const tag=e.level.length===1?['Foundations','Level I','Level II','Level III'][e.level[0]]+' · ':'';
-        a.appendChild(el('small',tag+e.kind));list.appendChild(a);
+        a.appendChild(el('small',tag+e.kind));illustrate(a);list.appendChild(a);
       });
       more.hidden=limit>=matches.length;
     }
