@@ -842,11 +842,18 @@
   var toggle=document.createElement("button");
   toggle.type="button";
   toggle.className="fp-play";
-  toggle.textContent="Pause animation";
-  sec.querySelector(".fps-head").appendChild(toggle);
+  function showControl(){
+    var label=paused?"Play animation":"Pause animation";
+    toggle.setAttribute("aria-label",label);
+    toggle.title=label;
+    toggle.innerHTML='<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="'+
+      (paused?'M7 4L20 12 7 20Z':'M6 4h4v16H6zM14 4h4v16h-4z')+'"/></svg>';
+  }
+  showControl();
+  stage.appendChild(toggle);
   toggle.onclick=function(){
     paused=!paused;
-    toggle.textContent=paused?"Play animation":"Pause animation";
+    showControl();
     if(paused)stop();else start();
   };
   function loop(now){
