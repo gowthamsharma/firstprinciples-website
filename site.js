@@ -783,7 +783,7 @@
   frame();
 })();
 
-/* ---- first-principles scene (Nov 2026): scroll progress u drives keyframes data-k="u,x,y,s,o,sy;..." ---- */
+/* ---- first-principles scene (Nov 2026): timeline progress u drives keyframes data-k="u,x,y,s,o,sy;..." ---- */
 (function () {
   var sec = document.querySelector(".fps"); if (!sec) return;
   var still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -830,33 +830,34 @@
   }
   if (still) { sec.classList.add("static"); draw(1); return; }
   sec.classList.add("auto");
-  var stage=sec.querySelector(".fps-stage"), capsBox=sec.querySelector(".fps-caps");
+  var stage=sec.querySelector(".fps-stage");
   var elapsed=0, previous=0, raf2=0, visible=false;
-  // 12 seconds of teaching motion, 2 seconds of hold and 1 second of gentle reset.
-  var times=[0,1800,5000,9700,12000], points=[0,.05,.31,.71,1];
-  var end=12000, hold=2000, fade=500, total=15000;
-  function frameAt(t){
-    if(t>=end)return 1;
-    for(var i=1;i<times.length;i++)if(t<=times[i])return points[i-1]+(points[i]-points[i-1])*(t-times[i-1])/(times[i]-times[i-1]);
-    return 1;
-  }
+  // Start on the fully formed equation. Cut back to it without a blank frame.
+  var total=12200, paused=false;
   function paint(){
-    var t=elapsed, alpha=1;
-    if(t>=end+hold+fade){alpha=sm((t-end-hold-fade)/fade);t=0;}
-    else if(t>=end+hold)alpha=1-sm((t-end-hold)/fade);
-    stage.style.opacity=String(alpha);
-    capsBox.style.opacity=String(alpha);
-    draw(frameAt(t));
+    var t=elapsed;
+    draw(t<3200 ? .068+.242*t/3200 : t<7900 ? .31+.4*(t-3200)/4700 :
+      t<10200 ? .71+.29*(t-7900)/2300 : 1);
   }
+  var toggle=document.createElement("button");
+  toggle.type="button";
+  toggle.className="fp-play";
+  toggle.textContent="Pause animation";
+  sec.querySelector(".fps-head").appendChild(toggle);
+  toggle.onclick=function(){
+    paused=!paused;
+    toggle.textContent=paused?"Play animation":"Pause animation";
+    if(paused)stop();else start();
+  };
   function loop(now){
     raf2=0;if(!visible||document.hidden){previous=0;return;}
     var dt=previous?Math.min(50,now-previous):0;previous=now;elapsed=(elapsed+dt)%total;paint();raf2=requestAnimationFrame(loop);
   }
-  function start(){if(!raf2&&visible&&!document.hidden){previous=0;raf2=requestAnimationFrame(loop);}}
+  function start(){if(!paused&&!raf2&&visible&&!document.hidden){previous=0;raf2=requestAnimationFrame(loop);}}
   function stop(){if(raf2)cancelAnimationFrame(raf2);raf2=0;previous=0;}
   function restart(){elapsed=0;last=-1;paint();}
   if("IntersectionObserver" in window){
-    new IntersectionObserver(function(es){var next=es[0].isIntersecting;if(next&&!visible){visible=true;restart();start();}else if(!next){visible=false;stop();}},{threshold:.15}).observe(stage);
+    new IntersectionObserver(function(es){var next=es[0].isIntersecting;if(next&&!visible){visible=true;start();}else if(!next){visible=false;stop();}},{threshold:.15}).observe(stage);
   }else{visible=true;start();}
   document.addEventListener("visibilitychange",function(){if(document.hidden)stop();else start();});
   restart();

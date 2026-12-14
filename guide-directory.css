@@ -1,0 +1,23 @@
+.fp-paths{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:1.5rem 0}
+.fp-paths a{display:flex;flex-direction:column;align-items:flex-start;padding:clamp(1rem,2vw,1.65rem);border:1px solid var(--line);border-radius:1rem;background:var(--panel);text-decoration:none;color:var(--head);gap:.65rem}
+.fp-paths small,.fp-all,.fp-paths a:hover strong,.fp-list a:hover strong{color:var(--link);text-decoration:underline;text-underline-offset:.2em}
+.fp-paths small{margin-top:auto;padding-top:.7rem;font-weight:600}
+.fp-paths strong{font:650 clamp(1.12rem,1.65vw,1.4rem)/1.2 var(--sans);letter-spacing:-.03em}
+.fp-paths span{font:400 .95rem/1.55 var(--sans);color:var(--text)}
+.fp-directory{max-width:62rem;margin:2.5rem auto 0}
+.fp-directory h2{font:650 1.55rem/1.25 var(--sans);letter-spacing:-.035em;margin:2rem 0 1rem}
+.fp-directory details{border-top:1px solid var(--line)}
+.fp-directory summary,.fp-list a,.fp-find{display:flex;align-items:center;gap:1rem;justify-content:space-between}
+.fp-directory summary{padding:1.35rem 0;cursor:pointer;font:600 1.15rem/1.35 var(--sans);color:var(--head)}
+.fp-directory summary::-webkit-details-marker{display:none}
+.fp-directory summary:after{content:"+";font:400 1.55rem var(--sans);color:var(--link)}
+.fp-directory details[open] summary:after{content:"−"}
+.fp-directory small{font:400 .86rem/1.4 var(--sans);color:var(--muted);white-space:nowrap;margin-left:auto}
+.fp-list a{background:var(--panel);padding:1rem;border-bottom:1px solid var(--line);color:var(--head);text-decoration:none;font:400 1rem/1.45 var(--sans)}
+.fp-list strong{font-weight:550}
+.fp-find{margin:1rem 0;flex-wrap:wrap}
+.fp-find input,.fp-find button,.fp-play{background:var(--panel);color:var(--head);border-radius:.7rem;border:1px solid var(--line);font:inherit;padding:.75rem 1rem;cursor:pointer}
+.fp-find input{flex:1;min-width:0;cursor:text}
+.fp-directory [hidden]{display:none!important}
+.fp-play{font-size:.875rem;margin-top:.7rem}
+@media(max-width:720px){.fp-paths{grid-template-columns:1fr}.fp-paths a{gap:.4rem}.fp-paths small{padding-top:.2rem}.fp-list a{align-items:flex-start;flex-direction:column;gap:.3rem}.fp-list small{margin:0}.fp-directory summary{font-size:1rem;gap:.6rem}}
