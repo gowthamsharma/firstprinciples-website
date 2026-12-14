@@ -274,3 +274,84 @@ def learn_20261207_c():
             s.text(f"{v:.2f}%", X(v) + 6, yy + 14, 12, INK, t=0.5 + 0.12 * i)
         s.text(side, 668, y + 22, 12, DIM, "end", t=0.6 + 0.12 * i)
     return s.svg()
+
+
+def learn_20261214_a():
+    s = S(680, 420, "Annualised Sharpe ratio of equal-weighted long-short news portfolios, 2004 to March 2026, gross with daily "
+                    "rebalancing and net of trading costs with half the portfolio rebalanced each day: regularised interpretable "
+                    "embeddings 5.98 and 1.66; LLaMA3 4.47 and 0.81; ChatGPT 3.82 and 0.54; RoBERTa 3.55 and minus 0.04; "
+                    "BERT 3.02 and minus 0.55; Word2vec 2.58 and minus 1.03; LMMD dictionary 2.09 and minus 1.96")
+    rows = [("Interpretable embeddings", 5.98, 1.66), ("LLaMA3 embeddings", 4.47, 0.81), ("ChatGPT embeddings", 3.82, 0.54),
+            ("RoBERTa embeddings", 3.55, -0.04), ("BERT embeddings", 3.02, -0.55), ("Word2vec (word-based)", 2.58, -1.03),
+            ("LMMD dictionary (word-based)", 2.09, -1.96)]
+    x0, x1 = 250, 640
+    X = lambda v: x0 + (x1 - x0) * (v + 2.5) / 9
+    s.text("Annualised Sharpe ratio, long-short, equal-weighted", x0, 24, 13, DIM, italic=True, cls="")
+    s.rect(x0, 34, 14, 10, BLUE, 0.85, cls="f"); s.text("gross, rebalanced daily", x0 + 20, 44, 12, SOFT, cls="")
+    s.rect(x0 + 170, 34, 14, 10, RED, 0.85, cls="f"); s.text("net of costs, half rebalanced daily", x0 + 190, 44, 12, SOFT, cls="")
+    s.line([(X(0), 58), (X(0), 384)], SOFT, 1.2, cls="f", opacity=0.7)
+    for v in (-2, 0, 2, 4, 6):
+        s.text(f"{v:g}".replace("-", "−"), X(v), 402, 11, DIM, "middle", cls="")
+    for i, (lab, a, b) in enumerate(rows):
+        y = 64 + i * 46
+        s.text(lab, x0 - 10, y + 19, 13, SOFT, "end", t=0.1 * i)
+        for k, (v, col) in enumerate(((a, BLUE), (b, RED))):
+            lo, hi = sorted((X(0), X(v)))
+            yy = y + k * 18
+            s.rect(lo, yy, max(hi - lo, 1.5), 15, col, 0.85, t=0.2 + 0.12 * i + 0.06 * k, cls="gx")
+            lx = X(v) + 6 if v >= 0 else X(0) + 6
+            s.text(f"{v:.2f}" if v >= 0 else f"−{abs(v):.2f}", lx, yy + 12, 12, INK, t=0.5 + 0.12 * i)
+    return s.svg()
+
+
+def learn_20261214_b():
+    s = S(680, 360, "Directional accuracy of one-day-ahead S&P 500 forecasts, every trading day from January 2000 to July 2024: "
+                    "a model asked to recall the closing price, Gemma 3 with 1 billion parameters 49.1%, 4 billion 53.9%, "
+                    "12 billion 54.5%, 27 billion 57.8%, Gemma 4 with 31 billion 58.1%; time-series benchmarks, historical "
+                    "mean 53.5% and AR(2) 51.2%")
+    rows = [("Gemma 3, 1 billion", 49.093, BLUE, "error 64.6%"), ("Gemma 3, 4 billion", 53.907, BLUE, "error 16.9%"),
+            ("Gemma 3, 12 billion", 54.457, BLUE, "error 4.0%"), ("Gemma 3, 27 billion", 57.847, BLUE, "error 4.2%"),
+            ("Gemma 4, 31 billion", 58.139, BLUE, "error 2.6%"), ("Historical mean", 53.519, DIM, "error 0.8%"),
+            ("AR(2) model", 51.189, DIM, "error 0.8%")]
+    x0, x1 = 230, 540
+    X = lambda v: x0 + (x1 - x0) * (v - 46) / 14
+    s.text("Share of days with the right direction (%)", x0, 24, 13, DIM, italic=True, cls="")
+    s.text("mean absolute error", 668, 24, 12, DIM, "end", True, cls="")
+    y_top, y_bot = 44, 44 + 7 * 40
+    for v in (46, 50, 54, 58):
+        s.line([(X(v), y_top), (X(v), y_bot)], DIM if v != 50 else SOFT, 1, dash="3 4", cls="f", opacity=0.6)
+        s.text(f"{v}", X(v), y_bot + 18, 11, DIM, "middle", cls="")
+    s.text("coin toss", X(50) + 4, y_bot + 34, 11, DIM, italic=True, cls="")
+    for i, (lab, v, col, side) in enumerate(rows):
+        y = 50 + i * 40 + (10 if i >= 5 else 0)
+        s.text(lab, x0 - 10, y + 15, 13, SOFT, "end", t=0.1 * i)
+        s.line([(X(46), y + 10), (X(v), y + 10)], col, 1.6, t=0.2 + 0.1 * i, cls="d", opacity=0.6)
+        s.dot(X(v), y + 10, 6, col, t=0.3 + 0.1 * i)
+        s.text(f"{v:.1f}", X(v) + 10, y + 15, 12, INK, t=0.5 + 0.1 * i)
+        s.text(side, 668, y + 15, 12, DIM, "end", t=0.6 + 0.1 * i)
+    return s.svg()
+
+
+def learn_20261214_c():
+    s = S(680, 360, "Share of realised Nasdaq-100 closes inside each model's stated 80% interval, September 2025 to November 2026, "
+                    "one day and 21 trading days ahead: GPT-5 mini 74% and 58%; Gemini 2.5 Flash 67% and 60%; GLM-4.5-Air 66% and 58%; "
+                    "Qwen3-235B 64% and 51%; DeepSeek-V3.1 55% and 58%. A calibrated interval would cover 80%")
+    rows = [("GPT-5 mini", 74, 58), ("Gemini 2.5 Flash", 67, 60), ("GLM-4.5-Air", 66, 58),
+            ("Qwen3-235B Instruct", 64, 51), ("DeepSeek-V3.1", 55, 58)]
+    x0, x1 = 220, 600
+    X = lambda v: x0 + (x1 - x0) * v / 100
+    s.text("Share of closes inside the 80% interval (%)", x0, 24, 13, DIM, italic=True, cls="")
+    s.rect(x0, 34, 14, 10, BLUE, 0.85, cls="f"); s.text("1 day ahead", x0 + 20, 44, 12, SOFT, cls="")
+    s.rect(x0 + 120, 34, 14, 10, TEAL, 0.85, cls="f"); s.text("21 trading days ahead", x0 + 140, 44, 12, SOFT, cls="")
+    s.line([(X(80), 56), (X(80), 318)], SOFT, 1.2, dash="4 4", cls="f", opacity=0.8)
+    s.text("80% target", X(80), 334, 11, SOFT, "middle", italic=True, cls="")
+    for v in (0, 20, 40, 60, 100):
+        s.text(f"{v}", X(v), 334, 11, DIM, "middle", cls="")
+    for i, (lab, a, b) in enumerate(rows):
+        y = 64 + i * 52
+        s.text(lab, x0 - 10, y + 20, 13, SOFT, "end", t=0.1 * i)
+        s.rect(x0, y, X(a) - x0, 17, BLUE, 0.85, t=0.2 + 0.12 * i, cls="gx")
+        s.text(f"{a}%", X(a) - 6, y + 13, 12, "#1E2B3A", "end", t=0.5 + 0.12 * i)
+        s.rect(x0, y + 20, X(b) - x0, 17, TEAL, 0.85, t=0.3 + 0.12 * i, cls="gx")
+        s.text(f"{b}%", X(b) - 6, y + 33, 12, "#1E2B3A", "end", t=0.6 + 0.12 * i)
+    return s.svg()
