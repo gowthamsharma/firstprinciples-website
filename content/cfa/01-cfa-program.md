@@ -4,9 +4,9 @@ slug: cfa-program
 order: 1
 summary: What the CFA Program is, how the three levels fit together, what it costs, how long it takes and what you need for the charter, using CFA Institute's published facts.
 tags: what is the CFA charter, CFA program explained, CFA levels, CFA requirements, CFA work experience, is CFA worth it, what is CFA course, CFA course details, about CFA course, what is the CFA exam, CFA course duration, CFA course fees
-seo_title: What is the CFA course? Levels, duration, fees and eligibility
-meta: What the CFA course is: three exams, what each level tests, how long it takes, what it costs in 2027 and who can register for the charter.
-updated: 2026-12-07
+seo_title: What is the CFA course? Syllabus, levels, duration, fees and eligibility
+meta: What the CFA course is: three exams, the syllabus and what each level tests, how long it takes, what it costs in 2027 and who can register.
+updated: 2026-12-14
 ---
 The CFA® Program is a three-exam, self-study qualification run by CFA Institute. Each level builds on the one before: Level I teaches the tools, Level II applies them to valuation, and Level III uses everything to manage a portfolio for a real client. Passing all three is necessary for the charter, but it is not sufficient on its own (see the last section).
 
@@ -87,6 +87,10 @@ The CFA Program is a self-study course of three exams run by CFA Institute, cove
 ### How much are the CFA course fees?
 
 Each exam costs USD 1,140 with early registration or USD 1,490 at the standard rate (Level III: USD 1,240 or USD 1,590), so USD 3,520 to 4,570 for all three. See [CFA exam dates and fees for 2027](cfa-dates-fees.html).
+
+### What is the CFA exam syllabus?
+
+The syllabus is the same ten topic areas at Level I and Level II: ethics, quantitative methods, economics, financial statement analysis, corporate issuers, equity, fixed income, derivatives, alternative investments and portfolio management. What changes is depth. Level I tests the tools, Level II uses them in valuation cases, and Level III narrows to a core of asset allocation, portfolio construction, performance measurement, derivatives and risk management and ethics, plus one pathway you choose when you register (Portfolio Management, Private Markets or Private Wealth), worth 30–35% of the exam. The topic weights for 2027 are on the [Level I](cfa-level-1.html), [Level II](cfa-level-2.html) and [Level III](cfa-level-3.html) pages, and the full list of learning outcomes comes with the curriculum when you register.
 
 ## Sources
 

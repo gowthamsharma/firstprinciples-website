@@ -4,7 +4,7 @@ slug: cfa-level-1
 order: 2
 summary: Level I tests breadth across ten topics in 180 multiple-choice questions. Here is the format, the topic weights, and what changes for exams from February 2027.
 tags: CFA Level 1 exam format, CFA Level 1 topics, CFA Level 1 topic weights 2027, CFA Level 1 syllabus, CFA Level 1 changes 2027, CFA level 1 2027, CFA level 1 exam dates 2027, CFA level 1 fees, CFA level 1 pdf, what is CFA level 1
-updated: 2026-12-04
+updated: 2026-12-14
 seo_title: CFA Level 1 2027: exam dates, fees, format, topics and weights
 meta: CFA Level I in 2027: exam dates (Feb, May, Aug, Nov), fees, the 180-question format, topic weights from 2027 and how to study for it.
 ---
@@ -22,6 +22,8 @@ Level I is about breadth. It introduces the whole toolkit of investment analysis
 CFA Institute publishes each topic's weight as a range. For exams from February 2027 the ranges change: ethics shrinks, quantitative methods nearly doubles, and four topics are renamed.
 
 [[fig:weights_l1|Level I topic weight ranges. Grey is the 2026 outline; blue is the 2027 outline.]]
+
+The same ten topic areas run through Level II, and Level III narrows them to a portfolio management core plus a pathway; the [CFA exam syllabus across the three levels](cfa-program.html) is summarised on the CFA Program page.
 
 | Topic area | 2026 range | 2027 range |
 |---|---|---|

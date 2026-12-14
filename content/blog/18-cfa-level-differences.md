@@ -7,7 +7,7 @@ figure: level_formats
 caption: The format changes at every level, and so does the skill being tested.
 tags: 3 levels of CFA, CFA subjects, CFA level 1 vs level 2, CFA level 2 vs level 3, difference between CFA levels, CFA level 1 vs 2 vs 3, CFA level 3 vs level 2, CFA levels explained
 group: How the exams work
-updated: 2026-12-01
+updated: 2026-12-14
 seo_title: CFA Level 1 vs 2 vs 3: the 3 levels of CFA, subjects and difficulty
 meta: The 3 levels of CFA compared: Level 1 vs 2 vs 3 question format, subjects, difficulty, pass rates and study hours, from tools to valuation to portfolios.
 ---
@@ -43,6 +43,8 @@ The three CFA exams share a name and a curriculum style, but they test very diff
 ## What carries over
 
 Ideas build on each other. Financial statement analysis and economics run through all three levels; time value of money and statistics never go away; ethics appears at every level. Understanding these foundations properly at Level I saves time at Levels II and III.
+
+If you are looking for the syllabus itself, I have listed the ten topic areas and the Level III pathways in [what the CFA exam syllabus covers](cfa-program.html).
 
 ## The three exams at a glance
 
