@@ -279,29 +279,130 @@
     if(location.hash==='#search') input.focus({preventScroll:true});
   }
   if(one('.lp-explorer'))library(one('.lp-explorer'));
-  const finder=one('.fp-find');
+  // Preserve the server-rendered collections as a no-script fallback.
+  const directory=one('.fp-directory');
+  if(!directory)return;
+  const root=one('#lp-default')||directory;
+  const groups=Array.from(root.children).filter(n=>n.matches('details:not(.lp-case)'));
+  if(!groups.length)return;
+  const finder=one('.fp-find',root);
+  const icons={
+    'Level I guides':'M4 19V13H8V19ZM10 19V9H14V19ZM16 19V5H20V19Z',
+    'Level II guides':'M3 17L9 11L13 15L21 6M15 6H21V12',
+    'Level III guides':'M12 3L22 8L12 13L2 8ZM3 12L12 17L21 12M3 16L12 21L21 16',
+    'Study methods and practice':'M12 6Q7 3 2 5V18Q7 16 12 19Q17 16 22 18V5Q17 3 12 6V19',
+    'Calculator and formulas':'M5 3H19V21H5ZM8 7H16M8 11H9M12 11H13M16 11V17M8 14H9M12 14H13M8 17H9M12 17H13',
+    'Exam logistics and fees':'M4 5H20V21H4ZM8 3V7M16 3V7M4 10H20M8 15L11 18L16 13',
+    'Results and pass rates':'M12 3A9 9 0 1 0 21 12H12ZM16 3V8H21Q20 4 16 3Z',
+    'CFA Program essentials':'M2 9L12 4L22 9L12 14ZM6 11V17Q12 21 18 17V11M22 9V16',
+    'Compare qualifications':'M3 7H21L17 3M21 17H3L7 21M21 7L17 11M3 17L7 13',
+    'Careers and pay':'M3 7H21V20H3ZM8 7V4H16V7M3 11Q12 16 21 11M12 12V15'
+  };
+  const labels={'Study methods and practice':'Study methods','Calculator and formulas':'Calculator & formulas',
+    'Exam logistics and fees':'Exam dates & fees','Results and pass rates':'Results & pass rates',
+    'CFA Program essentials':'CFA essentials','Compare qualifications':'Qualifications','Careers and pay':'Careers & pay'};
+  const board=el('div'),menu=el('div'),panels=el('div');
+  board.className='gx-board';
+  menu.className='gx-menu';
+  menu.setAttribute('role','tablist');
+  menu.setAttribute('aria-label','Guide topics');
+  panels.className='gx-panels';
+  groups[0].before(board);
+  board.append(menu,panels);
+  const tabs=[],lists=[];
+  const announce=el('p');
+  announce.className='gx-label';
+  announce.setAttribute('role','status');
+  menu.after(announce);
+  groups.forEach((g,i)=>{
+    const topic=one('summary span',g).textContent, list=one('.fp-list',g);
+    const tab=el('button');
+    tab.type='button';
+    tab.id='gx-tab-'+i;
+    tab.setAttribute('role','tab');
+    tab.dataset.topic=topic;
+    list.id='gx-list-'+i;
+    list.setAttribute('role','tabpanel');
+    list.setAttribute('aria-labelledby',tab.id);
+    tab.setAttribute('aria-controls',list.id);
+    tab.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="'+(icons[topic]||icons['CFA Program essentials'])+'"/></svg>';
+    tab.append(el('span',labels[topic]||topic),el('small',String(list.children.length)));
+    tabs.push(tab);lists.push(list);menu.append(tab);panels.append(list);g.remove();
+  });
+  const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+  let active=-1,delay,searching=false;
+  function cancel(){clearTimeout(delay);}
+  function select(index,keyboard=false){
+    cancel();
+    if(searching)return;
+    const prev=active;
+    active=index;
+    tabs.forEach((tab,i)=>{
+      tab.setAttribute('aria-selected',String(index===i));
+      tab.tabIndex=i===index?0:-1;
+      lists[i].hidden=i!==index;
+    });
+    if(keyboard)tabs[index].focus();
+    if(prev===index)return;
+    const list=lists[index],count=list.children.length;
+    announce.textContent=tabs[index].dataset.topic+' · '+count+(count===1?' guide':' guides');
+    if(prev>=0&&!reduced.matches&&list.animate){
+      list.animate([{opacity:.32,transform:'translateY(7px)'},{opacity:1,transform:'translateY(0)'}],
+        {duration:230,easing:'cubic-bezier(.2,.7,.25,1)'});
+    }
+  }
+  tabs.forEach((tab,i)=>{
+    tab.addEventListener('pointerenter',e=>{
+      cancel();
+      if(e.pointerType!=='mouse'||panels.contains(document.activeElement))return;
+      // Give a pointer travelling across the second row time to reach the guides.
+      delay=setTimeout(()=>select(i),170);
+    });
+    tab.addEventListener('pointerleave',cancel);
+    tab.addEventListener('click',()=>select(i));
+    tab.addEventListener('keydown',e=>{
+      const columns=getComputedStyle(menu).gridTemplateColumns.split(' ').length;
+      const keys={ArrowRight:i+1,ArrowLeft:i-1,ArrowUp:i-columns,ArrowDown:i+columns,Home:0,End:tabs.length-1};
+      if(!(e.key in keys))return;
+      e.preventDefault();
+      select((keys[e.key]+tabs.length)%tabs.length,true);
+    });
+  });
+  menu.addEventListener('focusin',cancel);
+  menu.addEventListener('keydown',e=>{
+    if(e.key==='Tab'&&!e.shiftKey&&active>=0){
+      const first=one('a',lists[active]);
+      if(first){e.preventDefault();first.focus();}
+    }
+  });
+  select(0);
+  if(one('#lp-default')){
+    const collection=one('h2',root);
+    const featured=one('.fp-paths',root);
+    const shortcuts=all('.lp-links',root);
+    const headers=all('h2',root);
+    // Links to the level hubs are distinct from the previews.
+    headers[2].textContent='Explore guides';
+    headers[1].textContent='Courses and tools';
+    root.append(headers[1],...shortcuts,collection,featured);
+  }
   if(finder){
-    const input=one('input',finder),groups=all('.fp-directory > details:not(.lp-case)');
-    let saved;
+    const input=one('input',finder);
+    const results=el('div');results.className='fp-list gx-matches';board.after(results);
     function filter(){
-      const q=query(input.value), active=!!input.value.trim();
-      let total=0;
-      if(active&&!saved)saved=groups.map(g=>g.open);
-      groups.forEach((group,i)=>{
-        const subject=one('summary span',group).textContent;
-        let count=0;
-        all('a',group).forEach(a=>{
-          const level=query(a.getAttribute('href').replace(/-/g,' ')).level || query(a.textContent).level;
-          a.hidden=!score({name:a.textContent,url:a.getAttribute('href'),level:level?[+level]:[1,2,3],subject:[subject],kind:'guide',keywords:''},q,'');
-          if(!a.hidden) count++;
-        });
-        total+=count;
-        group.hidden=!count;
-        if(saved)group.open=active?!!count:saved[i];
-        one('small',group).textContent=count+(count===1?' guide':' guides');
-      });
-      if(!active)saved=null;
-      finder.nextElementSibling.textContent=active?(total?total+' matching guides':'No matching guides in this collection.'):'';
+      const q=query(input.value);
+      searching=!!input.value.trim();
+      cancel();
+      board.hidden=searching;
+      results.hidden=!searching;
+      results.textContent='';
+      if(searching)lists.forEach((list,i)=>all('a',list).forEach(a=>{
+        const url=a.getAttribute('href');
+        const level=query(url.replace(/-/g,' ')).level || query(a.textContent).level;
+        if(score({name:a.textContent,url,level:level?[+level]:[1,2,3],subject:[tabs[i].dataset.topic],kind:'guide',keywords:''},q,''))results.append(a.cloneNode(true));
+      }));
+      const n=results.children.length;
+      finder.nextElementSibling.textContent=searching?(n?n+(n===1?' matching guide':' matching guides'):'No matching guides in this collection.'):'';
     }
     finder.hidden=false;
     input.oninput=filter;
