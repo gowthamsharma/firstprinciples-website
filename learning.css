@@ -294,3 +294,7 @@ main details.lp-case[open]{padding-bottom:1rem}
  .fp-paths a.gx-story>small{padding:7px 12px 13px}
  .fp-paths a.gx-story>span{padding:5px 12px;font-size:.87rem}
 }
+
+/* Journal headers and figures share the body column's starting edge. */
+body:has(article.post.journal) #main .wrap > header.acard{margin-inline:0}
+article.post.journal .figure.par{transform-origin:left center}
