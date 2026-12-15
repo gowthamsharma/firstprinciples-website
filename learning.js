@@ -235,74 +235,18 @@
       +(entry.url==='cfa-level-'+(level||q.level)+'-all.html'?40:0)
       +(entry.url==='index.html#method'&&words.includes('duration')?60:0);
   }
-  // Pexels photo IDs. Crops are served locally. See photos/SOURCES.md.
-  const coverPhotos = {
-    'blog-ba-ii-plus-calculator-guide':11874074,
-    'blog-cfa-any-background':34594743,
-    'blog-cfa-calculator-settings':12174065,
-    'blog-cfa-for-engineers':19895868,
-    'blog-cfa-jobs-salaries':40676714,
-    'blog-cfa-level-1-formula-sheet':3986613,
-    'blog-cfa-level-1-job':16585156,
-    'blog-cfa-level-2-formula-sheet':5212341,
-    'blog-cfa-level-3-errata':7967596,
-    'blog-cfa-level-3-formula-sheet':9052479,
-    'blog-cfa-level-differences':29865240,
-    'blog-cfa-requirements':7735697,
-    'blog-cfa-results-dates':9036980,
-    'blog-cfa-results':590022,
-    'blog-cfa-roi':4960438,
-    'blog-cfa-salary-by-level':36713442,
-    'blog-cfa-salary':36392985,
-    'blog-cfa-self-study':6550126,
-    'blog-cfa-study-order':6333732,
-    'blog-cfa-time-to-pass':7439132,
-    'blog-cfa-total-cost':6694950,
-    'blog-cfa-vs-cpa-cfp-acca':7433837,
-    'blog-cfa-vs-frm':35719588,
-    'blog-cfa-vs-mba':36900079,
-    'blog-choosing-prep-materials':590493,
-    'blog-cipm-and-cfa-institute-programs':39219944,
-    'blog-ethics':5669619,
-    'blog-exam-day':256395,
-    'blog-failed-cfa-level-1':5702407,
-    'blog-first-principles-method':11154571,
-    'blog-hardest-cfa-topics':17428653,
-    'blog-history-of-cfa':34086617,
-    'blog-how-long-cfa':30352849,
-    'blog-how-long-is-cfa-exam':5384266,
-    'blog-is-cfa-worth-it':36598869,
-    'blog-level-1-strategy':9490248,
-    'blog-level-2-item-sets':8297220,
-    'blog-level-3-constructed-response':30535635,
-    'blog-level-3-last-month':28353121,
-    'blog-level-3-pathways':31747091,
-    'blog-mock-exams':7596910,
-    'blog-ready-for-cfa-level-1':4144221,
-    'blog-study-plan':2736499,
-    'blog-why-cfa-is-hard':8199257,
-    'blog-why-cfa-is-prestigious':34887675,
-    'cfa-level-1':4593942,
-    'cfa-level-2':5716001,
-    'cfa-level-3':10455841,
-    'cfa-program':30675872,
-    'cfa-dates-fees':9036980,
-    'course-financial-statement-analysis':590016,
-    'course-economics':6802042,
-    'prerequisites':590493,
-    'cfa-level-1-practice-questions':7596910,
-    'cfa-result-analyser':669615,
+  // Photography is reserved for the three homepage foundation cards.
+  const foundations = {
+    'course-financial-statement-analysis.html':590016,
+    'course-economics.html':6802042,
+    'prerequisites.html':590493
   };
-  function illustrate(a){
-    const slug=a.getAttribute('href').split(/[.#?]/)[0];
-    const id=coverPhotos[slug] || (
-      /practice|quiz|exam/.test(slug) ? 7596910 :
-      /bond|fixed-income|derivative|portfolio|equity/.test(slug) ? 6802042 :
-      /financial|accounting|corporate/.test(slug) ? 590016 :
-      /ethics/.test(slug) ? 5669619 :
-      /economic|research|risk|quant/.test(slug) ? 6801648 :
-      /calculator|tool/.test(slug) ? 11874074 :
-      /career|country|salary/.test(slug) ? 36392985 : 590493);
+  function formatGuide(a){
+    const id=a.closest('.ap-preview .fp-paths') && foundations[a.getAttribute('href')];
+    if(!id){
+      a.classList.add('gx-guide');
+      return;
+    }
     const photo=el('img');
     photo.className='gx-photo';
     photo.alt='';
@@ -314,7 +258,7 @@
     a.prepend(photo);
     a.classList.add('gx-story');
   }
-  all('.fp-directory .fp-list a,.grid a.card[href^="blog-"]:not(.feat),.fp-paths a[href]').forEach(illustrate);
+  all('.fp-directory .fp-list a,.grid a.card[href^="blog-"]:not(.feat),.fp-paths a[href]').forEach(formatGuide);
   all('.fp-paths small,.lp-topics a span').forEach(n=>{if(n.textContent.endsWith(' →'))n.textContent=n.textContent.slice(0,-2);});
   function library(box) {
     const data=JSON.parse(one('#lp-data').textContent), filters=all('input,select',box);
@@ -338,7 +282,7 @@
         const a=el('a');a.href=e.url;
         a.appendChild(el('strong',e.name));
         const tag=e.level.length===1?['Foundations','Level I','Level II','Level III'][e.level[0]]+' · ':'';
-        a.appendChild(el('small',tag+e.kind));illustrate(a);list.appendChild(a);
+        a.appendChild(el('small',tag+e.kind));formatGuide(a);list.appendChild(a);
       });
       more.hidden=limit>=matches.length;
     }
