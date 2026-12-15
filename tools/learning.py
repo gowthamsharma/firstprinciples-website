@@ -54,7 +54,7 @@ def check(question,answers,right,reason):
     return f'<fieldset class="lp-check" data-right="{right}"><legend>{question}</legend><div>{buttons}</div><p role="status"></p><noscript>{escape(answers[right])}. {reason}</noscript><template>{reason}</template></fieldset>'
 s=pages['index']
 s=s.replace('Learn the CFA Program by understanding the ideas behind every formula.','Explore CFA concepts with visual explanations, worked examples and practice questions.')
-s=s.replace('>See the courses</a>', '>Start learning for free</a>').replace('href="#method">How the method works ↓','href="#levels">Explore CFA levels ↓')
+s=s.replace('>See the courses</a>', '>Start learning for free</a>').replace('href="#method">How the method works ↓','href="#levels">Explore CFA levels')
 path=re.search('<section class="ap-path">.*?</section>',s,re.S)[0]
 s=s.replace(path,'')
 s=s.replace('Higher coupons, reinvested','The same coupons earn more').replace('at 6%, claw the loss back.','when reinvested at 6%.')
