@@ -370,7 +370,8 @@
     if(keyboard)tabs[index].focus();
     if(prev===index)return;
     const list=lists[index],count=list.children.length;
-    announce.textContent=tabs[index].dataset.topic+' · '+count+(count===1?' guide':' guides');
+    announce.textContent=one('span',tabs[index]).textContent;
+    announce.append(el('small',count+(count===1?' guide':' guides')));
     if(prev>=0&&!reduced.matches&&list.animate){
       list.animate([{opacity:.32,transform:'translateY(7px)'},{opacity:1,transform:'translateY(0)'}],
         {duration:230,easing:'cubic-bezier(.2,.7,.25,1)'});
