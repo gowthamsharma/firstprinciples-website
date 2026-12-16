@@ -34,7 +34,7 @@ Leave the last four to six weeks for full mock exams and review; the [study plan
 
 ## How each lesson works
 
-1. **A question first.** "Why does a bond's price fall when rates rise?" rather than "Learning outcome 4b".
+1. **A question first.** "Why does a bond's price fall when rates rise?"
 2. **The picture.** An animated diagram builds the idea one step at a time.
 3. **The formula, named last.** By the time it appears, it only writes down what you have already seen.
 4. **Pause and predict.** You commit to an answer before the lesson shows it.

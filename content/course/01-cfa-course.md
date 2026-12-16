@@ -2,20 +2,20 @@
 title: The First Principles CFA course: Levels I, II and III, taught from the ground up
 slug: cfa-course
 order: 1
-summary: A CFA course built on understanding rather than memorising: short animated video lessons for every topic, the intuition before the formula, and exam-style questions solved step by step. What it covers, how it works, what is free today and when it opens.
+summary: Short animated lessons build intuition before introducing each formula. Worked examples take you through exam-style questions step by step. What it covers, how it works, what is free today and when it opens.
 figure: bond_reason
-caption: The method in one picture: why a bond's price falls when rates rise, worked out instead of memorised.
+caption: The method in one picture: why a bond's price falls when rates rise.
 tags: CFA course, CFA course online, CFA course provider, best CFA course, CFA prep course, CFA video lectures, CFA Level 1 course, CFA Level 2 course, CFA Level 3 course, CFA online classes, CFA coaching
 updated: 2026-11-22
 course: all
 ---
-Most CFA courses teach you what to remember. This one teaches you why each result has to be true, so that you can rebuild it under exam pressure, apply it to an unfamiliar vignette and explain it in a Level III written answer. That is what the exams increasingly reward, and it is what "first principles" means.
+Why does a bond’s price fall when yields rise? Start with a single payment, discount it to today and see what changes as the yield rises. Then apply the same reasoning to a bond with several payments.
 
 [[figure]]
 
 ## What the course is
 
-- **Video lessons for every topic at all three levels**, typically 8 to 15 minutes each, built with animated diagrams rather than slides of bullet points.
+- **Video lessons for every topic at all three levels**, typically 8 to 15 minutes each, with animated diagrams that show each step.
 - **The intuition first.** Every lesson starts from a question a practitioner would ask, reaches the idea with a picture or an everyday analogy, and only then names the formula.
 - **Pause and predict.** Short questions inside each lesson ask you to commit to an answer before you see it, which is what makes ideas stick.
 - **Exam questions, solved.** Each topic ends with questions in the exam's format, answered the way the exam marks them, including why each wrong option is wrong.
@@ -37,15 +37,15 @@ Most CFA courses teach you what to remember. This one teaches you why each resul
 - **[The study planner](free-resources.html#planner):** an Excel workbook that builds your week-by-week plan and keeps your streak.
 - **[Are you ready for Level I?](blog-ready-for-cfa-level-1.html):** a five-minute self-check before you pay the fee.
 
-## How it differs from a typical prep course
+## How to use the course
 
-Large prep providers are good at coverage: every reading summarised, a big question bank, mock exams. Their weakness is the one candidates complain about most: thousands of facts to memorise, with little sense of how they connect. This course does less summarising and more explaining. It is designed to sit alongside CFA Institute's own curriculum and practice questions (included with your exam registration), not to replace them.
+Watch a lesson, pause to predict the next step and try the worked example on your own. Then apply the idea to a practice question from the CFA Institute curriculum.
 
 ## Who it is for
 
 - **Career changers and non-finance graduates** (engineers, scientists, lawyers) who want the foundations explained properly. See [the CFA from any background](blog-cfa-any-background.html).
-- **Candidates who failed once** and know that more of the same memorising will not work. See [what to do after failing](blog-failed-cfa-level-1.html).
-- **Level II and III candidates** who need to apply ideas to cases rather than recall them.
+- **Candidates who failed once** and want to revisit difficult topics. See [what to do after failing](blog-failed-cfa-level-1.html).
+- **Level II and III candidates** who need to apply ideas to exam cases.
 
 ## When it opens, and what it will cost
 
