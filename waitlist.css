@@ -1,9 +1,10 @@
 .fp-signup{box-sizing:border-box;max-width:680px;margin:36px auto;padding:clamp(20px,4vw,36px);background:#eff9f3;color:#12271e;border-radius:22px;text-align:left;font:16px/1.5 system-ui,sans-serif}
 .fp-signup h2{font-size:clamp(26px,4vw,36px);line-height:1.15;margin:0;color:inherit}
 .fp-signup p{font:inherit;color:inherit;margin:12px 0}
-.fp-signup form div{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 14px}
-.fp-signup input[type=email],.fp-signup button{box-sizing:border-box;min-width:0;flex:1 1 235px;font:inherit;border:1px solid #71897d;border-radius:24px;padding:12px 18px;background:white;color:#101914}
+.fp-signup button{box-sizing:border-box;min-width:0;flex:1 1 235px;font:inherit;border:1px solid #71897d;border-radius:24px;padding:12px 18px;background:white;color:#101914}
 .fp-signup button{flex-basis:172px;cursor:pointer;background:#113c2c;color:white;font-weight:600}
 .fp-signup button:disabled{opacity:.65}
 .fp-signup a{color:inherit;text-decoration:underline}
 .fp-signup :focus-visible{outline:3px solid #146745;outline-offset:2px}
+.fp-signup .google-choice{margin-bottom:14px;max-width:100%}
+.fp-signup button[hidden]{display:none}

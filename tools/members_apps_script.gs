@@ -5,8 +5,8 @@
  * POST -> body is JSON text {credential, consent, page}. The Google ID token is checked with Google
  *         (signature, audience, expiry) before anything is stored; one row per email address.
  * The first run creates the spreadsheet "First Principles course members" in the owner's Drive
- * (its ID is kept in Script Properties). Only email people whose "Course and discount emails" says Yes,
- * and remove anyone who unsubscribes (set it to No, or delete the row).
+ * (its ID is kept in Script Properties). Course marketing requires its own Yes. Waitlist dates authorise
+ * one launch notice only. Clear the relevant date after sending or upon withdrawal.
  */
 const CLIENT_ID = '85594225552-9ldvuqcasveuigiooemodksvftaqcsap.apps.googleusercontent.com';
 const SHEET = 'Members';
@@ -38,11 +38,30 @@ function verify_(token) {
   return c;
 }
 
-function doGet() { return out_({ ok: true }); }
+function doGet() { return out_({ ok: true, waitlist: 1 }); }
+
+function recordLaunch_(sheet, row, level, now) {
+  const title = 'Waitlist: ' + level + ' (one email)';
+  const headers = sheet.getRange(1, 1, 1, sheet.getLastColumn()).getValues()[0];
+  let column = headers.indexOf(title) + 1;
+  if (!column) {
+    column = headers.length + 1;
+    if (column > sheet.getMaxColumns()) sheet.insertColumnAfter(column - 1);
+    sheet.getRange(1, column).setValue(title);
+  }
+  const cell = sheet.getRange(row, column);
+  if (!cell.getValue()) cell.setValue(now);
+  SpreadsheetApp.flush();
+  return out_({ ok: true, joined: level });
+}
 
 function doPost(e) {
   let d;
   try { d = JSON.parse(e.postData.contents); } catch (x) { return out_({ ok: false, error: 'format' }); }
+  if (!d || typeof d !== 'object') return out_({ok:false});
+  const joining = d.action === 'waitlist';
+  if (joining && (d.launchConsent !== true || !['First launch','Level I','Level II','Level III'].includes(d.level)))
+    return out_({ok:false});
   const c = verify_(String(d.credential || ''));
   if (!c) return out_({ ok: false, error: 'token' });
   const lock = LockService.getScriptLock();
@@ -53,13 +72,15 @@ function doPost(e) {
     for (let i = 1; i < rows.length; i++) {
       if (String(rows[i][0]).toLowerCase() === email) {
         const r = i + 1;
+        if (joining) return recordLaunch_(sh, r, d.level, now);
         sh.getRange(r, 5).setValue(now);
         sh.getRange(r, 6).setValue((Number(rows[i][5]) || 0) + 1);
-        if (d.consent === true && rows[i][6] !== 'Yes') { sh.getRange(r, 7).setValue('Yes'); sh.getRange(r, 8).setValue(now); }
+        if (!joining && d.consent === true && rows[i][6] !== 'Yes') { sh.getRange(r, 7).setValue('Yes'); sh.getRange(r, 8).setValue(now); }
         return out_({ ok: true });
       }
     }
-    sh.appendRow([email, clip_(c.name, 120), "'" + c.sub, now, now, 1, d.consent === true ? 'Yes' : 'No', d.consent === true ? now : '', clip_(d.page, 120)]);
+    sh.appendRow([email, clip_(c.name, 120), "'" + c.sub, now, now, 1, !joining && d.consent === true ? 'Yes' : 'No', !joining && d.consent === true ? now : '', clip_(d.page, 120)]);
+    if (joining) return recordLaunch_(sh, sh.getLastRow(), d.level, now);
     return out_({ ok: true });
   } finally { lock.releaseLock(); }
 }
