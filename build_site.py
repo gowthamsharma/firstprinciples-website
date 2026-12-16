@@ -473,6 +473,11 @@ def mathify(out):
 
 
 def page(path, title, desc, main, active="", extra_head="", image="intro-poster.jpg"):
+    if path == "index.html":
+        main = main.replace("</main>", '<div class="waitlist" style="text-align:center;padding:24px"><a class="ap-btn" href="mailto:gkinba@gmail.com?subject=First%20Principles%20course%20waitlist">Join the waitlist by email</a></div></main>')
+    if 'class="waitlist"' in main:
+        extra_head += '<link rel="stylesheet" href="waitlist.css"><script defer src="waitlist.js"></script>'
+        main = main.replace(" If you would like to hear when the course opens, send an email:", "").replace(" To hear when they open:", "")
     main = re.sub(r"<main(?![^>]*\bid=)", '<main id="main"', main, count=1)
     beacon = (f"\n<script type=\"module\" src=\"https://static.cloudflareinsights.com/beacon.min.js\" data-cf-beacon='{{\"token\": \"{CF_BEACON}\"}}'></script>") if CF_BEACON else ""
     nav = menu_html(active)
@@ -1221,7 +1226,8 @@ def result_page():
     return path
 
 
-MEMBERS_PRIVACY = """<h2 id="members">Signing in to the courses</h2>
+MEMBERS_PRIVACY = """<h2 id="waitlist">Course waitlist</h2><p>When you choose to join and confirm with Google, we use the course member record described below and save your signup date for the selected launch. We send one launch email. This does not sign you up for discounts or other marketing. You can also join by email. To leave before launch, <a href="mailto:gkinba@gmail.com?subject=Remove%20me%20from%20the%20waitlist">request removal</a>.</p>
+<h2 id="members">Signing in to the courses</h2>
 <p>Some prerequisites lessons ask you to sign in with Google. Google tells us your name, email address and Google account ID; we never see your password. We keep these in a Google Sheet, with the dates you signed in and whether you asked for course and discount emails, to give you access. We email you about courses and discounts only if you ticked that box, and every such email lets you unsubscribe. To see or delete your details, email us. Your sign-in is remembered in this browser until you sign out.</p>"""
 
 

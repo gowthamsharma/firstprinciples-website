@@ -9,7 +9,7 @@ tags: CFA Level 3 course, CFA Level 3 online course, CFA Level 3 classes, CFA Le
 updated: 2026-11-22
 course: 3
 ---
-Level III is about synthesis: given a client, a market view and constraints, what portfolio would you build, and how would you judge whether it worked? Half the exam is written, so the course trains you to answer in short, exact sentences, and it explains each strategy from the trade-off it manages rather than as a list to remember.
+Level III is about synthesis: given a client, a market view and constraints, what portfolio would you build, and how would you judge whether it worked? Half the exam is written, so the course trains you to answer in short, exact sentences, and it explains each strategy from the trade-off it manages.
 
 [[figure]]
 

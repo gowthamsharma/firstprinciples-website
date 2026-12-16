@@ -1,11 +1,11 @@
 ---
-title: Why first principles beats memorising for the CFA exams
+title: How to study for the CFA exams from first principles
 slug: blog-first-principles-method
 order: 10
-summary: Memorised formulas fade between levels and fail under a twist in the question. Ideas rebuilt from their foundations last, and they let you answer questions you have never seen.
-figure: forgetting
-caption: An illustration, not data: memorised facts must be re-learned before each level; understood ideas carry forward.
-tags: first principles learning, how to understand finance, memorising vs understanding, CFA study method, learning finance intuitively
+summary: Start with a cash flow or a transaction, draw what happens, then use the same reasoning to solve a new exam question.
+figure: bond_reason
+caption: Why a bond’s price falls when yields rise.
+tags: first principles learning, how to understand finance, reasoning through CFA questions, CFA study method, learning finance intuitively
 group: Strategy: how to tackle the exams
 ---
 The CFA Program is long: three levels over two to four years, with the same ideas returning at every level in harder forms. That changes what "studying efficiently" means.
@@ -13,9 +13,9 @@ The CFA Program is long: three levels over two to four years, with the same idea
 
 [[figure]]
 
-## The problem with memorising
+## When the question changes
 
-A memorised fact is fast to learn and fast to forget. It also breaks when the exam asks it from an unusual angle: a vignette that inverts the usual setup, or a constructed-response question that asks you to *justify*. Level II and Level III are built from exactly those questions.
+A vignette can turn a familiar problem around. You might be given a bond price and asked what happened to yields. Draw the payments, then explain how the discount rate affects their value today.
 
 ## What first principles means in practice
 
@@ -28,16 +28,16 @@ A memorised fact is fast to learn and fast to forget. It also breaks when the ex
 
 Why does LIFO lower profit when prices rise? Not "because LIFO is conservative". When prices rise, the newest units cost the most. LIFO assumes the newest units are sold first, so the most expensive costs go to cost of sales, and profit falls. Once you see that, the LIFO reserve, LIFO liquidations and the tax effect all follow without memorising anything new. ([See it worked through](prereq-lifo-reserve.html).)
 
-## The cost, and why it is worth it
+## How to revisit a topic
 
-First-principles study is slower per topic: maybe 20% more time on the first pass. It pays back at revision, because there is less to re-memorise, and again at the next level, because the foundations are still there.
+At your next review, draw the example from memory. Change one assumption and predict the result. Then check your reasoning against the worked solution.
 
 
 ## A second example: why deferred tax exists
 
-Memorised version: "a deferred tax liability arises when taxable income is lower than accounting profit." Few people remember which way round that goes.
+Why can faster tax depreciation create a deferred tax liability?
 
-From first principles: companies keep two sets of rules, one for investors (accounting) and one for the tax authority. If the tax rules let a company depreciate a machine faster, it pays less tax now than its accounting profit suggests. That tax is not avoided, only postponed: it will be paid later when the tax depreciation runs out. A tax you will pay later is a liability. So faster tax depreciation creates a deferred tax liability, and you can now derive the rule instead of memorising it. Our [deferred tax lesson](prereq-deferred-tax.html) walks through it with a diagram.
+Companies keep two sets of rules, one for investors (accounting) and one for the tax authority. If the tax rules let a company depreciate a machine faster, it pays less tax now than its accounting profit suggests. That tax is not avoided, only postponed: it will be paid later when the tax depreciation runs out. A tax you will pay later is a liability. So faster tax depreciation creates a deferred tax liability, and you can now derive the rule from the timing of the payments. Our [deferred tax lesson](prereq-deferred-tax.html) walks through it with a diagram.
 
 ## How to practise it
 
@@ -51,11 +51,11 @@ From first principles: companies keep two sets of rules, one for investors (acco
 
 ### What does learning from first principles mean?
 
-Starting from a few facts that cannot be otherwise and reasoning step by step to the result, instead of memorising the result. You can rebuild the idea when you forget the formula.
+Starting from a few facts that cannot be otherwise and reasoning step by step to the result. You can rebuild the idea when you forget the formula.
 
-### Does first principles take longer than memorising?
+### How can I use this method across all three levels?
 
-At first, yes. But the same ideas return at all three levels, so understanding once saves relearning twice. It also helps with questions that twist the usual setup.
+Start with a single cash flow at Level I. At Level II, use the same reasoning to value a security. At Level III, explain how a change in rates affects a portfolio.
 
 ### How can I practise first-principles thinking?
 
