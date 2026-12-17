@@ -888,13 +888,14 @@ tbody tr:hover { background: #EAF2FA; }
 .share .ok { position: absolute; right: 2.9rem; bottom: .5rem; background: var(--head); color: #fff; font-size: .75rem; font-weight: 600; padding: .3rem .6rem; border-radius: 3px; white-space: nowrap; opacity: 0; transition: opacity .2s; pointer-events: none; }
 .share.copied .ok { opacity: 1; }
 .share.away { opacity: 0; pointer-events: none; }
-@media (max-width: 1100px) {
-  .share { top: auto; bottom: 0; left: 0; right: 0; transform: none; flex-direction: row; justify-content: center; border-radius: 0; box-shadow: 0 -4px 16px rgba(14,34,64,.15); }
-  .share a, .share button { flex: 1; max-width: 4.5rem; height: 2.8rem; }
+/* Keep sharing controls in the reading flow when the side margin is too narrow. */
+@media (max-width: 1200px) {
+  .share { position: relative; top: auto; bottom: auto; left: auto; right: auto; transform: none; flex-direction: row; justify-content: center; border-radius: 6px; box-shadow: none; margin: 1.5rem 0; max-width: 100%; overflow: visible; }
+  .share a, .share button { flex: 1; max-width: 4.5rem; height: 2.8rem; min-width: 0; }
   .share .ok { right: auto; left: 50%; bottom: 3.2rem; transform: translateX(-50%); }
+  .share.away { opacity: 1; pointer-events: auto; }
 }
 @media print { .share { display: none; } }
-@media (max-width: 1100px) { body.has-share footer { padding-bottom: 5.5rem; } }
 
 /* ---------- mega menu, CME style: opens on click, stays until Esc / click elsewhere; regular-weight links ---------- */
 @media (min-width: 961px) {
