@@ -833,11 +833,11 @@
   var stage=sec.querySelector(".fps-stage");
   var elapsed=0, previous=0, raf2=0, visible=false;
   // Start on the fully formed equation. Cut back to it without a blank frame.
-  var total=12200, paused=false;
+  var total=27000, paused=false;
   function paint(){
     var t=elapsed;
-    draw(t<3200 ? .068+.242*t/3200 : t<7900 ? .31+.4*(t-3200)/4700 :
-      t<10200 ? .71+.29*(t-7900)/2300 : 1);
+    draw(t<2500 ? .005+.045*t/2500 : t<6500 ? .05+.26*(t-2500)/4000 :
+      t<13000 ? .31+.36*(t-6500)/6500 : t<16000 ? .67+.33*(t-13000)/3000 : 1);
   }
   var toggle=document.createElement("button");
   toggle.type="button";

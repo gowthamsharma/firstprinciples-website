@@ -62,8 +62,7 @@ s=s.replace('The two cancel after 4.55 years.','Near year 4.55, they nearly offs
 s=s.replace('the higher coupon income reinvested at 6% wins the loss back; the two effects cancel after 4.55 years, which is the duration.', 'the same coupons earn more when reinvested at 6%. For a small parallel yield change the effects approximately offset near the Macaulay duration of 4.55 years.')
 s=s.replace('Every level: price change ≈ −duration × Δy.','ΔP/P ≈ −modified duration × Δy.').replace('Level III: hold for the duration to immunise.','Level III: match duration to the horizon.')
 s=s.replace('Instead of memorising the formula, understand these three building blocks and reconstruct it yourself.','For a small parallel shift in yields, the price and reinvestment effects approximately offset at this horizon.')
-demo=check('If market yields rise, what happens to the price of an existing fixed-rate bond, all else equal?', ['It rises','It falls','It stays the same'],1,'The payments stay fixed. Discounting them at a higher yield lowers their value today. Reinvesting the coupons at that higher rate earns more over time.')
-s=replace(s,'</div></div></div></section>\n\n\n<section class="lib"', '''</div></div><div class="lp-demo"><p class="lp-eyebrow">Check your intuition</p>'''+demo+'''</div></div></section>'''+path.replace('class="ap-path"','class="ap-path" id="levels"')+'''
+s=replace(s,'<section class="lib"', path.replace('class="ap-path"','class="ap-path" id="levels"')+'''
 <section class="lp-band"><div class="ap-inner"><p class="lp-eyebrow">Free courses</p><h2>Start with the foundations.</h2>'''+cards([
 ('course-financial-statement-analysis','Financial statement analysis','Trace transactions through the three statements and see how accounting choices affect reported profits.','26 lessons · 7 hours'),
 ('course-economics','Economics','Explore how prices, output and exchange rates respond when market conditions change.','24 lessons · 6 hours'),
