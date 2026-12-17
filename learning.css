@@ -85,7 +85,7 @@ main .lp-check p[role=status]:not(:empty){background:var(--lp-soft);border-radiu
 .lp-filters{display:grid;grid-template-columns:1fr 1.5fr 1.3fr auto;align-items:end;gap:1rem;margin:1rem 0}
 .lp-explorer .fp-list a{min-width:0;overflow-wrap:anywhere}
 .lp-more{margin-top:1.2rem}
-.lp-jump{display:flex;position:sticky;top:calc(var(--hh,5rem) + .25rem);z-index:6;gap:1rem;align-items:center;background:#f6f7f5;border:1px solid var(--lp-border);border-radius:.9rem;padding:.55rem .85rem;margin:1.3rem 0;max-width:100%}
+.lp-jump{display:flex;position:static;gap:1rem;align-items:center;background:#f6f7f5;border:1px solid var(--lp-border);border-radius:.9rem;padding:.55rem .85rem;margin:1.3rem 0;max-width:100%}
 .lp-jump label{white-space:nowrap}
 .lp-jump select{margin:0;flex:1}
 main h2[id],#book,#dashboard,#worked{scroll-margin-top:6rem}
