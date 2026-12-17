@@ -805,17 +805,22 @@
     }
     return k[k.length - 1];
   }
-  var last = -1;
+  var last = -1, active = -1, captionCache = [];
   function draw(u) {
-    if (Math.abs(u - last) < 0.000015 && u !== 0 && u !== 1) return; last = u;
+    if (u === last || (Math.abs(u - last) < 0.000015 && u !== 0 && u !== 1)) return; last = u;
     els.forEach(function (o) {
       var v = at(o.k, u);
-      o.e.setAttribute("transform", "translate(" + v[1].toFixed(3) + " " + v[2].toFixed(3) + ") scale(" + v[3].toFixed(3) + " " + (v[3] * v[5]).toFixed(4) + ")");
-      o.e.style.opacity = v[4].toFixed(3);
+      var transform = "translate(" + v[1].toFixed(3) + " " + v[2].toFixed(3) + ") scale(" + v[3].toFixed(3) + " " + (v[3] * v[5]).toFixed(4) + ")";
+      var opacity = v[4].toFixed(3);
+      if (transform !== o.transform) { o.e.setAttribute("transform", transform); o.transform = transform; }
+      if (opacity !== o.opacity) { o.e.style.opacity = opacity; o.opacity = opacity; }
     });
     var cur = 0; caps.forEach(function (c, i) { if (u >= +c.getAttribute("data-u")) cur = i; });
     caps.forEach(function (c, i) {
-      c.classList.toggle("on", i === cur);
+      if (cur !== active) {
+        c.classList.toggle("on", i === cur);
+        c.setAttribute("aria-hidden",i === cur ? "false" : "true");
+      }
       if (still) return;
       var start = Number(c.getAttribute("data-u"));
       var next = i + 1 < caps.length ? Number(caps[i+1].getAttribute("data-u")) : 1;
@@ -824,12 +829,17 @@
       var enter = i === 0 ? 1 : sm(Math.max(0, Math.min(1,(u-start+widthIn/2)/widthIn)));
       var exit = i === caps.length-1 ? 1 : 1-sm(Math.max(0,Math.min(1,(u-next+widthOut/2)/widthOut)));
       var alpha = enter * exit;
-      c.style.opacity = alpha.toFixed(4);
-      c.style.transform = "translate3d(0," + ((1-enter)*12-(1-exit)*8).toFixed(2) + "px,0)";
-      c.style.pointerEvents = alpha > .5 ? "auto" : "none";
-      c.setAttribute("aria-hidden",i === cur ? "false" : "true");
+      var opacity = alpha.toFixed(4), transform = "translate3d(0," + ((1-enter)*12-(1-exit)*8).toFixed(2) + "px,0)";
+      var pointer = alpha > .5 ? "auto" : "none";
+      var cached = captionCache[i] || (captionCache[i] = {});
+      if (cached.opacity !== opacity) { c.style.opacity = opacity; cached.opacity = opacity; }
+      if (cached.transform !== transform) { c.style.transform = transform; cached.transform = transform; }
+      if (cached.pointer !== pointer) { c.style.pointerEvents = pointer; cached.pointer = pointer; }
     });
-    steps.forEach(function (s, i) { s.classList.toggle("on", i === cur); s.classList.toggle("past", i < cur); });
+    if (cur !== active) {
+      steps.forEach(function (s, i) { s.classList.toggle("on", i === cur); s.classList.toggle("past", i < cur); });
+      active = cur;
+    }
     sec.style.setProperty("--u", u.toFixed(3));
   }
   if (still) { sec.classList.add("static"); draw(1); return; }
@@ -837,11 +847,12 @@
   var stage=sec.querySelector(".fps-stage");
   var elapsed=0, previous=0, raf2=0, visible=false;
   // Start on the fully formed equation. Cut back to it without a blank frame.
-  var total=27000, paused=false;
+  var total=26000, paused=false;
   function paint(){
     var t=elapsed;
-    draw(t<2500 ? .005+.045*t/2500 : t<6500 ? .05+.26*(t-2500)/4000 :
-      t<13000 ? .31+.36*(t-6500)/6500 : t<16000 ? .67+.33*(t-13000)/3000 : 1);
+    // Keep the opening caption fully legible, then start the first movement promptly.
+    draw(t<1300 ? .005 : t<1500 ? .005+.045*(t-1300)/200 : t<5500 ? .05+.26*(t-1500)/4000 :
+      t<12000 ? .31+.36*(t-5500)/6500 : t<15000 ? .67+.33*(t-12000)/3000 : 1);
   }
   var toggle=document.createElement("button");
   toggle.type="button";
@@ -862,7 +873,7 @@
   };
   function loop(now){
     raf2=0;if(!visible||document.hidden){previous=0;return;}
-    var dt=previous?Math.min(50,now-previous):0;previous=now;elapsed=(elapsed+dt)%total;paint();raf2=requestAnimationFrame(loop);
+    var dt=previous?now-previous:0;previous=now;elapsed=(elapsed+dt)%total;paint();raf2=requestAnimationFrame(loop);
   }
   function start(){if(!paused&&!raf2&&visible&&!document.hidden){previous=0;raf2=requestAnimationFrame(loop);}}
   function stop(){if(raf2)cancelAnimationFrame(raf2);raf2=0;previous=0;}
