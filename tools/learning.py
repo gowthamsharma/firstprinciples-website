@@ -74,14 +74,7 @@ s=re.sub(r'<h2 id="lib-h">.*?</section>', '''<h2 id="lib-h">Practice and tools</
 ('cfa-result-analyser','Result analyser','Use your score report to decide where to focus your revision. The PDF stays on your device.','Review your result')])+'''</div></section>''',s,flags=re.S)
 s=s.replace('</main>','''<section class="lp-band"><div class="ap-inner"><p class="lp-eyebrow">Your instructor</p><h2>Gowtham Kumar</h2>
 <p class="lp-intro">I work in fixed income indexing in Frankfurt. Before that, I spent three years at Deutsche Börse and earned a master’s in quantitative finance at Frankfurt School of Finance &amp; Management. I built First Principles to explain where the formulas come from and when to use them.</p>'''+link('about','More about my background')+'''
-<h2 class="lp-gap">Selected guides</h2>'''+cards([
-('blog-study-plan','Design a study plan','Fit 300 hours of preparation around a full-time job.','Plan your time'),
-('cfa-dates-fees','Exam dates and fees','Compare exam windows and registration deadlines.','Check dates'),
-('blog-ready-for-cfa-level-1','Are you ready for Level I?','Test the knowledge you need to get started.','Take the self-check')])+link('blog','Browse the resource library →')+'''
-<h2 class="lp-gap">Before you start</h2>
-<details><summary>What can I study for free?</summary><p>Both foundation courses, the Level I practice questions, formula sheets and study guides are free.</p></details>
-<details><summary>Do I need an account?</summary><p>'''+access+'''</p></details>
-<details><summary>Can I enrol in a full CFA video course?</summary><p>Video lessons are planned for 2027. You can already use the free study materials for all three levels.</p></details></div></section></main>''')
+</div></section></main>''')
 pages['index']=s
 
 topics = re.findall('<td><a href="([^"]+)">([^<]+)</a></td><td>([^<]+)',pages[bank])
