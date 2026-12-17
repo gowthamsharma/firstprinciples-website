@@ -54,7 +54,11 @@
       var done = function () { rail.classList.add("copied"); setTimeout(function () { rail.classList.remove("copied"); }, 1600); };
       try { navigator.clipboard.writeText(location.href.split("#")[0]).then(done, done); } catch (e) { done(); }
     });
-    rail.appendChild(cb); rail.appendChild(ok); document.body.appendChild(rail); document.body.classList.add("has-share");
+    rail.appendChild(cb); rail.appendChild(ok); document.body.classList.add("has-share");
+    var shareInline = window.matchMedia("(max-width: 1200px)");
+    var placeShare = function () { (shareInline.matches ? art : document.body).appendChild(rail); };
+    placeShare();
+    if (shareInline.addEventListener) shareInline.addEventListener("change", placeShare);
     var foot = document.querySelector("footer");
     if (foot && "IntersectionObserver" in window) new IntersectionObserver(function (es) { rail.classList.toggle("away", es[0].isIntersecting); }).observe(foot);
   }
