@@ -38,7 +38,7 @@ for name,subject in [('financial-statement-analysis','Financial statement analys
         p=p.replace('<div class="ameta">',f'<p class="lp-eyebrow">{label}</p><div class="ameta">',1)
         p=p.replace(f'Lesson {num} of 50:',f'{label} · Overall {num} of 50 ·')
         pages[slug]=p
-    pages[key]=s.replace('<div class="cprog"',f'<p class="lp-note">{access} Full CFA video courses are planned for 2027.</p><div class="cprog"',1)
+    pages[key]=s.replace('<div class="cprog"',f'<p class="lp-note">{access}</p><div class="cprog"',1)
 assert len(lessons)>=50
 s=pages[course].replace('Prerequisites courses</h1>','Free foundation courses</h1>')
 pages[course]=replace(s,'<div class="ccards">',f'''<section id="dashboard" class="lp-panel" aria-labelledby="lp-dash-h"><h2 id="lp-dash-h">My learning</h2>
@@ -65,39 +65,16 @@ s=s.replace('Instead of memorising the formula, understand these three building 
 demo=check('If market yields rise, what happens to the price of an existing fixed-rate bond, all else equal?', ['It rises','It falls','It stays the same'],1,'The payments stay fixed. Discounting them at a higher yield lowers their value today. Reinvesting the coupons at that higher rate earns more over time.')
 s=replace(s,'</div></div></div></section>\n\n\n<section class="lib"', '''</div></div><div class="lp-demo"><p class="lp-eyebrow">Check your intuition</p>'''+demo+'''</div></div></section>'''+path.replace('class="ap-path"','class="ap-path" id="levels"')+'''
 <section class="lp-band"><div class="ap-inner"><p class="lp-eyebrow">Free courses</p><h2>Start with the foundations.</h2>'''+cards([
-('course-financial-statement-analysis','Financial statement analysis','26 lessons · 7 hours','Start learning'),
-('course-economics','Economics','24 lessons · 6 hours','Start learning')])+'''
-<p class="lp-note">Start with three free lessons per course. Sign in for free access to the rest.</p></div></section><section class="lib"''')
-s=re.sub(r'<section class="lib".*?</section>', '', s, count=1, flags=re.S)
-method=re.search(r'<section class="ap-philosophy".*?</section>',s,re.S)[0]
-pages['about']=replace(pages['about'],'</main>',method.replace('class="ap-inner"','class="wrap"')+'</main>')
-s=s.replace(method,'')
-s=replace(s,'<div class="fps-explain"><h3>From a formula to an idea.</h3>',
-          '<div class="fps-explain"><details><summary>How to calculate Macaulay duration</summary>')
-s=replace(s,'<div class="lp-demo">','</details><div class="lp-demo">')
-s=replace(s,'</main>','''<section class="lp-band home-bio"><div class="ap-inner"><p class="lp-eyebrow">Your instructor</p><h2>Gowtham Kumar</h2>
-<p class="lp-intro">I work in fixed income indexing in Frankfurt. I previously worked at Deutsche Börse and hold a master’s in quantitative finance from Frankfurt School of Finance &amp; Management.</p>'''+link('about','More about me →')+'</div></section></main>')
-before,footer=s.split('<footer class="foot">',1)
-for dest in ('course-financial-statement-analysis','course-economics','cfa-dates-fees','cfa-pass-rates','cfa-by-country','blog-study-plan','free-resources','continued-learning','privacy'):
-    footer=re.sub(r'<a href="'+dest+r'\.html(?:#[^"]*)?">[^<]*</a>', '',footer,count=1)
-s=before+'<footer class="foot">'+footer
-s=replace(s,'</head>','''<style>
-#method.auto .fps-in{max-width:62rem}
-@media(max-width:600px){.ap-preview footer.foot .fcols{grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}}
-#method.auto .fps-pin{padding-block:2rem}
-#method .fps-explain{padding-bottom:2rem}
-#method summary{cursor:pointer;color:var(--lp-deep);font-weight:600;padding-block:.75rem}
-#method .lp-demo{margin-top:.75rem;padding-top:1rem}
-.ap-preview .lp-band{padding-block:clamp(2rem,4vw,3.5rem)}
-.ap-preview .lp-band .fp-paths{grid-template-columns:repeat(2,minmax(0,1fr))}
-.ap-preview .lp-band .fp-paths a{min-height:0}
-.ap-preview .home-bio{background:#f5f5f7}
-.ap-preview .home-bio .lp-intro{margin:0 0 1rem}
-.ap-preview footer.foot .flogo{padding-top:1.75rem}
-.ap-preview footer.foot .fcols{padding-block:1.35rem}
-.ap-preview footer.foot .fbar{padding-block:1rem}
-@media(max-width:700px){.ap-preview .lp-band .fp-paths{grid-template-columns:1fr}}
-</style></head>''')
+('course-financial-statement-analysis','Financial statement analysis','Trace transactions through the three statements and see how accounting choices affect reported profits.','26 lessons · 7 hours'),
+('course-economics','Economics','Explore how prices, output and exchange rates respond when market conditions change.','24 lessons · 6 hours'),
+(course,'My learning','Review quiz scores, pick up a recent lesson or find a topic to revisit.','View progress')])+f'<p class="lp-note">{access} Full CFA video courses are planned for 2027.</p></div></section><section class="lib"')
+s=re.sub(r'<h2 id="lib-h">.*?</section>', '''<h2 id="lib-h">Practice and tools</h2>'''+cards([
+(bank,'Level I practice','Choose a topic and work through ten questions with explanations.','Choose a topic'),
+(calc,'BA II Plus calculator','Follow each keystroke on a working calculator as you solve finance problems.','Try the calculator'),
+('cfa-result-analyser','Result analyser','Use your score report to decide where to focus your revision. The PDF stays on your device.','Review your result')])+'''</div></section>''',s,flags=re.S)
+s=s.replace('</main>','''<section class="lp-band"><div class="ap-inner"><p class="lp-eyebrow">Your instructor</p><h2>Gowtham Kumar</h2>
+<p class="lp-intro">I work in fixed income indexing in Frankfurt. Before that, I spent three years at Deutsche Börse and earned a master’s in quantitative finance at Frankfurt School of Finance &amp; Management. I built First Principles to explain where the formulas come from and when to use them.</p>'''+link('about','More about my background')+'''
+</div></section></main>''')
 pages['index']=s
 
 topics = re.findall('<td><a href="([^"]+)">([^<]+)</a></td><td>([^<]+)',pages[bank])
