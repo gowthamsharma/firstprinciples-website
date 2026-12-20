@@ -1207,6 +1207,10 @@ def build():
                   f"<pubDate>{_eu.format_datetime(dt)}</pubDate><description>{html.escape(p.get('summary', ''))}</description></item>\n" for dt, p in items[:40])
     (ROOT / "feed.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>First Principles</title>'
                                    f'<link>{SITE}/</link><description>CFA Program notes and weekly research briefs by {NAME}.</description><language>en-gb</language>\n{rss}</channel></rss>\n', encoding="utf-8")
+    # ---- Hand-finished pages (December 2026 redesign): keep them exactly as committed in pages_frozen/
+    import shutil
+    for fz in sorted((ROOT / "pages_frozen").glob("*.html")):
+        shutil.copyfile(fz, ROOT / fz.name)
     (ROOT / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n', encoding="utf-8")
     print(f"built {len(set(built))} pages + 404 + sitemap + {len(cfa + blog + pre)} thumbnails")
 
