@@ -486,6 +486,10 @@ def page(path, title, desc, main, active="", extra_head="", image="intro-poster.
         main = main.replace('<section class="pagehead">', f'<section class="pagehead photo"{photo_style(pk)}>', 1)
         image = f"img/{pk}.jpg"
     canon = SITE + "/" + ("" if path == "index.html" else path)
+    # Google shows about 60 characters of a title; the site name is shown separately, so drop the suffix on long titles
+    for suffix in (" | First Principles", " | CFA prerequisite explained"):
+        if len(title) > 62 and title.endswith(suffix):
+            title = title[: -len(suffix)]
     out = f"""<!doctype html>
 <html lang="en">
 <head>
@@ -494,6 +498,7 @@ def page(path, title, desc, main, active="", extra_head="", image="intro-poster.
 <title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(desc)}">
 <meta name="theme-color" content="#12233B">
+<meta property="og:site_name" content="First Principles">
 <link rel="canonical" href="{canon}">
 <meta property="og:type" content="website"><meta property="og:url" content="{canon}">
 <meta property="og:title" content="{html.escape(title)}"><meta property="og:description" content="{html.escape(desc)}">
