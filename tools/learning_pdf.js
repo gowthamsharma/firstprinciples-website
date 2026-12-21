@@ -22,7 +22,10 @@ const server = http.createServer((req, res) => {
   await page.route(/cloudflareinsights|clarity\.ms|accounts\.google/, (r) => r.abort());
   for (const s of slugs) {
     await page.goto(`http://localhost:${port}/${s}.html`, { waitUntil: "networkidle" });
-    await page.evaluate(() => { document.documentElement.classList.remove("consent-open"); document.querySelectorAll(".consent").forEach((e) => e.remove()); });
+    await page.evaluate(() => { document.documentElement.classList.remove("consent-open"); document.querySelectorAll(".consent").forEach((e) => e.remove());
+      // Links in the PDF must point at the live site, not the local server used to print it.
+      document.querySelectorAll("a[href]").forEach((a) => { const u = new URL(a.getAttribute("href"), location.href);
+        if (u.hostname === "localhost") a.setAttribute("href", "https://firstprinciples.courses" + u.pathname + u.search + u.hash); }); });
     await page.emulateMedia({ media: "print" });
     await page.pdf({ path: path.join(ROOT, "pdf", `${s}.pdf`), format: "A4", printBackground: true, displayHeaderFooter: true,
       headerTemplate: '<div style="font:8px sans-serif;color:#667;width:100%;padding:0 16mm">First Principles: Continued learning</div>',
