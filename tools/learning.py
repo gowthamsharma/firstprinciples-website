@@ -1,6 +1,7 @@
 """Build the student site from a fresh staged copy. Run before hashing shared assets."""
 from pathlib import Path
 from html import escape, unescape
+from urllib.parse import urlsplit
 import sys, re, json, hashlib
 root=Path(sys.argv[1])
 pages={p.stem:p.read_text() for p in root.glob('*.html') if '<main id="main">' in p.read_text()}
@@ -54,6 +55,14 @@ if latest:
     nav_resources[0][1].append((latest[0],'Latest research brief'))
 search_icon='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10" cy="10" r="6.8"/><path d="m15 15 6 6"/></svg>'
 header='<nav aria-label="Main" id="mainnav">'+''.join(menu_group(*item) for item in [('CFA Program',nav_cfa),('Courses',nav_courses),('Practice',nav_practice),('Resources',nav_resources)])+link('cfa-tutor','Tutoring')+'<a class="lp-mobile" href="prerequisites.html#dashboard">My learning</a></nav><a class="lp-search" aria-label="Search resources" href="blog.html#search">'+search_icon+'</a><a class="lp-start" href="prerequisites.html#dashboard">My learning</a>'
+# Refresh document URLs for the menu as well as assets. This avoids a fresh
+# header navigating into an older HTML response still in a visitor's cache.
+nav_version = hashlib.sha256(Path(__file__).read_bytes() + (root/'learning.css').read_bytes() + (root/'learning.js').read_bytes()).hexdigest()[:12]
+def version_menu_link(match):
+    path, fragment = match.group(1).partition('#')[::2]
+    version = hashlib.sha256((nav_version + pages[path[:-5]]).encode()).hexdigest()[:12]
+    return 'href="' + path + '?nav=' + version + ('#' + fragment if fragment else '') + '"'
+header = re.sub(r'href="([^"]+\.html(?:#[^"]*)?)"', version_menu_link, header)
 # Keep the overview title, breadcrumbs and old references consistent after rebuilds.
 pages={k:s.replace('The CFA Program in one page','CFA Program overview') for k,s in pages.items()}
 access='The first three lessons in each course are open. Sign in with Google for the rest, free of charge. Scores and progress stay in this browser, even when signed in.'
@@ -316,5 +325,25 @@ for k,s in pages.items():
     assert 'id="mainnav"' in s and len(re.findall(r'<h1\b',s))==1,k
     assert s.count('id="mainnav"')==1 and s.count('src="learning.js?')==1,k
     (root/(k+'.html')).write_text(s)
+# Fail the deployment if even one published site page has an old menu or title.
+expected_nav = re.search(r'<nav aria-label="Main" id="mainnav">.*?</nav>',header,re.S)[0]
+checked = 0
+for page in root.glob('*.html'):
+    html = page.read_text()
+    if '<header class="top">' not in html:
+        continue
+    nav = re.search(r'<nav aria-label="Main" id="mainnav">.*?</nav>',html,re.S)
+    assert nav and nav[0] == expected_nav, f"Outdated navigation: {page}"
+    assert not re.search(r'CFA Program in one page',html,re.I), f"Outdated CFA title: {page}"
+    assert html.count('id="mainnav"') == 1, f"Duplicate menu: {page}"
+    checked += 1
+for href in re.findall(r'href="([^"]+)"',header):
+    url = urlsplit(unescape(href))
+    target = root / url.path
+    assert target.is_file(), f"Broken navigation target: {href}"
+    if url.fragment:
+        assert re.search(r'\bid=["\']'+re.escape(url.fragment)+r'["\']',target.read_text()), f"Missing navigation anchor: {href}"
+assert '<h1>CFA Program overview</h1>' in (root/'cfa-program.html').read_text()
+print('Navigation audit:',checked,'pages, all menu destinations and anchors checked')
 print('Learning pages:',len(pages),'Resources:',len(catalog))
 
