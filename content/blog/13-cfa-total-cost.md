@@ -9,7 +9,7 @@ tags: CFA cost, CFA fees, CFA total cost, CFA level 1 fees, CFA registration fee
 group: Before you start: requirements, cost and careers
 seo_title: CFA course fees 2027: exam fees by level and the total cost
 meta: CFA course fees for 2027: USD 1,140–1,590 per exam, USD 3,520–4,570 for all three, plus prep materials, retakes and scholarships, in total.
-updated: 2026-11-22
+updated: 2026-12-21
 ---
 The cost of the CFA Program has three parts: exam fees, which are fixed; study materials, which are your choice; and retakes, which you hope to avoid. Here is how they add up.
 
@@ -55,7 +55,7 @@ Material prices vary by provider and change often; check them before you budget.
 ## Ways to pay less
 
 - **Register early** for every exam.
-- **Scholarships.** CFA Institute offers an Access Scholarship for people who cannot afford the fees, a Student Scholarship through affiliated universities, and a Professor Scholarship.
+- **Scholarships.** CFA Institute offers an Access Scholarship for people who cannot afford the fees, which brings the exam fee to USD 400, and Student and Professor scholarships, which bring it to USD 600. My guide to [CFA scholarships](blog-cfa-scholarship.html) has the 2027 deadlines and rules.
 - **Employer sponsorship.** Many investment firms pay exam fees and give study leave; ask before you register.
 - **Avoid retakes** with steady preparation; the cheapest exam is the one you pass first time.
 
@@ -94,7 +94,7 @@ USD 1,140 with early registration or USD 1,490 at the standard fee, from Februar
 
 ### Are there CFA scholarships?
 
-Yes: the Access, Student and Professor scholarships. Each has its own eligibility rules and deadlines on the CFA Institute website.
+Yes: the Access Scholarship (exam fee USD 400) and the Student and Professor scholarships (USD 600). Each has its own eligibility rules and deadlines, which I set out in [CFA scholarships for 2027](blog-cfa-scholarship.html).
 
 ### Is the CFA cheaper than an MBA?
 

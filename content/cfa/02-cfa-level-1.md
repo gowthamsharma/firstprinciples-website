@@ -4,7 +4,7 @@ slug: cfa-level-1
 order: 2
 summary: Level I tests breadth across ten topics in 180 multiple-choice questions. Here is the format, the topic weights, and what changes for exams from February 2027.
 tags: CFA Level 1 exam format, CFA Level 1 topics, CFA Level 1 topic weights 2027, CFA Level 1 syllabus, CFA Level 1 changes 2027, CFA level 1 2027, CFA level 1 exam dates 2027, CFA level 1 fees, CFA level 1 pdf, what is CFA level 1
-updated: 2026-12-14
+updated: 2026-12-21
 seo_title: CFA Level 1 2027: exam dates, fees, format, topics and weights
 meta: CFA Level I in 2027: exam dates (Feb, May, Aug, Nov), fees, the 180-question format, topic weights from 2027 and how to study for it.
 ---
@@ -92,6 +92,10 @@ If you start from a non-finance background, add two to four weeks at the start f
 ### How many questions are on CFA Level 1?
 
 180 multiple-choice questions, split across two sessions of roughly two and a quarter hours each.
+
+### What is the CFA Level 1 exam pattern?
+
+Level I has 180 multiple-choice questions, each with three answer options, split into two sessions of 90 questions and 135 minutes each, with an optional break between them. Every question stands alone (there are no case-based item sets at Level I), all ten topic areas are tested in the weights shown above, and a wrong answer costs nothing, so every question should be answered. The pass or fail decision rests on your total scale score against the minimum passing score of 1600.
 
 ### What changes for Level 1 in 2027?
 

@@ -3,10 +3,10 @@ title: CFA Program overview
 slug: cfa-program
 order: 1
 summary: What the CFA Program is, how the three levels fit together, what it costs, how long it takes and what you need for the charter, using CFA Institute's published facts.
-tags: what is the CFA charter, CFA program explained, CFA levels, CFA requirements, CFA work experience, is CFA worth it, what is CFA course, CFA course details, about CFA course, what is the CFA exam, CFA course duration, CFA course fees
+tags: what does CFA stand for, CFA full form, what is the CFA charter, CFA program explained, CFA levels, CFA requirements, CFA work experience, is CFA worth it, what is CFA course, CFA course details, about CFA course, what is the CFA exam, CFA course duration, CFA course fees
 seo_title: What is the CFA course? Syllabus, levels, duration, fees and eligibility
 meta: What the CFA course is: three exams, the syllabus and what each level tests, how long it takes, what it costs in 2027 and who can register.
-updated: 2026-12-14
+updated: 2026-12-21
 ---
 The CFA® Program is a three-exam, self-study qualification run by CFA Institute. Each level builds on the one before: Level I teaches the tools, Level II applies them to valuation, and Level III uses everything to manage a portfolio for a real client. Passing all three is necessary for the charter, but it is not sufficient on its own (see the last section).
 
@@ -76,7 +76,7 @@ It is widely respected in investment management, research and wealth management,
 
 No. Each level must be passed before the next one can be taken. How the three exams differ in format, subjects and difficulty is set out in [CFA Level 1 vs 2 vs 3](blog-cfa-level-differences.html).
 
-### What is the full form of CFA?
+### What does CFA stand for (the full form of CFA)?
 
 CFA stands for Chartered Financial Analyst. It is the charter awarded by CFA Institute to people who pass the three CFA Program exams, complete 4,000 hours of relevant work experience over at least 36 months and become members of CFA Institute. Charterholders write "CFA" after their name; candidates who are still taking the exams cannot use it as a designation.
 

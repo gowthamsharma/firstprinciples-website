@@ -355,3 +355,77 @@ def learn_20261214_c():
         s.rect(x0, y + 20, X(b) - x0, 17, TEAL, 0.85, t=0.3 + 0.12 * i, cls="gx")
         s.text(f"{b}%", X(b) - 6, y + 33, 12, "#1E2B3A", "end", t=0.6 + 0.12 * i)
     return s.svg()
+
+
+def learn_20261221_a():
+    s = S(680, 400, "Average share of the portfolio traded each day by a risk parity rule with a 120-day estimation window, "
+                    "May 2005 to May 2026, by risk measure, S&P 500 sectors (10 assets) and Nikkei 225 stocks (187 assets): "
+                    "standard deviation 0.32% and 0.63%; historical VaR 95% 0.64% and 1.61%; historical VaR 99% 0.51% and 1.79%; "
+                    "historical expected shortfall 95% 0.32% and 0.73%; expected shortfall 99% 0.34% and 0.83%; expectile 95% 0.44% and 1.00%")
+    rows = [("Standard deviation", 0.32, 0.63), ("Value at risk, 95%", 0.64, 1.61), ("Value at risk, 99%", 0.51, 1.79),
+            ("Expected shortfall, 95%", 0.32, 0.73), ("Expected shortfall, 99%", 0.34, 0.83), ("Expectile, 95%", 0.44, 1.00)]
+    x0, x1 = 230, 600
+    X = lambda v: x0 + (x1 - x0) * v / 2.0
+    s.text("Average daily reallocation, share of the portfolio (%)", x0, 24, 13, DIM, italic=True, cls="")
+    s.rect(x0, 34, 14, 10, BLUE, 0.85, cls="f"); s.text("S&P 500 sectors, 10 assets", x0 + 20, 44, 12, SOFT, cls="")
+    s.rect(x0 + 200, 34, 14, 10, TEAL, 0.85, cls="f"); s.text("Nikkei 225, 187 stocks", x0 + 220, 44, 12, SOFT, cls="")
+    for v in (0, 0.5, 1.0, 1.5, 2.0):
+        s.line([(X(v), 58), (X(v), 352)], DIM, 1, dash="3 4", cls="f", opacity=0.45)
+        s.text(f"{v:.1f}", X(v), 370, 11, DIM, "middle", cls="")
+    for i, (lab, a, b) in enumerate(rows):
+        y = 64 + i * 48
+        s.text(lab, x0 - 10, y + 20, 13, SOFT, "end", t=0.1 * i)
+        s.rect(x0, y, X(a) - x0, 17, BLUE, 0.85, t=0.2 + 0.12 * i, cls="gx")
+        s.text(f"{a:.2f}%", X(a) + 6, y + 13, 12, INK, t=0.5 + 0.12 * i)
+        s.rect(x0, y + 20, X(b) - x0, 17, TEAL, 0.85, t=0.3 + 0.12 * i, cls="gx")
+        s.text(f"{b:.2f}%", X(b) + 6, y + 33, 12, INK, t=0.6 + 0.12 * i)
+    return s.svg()
+
+
+def learn_20261221_b():
+    s = S(680, 330, "Sharpe ratio relative to Mean-Variance and effective number of bets in the paper's 12-asset worked example "
+                    "without the lead-lag term: Mean-Variance 1.000 with 2.3 bets; Isotropic-Mean on the three leading modes 0.963 "
+                    "with 3.0 bets; Isotropy-Regularised Mean-Variance with at least six bets 0.839 with 6.0 bets; Isotropic-Mean, "
+                    "equal to Eigenrisk Parity, Geometric-Mean and principal exposure portfolios here, 0.533 with 12.0 bets; "
+                    "Agnostic Risk Parity 0.502 with 4.3 bets")
+    rows = [("Mean-Variance", 1.000, BLUE, "2.3 bets"),
+            ("Isotropic-Mean, three modes", 0.963, BLUE, "3.0 bets"),
+            ("Regularised, at least 6 bets", 0.839, TEAL, "6.0 bets"),
+            ("Isotropic-Mean (and ERP)", 0.533, TEAL, "12.0 bets"),
+            ("Agnostic Risk Parity", 0.502, DIM, "4.3 bets")]
+    s.text("Sharpe ratio relative to Mean-Variance", 250, 24, 13, DIM, italic=True, cls="")
+    s.text("effective number of bets", 668, 24, 12, DIM, "end", True, cls="")
+    x0, x1 = 250, 540
+    X = lambda v: x0 + (x1 - x0) * v / 1.0
+    for i, (lab, v, col, side) in enumerate(rows):
+        y = 44 + i * 52
+        s.text(lab, x0 - 10, y + 16, 13, SOFT, "end", t=0.1 * i)
+        s.rect(x0, y, X(v) - x0, 22, col, 0.85, t=0.2 + 0.15 * i, cls="gx")
+        s.text(f"{v:.3f}", X(v) + 8, y + 16, 13, INK, t=0.5 + 0.15 * i)
+        s.text(side, 668, y + 16, 12, DIM, "end", t=0.6 + 0.15 * i)
+    for v in (0, 0.5, 1.0):
+        s.text(f"{v:.1f}", X(v), 316, 11, DIM, "middle", cls="")
+    return s.svg()
+
+
+def learn_20261221_c():
+    s = S(680, 300, "Relative loss of return on risk-adjusted capital after one Markowitz step, in the paper's five-line insurance "
+                    "example, by the matrix used: benchmark-implied tail correlations 0.077%; fundamental matrix at the current "
+                    "portfolio 0.59%; Pearson correlation matrix 1.51%; identity matrix, ignoring correlation, 5.28%. "
+                    "Second-order predictions 0.088%, 0.26%, 1.44% and 3.39%")
+    rows = [("Benchmark-implied matrix", 0.077, TEAL, "predicted 0.088%"),
+            ("Fundamental matrix, today", 0.59, BLUE, "predicted 0.26%"),
+            ("Pearson correlations", 1.51, BLUE, "predicted 1.44%"),
+            ("Identity (no correlation)", 5.28, RED, "predicted 3.39%")]
+    s.text("Return on capital forgone after one step (% of the optimum)", 250, 24, 13, DIM, italic=True, cls="")
+    x0, x1 = 250, 520
+    X = lambda v: x0 + (x1 - x0) * v / 6.0
+    for i, (lab, v, col, side) in enumerate(rows):
+        y = 48 + i * 52
+        s.text(lab, x0 - 10, y + 16, 13, SOFT, "end", t=0.1 * i)
+        s.rect(x0, y, max(X(v) - x0, 2), 22, col, 0.85, t=0.2 + 0.15 * i, cls="gx")
+        s.text(f"{v:.3f}%" if v < 0.1 else f"{v:.2f}%", max(X(v), x0 + 2) + 8, y + 16, 13, INK, t=0.5 + 0.15 * i)
+        s.text(side, 668, y + 16, 12, DIM, "end", t=0.6 + 0.15 * i)
+    for v in (0, 2, 4, 6):
+        s.text(f"{v}", X(v), 276, 11, DIM, "middle", cls="")
+    return s.svg()

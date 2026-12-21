@@ -2,6 +2,7 @@
 title: BA II Plus calculator guide: every function, on a calculator you can press
 slug: blog-ba-ii-plus-calculator-guide
 order: 25
+updated: 2026-12-21
 top: 1
 layout: calc
 summary: The complete guide to the BA II Plus for CFA candidates, built around a working replica of the calculator. Press the keys yourself or press Play and watch every keystroke: settings, clearing, memory, TVM, amortisation, bond pricing, NPV and IRR, interest conversion and statistics: the functions the CFA exams actually use, each with its formula and a picture.
@@ -343,7 +344,7 @@ Press 2ND RESET (the +|− key) and then ENTER. All settings return to factory v
 
 ## Sources
 
-- [Texas Instruments: BA II PLUS guidebook (PDF)](https://education.ti.com/-/media/5DC3E70F3C8040E499D704B583646E1D)
+- [Texas Instruments: guidebooks for the BA II PLUS and other financial calculators](https://education.ti.com/en/product-resources/guidebooks/financial-calculators.html)
 - [CFA Institute: calculator policy](https://www.cfainstitute.org/programs/cfa-program/policies)
 
 BA II PLUS is a trademark of Texas Instruments. The calculator on this page is an independent replica written from scratch for teaching; it does not use Texas Instruments software, and Texas Instruments is not connected with First Principles.

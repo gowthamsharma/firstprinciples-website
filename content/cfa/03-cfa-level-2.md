@@ -4,9 +4,9 @@ slug: cfa-level-2
 order: 3
 summary: Level II is valuation, tested through 22 case studies with four questions each. The format, the weights, and why it feels harder than Level I.
 tags: CFA level 2 exam pattern, CFA level 2 minimum passing score, CFA Level 2 exam format, CFA Level 2 topics, CFA Level 2 topic weights, CFA Level 2 syllabus, CFA Level 2 item sets, CFA level 2 2027, CFA level 2 exam dates 2027, what is CFA level 2, CFA level 2 fees
-updated: 2026-12-07
-seo_title: CFA Level 2 2027: exam pattern, topic weights, passing score and dates
-meta: CFA Level 2 exam structure: 22 item sets in two 132-minute sessions, topic weightings, exam dates for 2027 (May, Aug, Nov) and how Level II is scored.
+updated: 2026-12-21
+seo_title: CFA Level 2 2027: syllabus, exam pattern, topic weights, passing score and dates
+meta: CFA Level 2 syllabus and exam structure: ten topics, 22 item sets in two 132-minute sessions, topic weightings, 2027 exam dates and the passing score.
 ---
 Level II takes the Level I tools and asks you to apply them, mostly to valuation: what is this share, bond, derivative or company worth, which model fits, and which assumption drives the answer?
 
@@ -124,9 +124,13 @@ Plan for at least 300 hours. Candidates without a finance or accounting backgrou
 
 No sheet is given in the exam. Our [Level II formula sheet](blog-cfa-level-2-formula-sheet.html) collects the formulas by topic so you can learn them.
 
-### Where can I find CFA Level 2 sample questions?
+### Where can I find CFA Level 2 sample and practice questions?
 
 CFA Institute publishes a sample Level II item set as a PDF on its Level II exam page: one ethics vignette with its multiple-choice questions and worked solutions, which shows the length and style of a real case. Registered candidates also get practice questions and mock exams in CFA Institute's Learning Ecosystem. My guide to [Level II item sets](blog-level-2-item-sets.html) works through a full equity valuation vignette step by step.
+
+### What is the CFA Level 2 syllabus?
+
+The Level II syllabus covers the same ten topic areas as Level I: ethical and professional standards, quantitative methods, economics, financial statement analysis, corporate issuers, equity valuation, fixed income, derivatives, alternative investments and portfolio management. The difference is depth. Financial statements, equities, fixed income, portfolio management and ethics each carry 10–15% of the exam, and the other five topics 5–10%, as in the weights table above. CFA Institute publishes the learning outcomes for each topic on its Level II exam page, and the table under "What each topic tests at Level II" summarises them in my own words. CFA Institute's 2027 curriculum applies to exams from February 2027, so Level II candidates sitting in May 2027 or later study the 2027 edition.
 
 ### What is the CFA Level 2 exam pattern?
 
@@ -134,7 +138,7 @@ Level II has 88 multiple-choice questions arranged in 22 item sets: each set is 
 
 ### What is the minimum passing score for CFA Level 2?
 
-The minimum passing score is 2600 on CFA Institute's Level II scale. It is a scale score set after each exam, not a fixed percentage, and the share of questions it corresponds to is not published. Your score report shows your own scale score against it.
+The minimum passing score is 2600 on CFA Institute's Level II scale, which runs from 2000 to 2900. It is not a fixed percentage, and the share of questions it corresponds to is not published. It is set by standard setting, approved by CFA Institute's Board of Governors and kept comparable between exam versions by equating, so it is not reset after every window. Your score report shows your own scale score against it.
 
 ### When do CFA Level 2 results come out?
 
@@ -148,4 +152,6 @@ Three times: 18–22 May, 23–27 August and 20–24 November 2027. There is no 
 
 - [CFA Institute: Level II exam](https://www.cfainstitute.org/programs/cfa/exam/level-ii)
 - [CFA Institute: sample Level II item-set questions (PDF)](https://www.cfainstitute.org/sites/default/files/-/media/documents/support/programs/cfa/sample-level-II-itemset-questions.pdf)
+- [CFA Institute: updates to the CFA Program curriculum for 2027 (26 May 2026)](https://www.cfainstitute.org/about/press-room/2026/cfa-institute-announces-updates-to-cfa-program-curriculum)
+- [CFA Institute: Understanding your exam results (PDF)](https://www.cfainstitute.org/sites/default/files/docs/programs/cfa-program/cfa_understanding_your_exam_results.pdf)
 - [CFA Institute: Level II results, August 2026](https://www.cfainstitute.org/about/press-room/2026/cfa-institute-reports-results-cfa-program-level-ii-testing-august-2026)

@@ -4,13 +4,13 @@ slug: cfa-dates-fees
 order: 5
 summary: Every CFA exam date for 2027, level by level, with each window's registration opening, early and final deadlines, scheduling and rescheduling deadlines, the fees, and which windows you can still book.
 tags: CFA exam dates 2027, CFA level 1 exam dates 2027, CFA level 2 exam dates 2027, CFA level 3 exam dates 2027, CFA level 1 2027, CFA exam registration, CFA registration deadline, CFA exam fees 2027, CFA level 1 fees, CFA exam cost, CFA exam dates 2026
-updated: 2026-12-14
+updated: 2026-12-21
 seo_title: CFA exam dates 2027 for Level I, II and III: deadlines and fees
 meta: All CFA exam dates for 2027 by level: Level I in Feb, May, Aug and Nov; Level II in May, Aug and Nov; Level III in Feb and Aug. Registration deadlines and fees.
 ---
 The 2027 CFA exam dates are: Level I on 22–28 February, 11–17 May, 15–22 August and 13–19 November; Level II on 18–22 May, 23–27 August and 20–24 November; and Level III on 18–21 February and 11–14 August. You book a day and a test centre inside your window when you register.
 
-Below are the full key dates for each level, taken from CFA Institute's dates and fees tool (last checked on 14 December 2026), followed by the fees and the rules that decide which window you can sit.
+Below are the full key dates for each level, taken from CFA Institute's dates and fees tool (last checked on 21 December 2026), followed by the fees and the rules that decide which window you can sit.
 
 ## CFA exam dates 2027 at a glance
 
@@ -30,7 +30,7 @@ Below are the full key dates for each level, taken from CFA Institute's dates an
 
 ## Which 2027 windows can you still book?
 
-As of 14 December 2026:
+As of 21 December 2026:
 
 | Window | Status | What it costs | Deadline |
 |---|---|---|---|
@@ -100,6 +100,7 @@ All registration windows open at 9:00 am US Eastern Time, and all deadlines clos
 - The one-time enrolment fee was abolished on 29 April 2025 (it was USD 350).
 - Fees are in US dollars and exclude local taxes, which are added at checkout where they apply.
 - Moving your appointment within the same window costs USD 250.
+- A CFA Institute scholarship reduces the registration fee to USD 400 (Access) or USD 600 (Student and Professor) at every level; the next Access Scholarship window, for November 2027, runs from 9 February to 2 March 2027. See [CFA scholarships for 2027](blog-cfa-scholarship.html).
 - The fee includes the curriculum and practice materials in CFA Institute's learning platform. For the full budget, including prep materials and retakes, see [how much the CFA costs in total](blog-cfa-total-cost.html). Fees in local currencies are on our [country pages](cfa-by-country.html).
 
 ## How to register for a CFA exam
@@ -126,7 +127,7 @@ Results arrive five to nine weeks after each window closes: Level I first, Level
 
 ## Before you book
 
-The dates, deadlines and fees on this page come from CFA Institute's dates and fees tool, checked on 14 December 2026. CFA Institute can change them, so always confirm on its page before paying. We update this page every month.
+The dates, deadlines and fees on this page come from CFA Institute's dates and fees tool, checked on 21 December 2026. CFA Institute can change them, so always confirm on its page before paying. We update this page every month.
 
 ## Questions people ask
 

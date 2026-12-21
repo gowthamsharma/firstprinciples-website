@@ -8,7 +8,7 @@ figure: roi_months
 caption: The three exam fees at early registration (USD 3,520), measured in months of base salary. Analyst medians from PayScale; the India charterholder figure is CFA Institute's 2026 India study average for recent charterholders.
 tags: is CFA worth the money, CFA return on investment, CFA ROI, CFA cost vs salary, CFA salary increase, does CFA increase salary, CFA worth it India, CFA payback, CFA pay rise after level 1, CFA employer sponsorship
 group: Most searched: the guides candidates look for most
-updated: 2026-12-04
+updated: 2026-12-21
 ---
 "Is the CFA worth it?" has a money part and a career part. This page does the money part with numbers: what you pay, what you can expect back, and how long it takes to earn the cost back in different countries. For the career part, see [is the CFA worth it](blog-is-cfa-worth-it.html).
 
@@ -67,7 +67,7 @@ A simple rule: payback in months ≈ total cost ÷ monthly raise. With USD 5,000
 
 - **Register early** for every level: USD 350 less each time.
 - Use the free curriculum and question bank included in the fee before buying extra materials.
-- Apply for a CFA Institute scholarship (Access, Student or Professor) if you qualify.
+- Apply for a [CFA Institute scholarship](blog-cfa-scholarship.html) (Access, Student or Professor) if you qualify; the Access Scholarship brings the exam fee to USD 400.
 - Ask your employer for fee sponsorship and study leave before you register.
 - **Pass first time**. A retake costs another fee and another six months.
 

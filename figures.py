@@ -1699,6 +1699,26 @@ def errata_flow():
     return s.svg()
 
 
+def scholarship_fees():
+    s = S(680, 300, "CFA Level I and Level II exam registration fee in US dollars for the 2027 windows: standard registration 1,490, "
+                    "early registration 1,140, with a Student or Professor Scholarship 600, with an Access Scholarship 400. "
+                    "Level III costs 1,590 standard and 1,240 early; the scholarship fees are the same at every level")
+    rows = [("Standard registration", 1490, DIM, "Level III: 1,590"), ("Early registration", 1140, BLUE, "Level III: 1,240"),
+            ("Student or Professor Scholarship", 600, TEAL, "every level"), ("Access Scholarship", 400, TEAL, "every level")]
+    x0, x1 = 250, 520
+    X = lambda v: x0 + (x1 - x0) * v / 1600
+    s.text("Exam registration fee, Level I and II, USD", x0, 26, 13, DIM, italic=True)
+    for i, (lab, v, col, side) in enumerate(rows):
+        y = 46 + i * 50
+        s.text(lab, x0 - 10, y + 16, 13, SOFT, "end", t=0.1 * i)
+        s.rect(x0, y, X(v) - x0, 22, col, 0.85, t=0.2 + 0.15 * i, cls="gx")
+        s.text(f"{v:,}", X(v) + 8, y + 16, 13, INK, t=0.5 + 0.15 * i)
+        s.text(side, 668, y + 16, 12, DIM, "end", t=0.6 + 0.15 * i)
+    s.text("Scholarship fees apply to awards made from 4 March 2026; tax may be added. Source: CFA Institute (checked 21 December 2026)",
+           20, 284, 11, DIM, italic=True, t=1.2)
+    return s.svg()
+
+
 # second diagrams for the prerequisite lessons
 from figures_pre import *  # noqa: E402,F401,F403
 
