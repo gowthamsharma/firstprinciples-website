@@ -1,5 +1,5 @@
 ---
-title: The CFA Program in one page
+title: CFA Program overview
 slug: cfa-program
 order: 1
 summary: What the CFA Program is, how the three levels fit together, what it costs, how long it takes and what you need for the charter, using CFA Institute's published facts.

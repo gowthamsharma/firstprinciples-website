@@ -8,7 +8,7 @@
   /* CME-style: see-through over the page top, hides while you read down, comes back when you scroll up */
   if (top) {
     var lastY = window.scrollY, ticking = false;
-    var menuOpen = function () { var n = document.getElementById("mainnav"); return (n && (n.classList.contains("open") || n.querySelector(".mi.on"))) || top.matches(":hover"); };
+    var menuOpen = function () { var n = document.getElementById("mainnav"); return (n && (n.classList.contains("open") || n.querySelector(".mi.on, .fp-nav-group[open]"))) || top.matches(":hover"); };
     var onScroll = function () {
       var y = Math.max(window.scrollY, 0), h = top.offsetHeight;
       top.classList.toggle("scrolled", y > 8);

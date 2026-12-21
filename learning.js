@@ -13,6 +13,31 @@
   };
   const burger = one('.burger'), nav = one('#mainnav');
   if (burger && nav) {
+    const groups = all('.fp-nav-group',nav);
+    const closeGroups = except => groups.forEach(g => {if(g!==except)g.open=false;});
+    groups.forEach(group => group.addEventListener('toggle', () => {
+      if(group.open) {
+        closeGroups(group);
+        const header = one('header.top');
+        if(header)header.classList.remove('hide');
+        if(!matchMedia('(min-width: 961px)').matches)requestAnimationFrame(()=>{
+          if(group.open)nav.scrollTop+=one('summary',group).getBoundingClientRect().top-nav.getBoundingClientRect().top-12;
+        });
+      }
+    }));
+    document.addEventListener('click', e => {
+      if(!e.target.closest('.fp-nav-group'))closeGroups();
+    });
+    nav.addEventListener('focusout', e => {
+      if(e.relatedTarget && !nav.contains(e.relatedTarget))closeGroups();
+    });
+    const desktop = matchMedia('(min-width: 961px)');
+    if(desktop.addEventListener)desktop.addEventListener('change',()=>closeGroups());
+    document.addEventListener('keydown',e=>{
+      if(e.key!=='Escape')return;
+      const open=groups.find(g=>g.open);
+      if(open){e.stopImmediatePropagation();closeGroups();one('summary',open).focus();}
+    },true);
     document.addEventListener('keydown', e => {
       if (e.key === 'Escape' && nav.classList.contains('open')) {
         e.stopPropagation();

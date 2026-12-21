@@ -21,9 +21,41 @@ course='prerequisites'
 bank='cfa-level-1-practice-questions'
 calc='blog-ba-ii-plus-calculator-guide'
 levels=['I','II','III']
-nav=[('cfa-program','CFA Program'),(course,'Courses'),(bank,'Practice'),('blog','Resources'),('cfa-tutor','Tutoring')]
+# Each menu is a short directory, not a second sitemap. The resource library and
+# level/course hubs expose all articles and lessons, including newly added posts.
+def menu_group(label, groups):
+    columns = ''.join('<div class="fp-nav-column"><p>'+escape(heading)+'</p><ul>'+''.join('<li>'+link(key,text)+'</li>' for key,text in items)+'</ul></div>' for heading,items in groups)
+    return '<details class="fp-nav-group"><summary>'+escape(label)+'</summary><div class="fp-nav-panel"><div class="fp-nav-columns">'+columns+'</div></div></details>'
+nav_cfa=[
+    ('Overview', [('cfa-program','CFA Program overview'),('blog-cfa-requirements','Requirements and eligibility'),('cfa-dates-fees','Exam dates and fees'),('cfa-pass-rates','Pass rates'),('blog-cfa-level-differences','Compare the three levels'),('cfa-by-country','CFA by country'),('most-searched','Most asked questions')]),
+    ('Level I', [('cfa-level-1-all','All Level I resources'),('cfa-level-1','Curriculum and exam format'),('blog-level-1-strategy','Study strategy'),('cfa-level-1-practice-questions','Practice questions'),('blog-cfa-level-1-formula-sheet','Formula sheet'),('cfa-level-1-course','Level I course'),('blog-ready-for-cfa-level-1','Readiness check')]),
+    ('Level II', [('cfa-level-2-all','All Level II resources'),('cfa-level-2','Curriculum and exam format'),('blog-level-2-item-sets','Item sets'),('cfa-level-2-all#worked','Practice item set'),('blog-cfa-level-2-formula-sheet','Formula sheet'),('cfa-level-2-course','Level II course')]),
+    ('Level III', [('cfa-level-3-all','All Level III resources'),('cfa-level-3','Curriculum and exam format'),('blog-level-3-pathways','Pathways'),('blog-level-3-constructed-response','Written responses'),('cfa-level-3-all#worked','Practice written response'),('blog-cfa-level-3-formula-sheet','Formula sheet'),('blog-cfa-level-3-errata','Curriculum errata'),('cfa-level-3-course','Level III course')]),
+]
+nav_courses=[
+    ('My learning', [('prerequisites#dashboard','My learning dashboard'),('prerequisites','All foundation courses'),('course-test','Test your knowledge')]),
+    ('Free foundations', [('course-financial-statement-analysis','Financial statement analysis'),('course-economics','Economics')]),
+    ('CFA courses', [('cfa-course','All CFA courses'),('cfa-level-1-course','Level I'),('cfa-level-2-course','Level II'),('cfa-level-3-course','Level III')]),
+]
+nav_practice=[
+    ('Level I · 100 questions', [(bank,'All practice questions'),(bank+'-ethics','Ethics'),(bank+'-quant','Quantitative methods'),(bank+'-economics','Economics'),(bank+'-fsa','Financial statement analysis'),(bank+'-corporate','Corporate issuers')]),
+    ('More Level I topics', [(bank+'-equity','Equity investments'),(bank+'-fixed-income','Fixed income'),(bank+'-derivatives','Derivatives'),(bank+'-alternatives','Alternative investments'),(bank+'-portfolio','Portfolio management')]),
+    ('Level II & III', [('cfa-level-2-all#worked','Level II item set'),('cfa-level-3-all#worked','Level III written response'),('blog-mock-exams','Mock exam strategy'),('blog-ethics','Ethics review')]),
+    ('Revision tools', [('blog-cfa-level-1-formula-sheet','Level I formula quiz'),('blog-cfa-level-2-formula-sheet','Level II formula quiz'),('blog-cfa-level-3-formula-sheet','Level III formula quiz'),(calc,'BA II Plus calculator'),('cfa-result-analyser','Result analyser')]),
+]
+nav_resources=[
+    ('Explore', [('blog','All articles and guides'),('blog#search','Search the resource library'),('most-searched','Most asked questions'),('free-resources','Free downloads and tools'),('continued-learning','Weekly research briefs')]),
+    ('Study methods', [('how-to-prepare','How to prepare'),('blog-study-plan','Study plan'),('blog-cfa-study-order','Study order'),('blog-cfa-self-study','Self-study'),('blog-choosing-prep-materials','Prep materials'),('blog-first-principles-method','First-principles method'),('blog-hardest-cfa-topics','Difficult topics')]),
+    ('Exam support', [('blog-exam-day','Exam day'),('blog-cfa-results-dates','Results dates'),('blog-cfa-results','Understanding results'),('blog-failed-cfa-level-1','Retaking Level I'),('blog-level-3-last-month','Level III final month'),('blog-cfa-calculator-settings','Calculator settings'),('free-resources#planner','Study planner (Excel)')]),
+    ('Career & costs', [('blog-cfa-jobs-salaries','Jobs and salaries'),('blog-cfa-salary','Salary by country'),('blog-cfa-salary-by-level','Salary by level'),('blog-cfa-total-cost','Total cost'),('blog-cfa-time-to-pass','Time to pass'),('blog-cfa-roi','Career return on investment'),('blog-cfa-any-background','CFA for any background')]),
+]
+latest=sorted((k for k in pages if re.fullmatch(r'learning-\d{4}-\d{2}-\d{2}',k)),reverse=True)
+if latest:
+    nav_resources[0][1].append((latest[0],'Latest research brief'))
 search_icon='<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10" cy="10" r="6.8"/><path d="m15 15 6 6"/></svg>'
-header='<nav aria-label="Main" id="mainnav">'+''.join(link(*i) for i in nav)+'<a class="lp-mobile" href="prerequisites.html#dashboard">My learning</a></nav><a class="lp-search" aria-label="Search resources" href="blog.html#search">'+search_icon+'</a><a class="lp-start" href="prerequisites.html#dashboard">My learning</a>'
+header='<nav aria-label="Main" id="mainnav">'+''.join(menu_group(*item) for item in [('CFA Program',nav_cfa),('Courses',nav_courses),('Practice',nav_practice),('Resources',nav_resources)])+link('cfa-tutor','Tutoring')+'<a class="lp-mobile" href="prerequisites.html#dashboard">My learning</a></nav><a class="lp-search" aria-label="Search resources" href="blog.html#search">'+search_icon+'</a><a class="lp-start" href="prerequisites.html#dashboard">My learning</a>'
+# Keep the overview title, breadcrumbs and old references consistent after rebuilds.
+pages={k:s.replace('The CFA Program in one page','CFA Program overview') for k,s in pages.items()}
 access='The first three lessons in each course are open. Sign in with Google for the rest, free of charge. Scores and progress stay in this browser, even when signed in.'
 lessons={}
 for name,subject in [('financial-statement-analysis','Financial statement analysis'),('economics','Economics')]:
