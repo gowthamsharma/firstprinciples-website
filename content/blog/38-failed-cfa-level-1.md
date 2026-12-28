@@ -25,7 +25,7 @@ Your score report shows two things: your scale score and its confidence interval
 
 - You may take each level up to six times in total.
 - You may take an exam at most twice in a calendar year, and not in consecutive windows or in windows less than six months apart.
-- If you sat Level I in November 2026, your result arrives on 12 January 2027. February 2027 is out (the next window). In practice the earliest realistic retake is May 2027 (standard registration closes on 10 February 2027) or August 2027, where early registration at the lower fee is open until 20 January 2027. The registration system shows only windows you are eligible for.
+- If you sat Level I in November 2026, your result arrives on 12 January 2027 (the [results release dates for every level](blog-cfa-results-dates.html) are listed separately). February 2027 is out (the next window). In practice the earliest realistic retake is May 2027 (standard registration closes on 10 February 2027) or August 2027, where early registration at the lower fee is open until 20 January 2027. The registration system shows only windows you are eligible for.
 - From February 2027 the paid deferral option ends: miss your exam and you lose the fee. Pick a window you can really prepare for.
 
 Our [exam dates and fees page](cfa-dates-fees.html) lists every 2027 window and deadline.

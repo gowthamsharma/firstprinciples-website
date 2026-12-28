@@ -20,7 +20,7 @@ Time (the biggest factor). People who pass typically report about 300 hours of s
 
 Maths. Level I does not need advanced maths, but it needs fluent algebra, compounding (1.05 to the power of 5), percentages and basic statistics. The calculator does the arithmetic; you must know what to ask it.
 
-Accounting. Financial statement analysis is one of the largest Level I topics and the foundation of Level II. If you have never read a balance sheet, budget extra weeks.
+Accounting. Financial statement analysis is one of the largest of the ten [CFA Level 1 topics](cfa-level-1.html) and the foundation of Level II. If you have never read a balance sheet, budget extra weeks.
 
 Economics. A smaller topic, but supply and demand, inflation and exchange rates appear across the curriculum.
 

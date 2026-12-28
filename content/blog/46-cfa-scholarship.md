@@ -7,13 +7,13 @@ figure: scholarship_fees
 caption: What a CFA exam registration costs in 2027 with and without a scholarship. The Access Scholarship brings the fee to USD 400 and the Student and Professor scholarships to USD 600, at every level.
 tags: CFA scholarship, CFA scholarship application, CFA scholarship results, CFA Access Scholarship, CFA student scholarship, CFA professor scholarship, CFA scholarship 2027, CFA scholarship deadline, CFA scholarship eligibility, CFA scholarship India, CFA scholarship for international students, CFA exam fee discount
 group: Before you start: requirements, cost and careers
-updated: 2026-12-21
+updated: 2026-12-28
 seo_title: CFA scholarship 2027: Access, Student and Professor scholarships, deadlines and results
 meta: CFA scholarships for 2027: the Access Scholarship cuts the exam fee to USD 400, Student and Professor to USD 600. Who can apply, deadlines and when results arrive.
 ---
 CFA Institute offers three scholarships for the CFA Program exams: the Access Scholarship for people who would struggle to pay the full fee, the Student Scholarship for students at affiliated universities, and the Professor Scholarship for university teachers. For awards made since 4 March 2026, the Access Scholarship reduces the exam registration fee to USD 400 and the other two to USD 600, against USD 1,140 to USD 1,590 without one. Each award covers one exam, at any level, and the next Access Scholarship window, for the November 2027 Level I and II exams, opens on 9 February 2027 and closes on 2 March 2027.
 
-I have written this page from CFA Institute's scholarship pages, which I checked on 21 December 2026. The scholarships are open to applicants worldwide who meet the rules, so nothing below depends on the country you live in, although local tax can be added to the discounted fee.
+I have written this page from CFA Institute's scholarship pages, which I checked on 28 December 2026. The scholarships are open to applicants worldwide who meet the rules, so nothing below depends on the country you live in, although local tax can be added to the discounted fee.
 
 ## CFA scholarships at a glance
 
@@ -40,7 +40,7 @@ Each Access Scholarship is valid for one exam window only, so you apply in the w
 | August 2027 | I, II and III | 3 November 2026 | 23 November 2026 | 18 December 2026 |
 | November 2027 | I and II | 9 February 2027 | 2 March 2027 | 26 March 2027 |
 
-As of 21 December 2026, the windows for February, May and August 2027 have closed, and the next one to open is for the November 2027 exams. The application windows open on the same day as exam registration for that window, so if you plan to apply, it makes sense to wait for the decision before you register.
+As of 28 December 2026, the windows for February, May and August 2027 have closed, and the next one to open is for the November 2027 exams. The application windows open on the same day as exam registration for that window, so if you plan to apply, it makes sense to wait for the decision before you register.
 
 ## Student Scholarship
 
@@ -107,7 +107,7 @@ The award reduces the exam registration fee, and for awards made from 4 March 20
 
 ## Sources
 
-- [CFA Institute: CFA Program scholarships and scholarship FAQs](https://www.cfainstitute.org/programs/cfa-program/scholarships) (checked 21 December 2026)
+- [CFA Institute: CFA Program scholarships and scholarship FAQs](https://www.cfainstitute.org/programs/cfa-program/scholarships) (checked 28 December 2026)
 - [CFA Institute: Access Scholarship](https://www.cfainstitute.org/programs/cfa-program/scholarships/access) (application windows, decision dates and fee)
 - [CFA Institute: Student Scholarship](https://www.cfainstitute.org/programs/cfa-program/scholarships/student)
 - [CFA Institute: Professor Scholarship](https://www.cfainstitute.org/programs/cfa-program/scholarships/professor)

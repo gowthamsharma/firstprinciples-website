@@ -429,3 +429,77 @@ def learn_20261221_c():
     for v in (0, 2, 4, 6):
         s.text(f"{v}", X(v), 276, 11, DIM, "middle", cls="")
     return s.svg()
+
+
+def learn_20261228_a():
+    s = S(680, 300, "Share of peer comparisons ordered correctly by later size-and-industry holdings overlap, held-out fund families, "
+                    "first quarter of 2026: partial membership model 71.42% (Spearman 0.562); long-only Sharpe style weights 65.95% "
+                    "(0.430); historical return correlation 62.32% (0.320); Sharpe style with signed weights 54.39% (0.126); "
+                    "random ranking 50.00% (0.000)")
+    rows = [("Partial membership (PM)", 71.42, TEAL, "Spearman 0.562"),
+            ("Sharpe style, long-only", 65.95, BLUE, "Spearman 0.430"),
+            ("Return correlation", 62.32, BLUE, "Spearman 0.320"),
+            ("Sharpe style, signed weights", 54.39, BLUE, "Spearman 0.126"),
+            ("Random ranking", 50.00, DIM, "Spearman 0.000")]
+    s.text("Peer comparisons ordered correctly (%), 2026 Q1", 250, 24, 13, DIM, italic=True, cls="")
+    x0, x1 = 250, 520
+    X = lambda v: x0 + (x1 - x0) * v / 100.0
+    for v in (0, 25, 50, 75, 100):
+        s.line([(X(v), 40), (X(v), 272)], DIM, 1, dash="3 4", cls="f", opacity=0.4)
+        s.text(f"{v}", X(v), 288, 11, DIM, "middle", cls="")
+    for i, (lab, v, col, side) in enumerate(rows):
+        y = 44 + i * 46
+        s.text(lab, x0 - 10, y + 16, 13, SOFT, "end", t=0.1 * i)
+        s.rect(x0, y, X(v) - x0, 22, col, 0.85, t=0.2 + 0.15 * i, cls="gx")
+        s.text(f"{v:.2f}%", X(v) - 6, y + 16, 12, "#1E2B3A", "end", t=0.5 + 0.15 * i)
+        s.text(side, 668, y + 16, 12, DIM, "end", t=0.6 + 0.15 * i)
+    return s.svg()
+
+
+def learn_20261228_b():
+    s = S(680, 300, "Simulated daily traders with modest forecasting ability (information coefficient 0.01) and a 0.05% round-trip cost, "
+                    "10,000 accounts: after one month 50.8% of accounts grew and 46.4% beat holding; after one year 52.9% grew and 35.7% "
+                    "beat holding; after five years 58.8% grew and 22.1% beat holding. Median pay per hour of trading: minus 0.39, "
+                    "minus 0.44 and minus 0.75 US dollars")
+    rows = [("After one month", 50.8, 46.4, "median pay −$0.39 an hour"),
+            ("After one year", 52.9, 35.7, "median pay −$0.44 an hour"),
+            ("After five years", 58.8, 22.1, "median pay −$0.75 an hour")]
+    x0, x1 = 160, 470
+    X = lambda v: x0 + (x1 - x0) * v / 80.0
+    s.text("Share of the 10,000 simulated accounts (%)", x0, 24, 13, DIM, italic=True, cls="")
+    s.rect(x0, 34, 14, 10, BLUE, 0.85, cls="f"); s.text("account grew", x0 + 20, 44, 12, SOFT, cls="")
+    s.rect(x0 + 140, 34, 14, 10, TEAL, 0.85, cls="f"); s.text("beat leaving it alone", x0 + 160, 44, 12, SOFT, cls="")
+    for v in (0, 20, 40, 60, 80):
+        s.line([(X(v), 58), (X(v), 262)], DIM, 1, dash="3 4", cls="f", opacity=0.4)
+        s.text(f"{v}", X(v), 278, 11, DIM, "middle", cls="")
+    for i, (lab, a, b, side) in enumerate(rows):
+        y = 66 + i * 66
+        s.text(lab, x0 - 10, y + 26, 13, SOFT, "end", t=0.1 * i)
+        s.rect(x0, y, X(a) - x0, 20, BLUE, 0.85, t=0.2 + 0.15 * i, cls="gx")
+        s.text(f"{a:.1f}%", X(a) + 6, y + 15, 12, INK, t=0.5 + 0.15 * i)
+        s.rect(x0, y + 24, X(b) - x0, 20, TEAL, 0.85, t=0.3 + 0.15 * i, cls="gx")
+        s.text(f"{b:.1f}%", X(b) + 6, y + 39, 12, INK, t=0.6 + 0.15 * i)
+        s.text(side, 668, y + 27, 12, DIM, "end", t=0.7 + 0.15 * i)
+    return s.svg()
+
+
+def learn_20261228_c():
+    s = S(680, 250, "Share of simulated managers still running the fund at the end of the first one-year evaluation period, stress "
+                    "calibration, rebalancing cost 0.01: resignation pays the liquidation level 53.85% (expected tenure 0.960 years); "
+                    "resignation keeps 95% of accrued gains 18.76% (0.357 years); resignation keeps all accrued gains 8.02% (0.169 years)")
+    rows = [("Exit pays the liquidation level", 53.85, BLUE, "tenure 0.96 years"),
+            ("Exit keeps 95% of the gains", 18.76, TEAL, "tenure 0.36 years"),
+            ("Exit keeps all the gains", 8.02, RED, "tenure 0.17 years")]
+    s.text("Managers still in place after the first evaluation year (%)", 250, 24, 13, DIM, italic=True, cls="")
+    x0, x1 = 250, 520
+    X = lambda v: x0 + (x1 - x0) * v / 60.0
+    for v in (0, 20, 40, 60):
+        s.line([(X(v), 40), (X(v), 210)], DIM, 1, dash="3 4", cls="f", opacity=0.4)
+        s.text(f"{v}", X(v), 226, 11, DIM, "middle", cls="")
+    for i, (lab, v, col, side) in enumerate(rows):
+        y = 48 + i * 52
+        s.text(lab, x0 - 10, y + 16, 13, SOFT, "end", t=0.1 * i)
+        s.rect(x0, y, X(v) - x0, 22, col, 0.85, t=0.2 + 0.15 * i, cls="gx")
+        s.text(f"{v:.2f}%", X(v) + 8, y + 16, 12, INK, t=0.5 + 0.15 * i)
+        s.text(side, 668, y + 16, 12, DIM, "end", t=0.6 + 0.15 * i)
+    return s.svg()
