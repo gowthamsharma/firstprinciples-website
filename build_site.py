@@ -685,7 +685,7 @@ def quiz_html(p, total):
         lis += f'<li data-c="{c}" data-x="{html.escape(x)}"><p>{html.escape(q)}</p><div class="lq-o">{btns}</div><p class="lq-e" hidden></p></li>'
     return (f'<section class="lq" id="quiz" data-lesson="{p["slug"]}" data-n="{p["n"]}" data-total="{total}">'
             f'<p class="lq-k">Lesson {p["n"]} of {total}: {p["module"]}</p><h2>Check your understanding</h2>'
-            f'<p class="lq-sub">{len(quiz_bank.Q[p["slug"]])} exam-style questions. Get {-(-len(quiz_bank.Q[p["slug"]]) * 3 // 5)} or more right to complete the lesson; work them on paper first. Your best score is saved in this browser and counts towards your <a href="prerequisites.html">course grade</a>.</p>'
+            f'<p class="lq-sub">{len(quiz_bank.Q[p["slug"]])} understanding checks. Get {-(-len(quiz_bank.Q[p["slug"]]) * 3 // 5)} or more right to complete the lesson; work them on paper first. Your best score is saved in this browser and counts towards your <a href="prerequisites.html">course grade</a>.</p>'
             f'<ol>{lis}</ol><div class="lq-r" aria-live="polite"></div></section>')
 
 
@@ -982,7 +982,7 @@ def course_page(topic, items, n_all):
     </div>
     <aside class="chow">
       <h2>How the course works</h2>
-      <p>Each lesson explains one idea from first principles, with an animated diagram and worked examples, and ends with five exam-style questions.</p>
+      <p>Each lesson explains one idea from first principles, with an animated diagram and worked examples, and ends with five understanding checks.</p>
       <p>Three correct answers complete a lesson. Your progress is kept in this browser.</p>
       {('<p>The first ' + str(FREE_LESSONS) + ' lessons are open to everyone. Sign in with Google to open the rest of the course.</p><p class="member-line" data-member hidden>Signed in as <b></b>. <button type="button" class="linkbtn" data-signout>Sign out</button></p>') if GATE_ON else ""}
       <p>When both courses are finished, a <a href="course-test.html">final test</a> of 25 questions covers all {n_all} lessons.</p>
@@ -1114,7 +1114,7 @@ def build():
   </section>
   <details class="crules"><summary>How grading works</summary>
     <ul>
-      <li>Each lesson ends with five exam-style questions. Three correct answers complete the lesson, and your best score counts.</li>
+      <li>Each lesson ends with five understanding checks. Three correct answers complete the lesson, and your best score counts.</li>
       <li>The final test has 25 questions drawn at random from all {len(pre)} lessons and takes about 40 minutes.</li>
       <li>The course grade is 70% from your best lesson scores (a lesson not taken counts as zero) and 30% from your best final test: A from 90%, B from 80%, C from 70%, D from 60%.</li>
       <li>Complete all {len(pre)} lessons and score at least 70% on the final test to unlock a printable completion record.</li>
