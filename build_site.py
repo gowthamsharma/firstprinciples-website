@@ -982,7 +982,7 @@ def course_page(topic, items, n_all):
     </div>
     <aside class="chow">
       <h2>How the course works</h2>
-      <p>Each lesson explains one idea from first principles, with an animated diagram and worked examples, and ends with five understanding checks.</p>
+      <p>Each lesson begins with the underlying concept. A numerical case then follows the calculation step by step. The final section applies the result to other situations and examines how the assumptions affect the conclusion. Five questions check your understanding.</p>
       <p>Three correct answers complete a lesson. Your progress is kept in this browser.</p>
       {('<p>The first ' + str(FREE_LESSONS) + ' lessons are open to everyone. Sign in with Google to open the rest of the course.</p><p class="member-line" data-member hidden>Signed in as <b></b>. <button type="button" class="linkbtn" data-signout>Sign out</button></p>') if GATE_ON else ""}
       <p>When both courses are finished, a <a href="course-test.html">final test</a> of 25 questions covers all {n_all} lessons.</p>
