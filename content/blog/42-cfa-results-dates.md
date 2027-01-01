@@ -7,7 +7,7 @@ figure: results_timeline
 caption: Level I results come first, Level II about a week later, and Level III, with its written answers to grade, last.
 tags: CFA results date, when do CFA results come out, CFA level 1 result date, CFA level 2 results date, CFA level 3 results date, CFA result comes in how many days, CFA November 2026 results, CFA score release date, CFA results 2027
 group: How the exams work
-updated: 2026-12-28
+updated: 2027-01-01
 seo_title: CFA result date November 2026 and 2027: when Level 1, 2 and 3 results come out
 meta: CFA results release dates: November 2026 Level 1 results on 12 January 2027, Level 2 on 14 January. Every 2026 release date and the 2027 pattern.
 ---
@@ -57,7 +57,7 @@ About six weeks after the window, a few days to a week after Level I. In 2026: 1
 
 ## When do CFA Level III results come out?
 
-About seven to nine weeks after the window, the last of the three. In 2026: 7 April (February window) and 20 October (August). The extra time is for grading the constructed-response (written) answers, which are marked by charterholder graders against a guideline.
+About seven to nine weeks after the window, the last of the three. In 2026: 7 April (February window) and 20 October (August). The extra time is for grading the constructed-response (written) answers, which are marked by charterholder graders against a guideline. The latest Level III pass rate and the exam format are on my [CFA Level III](cfa-level-3.html) page.
 
 ## How many days after the exam do CFA results come out?
 

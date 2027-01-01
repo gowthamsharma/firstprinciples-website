@@ -7,6 +7,7 @@ figure: study_plan
 caption: The shape of a self-study plan: learn everything once, practise by topic, then mocks and review.
 tags: CFA self study, can you prepare for CFA on your own, CFA without coaching, how to pass CFA in first attempt, how to pass CFA level 1, CFA without finance background, CFA online preparation, how to study for CFA
 group: Tools: formulas, calculator and self-study
+updated: 2027-01-01
 ---
 Classroom coaching is popular in many countries, from New York and London to Mumbai, Karachi and Lagos, but it is not required. The CFA Program was designed for working professionals who study in their own time, and many candidates pass every level without a class. What matters is how you study.
 
@@ -15,7 +16,7 @@ Classroom coaching is popular in many countries, from New York and London to Mum
 
 ## What you need to self-study well
 
-The first thing is a structured plan: around 300 hours per level, spread over five to six months, with phases for learning, practice and mocks (my [study plan](blog-study-plan.html) sets one out). The second is the material itself. CFA Institute's curriculum comes with your exam fee, and many self-studiers add condensed notes to save time.
+The first thing is a structured plan: around 300 hours per level, spread over five to six months, with phases for learning, practice and mocks (my [study plan](blog-study-plan.html) sets one out). The second is the material itself. CFA Institute's curriculum comes with your exam fee, and many self-studiers add condensed notes to save time; I set out what is worth buying, and what is not, in [choosing CFA study materials](blog-choosing-prep-materials.html).
 
 Then you need a lot of practice questions, because questions are what turn reading into marks. Use the official question bank and add a third-party bank if you run out. In the final six weeks, sit at least three to five full mock exams under timed conditions and review each one carefully.
 

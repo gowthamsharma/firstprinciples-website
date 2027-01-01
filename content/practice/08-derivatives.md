@@ -6,7 +6,7 @@ summary: Ten original derivatives questions written like the real Level I exam: 
 figure: payoff_diagram
 caption: Derivatives: one of the ideas these questions test, drawn.
 tags: CFA Level 1 derivatives practice questions, CFA Level 1 derivatives questions, CFA Level 1 derivatives mock, CFA level 1 derivatives questions and answers, CFA Level 1 practice questions free, CFA Level 1 sample questions
-updated: 2026-11-22
+updated: 2027-01-01
 pkey: derivatives
 ---
 Derivatives at Level I is about payoffs and no-arbitrage pricing: forwards and futures, swaps, options, put-call parity and the one-period binomial model. Draw the payoff before you calculate and most questions become simple.
@@ -18,7 +18,7 @@ Topic weight from 2027: 6–9% of Level I, about 11 to 16 of the 180 questions.
 ## Three things to remember for derivatives
 
 - Payoff ignores the premium; profit subtracts it.
-- Put-call parity: call + PV(strike) = put + stock.
+- Put-call parity: \( c_0 + \dfrac{X}{(1+r)^T} = p_0 + S_0 \).
 - In the binomial model, discount the risk-neutral expected payoff at the risk-free rate.
 
 ## Keep going

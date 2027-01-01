@@ -3,10 +3,10 @@ title: CFA Level III: constructed response, pathways and weights
 slug: cfa-level-3
 order: 4
 summary: Level III mixes item sets with written answers, adds a specialised pathway worth a third of the exam, and asks you to synthesise everything for a client.
-tags: CFA Level 3 exam format, CFA Level 3 topics, CFA Level 3 topic weights, CFA Level 3 syllabus, CFA Level 3 pathways, CFA Level 3 essay, CFA level 3 2027, CFA level 3 exam dates 2027, CFA level 3 registration deadline, what is CFA level 3
-updated: 2026-12-04
-seo_title: CFA Level 3 2027: exam dates, pathways, format and weights
-meta: CFA Level III in 2027: exam dates (Feb and Aug), fees, the item-set and constructed-response format, the three pathways and topic weights.
+tags: CFA Level 3 exam format, CFA Level 3 topics, CFA Level 3 topic weights, CFA Level 3 syllabus, CFA Level 3 pathways, CFA Level 3 essay, CFA level 3 2027, CFA level 3 exam dates 2027, CFA level 3 registration deadline, what is CFA level 3, CFA level 3 pass rate, CFA level 3 results, CFA level 3 results date
+updated: 2027-01-01
+seo_title: What is CFA Level 3? 2027 exam dates, pass rate, results, pathways and format
+meta: What CFA Level 3 is, its 2027 exam dates (Feb and Aug), the latest pass rate (47%), when results come out, the three pathways and the written-answer format.
 ---
 Level III is about synthesis: given a client, a market view and constraints, what portfolio would you build, how would you manage its risk, and how would you judge whether it worked? It is the only level with written answers.
 
@@ -88,6 +88,18 @@ Our [Level III formula sheet](blog-cfa-level-3-formula-sheet.html) covers the co
 
 ## Questions people ask
 
+### What is CFA Level 3?
+
+The third and last exam of the CFA Program. Level I teaches the tools and Level II applies them to valuing securities; Level III asks you to use both to build and manage portfolios for individual and institutional clients, partly in written answers. About a third of the exam comes from the pathway you choose: Portfolio Management, Private Markets or Private Wealth. After passing it, you still need the work experience and membership steps before you can use the charter. See [the three levels compared](blog-cfa-level-differences.html).
+
+### What is the CFA Level 3 pass rate?
+
+47% in the August 2026 window (6,522 of 13,940 candidates), after 50% in February 2026 and 50% in August 2025, according to CFA Institute's results releases. In the same August 2026 window, 43% passed Level I and 45% passed Level II. The full history is on the [CFA pass rates](cfa-pass-rates.html) page.
+
+### When do CFA Level 3 results come out?
+
+About seven to nine weeks after the window closes, later than Levels I and II because the written answers are graded by hand. In 2026 the results came on 7 April (February window) and 20 October (August window). CFA Institute had not announced the date for the February 2027 window when this page was last checked (1 January 2027); on the 2026 pattern, expect it in early to mid-April 2027. See [CFA results dates](blog-cfa-results-dates.html).
+
 ### What is the format of CFA Level 3?
 
 A mix of multiple-choice item sets and written-answer sets, taken in two sessions. Part of the exam comes from the pathway you choose.
@@ -98,7 +110,7 @@ About a third of the exam. The rest is a core covering asset allocation, portfol
 
 ### When is Level 3 offered?
 
-In two windows a year. Check the current calendar for exact dates and deadlines.
+In two windows a year, February and August. In 2027 they run on 18–21 February and 11–14 August.
 
 ### How long is the CFA Level 3 exam?
 
@@ -129,4 +141,6 @@ Level III runs on 18–21 February and 11–14 August 2027. February registratio
 
 - [CFA Institute: Level III exam](https://www.cfainstitute.org/programs/cfa/exam/level-iii)
 - [CFA Institute: Level III exam and study tips](https://www.cfainstitute.org/discover/level-iii-exam-and-study-tips)
+- [CFA Institute: Level III results, February 2026 (7 April 2026)](https://www.cfainstitute.org/about/press-room/2026/cfa-program-level-iii-results-feb-2026)
+- [CFA Institute: exam results and results timeline](https://www.cfainstitute.org/programs/cfa-program/candidate-resources/exam-results)
 - [CFA Institute: Level III results, August 2026](https://www.cfainstitute.org/about/press-room/2026/cfa-institute-reports-results-cfa-program-level-iii-testing-august-2026)

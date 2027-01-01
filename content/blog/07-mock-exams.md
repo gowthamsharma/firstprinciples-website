@@ -7,7 +7,7 @@ figure: review_loop
 caption: The loop that turns mocks into marks, and the score trend it should produce. Scores are illustrative.
 tags: CFA mock exams, CFA error log, how to review mock exams, CFA practice exams, CFA mock exam score
 group: Strategy: how to tackle the exams
-updated: 2026-12-07
+updated: 2027-01-01
 ---
 Reading builds understanding, and practice under exam conditions turns that understanding into marks. Prep providers agree that full mock exams under timed conditions are the most valuable hours of the last month.
 
@@ -33,7 +33,7 @@ After two or three mocks, patterns appear. Most errors are one of four kinds: kn
 
 ## Save the official mocks
 
-CFA Institute provides mock exams with registration. Its questions are the closest thing to the real exam's style, so save at least one for the final two weeks as a final check.
+CFA Institute provides two official mock exams with registration, released in the Learning Ecosystem about 60 days before your window ([what else registration includes](blog-choosing-prep-materials.html)). Its questions are the closest thing to the real exam's style, so save at least one for the final two weeks as a final check.
 
 ## How to read the scores
 

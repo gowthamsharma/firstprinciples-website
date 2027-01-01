@@ -6,7 +6,7 @@ summary: Ten original alternative investments questions written like the real Le
 figure: hf_fees
 caption: Alternative investments: one of the ideas these questions test, drawn.
 tags: CFA Level 1 alternative investments practice questions, CFA Level 1 alternative investments questions, CFA Level 1 alternative investments mock, CFA level 1 alternative investments questions and answers, CFA Level 1 practice questions free, CFA Level 1 sample questions
-updated: 2026-11-22
+updated: 2027-01-01
 pkey: alternatives
 ---
 Alternative investments covers hedge funds, private equity, real estate, infrastructure, commodities and digital assets. The favourite calculation is a fee waterfall; the favourite concept is why reported returns of illiquid assets look smoother than they are.
@@ -18,8 +18,8 @@ Topic weight from 2027: 6–9% of Level I, about 11 to 16 of the 180 questions.
 ## Three things to remember for alternative investments
 
 - Read fee questions twice: is the incentive fee charged on gross returns or after the management fee? Is there a hurdle or a high-water mark?
-- Value = NOI / cap rate.
-- Commodity futures returns = spot + roll + collateral.
+- Property value from a direct capitalisation: \( V_0 = \dfrac{\text{NOI}_1}{\text{cap rate}} \).
+- A commodity futures return has three parts: \( R_{\text{futures}} = R_{\text{spot}} + R_{\text{roll}} + R_{\text{collateral}} \).
 
 ## Keep going
 

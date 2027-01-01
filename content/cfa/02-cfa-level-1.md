@@ -4,7 +4,7 @@ slug: cfa-level-1
 order: 2
 summary: Level I tests breadth across ten topics in 180 multiple-choice questions. Here is the format, the topic weights, and what changes for exams from February 2027.
 tags: CFA Level 1 exam format, CFA Level 1 topics, CFA Level 1 topic weights 2027, CFA Level 1 syllabus, CFA Level 1 changes 2027, CFA level 1 2027, CFA level 1 exam dates 2027, CFA level 1 fees, CFA level 1 pdf, what is CFA level 1
-updated: 2026-12-28
+updated: 2027-01-01
 seo_title: CFA Level 1 topics 2027: the ten topics, weights, exam dates, fees and format
 meta: CFA Level 1 topics for 2027: the ten topic areas and their weights, plus exam dates (Feb, May, Aug, Nov), fees and the 180-question format.
 ---
@@ -134,9 +134,13 @@ There is no published percentage. The minimum passing score is 1600 on the Level
 
 Level I runs four times: 22–28 February, 11–17 May, 15–22 August and 13–19 November 2027. Deadlines and fees for each window are on [CFA exam dates 2027](cfa-dates-fees.html).
 
+### Is there a scholarship for CFA Level 1?
+
+Yes. CFA Institute's Access, Student and Professor scholarships all cover Level I. The Access Scholarship brings the registration fee to USD 400, and the Student and Professor scholarships to USD 600, against USD 1,140 early or USD 1,490 standard. The next Access Scholarship window, for the November 2027 Level I exam, opens on 9 February 2027 and closes on 2 March 2027, with decisions by 26 March 2027. See [CFA scholarships](blog-cfa-scholarship.html) for who can apply and how.
+
 ### Is the CFA Level 1 curriculum available as a PDF?
 
-The official curriculum comes with your registration, in CFA Institute's online learning platform, along with practice questions and mock exams. Avoid unofficial PDFs shared online: they are often for an older curriculum and breach copyright.
+The official curriculum comes with your registration, in CFA Institute's online learning platform, along with practice questions and mock exams. Avoid unofficial PDFs shared online: they are often for an older curriculum and breach copyright. What else you need, if anything, is covered in [CFA Level 1 study material](blog-choosing-prep-materials.html).
 
 ## Sources
 

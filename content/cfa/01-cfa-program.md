@@ -6,7 +6,7 @@ summary: What the CFA Program is, how the three levels fit together, what it cos
 tags: what does CFA stand for, CFA full form, what is the CFA charter, CFA program explained, CFA levels, CFA requirements, CFA work experience, is CFA worth it, what is CFA course, CFA course details, about CFA course, what is the CFA exam, CFA course duration, CFA course fees
 seo_title: What is the CFA course? Syllabus, levels, duration, fees and eligibility
 meta: What the CFA course is: three exams, the syllabus and what each level tests, how long it takes, what it costs in 2027 and who can register.
-updated: 2026-12-21
+updated: 2027-01-01
 ---
 The CFA® Program is a three-exam, self-study qualification run by CFA Institute. Each level builds on the one before: Level I teaches the tools, Level II applies them to valuation, and Level III uses everything to manage a portfolio for a real client. Passing all three is necessary for the charter, but it is not sufficient on its own (see the last section).
 
@@ -75,6 +75,10 @@ It is widely respected in investment management, research and wealth management,
 ### Can I take the levels in any order?
 
 No. Each level must be passed before the next one can be taken. How the three exams differ in format, subjects and difficulty is set out in [CFA Level 1 vs 2 vs 3](blog-cfa-level-differences.html).
+
+### What are the CFA exam levels?
+
+There are three, taken in order: Level I (tools and concepts, 180 multiple-choice questions), Level II (valuation, 22 item sets) and Level III (portfolio management, item sets plus written answers, with a pathway worth about a third of the exam). In August 2026 their pass rates were 43%, 45% and 47%. The table above compares them, and [CFA Level 1 vs 2 vs 3](blog-cfa-level-differences.html) goes through the differences in detail.
 
 ### What does CFA stand for (the full form of CFA)?
 

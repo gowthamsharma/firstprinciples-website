@@ -6,7 +6,7 @@ summary: Ten original equity investments questions written like the real Level I
 figure: ddm_stack
 caption: Equity investments: one of the ideas these questions test, drawn.
 tags: CFA Level 1 equity investments practice questions, CFA Level 1 equity investments questions, CFA Level 1 equity investments mock, CFA level 1 equity investments questions and answers, CFA Level 1 practice questions free, CFA Level 1 sample questions
-updated: 2026-11-22
+updated: 2027-01-01
 pkey: equity
 ---
 Equity investments covers how markets work (orders, margin, indexes), market efficiency, industry and company analysis, and valuation with dividend discount models and multiples. Expect several margin and index calculations and at least one Gordon growth model.
@@ -17,7 +17,7 @@ Topic weight from 2027: 11–14% of Level I, about 20 to 25 of the 180 questions
 
 ## Three things to remember for equity investments
 
-- The Gordon growth model needs next year's dividend, D1, not the one just paid.
+- The Gordon growth model needs next year's dividend, \( D_1 \), not the one just paid.
 - Price-weighted indexes are moved by high-priced stocks; value-weighted by large companies.
 - Subtract net debt to get from enterprise value to equity value.
 

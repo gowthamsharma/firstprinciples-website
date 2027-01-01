@@ -7,7 +7,7 @@ figure: exam_length
 caption: Time on screen for each level, from the candidate pledge and tutorial to the end of the survey, using the typical allocation in CFA Institute's exam day guide.
 tags: how long is the CFA exam, how long is the CFA level 1 exam, how long is the CFA level 2 exam, how long is the CFA level 3 exam, CFA exam length, CFA exam duration, CFA exam time, CFA level 2 exam structure, CFA exam break
 group: How the exams work
-updated: 2026-11-30
+updated: 2027-01-01
 seo_title: How long is the CFA exam? Level 1, 2 and 3 exam length and breaks
 meta: How long is the CFA Level 1, 2 and 3 exam? Two sessions of 135 or 132 minutes, a 31-minute optional break, and about five and a half hours on screen.
 ---
@@ -73,6 +73,10 @@ No. Level II has fewer questions (88 against 180) and slightly less time (264 mi
 ### Do I have to take the break?
 
 No, the break is optional. Many candidates take it to eat, drink and reset, because the second session is as long as the first.
+
+### What time does the CFA exam start?
+
+There is no single start time. When you schedule your exam, you choose a day inside the window and an appointment time at your test centre, and the exam starts from that appointment. CFA Institute asks you to arrive 30 minutes before it, says you can expect to be seated within 30 minutes of the appointment time, and starts the exam clock only once you are seated and the exam is launched. Plan the rest of the day around about five and a half hours on screen from that point.
 
 ### How early should I arrive at the test centre?
 
